@@ -5334,7 +5334,7 @@
   "id": "openrent-2923219",
   "title": "St. Ann's Park Road",
   "area": "Wandsworth",
-  "rent": 4500,
+  "rent": 4395,
   "beds": 4,
   "baths": 2,
   "available": "22 October, 2026",
@@ -5384,7 +5384,9 @@
    "Price rise: £4,400 to £4,500 on the live adverts (23 Nov).",
    "Price rise on Rightmove: £4,500 to £4,650 (2026-11-23).",
    "Price rise on Onthemarket: £4,500 to £4,650 (2026-11-24).",
-   "Price rise on Rightmove: £4,500 to £4,650 (2026-11-24)."
+   "Price rise on Rightmove: £4,500 to £4,650 (2026-11-24).",
+   "Price cut on Rightmove: £4,500 to £4,395 (2026-11-29).",
+   "Price cut on Onthemarket: £4,500 to £4,395 (2026-11-29)."
   ],
   "checked": "2026-11-29",
   "station": {
@@ -5557,6 +5559,16 @@
     "2026-11-25",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-11-29",
+    4395,
+    "rightmove"
+   ],
+   [
+    "2026-11-29",
+    4395,
+    "onthemarket"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c1884ddc6/94093686/c1884ddc65530d8c9d8eb7ef7dcb0e44_max_476x317.jpeg",
@@ -5579,7 +5591,8 @@
    "https://media.rightmove.co.uk/property-photo/c1884ddc6/94093686/c1884ddc65530d8c9d8eb7ef7dcb0e44.jpeg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/2935f31c8/95072430/2935f31c8db332c240f685147d232513_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/20408114/1654121247/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/19662505/1619907425/image-0-480x320.jpg"
   ]
  },
  {
