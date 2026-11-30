@@ -6772,6 +6772,10 @@
   ],
   "not_same": [
    "rightmove-95980371"
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/16589505/1661628304/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f7a2e7fa3/95079150/f7a2e7fa3032fe5758497ecf7ba8b65b_max_296x197.jpeg"
   ]
  },
  {
@@ -27877,7 +27881,9 @@
    "https://www.onthemarket.com/details/20824983/",
    "https://www.onthemarket.com/details/20829113/",
    "https://www.onthemarket.com/details/20835441/",
-   "https://www.zoopla.co.uk/to-rent/details/74858597/"
+   "https://www.zoopla.co.uk/to-rent/details/74858597/",
+   "https://www.zoopla.co.uk/to-rent/details/74880783/",
+   "https://www.onthemarket.com/details/20839843/"
   ],
   "source": "agent",
   "added": "2026-10-26",
@@ -28083,7 +28089,8 @@
    "http://media.onthemarket.com/properties/20815310/1660606864/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20824983/1660991906/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20829113/1661154474/image-0-480x320.jpg",
-   "http://media.onthemarket.com/properties/20835441/1661344613/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20835441/1661344613/image-0-480x320.jpg",
+   "http://media.onthemarket.com/properties/20839843/1661613323/image-0-480x320.jpg"
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
@@ -31252,7 +31259,9 @@
   ],
   "photos_seen": [
    "http://media.onthemarket.com/properties/20266565/1660623940/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ecb16a4cb/92745345/ecb16a4cb063cd49d6f6394627991233_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ecb16a4cb/92745345/ecb16a4cb063cd49d6f6394627991233_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/20710688/1657889654/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a5c8de9d0/95978619/a5c8de9d0fbb371b090e145d3b7276d9_max_296x197.jpeg"
   ]
  },
  {
@@ -37634,7 +37643,8 @@
   "status": "new",
   "url": "https://www.openrent.co.uk/2935203",
   "links": [
-   "https://www.openrent.co.uk/2935203"
+   "https://www.openrent.co.uk/2935203",
+   "https://www.onthemarket.com/details/20843293/"
   ],
   "source": "alert",
   "added": "2026-11-24",
@@ -37647,10 +37657,16 @@
     "2026-11-24",
     4000,
     "openrent"
+   ],
+   [
+    "2026-11-30",
+    4000,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
-   "https://imagescdn.openrent.co.uk/listings/2935203/o_1k8523brr78k1tfr1j0gvn3p3g0.JPG"
+   "https://imagescdn.openrent.co.uk/listings/2935203/o_1k8523brr78k1tfr1j0gvn3p3g0.JPG",
+   "http://media.onthemarket.com/properties/20843293/1661668169/image-0-480x320.jpg"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/2935203/o_1k8523brr78k1tfr1j0gvn3p3g0.JPG",
   "loc": [
@@ -38627,7 +38643,8 @@
    "https://www.onthemarket.com/details/20842019/",
    "https://www.rightmove.co.uk/properties/95982195",
    "https://www.rightmove.co.uk/properties/93226863",
-   "https://www.zoopla.co.uk/to-rent/details/74884871/"
+   "https://www.zoopla.co.uk/to-rent/details/74884871/",
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2565182/old-hospital-close/"
   ],
   "source": "sweep",
   "added": "2026-11-30",
@@ -38647,6 +38664,11 @@
     "2026-11-30",
     4995,
     "onthemarket"
+   ],
+   [
+    "2026-11-30",
+    5000,
+    "marshandparsons"
    ]
   ],
   "loc": [
@@ -38658,7 +38680,12 @@
    "kind": "Rail",
    "walk": 6
   },
-  "photo": "https://media.onthemarket.com/properties/20351578/1646517328/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20351578/1646517328/image-0-1024x1024.jpg",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20351578/1646517328/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b99e534be/93226863/b99e534be31785a65a804a0b4edcb6d5_max_296x197.jpeg",
+   "https://media.rightmove.co.uk/property-photo/2ab63b189/95982195/2ab63b18956f55bca0923d09808ff326.jpeg"
+  ]
  },
  {
   "id": "zoopla-74882073",
@@ -38715,7 +38742,11 @@
    "q5": 54,
    "wentworth": 34
   },
-  "photo": "https://media.onthemarket.com/properties/20840518/1661624071/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20840518/1661624071/image-0-1024x1024.jpg",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20840518/1661624071/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/881cabf26/95973462/881cabf26d69028c6501a80287cc4c48_max_296x197.jpeg"
+  ]
  },
  {
   "id": "rightmove-95980371",
@@ -38765,7 +38796,10 @@
    "q5": 43,
    "wentworth": 45
   },
-  "photo": "https://media.rightmove.co.uk/dir/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_476x317.jpeg"
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_476x317.jpeg",
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_296x197.jpeg"
+  ]
  },
  {
   "id": "onthemarket-20841546",
@@ -38817,7 +38851,11 @@
    "q5": 45,
    "wentworth": 48
   },
-  "photo": "https://media.onthemarket.com/properties/20841546/1661641181/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20841546/1661641181/image-0-1024x1024.jpg",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20841546/1661641181/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e40525c5/95979375/9e40525c5c811255f0a4e23af4ac1f14_max_296x197.jpeg"
+  ]
  },
  {
   "id": "rightmove-95970105",
@@ -38868,6 +38906,10 @@
    "q5": 47,
    "wentworth": 48
   },
-  "photo": "https://media.rightmove.co.uk/dir/property-photo/fa95e9ec7/95970105/fa95e9ec7e68ba222afdb1585e13311b_max_476x317.jpeg"
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/fa95e9ec7/95970105/fa95e9ec7e68ba222afdb1585e13311b_max_476x317.jpeg",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20840033/1661615723/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fa95e9ec7/95970105/fa95e9ec7e68ba222afdb1585e13311b_max_296x197.jpeg"
+  ]
  }
 ]
