@@ -6769,6 +6769,9 @@
    "https://www.rightmove.co.uk/properties/93525720",
    "https://www.onthemarket.com/details/20406560/",
    "https://www.rightmove.co.uk/properties/94936611"
+  ],
+  "not_same": [
+   "rightmove-95980371"
   ]
  },
  {
@@ -18280,7 +18283,8 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on OnTheMarket; OpenRent advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on OnTheMarket; OpenRent advert not checked yet (30 Nov)."
+   "Taken down on OnTheMarket; OpenRent advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "station": {
    "name": "Clapham Common",
@@ -18368,13 +18372,7 @@
   "down": [
    "https://www.onthemarket.com/details/20550409/",
    "https://www.rightmove.co.uk/properties/94297608"
-  ],
-  "unconfirmed": "2026-11-30",
-  "off_market": {
-   "why": "Taken down on OnTheMarket; OpenRent advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  }
+  ]
  },
  {
   "id": "onthemarket-20530138",
@@ -21333,7 +21331,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -21991,7 +21989,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -22290,7 +22288,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -22980,7 +22978,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23074,7 +23072,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23260,7 +23258,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 1 from the advert (31 Oct).",
@@ -23350,7 +23348,7 @@
   "baths": 2,
   "available": "Today",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.zoopla.co.uk/to-rent/details/74255921/",
   "links": [
    "https://www.onthemarket.com/details/20348079/",
@@ -23379,7 +23377,9 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on OnTheMarket; OpenRent advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on OnTheMarket; OpenRent advert not checked yet (30 Nov)."
+   "Taken down on OnTheMarket; OpenRent advert not checked yet (30 Nov).",
+   "ChatGPT sweep says let agreed (2026-11-30).",
+   "Advert taken down on OnTheMarket (30 Nov)."
   ],
   "station": {
    "name": "Tooting Broadway",
@@ -23413,11 +23413,9 @@
   "down": [
    "https://www.onthemarket.com/details/20348079/"
   ],
-  "unconfirmed": "2026-11-30",
   "off_market": {
-   "why": "Taken down on OnTheMarket; OpenRent advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-11-30"
   }
  },
  {
@@ -25677,7 +25675,8 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on Rightmove; Zoopla advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "prices": [
    [
@@ -25710,13 +25709,7 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/94604028"
-  ],
-  "unconfirmed": "2026-11-30",
-  "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  }
+  ]
  },
  {
   "id": "rightmove-94611774",
@@ -27297,7 +27290,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -28639,7 +28632,8 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on Rightmove; Zoopla advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "prices": [
    [
@@ -28684,13 +28678,7 @@
    "https://www.rightmove.co.uk/properties/94553118",
    "https://www.onthemarket.com/details/20076158/",
    "https://www.rightmove.co.uk/properties/94516866"
-  ],
-  "unconfirmed": "2026-11-30",
-  "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  }
+  ]
  },
  {
   "id": "zoopla-73900859",
@@ -29875,7 +29863,8 @@
    "From an email on 2026-11-14: New properties in London (drawn area)",
    "Same house as onthemarket-20757113 by its photos; merged (14 Nov).",
    "Let agreed on OnTheMarket, still live on Rightmove (24 Nov).",
-   "Let agreed on Rightmove; Zoopla advert not checked yet (30 Nov)."
+   "Let agreed on Rightmove; Zoopla advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "prices": [
    [
@@ -29952,13 +29941,7 @@
    "https://www.rightmove.co.uk/properties/95457312",
    "https://www.rightmove.co.uk/properties/95459865",
    "https://www.onthemarket.com/details/20757113/"
-  ],
-  "off_market": {
-   "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  },
-  "unconfirmed": "2026-11-30"
+  ]
  },
  {
   "id": "onthemarket-20605689",
@@ -30013,7 +29996,8 @@
    "wentworth": 34
   },
   "not_same": [
-   "zoopla-74745564"
+   "zoopla-74745564",
+   "zoopla-74882073"
   ]
  },
  {
@@ -31180,14 +31164,15 @@
   "beds": 4,
   "baths": 1,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/92745345",
   "links": [
    "https://www.rightmove.co.uk/properties/92745345",
    "https://www.onthemarket.com/details/20266565/",
    "https://www.zoopla.co.uk/to-rent/details/74710340/",
-   "https://www.onthemarket.com/details/20710688/"
+   "https://www.onthemarket.com/details/20710688/",
+   "https://www.rightmove.co.uk/properties/95978619"
   ],
   "source": "backfill",
   "added": "2026-10-31",
@@ -31199,7 +31184,9 @@
    "Merged in onthemarket-20266565: the same house (same photos; both eXp UK) (4 Nov check).",
    "From an email on 2026-11-07: New properties in London (drawn area)",
    "Same house as onthemarket-20710688 by its photos; merged (10 Nov).",
-   "Price cut on Onthemarket: £3,800 to £3,500 (2026-11-25)."
+   "Price cut on Onthemarket: £3,800 to £3,500 (2026-11-25).",
+   "Found by ChatGPT sweep (live).",
+   "Same house as rightmove-95978619 by its photos; merged (30 Nov)."
   ],
   "prices": [
    [
@@ -31234,6 +31221,11 @@
    ],
    [
     "2026-11-25",
+    3500,
+    "rightmove"
+   ],
+   [
+    "2026-11-30",
     3500,
     "rightmove"
    ]
@@ -31621,7 +31613,7 @@
     "openrent"
    ]
   ],
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "loc": [
    51.44339,
    -0.1345781
@@ -31768,7 +31760,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -32990,7 +32982,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -33920,7 +33912,8 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on Rightmove; Zoopla advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "prices": [
    [
@@ -33955,13 +33948,7 @@
   ],
   "down": [
    "https://www.rightmove.co.uk/properties/95327973"
-  ],
-  "unconfirmed": "2026-11-30",
-  "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  }
+  ]
  },
  {
   "id": "zoopla-59529898",
@@ -34309,7 +34296,8 @@
   ],
   "photo": "http://media.onthemarket.com/properties/20738880/1657953907/image-0-480x320.jpg",
   "not_same": [
-   "onthemarket-20605689"
+   "onthemarket-20605689",
+   "zoopla-74882073"
   ]
  },
  {
@@ -34757,7 +34745,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -35603,7 +35591,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "openrent-3113509",
@@ -35647,7 +35635,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "onthemarket-20767446",
@@ -35911,7 +35899,7 @@
   "source": "sweep",
   "added": "2026-11-17",
   "added_at": "2026-11-17T18:05Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £3,400 to £3,600 (2026-11-18)."
@@ -36325,7 +36313,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "rightmove-95626656",
@@ -36837,7 +36825,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "onthemarket-20789672",
@@ -37036,7 +37024,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37135,7 +37123,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37350,7 +37338,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37680,7 +37668,7 @@
    "q5": 32,
    "wentworth": 53
   },
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "onthemarket-20818144",
@@ -38227,7 +38215,8 @@
    "ChatGPT sweep says live: still available (2026-11-28).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (29 Nov).",
    "ChatGPT sweep says live: still available (2026-11-29).",
-   "Taken down on OnTheMarket; jorgensenturner advert not checked yet (30 Nov)."
+   "Taken down on OnTheMarket; jorgensenturner advert not checked yet (30 Nov).",
+   "ChatGPT sweep says live: still available (2026-11-30)."
   ],
   "prices": [
    [
@@ -38253,13 +38242,7 @@
   },
   "down": [
    "https://www.onthemarket.com/details/19053402/"
-  ],
-  "unconfirmed": "2026-11-30",
-  "off_market": {
-   "why": "Taken down on OnTheMarket; jorgensenturner advert not checked yet",
-   "checked": "2026-11-30",
-   "unconfirmed": true
-  }
+  ]
  },
  {
   "id": "jorgensen-turner-4079",
@@ -38278,7 +38261,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-11-29",
+  "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -38521,7 +38504,7 @@
    "q5": 52,
    "wentworth": 51
   },
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "openrent-3127601",
@@ -38569,7 +38552,7 @@
    "q5": 49,
    "wentworth": 55
   },
-  "checked": "2026-11-29"
+  "checked": "2026-11-30"
  },
  {
   "id": "onthemarket-20835580",
@@ -38627,5 +38610,264 @@
    "wentworth": 56
   },
   "checked": "2026-11-30"
+ },
+ {
+  "id": "onthemarket-20351578",
+  "title": "Old Hospital Close, London SW12, SW12 8SR",
+  "area": "Balham",
+  "rent": 4995,
+  "beds": 6,
+  "baths": 3,
+  "available": "",
+  "sharers": "no",
+  "status": "no",
+  "url": "https://www.rightmove.co.uk/properties/95982195",
+  "links": [
+   "https://www.onthemarket.com/details/20351578/",
+   "https://www.onthemarket.com/details/20842019/",
+   "https://www.rightmove.co.uk/properties/95982195",
+   "https://www.rightmove.co.uk/properties/93226863",
+   "https://www.zoopla.co.uk/to-rent/details/74884871/"
+  ],
+  "source": "sweep",
+  "added": "2026-11-30",
+  "added_at": "2026-11-30T18:06Z",
+  "checked": "2026-11-30",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "ruled_out": "no sharers",
+  "prices": [
+   [
+    "2026-11-30",
+    4995,
+    "rightmove"
+   ],
+   [
+    "2026-11-30",
+    4995,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.443013,
+   -0.163507
+  ],
+  "station": {
+   "name": "Wandsworth Common",
+   "kind": "Rail",
+   "walk": 6
+  },
+  "photo": "https://media.onthemarket.com/properties/20351578/1646517328/image-0-1024x1024.jpg"
+ },
+ {
+  "id": "zoopla-74882073",
+  "title": "Eridge Road, Chiswick, London W4, W4 1BH",
+  "area": "Chiswick",
+  "rent": 4800,
+  "beds": 4,
+  "baths": 2,
+  "available": "2027-01-20",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/95973462",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74882073/",
+   "https://www.johndwood.co.uk/properties/22346544/lettings/CHI240024",
+   "https://www.onthemarket.com/details/20840518/",
+   "https://www.rightmove.co.uk/properties/95973462"
+  ],
+  "source": "sweep",
+  "added": "2026-11-30",
+  "added_at": "2026-11-30T18:06Z",
+  "checked": "2026-11-30",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-11-30",
+    4800,
+    "rightmove"
+   ],
+   [
+    "2026-11-30",
+    4800,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.500206,
+   -0.261018
+  ],
+  "station": {
+   "name": "South Acton",
+   "kind": "Overground",
+   "walk": 10
+  },
+  "not_same": [
+   "onthemarket-20605689",
+   "zoopla-74745564"
+  ],
+  "commute": {
+   "lcp": 56,
+   "tritax": 56,
+   "q5": 54,
+   "wentworth": 34
+  },
+  "photo": "https://media.onthemarket.com/properties/20840518/1661624071/image-0-1024x1024.jpg"
+ },
+ {
+  "id": "rightmove-95980371",
+  "title": "Oxford Road, East Putney, SW15, SW15 2LG",
+  "area": "Putney",
+  "rent": 4000,
+  "beds": 4,
+  "baths": 1,
+  "available": "",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/95980371",
+  "links": [
+   "https://www.rightmove.co.uk/properties/95980371",
+   "https://www.zoopla.co.uk/to-rent/details/72438141/",
+   "https://www.chestertons.co.uk/properties/22346923/lettings/AFL120006"
+  ],
+  "source": "sweep",
+  "added": "2026-11-30",
+  "added_at": "2026-11-30T18:06Z",
+  "checked": "2026-11-30",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-11-30",
+    4000,
+    "rightmove"
+   ]
+  ],
+  "loc": [
+   51.462204,
+   -0.211401
+  ],
+  "station": {
+   "name": "Putney",
+   "kind": "Rail",
+   "walk": 5
+  },
+  "not_same": [
+   "openrent-3028882"
+  ],
+  "commute": {
+   "lcp": 51,
+   "tritax": 49,
+   "q5": 43,
+   "wentworth": 45
+  },
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_476x317.jpeg"
+ },
+ {
+  "id": "onthemarket-20841546",
+  "title": "Fishponds Road, London SW17, SW17 7LJ",
+  "area": "Tooting",
+  "rent": 4600,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/95979375",
+  "links": [
+   "https://www.onthemarket.com/details/20841546/",
+   "https://www.rightmove.co.uk/properties/95979375",
+   "https://www.zoopla.co.uk/to-rent/details/74884079/"
+  ],
+  "source": "sweep",
+  "added": "2026-11-30",
+  "added_at": "2026-11-30T18:06Z",
+  "checked": "2026-11-30",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-11-30",
+    4600,
+    "rightmove"
+   ],
+   [
+    "2026-11-30",
+    4600,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.433258,
+   -0.165812
+  ],
+  "station": {
+   "name": "Tooting Bec",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 46,
+   "q5": 45,
+   "wentworth": 48
+  },
+  "photo": "https://media.onthemarket.com/properties/20841546/1661641181/image-0-1024x1024.jpg"
+ },
+ {
+  "id": "rightmove-95970105",
+  "title": "Glasford Street, Tooting, London, SW17, SW17 9HN",
+  "area": "Tooting",
+  "rent": 4350,
+  "beds": 4,
+  "baths": 2,
+  "available": "2026-12-12",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/95970105",
+  "links": [
+   "https://www.rightmove.co.uk/properties/95970105",
+   "https://www.onthemarket.com/details/20840033/"
+  ],
+  "source": "sweep",
+  "added": "2026-11-30",
+  "added_at": "2026-11-30T18:06Z",
+  "checked": "2026-11-30",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-11-30",
+    4350,
+    "rightmove"
+   ],
+   [
+    "2026-11-30",
+    4350,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.421139,
+   -0.161231
+  ],
+  "station": {
+   "name": "Tooting",
+   "kind": "Rail",
+   "walk": 2
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 47,
+   "q5": 47,
+   "wentworth": 48
+  },
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/fa95e9ec7/95970105/fa95e9ec7e68ba222afdb1585e13311b_max_476x317.jpeg"
  }
 ]
