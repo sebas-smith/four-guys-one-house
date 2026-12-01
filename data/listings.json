@@ -11638,9 +11638,11 @@
    "Price changed from £4,200 to £4,100 (2026-10-20).",
    "Price cut on Rightmove: £4,100 to £4,000 (2026-10-28).",
    "Ruled out: south of Earlsfield, outside the search area.",
-   "Price cut: £4,000 to £3,900 on the live adverts (23 Nov)."
+   "Price cut: £4,000 to £3,900 on the live adverts (23 Nov).",
+   "ChatGPT sweep says let agreed (2026-12-01).",
+   "Let agreed on Rightmove (1 Dec)."
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -11699,7 +11701,15 @@
    "q5": 50,
    "wentworth": 48
   },
-  "ruled_out": "south of Earlsfield"
+  "ruled_out": "south of Earlsfield",
+  "down": [
+   "https://www.rightmove.co.uk/properties/93981180",
+   "https://www.onthemarket.com/details/20485328/"
+  ],
+  "off_market": {
+   "why": "Let agreed on Rightmove",
+   "checked": "2026-12-01"
+  }
  },
  {
   "id": "rightmove-93983979",
@@ -21335,7 +21345,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -21993,7 +22003,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -22292,7 +22302,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -22982,7 +22992,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23076,7 +23086,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23262,7 +23272,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 1 from the advert (31 Oct).",
@@ -24986,7 +24996,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-19",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,600 to £3,500 (2026-11-03).",
@@ -26858,7 +26868,10 @@
    "tritax": 49,
    "q5": 48,
    "wentworth": 38
-  }
+  },
+  "not_same": [
+   "onthemarket-20847870"
+  ]
  },
  {
   "id": "foxtons-chpk2207750",
@@ -27294,7 +27307,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -28891,7 +28904,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Price changed from £3,500 to £3,299 (2026-11-02).",
@@ -30022,11 +30035,12 @@
    "https://www.foxtons.co.uk/properties-to-rent/w12/chpk2297386",
    "https://www.onthemarket.com/details/20735519/",
    "https://www.zoopla.co.uk/to-rent/details/74741560/",
-   "https://www.rightmove.co.uk/properties/95352576"
+   "https://www.rightmove.co.uk/properties/95352576",
+   "https://jorgensenturner.com/properties/letting/uncategorized/london/uxbridge-road-shepherds-bush-w12-12/"
   ],
   "source": "sweep",
   "added": "2026-10-30",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Let agreed on OnTheMarket, still live on Foxtons (13 Nov).",
@@ -31622,7 +31636,7 @@
     "openrent"
    ]
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "loc": [
    51.44339,
    -0.1345781
@@ -31769,7 +31783,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -32201,6 +32215,9 @@
   "photos_seen": [
    "http://media.onthemarket.com/properties/20844282/1661768239/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/property-photo/c7be554a2/95993484/c7be554a2008668b6ba0338da498ced2.jpeg"
+  ],
+  "not_same": [
+   "jorgensen-turner-4269"
   ]
  },
  {
@@ -32223,7 +32240,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £3,700 to £3,600 on the live adverts (25 Nov)."
@@ -32536,7 +32553,7 @@
    "q5": 51,
    "wentworth": 50
   },
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "photo": "https://media.rightmove.co.uk/dir/property-photo/d28731d69/95144457/d28731d6907eea8b0cf7b929b6813d0e_max_476x317.jpeg",
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/74689037/",
@@ -33008,7 +33025,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -34779,7 +34796,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -35631,7 +35648,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "openrent-3113509",
@@ -35675,7 +35692,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "onthemarket-20767446",
@@ -35939,7 +35956,7 @@
   "source": "sweep",
   "added": "2026-11-17",
   "added_at": "2026-11-17T18:05Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £3,400 to £3,600 (2026-11-18)."
@@ -36359,7 +36376,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "rightmove-95626656",
@@ -36871,7 +36888,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "onthemarket-20789672",
@@ -37070,7 +37087,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37169,7 +37186,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37260,16 +37277,18 @@
  {
   "id": "rightmove-95690313",
   "title": "Englewood Road, London",
-  "area": "",
+  "area": "Balham",
   "rent": 4600,
   "beds": 5,
-  "baths": null,
+  "baths": 2,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/95690313",
   "links": [
-   "https://www.rightmove.co.uk/properties/95690313"
+   "https://www.rightmove.co.uk/properties/95690313",
+   "https://www.zoopla.co.uk/to-rent/details/74898004/",
+   "https://www.onthemarket.com/details/20848725/"
   ],
   "source": "alert",
   "added": "2026-11-20",
@@ -37303,7 +37322,7 @@
    "q5": 40,
    "wentworth": 54
   },
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "onthemarket-20795803",
@@ -37384,7 +37403,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -38314,7 +38333,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-11-30",
+  "checked": "2026-12-01",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -38557,7 +38576,7 @@
    "q5": 52,
    "wentworth": 51
   },
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "openrent-3127601",
@@ -38605,7 +38624,7 @@
    "q5": 49,
    "wentworth": 55
   },
-  "checked": "2026-11-30"
+  "checked": "2026-12-01"
  },
  {
   "id": "onthemarket-20835580",
@@ -38948,5 +38967,163 @@
    "http://media.onthemarket.com/properties/20840033/1661615723/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fa95e9ec7/95970105/fa95e9ec7e68ba222afdb1585e13311b_max_296x197.jpeg"
   ]
+ },
+ {
+  "id": "onthemarket-20847870",
+  "title": "Gastein Road, Hammersmith, London, W6, W6 8LT",
+  "area": "Hammersmith",
+  "rent": 5000,
+  "beds": 4,
+  "baths": 3,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20847870/",
+  "links": [
+   "https://www.onthemarket.com/details/20847870/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-01",
+  "added_at": "2026-12-01T18:11Z",
+  "checked": "2026-12-01",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-12-01",
+    5000,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.4863052,
+   -0.216239
+  ],
+  "station": {
+   "name": "Barons Court",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "not_same": [
+   "zoopla-74588671"
+  ],
+  "commute": {
+   "lcp": 45,
+   "tritax": 44,
+   "q5": 44,
+   "wentworth": 38
+  },
+  "photo": "https://media.onthemarket.com/properties/20847870/1661830506/image-0-1024x1024.jpg"
+ },
+ {
+  "id": "jorgensen-turner-4269",
+  "title": "11 Lime Grove, London, W12 8EE",
+  "area": "Shepherd's Bush",
+  "rent": 4200,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/19482009/",
+  "links": [
+   "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/",
+   "https://www.onthemarket.com/details/19482009/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-01",
+  "added_at": "2026-12-01T18:11Z",
+  "checked": "2026-12-01",
+  "notes": [
+   "Found by ChatGPT sweep (live).",
+   "Taken down on OnTheMarket; jorgensenturner advert not checked yet (1 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-01",
+    4200,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.50407409668,
+   -0.22748300433159
+  ],
+  "station": {
+   "name": "Shepherd's Bush Market",
+   "kind": "Tube",
+   "walk": 4
+  },
+  "not_same": [
+   "foxtons-ptny5244025"
+  ],
+  "commute": {
+   "lcp": 32,
+   "tritax": 39,
+   "q5": 49,
+   "wentworth": 41
+  },
+  "down": [
+   "https://www.onthemarket.com/details/19482009/"
+  ],
+  "unconfirmed": "2026-12-01",
+  "off_market": {
+   "why": "Taken down on OnTheMarket; jorgensenturner advert not checked yet",
+   "checked": "2026-12-01",
+   "unconfirmed": true
+  }
+ },
+ {
+  "id": "onthemarket-20850151",
+  "title": "Smeaton Road, London SW18, SW18 5JH",
+  "area": "Wandsworth",
+  "rent": 3900,
+  "beds": 4,
+  "baths": 3,
+  "available": "2027-02-01",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96026505",
+  "links": [
+   "https://www.onthemarket.com/details/20850151/",
+   "https://www.rightmove.co.uk/properties/96026505",
+   "https://www.zoopla.co.uk/to-rent/details/74898077/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-01",
+  "added_at": "2026-12-01T18:11Z",
+  "checked": "2026-12-01",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-12-01",
+    3900,
+    "rightmove"
+   ],
+   [
+    "2026-12-01",
+    3900,
+    "onthemarket"
+   ]
+  ],
+  "loc": [
+   51.448321,
+   -0.201486
+  ],
+  "station": {
+   "name": "Southfields",
+   "kind": "Tube",
+   "walk": 7
+  },
+  "commute": {
+   "lcp": 54,
+   "tritax": 53,
+   "q5": 49,
+   "wentworth": 45
+  },
+  "photo": "https://media.onthemarket.com/properties/20850151/1661861638/image-0-1024x1024.png"
  }
 ]
