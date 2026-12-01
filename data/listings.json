@@ -31907,7 +31907,7 @@
   "id": "onthemarket-20679740",
   "title": "Aslett Street, London SW18",
   "area": "SW18",
-  "rent": 3400,
+  "rent": 3000,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -31928,7 +31928,8 @@
    "Price cut on Rightmove: £4,200 to £4,000 (2026-11-09).",
    "Price cut: £4,000 to £3,600 on the live adverts (13 Nov).",
    "Price cut: £3,600 to £3,400 on the live adverts (24 Nov).",
-   "Price cut on Zoopla: £3,600 to £3,400 (2026-11-25)."
+   "Price cut on Zoopla: £3,600 to £3,400 (2026-11-25).",
+   "Price cut on Onthemarket: £3,400 to £3,000 (2026-12-01)."
   ],
   "prices": [
    [
@@ -31980,6 +31981,11 @@
     "2026-11-25",
     3400,
     "zoopla"
+   ],
+   [
+    "2026-12-01",
+    3000,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -32142,7 +32148,9 @@
   "url": "https://www.onthemarket.com/details/17746071/",
   "links": [
    "https://www.foxtons.co.uk/properties-to-rent/w12/ptny5244025",
-   "https://www.onthemarket.com/details/17746071/"
+   "https://www.onthemarket.com/details/17746071/",
+   "https://www.onthemarket.com/details/20844282/",
+   "https://www.rightmove.co.uk/properties/95993484"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -32164,6 +32172,11 @@
     "2026-11-03",
     4000,
     "onthemarket"
+   ],
+   [
+    "2026-12-01",
+    4000,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -32184,6 +32197,10 @@
   "photo": "https://web-prod-page-assets.foxtons.co.uk/protog/1787945613/52/04/425/ptny5244025/edited_ptny5244025-100.jpg",
   "down": [
    "https://www.onthemarket.com/details/17746071/"
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20844282/1661768239/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/c7be554a2/95993484/c7be554a2008668b6ba0338da498ced2.jpeg"
   ]
  },
  {
@@ -34258,14 +34275,17 @@
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74745564/",
    "https://www.onthemarket.com/details/20738880/",
-   "https://www.rightmove.co.uk/properties/95371002"
+   "https://www.rightmove.co.uk/properties/95371002",
+   "https://www.onthemarket.com/details/20844148/"
   ],
   "source": "sweep",
   "added": "2026-11-11",
   "added_at": "2026-11-11T18:03Z",
   "checked": "2026-11-30",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "From an email on 2026-12-01: New properties in London (drawn area)",
+   "Same house as onthemarket-20844148 by its photos; merged (01 Dec)."
   ],
   "prices": [
    [
@@ -34282,6 +34302,11 @@
     "2026-11-11",
     4650,
     "rightmove"
+   ],
+   [
+    "2026-12-01",
+    4650,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -35396,7 +35421,7 @@
   "id": "onthemarket-20761370",
   "title": "Mantilla Road, London SW17",
   "area": "SW17",
-  "rent": 4000,
+  "rent": 3800,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -35414,7 +35439,8 @@
   "added_at": "2026-11-16T10:49Z",
   "notes": [
    "From an email on 2026-11-16: New properties in London (drawn area)",
-   "Price cut on Onthemarket: £4,200 to £4,000 (2026-11-20)."
+   "Price cut on Onthemarket: £4,200 to £4,000 (2026-11-20).",
+   "Price cut on Onthemarket: £4,000 to £3,800 (2026-12-01)."
   ],
   "prices": [
    [
@@ -35446,6 +35472,11 @@
     "2026-11-20",
     4000,
     "rightmove"
+   ],
+   [
+    "2026-12-01",
+    3800,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
@@ -35964,7 +35995,8 @@
   "checked": "2026-11-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut: £4,000 to £3,800 on the live adverts (30 Nov)."
+   "Price cut: £4,000 to £3,800 on the live adverts (30 Nov).",
+   "Price cut on Onthemarket: £4,000 to £3,800 (2026-12-01)."
   ],
   "prices": [
    [
@@ -35981,6 +36013,11 @@
     "2026-11-30",
     3800,
     "rightmove"
+   ],
+   [
+    "2026-12-01",
+    3800,
+    "onthemarket"
    ]
   ],
   "loc": [
