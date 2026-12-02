@@ -18316,7 +18316,10 @@
    "q5": 49,
    "wentworth": 55
   },
-  "furnished": "either"
+  "furnished": "either",
+  "not_same": [
+   "openrent-3127601"
+  ]
  },
  {
   "id": "rightmove-94297608",
@@ -18460,7 +18463,10 @@
   ],
   "furnished": "furnished",
   "sweep_live": "2026-12-02",
-  "recheck": "Taken down on OnTheMarket; only the sweep can read OpenRent"
+  "recheck": "Taken down on OnTheMarket; only the sweep can read OpenRent",
+  "not_same": [
+   "onthemarket-20793864"
+  ]
  },
  {
   "id": "onthemarket-20530138",
@@ -32423,7 +32429,8 @@
   "photo": "https://media.onthemarket.com/properties/18863172/1656384495/image-0-1024x1024.jpg",
   "not_same": [
    "onthemarket-20742584",
-   "onthemarket-20760282"
+   "onthemarket-20760282",
+   "openrent-3112998"
   ],
   "furnished": "furnished"
  },
@@ -34988,7 +34995,8 @@
   },
   "not_same": [
    "onthemarket-18863172",
-   "onthemarket-20760282"
+   "onthemarket-20760282",
+   "openrent-3112998"
   ],
   "commute": {
    "lcp": 66,
@@ -35674,25 +35682,46 @@
   "area": "Putney",
   "rent": 3600,
   "beds": 4,
-  "baths": null,
-  "available": "",
+  "baths": 1,
+  "available": "2027-01-01",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20760282/",
   "links": [
-   "https://www.onthemarket.com/details/20760282/"
+   "https://www.onthemarket.com/details/20760282/",
+   "https://www.openrent.co.uk/3112998",
+   "https://www.zoopla.co.uk/to-rent/details/74773767/"
   ],
   "source": "alert",
   "added": "2026-11-16",
   "added_at": "2026-11-16T01:14Z",
   "notes": [
-   "From an email on 2026-11-16: New properties in London (drawn area)"
+   "From an email on 2026-11-16: New properties in London (drawn area)",
+   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London",
+   "Same house as openrent-3112998 by its photos; merged (02 Dec).",
+   "From an email on 2026-11-16: New listings: 6 new properties to rent in Putney",
+   "Same house as zoopla-74773767 by its photos; merged (02 Dec)."
   ],
   "prices": [
    [
     "2026-11-16",
     3600,
     "onthemarket"
+   ],
+   [
+    "2026-11-16",
+    3600,
+    "openrent"
+   ],
+   [
+    "2026-11-16",
+    3600,
+    "zoopla"
+   ],
+   [
+    "2026-11-17",
+    3600,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -35996,75 +36025,6 @@
    "why": "Let agreed on Rightmove",
    "checked": "2026-12-02"
   }
- },
- {
-  "id": "zoopla-74773767",
-  "title": "Putney, London SW15",
-  "area": "Putney",
-  "rent": 3600,
-  "beds": 4,
-  "baths": null,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.zoopla.co.uk/to-rent/details/74773767/",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74773767/"
-  ],
-  "source": "alert",
-  "added": "2026-11-16",
-  "added_at": "2026-11-16T14:41Z",
-  "notes": [
-   "From an email on 2026-11-16: New listings: 6 new properties to rent in Putney"
-  ],
-  "prices": [
-   [
-    "2026-11-16",
-    3600,
-    "zoopla"
-   ]
-  ],
-  "photos_seen": [
-   "https://lid.zoocdn.com/645/430/28ffef9d09f34c47a9ef29126913e51082229fdf.jpg"
-  ],
-  "photo": "https://lid.zoocdn.com/645/430/28ffef9d09f34c47a9ef29126913e51082229fdf.jpg",
-  "furnished": "furnished",
-  "checked": "2026-12-02"
- },
- {
-  "id": "openrent-3112998",
-  "title": "Putney, SW15",
-  "area": "Putney",
-  "rent": 3600,
-  "beds": 4,
-  "baths": 1,
-  "available": "2027-01-01",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.openrent.co.uk/3112998",
-  "links": [
-   "https://www.openrent.co.uk/3112998"
-  ],
-  "source": "alert",
-  "added": "2026-11-16",
-  "added_at": "2026-11-16T17:47Z",
-  "notes": [
-   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London"
-  ],
-  "prices": [
-   [
-    "2026-11-16",
-    3600,
-    "openrent"
-   ],
-   [
-    "2026-11-17",
-    3600,
-    "zoopla"
-   ]
-  ],
-  "checked": "2026-12-02",
-  "furnished": "furnished"
  },
  {
   "id": "openrent-3113509",
@@ -36811,7 +36771,22 @@
    ]
   ],
   "checked": "2026-12-02",
-  "furnished": "part"
+  "furnished": "part",
+  "loc": [
+   51.430685,
+   -0.151132
+  ],
+  "station": {
+   "name": "Tooting Bec",
+   "kind": "Tube",
+   "walk": 13
+  },
+  "commute": {
+   "lcp": 53,
+   "tritax": 51,
+   "q5": 50,
+   "wentworth": 51
+  }
  },
  {
   "id": "rightmove-95626656",
@@ -37466,7 +37441,10 @@
    "https://lid.zoocdn.com/645/430/4bf8d2ef639d151608f633a2f4041c5551e2e21a.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9c3efd06e/95697654/9c3efd06e232d9b7b2afb2d5de10bb22_max_296x197.jpeg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "not_same": [
+   "rightmove-94297608"
+  ]
  },
  {
   "id": "onthemarket-20794094",
@@ -39160,7 +39138,10 @@
    "wentworth": 55
   },
   "checked": "2026-12-02",
-  "furnished": "either"
+  "furnished": "either",
+  "not_same": [
+   "zoopla-73897773"
+  ]
  },
  {
   "id": "onthemarket-20835580",

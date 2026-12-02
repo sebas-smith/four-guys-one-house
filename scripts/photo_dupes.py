@@ -180,7 +180,8 @@ def main(dry, path=LISTINGS):
             if result is None and abs(a["rent"] - b["rent"]) <= 50:
                 # a gallery GitHub can't open (Zoopla, OpenRent): the photo from the alert email, near-identical
                 sa, sb = seen_hashes(a, cache), seen_hashes(b, cache)
-                if (sa and common(sa, (ha or []) + sb, SINGLE_BITS)) or (sb and common(sb, (hb or []) + sa, SINGLE_BITS)):
+                # (each home's email photo against the OTHER home's photos: against its own gallery it always matches)
+                if (sa and common(sa, (hb or []) + sb, SINGLE_BITS)) or (sb and common(sb, (ha or []) + sa, SINGLE_BITS)):
                     result = "same"
             label = f"{b['id']} ({b['title'][:35]}) / {a['id']} ({a['title'][:35]})"
             if result == "same":
