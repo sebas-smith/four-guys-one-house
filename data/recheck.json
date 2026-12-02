@@ -1,26 +1,5 @@
 [
  {
-  "id": "rightmove-94297608",
-  "title": "Clapham Common, London, SW4",
-  "rent": 4400,
-  "why": "Taken down on OnTheMarket; OpenRent advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305",
-   "https://www.zoopla.co.uk/to-rent/details/74507408/"
-  ]
- },
- {
-  "id": "zoopla-74575023",
-  "title": "Alderbrook Road, London SW12",
-  "rent": 3950,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74575023/"
-  ]
- },
- {
   "id": "zoopla-73581398",
   "title": "Malthouse Drive, Chiswick W4",
   "rent": 4850,
@@ -33,19 +12,6 @@
   ]
  },
  {
-  "id": "onthemarket-20659623",
-  "title": "Schubert Road, London, SW15",
-  "rent": 4850,
-  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74643750/",
-   "https://www.openrent.co.uk/3093543",
-   "https://www.zoopla.co.uk/to-rent/details/74766424/",
-   "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
-  ]
- },
- {
   "id": "onthemarket-20605689",
   "title": "Somerset Road, Chiswick, London, W4, W4 5DW",
   "rent": 4900,
@@ -54,47 +20,6 @@
   "links": [
    "https://search.savills.com/property-detail/gbcsrecil260012l",
    "https://www.zoopla.co.uk/to-rent/details/74575798/"
-  ]
- },
- {
-  "id": "foxtons-chpk2613628",
-  "title": "Merton Road, London, SW18, SW18 5AD",
-  "rent": 3650,
-  "why": "Taken down on Foxtons; Zoopla advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74683828/"
-  ]
- },
- {
-  "id": "onthemarket-20757319",
-  "title": "Heritage Place, London, SW18",
-  "rent": 3400,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74769883/",
-   "https://www.openrent.co.uk/3111202"
-  ]
- },
- {
-  "id": "jorgensen-turner-4183",
-  "title": "12 Milfoil Street, London, W12 0RY",
-  "rent": 3600,
-  "why": "Taken down on OnTheMarket; jorgensenturner advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
-  ]
- },
- {
-  "id": "jorgensen-turner-4269",
-  "title": "11 Lime Grove, London, W12 8EE",
-  "rent": 4200,
-  "why": "Taken down on OnTheMarket; jorgensenturner advert not checked yet",
-  "since": "2026-12-01",
-  "links": [
-   "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/"
   ]
  }
 ]
