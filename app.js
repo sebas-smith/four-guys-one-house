@@ -26,10 +26,11 @@ const $ = (id) => document.getElementById(id);
 let rows = [];
 let filter = "standouts", sort = "newest", furnish = "any", query = "", shown = PAGE;
 // `furnished` is read from the adverts by check_live.py: "furnished", "part", "unfurnished", "either" (landlord
-// will do both) or missing when no advert says. "Furnished" keeps furnished and either; "or not stated" adds the unknowns.
+// will do both) or missing when no advert says. "Furnished" keeps furnished, either and the ones that don't say
+// (Seb, 2 Dec: can't tell counts as furnished); only part furnished and unfurnished homes drop out.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
-const FURNISH = [["any", "Any furnishing"], ["furnished", "Furnished only"], ["maybe", "Furnished or not stated"]];
-const furnishOk = (r) => furnish === "any" || r.furnished === "furnished" || r.furnished === "either" || (furnish === "maybe" && !r.furnished);
+const FURNISH = [["any", "Any furnishing"], ["furnished", "Furnished"]];
+const furnishOk = (r) => furnish === "any" || !r.furnished || r.furnished === "furnished" || r.furnished === "either";
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["budget", "In budget"], ["gone", "Gone"], ["all", "Everything"]];
 try { filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort; furnish = localStorage.getItem("fgoh-furnish") || furnish; } catch {}
 if (!FURNISH.some(([k]) => k === furnish)) furnish = "any";
