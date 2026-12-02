@@ -38,9 +38,6 @@ const FILTERS = [
   { key: "furnish", label: "Furnishing", test: (r, v) => v === "unfurnished" ? ["unfurnished", "part", "either"].includes(r.furnished)
       : !r.furnished || r.furnished === "furnished" || r.furnished === "either",
     opts: [["any", "Any furnishing"], ["furnished", "Furnished"], ["unfurnished", "Unfurnished or part"]] },
-  { key: "beds", label: "Bedrooms", test: (r, v) => r.beds >= +v, opts: [["any", "4+ beds"], ["5", "5+ beds"]] },
-  { key: "walk", label: "Station", test: (r, v) => r.station && r.station.walk <= +v,
-    opts: [["any", "Any walk to station"], ["5", "5 min or less"], ["10", "10 min or less"], ["15", "15 min or less"]] },
 ];
 const picked = Object.fromEntries(FILTERS.map((f) => [f.key, "any"]));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["budget", "In budget"], ["gone", "Gone"], ["all", "Everything"]];

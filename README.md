@@ -139,7 +139,7 @@ say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no
 Active and In budget whatever their status. Cards show a photo, the time a home was added, the move-in
 date when the advert gives one, the furnishing, and price history; notes stay in the data but aren't shown.
 A row of dropdowns under the tabs (`FILTERS` in `app.js`) narrows every tab: rent (up to £3,600 / £4,000 /
-£4,400 / £4,800), furnishing, 5+ beds and walk to a station (5, 10 or 15 minutes), with a count and "Clear
+£4,400 / £4,800) and furnishing, with a count and "Clear
 filters"; the choices are remembered in the browser. "Furnished" keeps `furnished`, `either` and homes whose
 adverts don't say (can't tell counts as furnished, Seb 2 Dec); "Unfurnished or part" keeps those and `either`.
 Standouts leave out homes with an `off_market` warning (an advert let agreed while another site is live).
