@@ -136,7 +136,7 @@ The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (rul
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,
 say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no"` are hidden from
-Active and In budget whatever their status. Cards show a photo, the time a home was added, the move-in
+Active whatever their status (the In budget tab went on 2 Dec: the rent dropdown does that). Cards show a photo, the time a home was added, the move-in
 date when the advert gives one, the furnishing, and price history; notes stay in the data but aren't shown.
 A row of dropdowns under the tabs (`FILTERS` in `app.js`) narrows every tab: rent (up to £3,600 / £4,000 /
 £4,400 / £4,800) and furnishing, with a count and "Clear

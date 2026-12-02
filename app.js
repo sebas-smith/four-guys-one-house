@@ -40,12 +40,12 @@ const FILTERS = [
     opts: [["any", "Any furnishing"], ["furnished", "Furnished"], ["unfurnished", "Unfurnished or part"]] },
 ];
 const picked = Object.fromEntries(FILTERS.map((f) => [f.key, "any"]));
-const TABS = [["standouts", "Standouts"], ["active", "Active"], ["budget", "In budget"], ["gone", "Gone"], ["all", "Everything"]];
+const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
   filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort;
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked") || "{}"));
 } catch {}
-if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" tab from before
+if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
 for (const f of FILTERS) if (!f.opts.some(([k]) => k === picked[f.key])) picked[f.key] = "any";
 const filtered = () => FILTERS.some((f) => picked[f.key] !== "any");
 const passes = (r) => FILTERS.every((f) => picked[f.key] === "any" || f.test(r, picked[f.key]));
@@ -111,7 +111,6 @@ function matches(r) {
   const open = !CLOSED.includes(r.status) && r.sharers !== "no";
   if (filter === "active") return open;
   if (filter === "standouts") return standout(r);
-  if (filter === "budget") return open && r.rent && r.rent <= MAX_PP * PEOPLE;
   if (filter === "all") return true;
   return r.status === filter;
 }
