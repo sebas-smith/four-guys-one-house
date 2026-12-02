@@ -24,17 +24,40 @@ const SITE = {
 const $ = (id) => document.getElementById(id);
 
 let rows = [];
-let filter = "standouts", sort = "newest", furnish = "any", query = "", shown = PAGE;
+let filter = "standouts", sort = "newest", query = "", shown = PAGE;
 // `furnished` is read from the adverts by check_live.py: "furnished", "part", "unfurnished", "either" (landlord
-// will do both) or missing when no advert says. "Furnished" keeps furnished, either and the ones that don't say
-// (Seb, 2 Dec: can't tell counts as furnished); only part furnished and unfurnished homes drop out.
+// will do both) or missing when no advert says.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
-const FURNISH = [["any", "Any furnishing"], ["furnished", "Furnished"]];
-const furnishOk = (r) => furnish === "any" || !r.furnished || r.furnished === "furnished" || r.furnished === "either";
+// The dropdowns under the tabs. They apply on every tab, on top of the tab's own rule; the first option is "no filter".
+// test(home, picked value) says whether the home stays. "Furnished" keeps the homes that don't say (Seb, 2 Dec:
+// can't tell counts as furnished), so only part furnished and unfurnished homes drop out.
+const FILTERS = [
+  { key: "rent", label: "Rent", test: (r, v) => r.rent && r.rent <= +v,
+    opts: [["any", "Any rent"], ["3600", "Up to £3,600 (£900 each)"], ["4000", "Up to £4,000 (£1,000 each)"],
+      ["4400", "Up to £4,400 (£1,100 each)"], ["4800", "Up to £4,800 (£1,200 each)"]] },
+  { key: "furnish", label: "Furnishing", test: (r, v) => v === "unfurnished" ? ["unfurnished", "part", "either"].includes(r.furnished)
+      : !r.furnished || r.furnished === "furnished" || r.furnished === "either",
+    opts: [["any", "Any furnishing"], ["furnished", "Furnished"], ["unfurnished", "Unfurnished or part"]] },
+  { key: "beds", label: "Bedrooms", test: (r, v) => r.beds >= +v, opts: [["any", "4+ beds"], ["5", "5+ beds"]] },
+  { key: "walk", label: "Station", test: (r, v) => r.station && r.station.walk <= +v,
+    opts: [["any", "Any walk to station"], ["5", "5 min or less"], ["10", "10 min or less"], ["15", "15 min or less"]] },
+];
+const picked = Object.fromEntries(FILTERS.map((f) => [f.key, "any"]));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["budget", "In budget"], ["gone", "Gone"], ["all", "Everything"]];
-try { filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort; furnish = localStorage.getItem("fgoh-furnish") || furnish; } catch {}
-if (!FURNISH.some(([k]) => k === furnish)) furnish = "any";
+try {
+  filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort;
+  Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked") || "{}"));
+} catch {}
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" tab from before
+for (const f of FILTERS) if (!f.opts.some(([k]) => k === picked[f.key])) picked[f.key] = "any";
+const filtered = () => FILTERS.some((f) => picked[f.key] !== "any");
+const passes = (r) => FILTERS.every((f) => picked[f.key] === "any" || f.test(r, picked[f.key]));
+function pick(key, value) {
+  if (key) picked[key] = value; else for (const f of FILTERS) picked[f.key] = "any";
+  shown = PAGE;
+  try { localStorage.setItem("fgoh-picked", JSON.stringify(picked)); } catch {}
+  render();
+}
 
 const gbp = (n) => "£" + Math.round(n).toLocaleString("en-GB");
 // Only https links are shown; anything else (javascript:, http:, junk) is dropped.
@@ -87,7 +110,7 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 
 function matches(r) {
   if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
-  if (!furnishOk(r)) return false;
+  if (!passes(r)) return false;
   const open = !CLOSED.includes(r.status) && r.sharers !== "no";
   if (filter === "active") return open;
   if (filter === "standouts") return standout(r);
@@ -114,16 +137,28 @@ function renderTabs() {
     b.onclick = () => { filter = k; shown = PAGE; try { localStorage.setItem("fgoh-filter", k); } catch {} render(); };
     bar.append(b);
   }
-  const f = el("select", "sort"); f.setAttribute("aria-label", "Furnishing");
-  for (const [k, l] of FURNISH) { const o = el("option", null, l); o.value = k; o.selected = furnish === k; f.append(o); }
-  f.onchange = () => { furnish = f.value; shown = PAGE; try { localStorage.setItem("fgoh-furnish", furnish); } catch {} render(); };
   const s = el("select", "sort"); s.setAttribute("aria-label", "Sort");
   for (const [k, l] of [["newest", "Newest first"], ["cheapest", "Cheapest first"]]) {
     const o = el("option", null, l); o.value = k; o.selected = sort === k; s.append(o);
   }
   s.onchange = () => { sort = s.value; try { localStorage.setItem("fgoh-sort", sort); } catch {} render(); };
-  const tools = el("span", "tools"); tools.append(f, s);  // kept together when the bar wraps
-  bar.append(tools);
+  bar.append(s);
+}
+
+// One dropdown per FILTERS entry (highlighted when set), then how many homes are left and a way to clear them.
+function renderFilters(n) {
+  const bar = $("filters"); bar.textContent = "";
+  for (const f of FILTERS) {
+    const s = el("select", "pick" + (picked[f.key] !== "any" ? " on" : "")); s.setAttribute("aria-label", f.label);
+    for (const [k, l] of f.opts) { const o = el("option", null, l); o.value = k; o.selected = picked[f.key] === k; s.append(o); }
+    s.onchange = () => pick(f.key, s.value);
+    bar.append(s);
+  }
+  bar.append(el("span", "count", `${n} ${n === 1 ? "home" : "homes"}`));
+  if (filtered()) {
+    const c = el("button", "clear", "Clear filters"); c.type = "button"; c.onclick = () => pick();
+    bar.append(c);
+  }
 }
 
 function card(r) {
@@ -209,6 +244,7 @@ function render() {
   renderTabs();
   const list = $("list"); list.textContent = "";
   const items = visible();
+  renderFilters(items.length);
   if (!items.length) {
     const e = el("div", "empty"); e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
     list.append(e); return;
