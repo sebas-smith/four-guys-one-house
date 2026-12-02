@@ -7934,7 +7934,9 @@
    "http://media.onthemarket.com/properties/20146250/1658496087/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/15240088/1659348378/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3e399e08c/95466834/3e399e08cdc801b31e864be8eb6db3ee_max_296x197.jpeg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b025a63d7/150435635/b025a63d74b58e23403f1013dc0e4b32_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b025a63d7/150435635/b025a63d74b58e23403f1013dc0e4b32_max_296x197.jpeg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f32d04d0c/96090480/f32d04d0c945c16b6b4240895d103d3b_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/20857913/1662098610/image-0-480x320.jpg"
   ],
   "furnished": "furnished"
  },
@@ -25356,7 +25358,9 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c553069fa/94523199/c553069fa322be933ca59c1df244ced4_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/20593768/1653494393/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/b3b9412faec48e7578f50bc4eaa0e71bcc1a5f38.jpg",
-   "https://media.rightmove.co.uk/property-photo/c553069fa/94523199/c553069fa322be933ca59c1df244ced4.jpeg"
+   "https://media.rightmove.co.uk/property-photo/c553069fa/94523199/c553069fa322be933ca59c1df244ced4.jpeg",
+   "http://media.onthemarket.com/properties/20858227/1662104252/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/90d582360/96092979/90d582360cb8f150660dcdf98d5d8326_max_296x197.jpeg"
   ],
   "furnished": "unfurnished"
  },
@@ -27027,7 +27031,8 @@
   },
   "not_same": [
    "onthemarket-20846730",
-   "onthemarket-20847870"
+   "onthemarket-20847870",
+   "zoopla-54944677"
   ],
   "furnished": "furnished"
  },
@@ -28062,7 +28067,9 @@
    "https://www.zoopla.co.uk/to-rent/details/74880783/",
    "https://www.onthemarket.com/details/20839843/",
    "https://www.zoopla.co.uk/to-rent/details/74895249/",
-   "https://www.onthemarket.com/details/20846909/"
+   "https://www.onthemarket.com/details/20846909/",
+   "https://www.zoopla.co.uk/to-rent/details/74902866/",
+   "https://www.onthemarket.com/details/20854943/"
   ],
   "source": "agent",
   "added": "2026-10-26",
@@ -28273,7 +28280,8 @@
    "http://media.onthemarket.com/properties/20829113/1661154474/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20835441/1661344613/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20839843/1661613323/image-0-480x320.jpg",
-   "http://media.onthemarket.com/properties/20846909/1661814714/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20846909/1661814714/image-0-480x320.jpg",
+   "http://media.onthemarket.com/properties/20854943/1662037771/image-0-480x320.jpg"
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
@@ -32910,7 +32918,11 @@
   },
   "checked": "2026-12-02",
   "photo": "https://media.onthemarket.com/properties/17971169/1656831877/image-0-1024x1024.jpg",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/213dd0310/96090588/213dd031004d2c652f735e5ee6e231df_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/20857931/1662100043/image-0-480x320.jpg"
+  ]
  },
  {
   "id": "onthemarket-20698810",
@@ -34442,7 +34454,9 @@
   "photo": "https://media.onthemarket.com/properties/20728741/1657700723/image-0-1024x1024.jpg",
   "checked": "2026-12-02",
   "photos_seen": [
-   "https://lid.zoocdn.com/645/430/924951aa24f2884d54244b4da2b546d73e79cb0f.jpg"
+   "https://lid.zoocdn.com/645/430/924951aa24f2884d54244b4da2b546d73e79cb0f.jpg",
+   "http://media.onthemarket.com/properties/20728741/1657700723/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/43849744c/95317137/43849744c595d8123e1cc8d6816444ac_max_296x197.jpeg"
   ],
   "furnished": "unfurnished"
  },
@@ -39738,6 +39752,8 @@
    "walk": 8
   },
   "not_same": [
+   "onthemarket-20858870",
+   "zoopla-54944677",
    "zoopla-74588671"
   ],
   "checked": "2026-12-02",
@@ -39800,6 +39816,217 @@
    "wentworth": 47
   },
   "photo": "https://media.onthemarket.com/properties/20857187/1662085855/image-0-1024x1024.jpg",
-  "furnished": "part"
+  "furnished": "part",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20857187/1662085855/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d7de8ec71/96085812/d7de8ec71921f49dc2ff8a764fd6993b_max_296x197.jpeg"
+  ]
+ },
+ {
+  "id": "zoopla-54944677",
+  "title": "Adeney Close, Hammersmith, London W6",
+  "area": "Hammersmith",
+  "rent": 4767,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/54944677/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/54944677/",
+   "https://www.rightmove.co.uk/properties/96059874"
+  ],
+  "source": "alert",
+  "added": "2026-12-02",
+  "added_at": "2026-12-02T10:40Z",
+  "notes": [
+   "From an email on 2026-12-02: New listing: 1 new property to rent in Putney"
+  ],
+  "prices": [
+   [
+    "2026-12-02",
+    4767,
+    "zoopla"
+   ],
+   [
+    "2026-12-02",
+    4767,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/0577afd1c7954ddac779f7eeeb191d7453f6226b.jpg",
+   "https://media.rightmove.co.uk/property-photo/05959fa27/96059874/05959fa279cea580dfb41d927030306e.jpeg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/0577afd1c7954ddac779f7eeeb191d7453f6226b.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.484366,
+   -0.215848
+  ],
+  "station": {
+   "name": "Barons Court",
+   "kind": "Tube",
+   "walk": 11
+  },
+  "not_same": [
+   "onthemarket-20846730",
+   "zoopla-74588671"
+  ],
+  "commute": {
+   "lcp": 46,
+   "tritax": 47,
+   "q5": 47,
+   "wentworth": 38
+  }
+ },
+ {
+  "id": "openrent-3132349",
+  "title": "Sherfield Gardens, SW15",
+  "area": "SW15",
+  "rent": 3950,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.openrent.co.uk/3132349",
+  "links": [
+   "https://www.openrent.co.uk/3132349"
+  ],
+  "source": "alert",
+  "added": "2026-12-02",
+  "added_at": "2026-12-02T17:49Z",
+  "notes": [
+   "From an email on 2026-12-02: New properties found for your search: Wandsworth, London"
+  ],
+  "prices": [
+   [
+    "2026-12-02",
+    3950,
+    "openrent"
+   ]
+  ],
+  "photos_seen": [
+   "https://imagescdn.openrent.co.uk/listings/3132349/o_1k8pujl0psn01nf59ee1k6n130ga.JPG"
+  ],
+  "photo": "https://imagescdn.openrent.co.uk/listings/3132349/o_1k8pujl0psn01nf59ee1k6n130ga.JPG",
+  "loc": [
+   51.4536176,
+   -0.2510745
+  ],
+  "station": {
+   "name": "Barnes",
+   "kind": "Rail",
+   "walk": 26
+  },
+  "commute": {
+   "lcp": 70,
+   "tritax": 69,
+   "q5": 60,
+   "wentworth": 43
+  }
+ },
+ {
+  "id": "openrent-3132039",
+  "title": "Aylward Road, SW20",
+  "area": "SW20",
+  "rent": 3400,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "no",
+  "url": "https://www.openrent.co.uk/3132039",
+  "links": [
+   "https://www.openrent.co.uk/3132039"
+  ],
+  "source": "alert",
+  "added": "2026-12-02",
+  "added_at": "2026-12-02T17:49Z",
+  "notes": [
+   "From an email on 2026-12-02: New properties found for your search: Wimbledon, London",
+   "Ruled out: south of Earlsfield, outside the search area."
+  ],
+  "prices": [
+   [
+    "2026-12-02",
+    3400,
+    "openrent"
+   ]
+  ],
+  "photos_seen": [
+   "https://imagescdn.openrent.co.uk/listings/3132039/3132039StreetViewPhoto539cd0f6-6421-4b4f-b335-2dfac4aa9018.JPG"
+  ],
+  "photo": "https://imagescdn.openrent.co.uk/listings/3132039/3132039StreetViewPhoto539cd0f6-6421-4b4f-b335-2dfac4aa9018.JPG",
+  "loc": [
+   51.4059805,
+   -0.2083346
+  ],
+  "station": {
+   "name": "South Merton",
+   "kind": "Rail",
+   "walk": 6
+  },
+  "ruled_out": "south of Earlsfield"
+ },
+ {
+  "id": "onthemarket-20858870",
+  "title": "Claxton Grove, London, W6",
+  "area": "W6",
+  "rent": 4900,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20858870/",
+  "links": [
+   "https://www.onthemarket.com/details/20858870/",
+   "https://www.rightmove.co.uk/properties/96096336"
+  ],
+  "source": "alert",
+  "added": "2026-12-02",
+  "added_at": "2026-12-02T19:48Z",
+  "notes": [
+   "From an email on 2026-12-02: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-02",
+    4900,
+    "onthemarket"
+   ],
+   [
+    "2026-12-02",
+    4900,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20858870/1662118006/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/bc8c74d18/96096336/bc8c74d1842b252348b1f867e7819d2d_max_296x197.jpeg"
+  ],
+  "photo": "http://media.onthemarket.com/properties/20858870/1662118006/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.487948,
+   -0.216535
+  ],
+  "station": {
+   "name": "Barons Court",
+   "kind": "Tube",
+   "walk": 5
+  },
+  "not_same": [
+   "onthemarket-20846730"
+  ],
+  "commute": {
+   "lcp": 43,
+   "tritax": 42,
+   "q5": 42,
+   "wentworth": 37
+  }
  }
 ]

@@ -1606,6 +1606,23 @@
 ],
 "read": "2026-12-01"
 },
+"https://www.onthemarket.com/details/20858870/": {
+"hashes": [
+"66c7eed292d2d62e",
+"377f7763b7676673",
+"36b2bbdb4b6161d8",
+"4c7cb456cec82130",
+"3bf531313ac7e3c6",
+"37f7f5f7e5dfc6ef",
+"ee292cccedfdf5e6",
+"de9ab667e73f0ec6",
+"dd6868696172903a",
+"cd5dcdcfcd1d159c",
+"13070d0969331708",
+"3e5e5e9efe92b1a4"
+],
+"read": "2026-12-02"
+},
 "https://www.onthemarket.com/details/7288266/": {
 "hashes": [
 "0f4943674d859d9c",
@@ -3347,6 +3364,40 @@
 "797477430b0b781e",
 "7dbb97498991d20b",
 "7273424246c5c535"
+],
+"read": "2026-12-02"
+},
+"https://www.rightmove.co.uk/properties/96059874": {
+"hashes": [
+"06616307a1b6b231",
+"3c1c9b9f9b9c0603",
+"4d2d3d1b3b0f0736",
+"0f8f87a78799b93d",
+"1f3f34723a737333",
+"0707121a9a3c7bf3",
+"0e06129a96cdcccc",
+"4f4b4e4e4606999b",
+"1a1a181c0c0c0491",
+"0f0f878787893937",
+"656367676661494f",
+"6fdd9f9fcf93134f"
+],
+"read": "2026-12-02"
+},
+"https://www.rightmove.co.uk/properties/96096336": {
+"hashes": [
+"66c7eed292d2d60e",
+"377f7763b7676673",
+"3732b3db4b6178da",
+"6c4cb456cac42130",
+"3bf131313ac7e3c6",
+"3b37f5f7e5dee66f",
+"8c6e29ccedfdf6ee",
+"aedebe67673fc674",
+"dd6868696172903a",
+"cd5dcdcfcd1d159c",
+"13070d0969331701",
+"3e5e5e9efe92b1a4"
 ],
 "read": "2026-12-02"
 },
