@@ -1,5 +1,47 @@
 [
  {
+  "id": "rightmove-93149787",
+  "title": "Sefton Street",
+  "rent": 4500,
+  "why": "Let agreed on Rightmove; Savills advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://search.savills.com/property-detail/gbpurepul200095l",
+   "https://www.zoopla.co.uk/to-rent/details/62855339/"
+  ]
+ },
+ {
+  "id": "rightmove-94297608",
+  "title": "Clapham Common, London, SW4",
+  "rent": 4400,
+  "why": "Taken down on OnTheMarket; only the sweep can read OpenRent",
+  "since": null,
+  "links": [
+   "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305",
+   "https://www.zoopla.co.uk/to-rent/details/74507408/"
+  ]
+ },
+ {
+  "id": "zoopla-66815210",
+  "title": "Mascotte Road, London SW15",
+  "rent": 3748,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/66815210/"
+  ]
+ },
+ {
+  "id": "zoopla-74575023",
+  "title": "Alderbrook Road, London SW12",
+  "rent": 3950,
+  "why": "Taken down on Rightmove; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74575023/"
+  ]
+ },
+ {
   "id": "zoopla-73581398",
   "title": "Malthouse Drive, Chiswick W4",
   "rent": 4850,
@@ -12,6 +54,19 @@
   ]
  },
  {
+  "id": "onthemarket-20659623",
+  "title": "Schubert Road, London, SW15",
+  "rent": 4850,
+  "why": "Let agreed on Rightmove; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74643750/",
+   "https://www.openrent.co.uk/3093543",
+   "https://www.zoopla.co.uk/to-rent/details/74766424/",
+   "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
+  ]
+ },
+ {
   "id": "onthemarket-20605689",
   "title": "Somerset Road, Chiswick, London, W4, W4 5DW",
   "rent": 4900,
@@ -20,6 +75,80 @@
   "links": [
    "https://search.savills.com/property-detail/gbcsrecil260012l",
    "https://www.zoopla.co.uk/to-rent/details/74575798/"
+  ]
+ },
+ {
+  "id": "onthemarket-20698810",
+  "title": "Links Road, London SW17",
+  "rent": 3800,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74691938/"
+  ]
+ },
+ {
+  "id": "onthemarket-15859378",
+  "title": "Stonells Road, London, SW11",
+  "rent": 5000,
+  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/68390242/",
+   "https://search.savills.com/property-detail/gbndllndl240063l",
+   "https://www.douglasandgordon.com/rent/property-details/32905/stonells-road-sw11/"
+  ]
+ },
+ {
+  "id": "rightmove-95327973",
+  "title": "Tooting Bec, London, SW17, SW17 7NE",
+  "rent": 4750,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74735584/"
+  ]
+ },
+ {
+  "id": "rightmove-95423547",
+  "title": "Aristotle Road, \nClapham North, SW4, SW4 7UZ",
+  "rent": 4500,
+  "why": "Taken down on Rightmove; Chestertons advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.chestertons.co.uk/properties/22308829/lettings/JCC260066",
+   "https://www.zoopla.co.uk/to-rent/details/74758203/"
+  ]
+ },
+ {
+  "id": "john-d-wood-22318481",
+  "title": "Southfield Road, Chiswick, W4 1AZ",
+  "rent": 3950,
+  "why": "Let agreed on OnTheMarket; johndwood advert not checked yet",
+  "since": "2026-12-02",
+  "links": [
+   "https://www.johndwood.co.uk/properties/22318481/lettings/CHI240014",
+   "https://www.zoopla.co.uk/to-rent/details/74784648/"
+  ]
+ },
+ {
+  "id": "jorgensen-turner-4183",
+  "title": "12 Milfoil Street, London, W12 0RY",
+  "rent": 3600,
+  "why": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
+  "since": null,
+  "links": [
+   "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
+  ]
+ },
+ {
+  "id": "jorgensen-turner-4269",
+  "title": "11 Lime Grove, London, W12 8EE",
+  "rent": 4200,
+  "why": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
+  "since": null,
+  "links": [
+   "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/"
   ]
  }
 ]
