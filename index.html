@@ -6,7 +6,10 @@
 <title>Four Guys One House</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="style.css">
+<!-- Loaded with the time in the address so a plain reload always gets the latest files (GitHub Pages lets
+     browsers keep them for 10 minutes otherwise). -->
+<script>document.write('<link rel="stylesheet" href="style.css?v=' + Date.now() + '">');</script>
+<noscript><link rel="stylesheet" href="style.css"></noscript>
 </head>
 <body>
 <div class="wrap">
@@ -37,6 +40,6 @@
   <div class="list" id="list"><div class="empty"><strong>Loading listings…</strong></div></div>
   <p class="foot" id="foot"></p>
 </div>
-<script src="app.js"></script>
+<script>document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');</script>
 </body>
 </html>
