@@ -163,8 +163,34 @@ def candidates(listings):
                 continue
             sa, sb = street(a.get("title")), street(b.get("title"))
             near = a.get("loc") and b.get("loc") and metres(a["loc"], b["loc"]) <= NEAR_METRES
-            if (sa and sa == sb) or near:
+            if (sa and sa == sb) or near or vague_twin(a, b, sa, sb):
                 yield a, b
+
+
+VAGUE_DAYS = 14
+
+
+def district(home):
+    """The postcode district in a home's title or advert links ("Putney, SW15" -> "sw15"), or ""."""
+    text = " ".join([home.get("title") or ""] + [re.sub(r"^https?://[^/]+", "", u) for u in home.get("links") or []])
+    m = re.search(r"\b(SW|SE|NW|W|N|E)(\d{1,2})[A-Z]?\b", text, re.I)
+    return (m.group(1) + m.group(2)).lower() if m else ""
+
+
+def vague_twin(a, b, sa, sb):
+    """Two adverts that can't be matched by street or position because one is only "Putney, SW15" with no map pin
+    we can read (an OpenRent listing also sent to Zoopla and OnTheMarket arrives as three such emails): same
+    postcode district, rent within £50 and added within VAGUE_DAYS. Beds were already checked. Their photos
+    still decide, as for every pair."""
+    if (sa and sb) and (a.get("loc") and b.get("loc")):
+        return False  # both have a street and a position: the street / distance rules above already said no
+    if not district(a) or district(a) != district(b) or abs(a["rent"] - b["rent"]) > 50:
+        return False
+    try:
+        gap = abs((dt.date.fromisoformat(a["added"][:10]) - dt.date.fromisoformat(b["added"][:10])).days)
+    except (KeyError, TypeError, ValueError):
+        return False
+    return gap <= VAGUE_DAYS
 
 
 def main(dry, path=LISTINGS):

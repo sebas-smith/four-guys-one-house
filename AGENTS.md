@@ -88,6 +88,12 @@ Read README.md first: it explains the search, the data and every script and work
   (two Tottenham adverts pinned in W12); homes live only on Zoopla/OpenRent got "not checked yet" every
   morning (now `sweep_live`/`recheck`, see README). New `furnished` field; the site got a filter row (rent dropdown, multi-select furnishing chips);
   the ChatGPT task's CSV has a `furnished` column for homes GitHub can't read.
+- 2 Dec (later): "Putney SW15" showed three times: one OpenRent flat also on Zoopla and OnTheMarket, with no
+  street and no position GitHub could read, so it was never compared. `photo_dupes.py` now also pairs such
+  vague adverts (`vague_twin`), and a bug is fixed where the email-photo fallback compared a home with its own
+  gallery (always "same"). All 29 photo merges on live homes were re-checked against the real galleries from
+  Seb's PC: 28 confirmed; Somerset Road W4's OpenRent advert (one photo, same street and £4,650) can't be proved
+  either way and stays merged. Running `stations.py` and `photo_dupes.py` locally settles what GitHub can't read.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

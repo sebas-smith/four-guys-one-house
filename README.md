@@ -78,6 +78,11 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   `not_same`; when a gallery can't be read (Zoopla and OpenRent block GitHub), the listing photo saved from
   its alert email (`photos_seen`, also used as the site's photo) counts if it's near-identical and the rents are within
   £50; anything else is retried next run. The alerts and sweep workflows run it after `stations.py`.
+  Adverts with no street and no readable map pin ("Putney, SW15": an OpenRent listing that's also sent to Zoopla
+  and OnTheMarket arrives as three such emails) are also compared when they share a postcode district, are
+  within £50 and were added within 14 days (`vague_twin`). GitHub can't place or open Zoopla and OpenRent
+  adverts, so run `python scripts/stations.py` then `python scripts/photo_dupes.py` on a home computer now and
+  then: there both sites can be read, and anything GitHub left as "couldn't tell" gets settled.
   `scripts/split_merged.py` was a one-off (25 Oct) that split homes merged by mistake.
 - `scripts/commutes.py` runs after `stations.py` and times each live home's journey to our workplaces
   (`data/workplaces.json`: LCP on Wigmore Street, Tritax in Soho, Q5 in Westminster by public transport

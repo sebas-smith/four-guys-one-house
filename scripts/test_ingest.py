@@ -419,6 +419,44 @@ def test_check_live():
     c = out["slow-agent"]
     assert c["status"] == "new" and c["off_market"]["why"] == "Let agreed on Rightmove, still live on OnTheMarket", c
     assert out["gone"]["status"] == "gone" and out["gone"]["off_market"]["why"] == "Advert taken down on Rightmove"
+    test_photo_dupes()
+
+
+def test_photo_dupes():
+    """photo_dupes pairs up vague adverts with no street or position, and never matches a home's email photo with itself."""
+    import photo_dupes as pd
+    otm = {"id": "onthemarket-1", "title": "Putney, London, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-16",
+           "loc": [51.4507, -0.2197], "links": ["https://www.onthemarket.com/details/1/"], "photos_seen": ["https://x/otm.jpg"]}
+    opr = {"id": "openrent-2", "title": "Putney, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-16",
+           "links": ["https://www.openrent.co.uk/2"]}
+    zoo = dict(opr, id="zoopla-3", title="Putney, London SW15", links=["https://www.zoopla.co.uk/to-rent/details/3/"])
+    far = dict(opr, id="openrent-4", title="Tooting, SW17")
+    dear = dict(opr, id="openrent-5", rent=3900)
+    old = dict(opr, id="openrent-6", added="2026-10-01")
+    pairs = {(a["id"], b["id"]) for a, b in pd.candidates([otm, opr, zoo, far, dear, old])}
+    assert ("onthemarket-1", "openrent-2") in pairs and ("onthemarket-1", "zoopla-3") in pairs and ("openrent-2", "zoopla-3") in pairs, pairs
+    assert not any({"openrent-4", "openrent-5", "openrent-6"} & set(p) for p in pairs), pairs
+    assert pd.district({"title": "Links Road", "links": ["https://www.openrent.co.uk/x-links-road-sw17/9"]}) == "sw17"
+    # Two different flats on one street. A has an email photo and a readable gallery, B's gallery can't be read:
+    # A's email photo matches A's own gallery, which must not count as a match with B.
+    a = {"id": "onthemarket-7", "title": "Colebrook Close, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-12",
+         "links": ["https://www.onthemarket.com/details/7/"], "photos_seen": ["https://x/a.jpg"]}
+    b = {"id": "zoopla-8", "title": "Colebrook Close, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-16",
+         "links": ["https://www.zoopla.co.uk/to-rent/details/8/"]}
+    import json
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "l.json"
+        json.dump([a, b], open(f, "w", encoding="utf-8"))
+        real = pd.CACHE, pd.advert_hashes, pd.image_hash
+        pd.CACHE = Path(d) / "photos.json"
+        pd.advert_hashes = lambda u, cache: ["00000000000000ff"] * 5 if "onthemarket" in u else None
+        pd.image_hash = lambda u, cache: "00000000000000ff"
+        try:
+            pd.main(False, f)
+        finally:
+            pd.CACHE, pd.advert_hashes, pd.image_hash = real
+        assert len(json.load(open(f, encoding="utf-8"))) == 2, "merged a home with a different one on its own email photo"
 
 
 if __name__ == "__main__":
