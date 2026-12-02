@@ -36,13 +36,14 @@ const RENTS = [["any", "Any rent"], ["3600", "Up to £3,600 (£900 each)"], ["40
   ["4400", "Up to £4,400 (£1,100 each)"], ["4800", "Up to £4,800 (£1,200 each)"]];
 const FURNISH = [["furnished", "Furnished"], ["part", "Part furnished"], ["unfurnished", "Unfurnished"], ["unknown", "Unknown"]];
 const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnished"] : [FURNISHED[r.furnished] ? r.furnished : "unknown"];
-const picked = { rent: "any", furnish: [] };
+// Until someone picks otherwise: everything that is or might be furnished (Seb, 2 Dec). "Clear filters" shows all.
+const picked = { rent: "any", furnish: ["furnished", "part", "unknown"] };
 const rentOk = (r) => picked.rent === "any" || (r.rent && r.rent <= +picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
   filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort;
-  Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked") || "{}"));
+  Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
 } catch {}
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
 if (!RENTS.some(([k]) => k === picked.rent)) picked.rent = "any";
@@ -50,7 +51,7 @@ picked.furnish = (Array.isArray(picked.furnish) ? picked.furnish : []).filter((k
 const filtered = () => picked.rent !== "any" || picked.furnish.length > 0;
 function save() {
   shown = PAGE;
-  try { localStorage.setItem("fgoh-picked", JSON.stringify(picked)); } catch {}
+  try { localStorage.setItem("fgoh-picked2", JSON.stringify(picked)); } catch {}
   render();
 }
 
