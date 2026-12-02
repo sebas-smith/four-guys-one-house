@@ -29,17 +29,16 @@ let filter = "standouts", sort = "newest", query = "", shown = PAGE;
 // will do both) or missing when no advert says.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
 // The filters under the tabs. They apply on every tab, on top of the tab's own rule.
-// Rent is a box for the most we'd pay a month: type any figure, or pick one of the suggestions. Furnishing is a
-// set of chips: pick any number, none means all.
+// Rent is a slider for the most we'd pay a month, in £50 steps from RENT.min; all the way right (RENT.max, the
+// top of what we track) means no limit. Furnishing is a set of chips: pick any number, none means all.
 // A home the landlord will let either way counts as both furnished and unfurnished; one whose adverts don't say
 // is "unknown", its own chip, so nobody has to guess which way we filed it.
-const RENTS = [[3600, "£900 each"], [4000, "£1,000 each"], [4400, "£1,100 each"], [4800, "£1,200 each"]];
+const RENT = { min: 3000, max: 5000, step: 50 };
 const FURNISH = [["furnished", "Furnished"], ["part", "Part furnished"], ["unfurnished", "Unfurnished"], ["unknown", "Unknown"]];
 const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnished"] : [FURNISHED[r.furnished] ? r.furnished : "unknown"];
 // Until someone picks otherwise: everything that is or might be furnished (Seb, 2 Dec). "Clear filters" shows all.
 const picked = { rent: null, furnish: ["furnished", "part", "unknown"] };
-// A figure under £1,000 is someone still typing ("4" on the way to "4200"), not a limit.
-const rentOk = (r) => !(picked.rent >= 1000) || (r.rent && r.rent <= picked.rent);
+const rentOk = (r) => !picked.rent || (r.rent && r.rent <= picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
@@ -47,9 +46,9 @@ try {
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
 } catch {}
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
-picked.rent = +picked.rent || null;
+picked.rent = +picked.rent >= RENT.min && +picked.rent < RENT.max ? +picked.rent : null;
 picked.furnish = (Array.isArray(picked.furnish) ? picked.furnish : []).filter((k) => FURNISH.some(([f]) => f === k));
-const filtered = () => picked.rent >= 1000 || picked.furnish.length > 0;
+const filtered = () => !!picked.rent || picked.furnish.length > 0;
 function save() {
   shown = PAGE;
   try { localStorage.setItem("fgoh-picked2", JSON.stringify(picked)); } catch {}
@@ -141,27 +140,28 @@ function renderTabs() {
   bar.append(s);
 }
 
-// The rent box, the furnishing chips (each with how many homes on this tab it would show) and a way to clear the
-// lot. The number of homes left is on the tab itself. The rent box is made once and kept, so typing in it
-// doesn't lose the cursor each time the list redraws.
-let rentBox;
+// The rent slider, the furnishing chips (each with how many homes on this tab it would show) and a way to clear
+// the lot. The number of homes left is on the tab itself. The slider is made once and kept, so dragging it
+// isn't interrupted each time the list redraws.
+let rentBox, rentSays;
 function renderFilters() {
   const bar = $("filters");
   if (!rentBox) {
-    const wrap = el("label", "rent"); wrap.append(el("span", null, "Max £"));
-    rentBox = el("input"); rentBox.type = "number"; rentBox.inputMode = "numeric"; rentBox.min = 1000; rentBox.step = 50;
-    rentBox.placeholder = "any"; rentBox.setAttribute("aria-label", "Most rent a month, in pounds"); rentBox.setAttribute("list", "rents");
-    const list = el("datalist"); list.id = "rents";
-    for (const [v, l] of RENTS) { const o = el("option", null, l); o.value = v; list.append(o); }
-    rentBox.value = picked.rent || "";
-    rentBox.oninput = () => { picked.rent = +rentBox.value || null; save(); };
-    wrap.append(rentBox, list);
+    const wrap = el("label", "rent"); rentSays = el("span", "says");
+    rentBox = el("input"); rentBox.type = "range"; rentBox.min = RENT.min; rentBox.max = RENT.max; rentBox.step = RENT.step;
+    rentBox.value = picked.rent || RENT.max;
+    rentBox.oninput = () => { picked.rent = +rentBox.value < RENT.max ? +rentBox.value : null; save(); };
+    wrap.append(rentSays, rentBox);
     const chips = el("div", "chips"); chips.id = "chips"; chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Furnishing");
-    const c = el("button", "clear", "Clear"); c.id = "clear"; c.type = "button";
-    c.onclick = () => { picked.rent = null; picked.furnish = []; rentBox.value = ""; save(); };
+    const c = el("button", "clear", "✕"); c.id = "clear"; c.type = "button"; c.title = "Clear filters"; c.setAttribute("aria-label", "Clear filters");
+    c.onclick = () => { picked.rent = null; picked.furnish = []; rentBox.value = RENT.max; save(); };
     bar.append(wrap, chips, c);
   }
-  rentBox.parentNode.classList.toggle("on", picked.rent >= 1000);
+  rentSays.textContent = picked.rent ? `Up to ${gbp(picked.rent)}` : "Any rent";
+  rentBox.setAttribute("aria-label", "Most rent a month");
+  rentBox.setAttribute("aria-valuetext", picked.rent ? `${gbp(picked.rent)} a month, ${gbp(picked.rent / PEOPLE)} each` : "Any rent");
+  rentBox.parentNode.title = picked.rent ? `${gbp(picked.rent / PEOPLE)} each` : "Drag left to set the most you'd pay a month";
+  rentBox.parentNode.classList.toggle("on", !!picked.rent);
   const chips = $("chips"); chips.textContent = "";
   const pool = rows.filter((r) => matches(r, true));  // this tab, search and rent, whatever the furnishing
   for (const [k, l] of FURNISH) {

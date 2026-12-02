@@ -46,15 +46,17 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 4px; }
 .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.rent { display: flex; align-items: center; gap: 4px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 8px; font-size: 13px; color: var(--muted); }
-.rent.on { border-color: var(--accent); color: inherit; }
-.rent input { width: 5.2em; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; padding: 6px 0; outline: none; font-variant-numeric: tabular-nums; }
-.rent:focus-within { border-color: var(--accent); }
+.rent { flex: 1 1 170px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 9px; font-size: 13px; cursor: pointer; }
+.rent.on { border-color: var(--accent); }
+.rent .says { min-width: 5.6em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rent input { flex: 1; width: 60px; min-width: 60px; margin: 0; height: 30px; accent-color: var(--accent); cursor: pointer; }
+@media (max-width: 480px) { .rent { flex: 1 1 100%; } }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 6px; padding: 6px 9px; cursor: pointer; font-size: 13px; }
 .chip .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 5px; }
 .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--bg); font-weight: 600; }
-.clear { margin-left: auto; border: 0; background: none; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 0 6px 6px; text-decoration: underline; }
+.clear { border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 6px; font-size: 13px; line-height: 1; cursor: pointer; padding: 0 9px; align-self: stretch; }
+.clear:hover { color: var(--ink); border-color: var(--ink); }
 .clear[hidden] { display: none; }
 .sort { margin-left: auto; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
 .search { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; width: 100%; }
