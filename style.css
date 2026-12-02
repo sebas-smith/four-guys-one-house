@@ -46,15 +46,16 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 4px; }
 .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.pick { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 6px; padding: 6px 8px; font-size: 13px; max-width: 100%; }
-.pick.on { border-color: var(--accent); font-weight: 600; }
+.rent { display: flex; align-items: center; gap: 4px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 8px; font-size: 13px; color: var(--muted); }
+.rent.on { border-color: var(--accent); color: inherit; }
+.rent input { width: 5.2em; border: 0; background: none; color: var(--ink); font: inherit; font-weight: 600; padding: 6px 0; outline: none; font-variant-numeric: tabular-nums; }
+.rent:focus-within { border-color: var(--accent); }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
 .chip { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 6px; padding: 6px 9px; cursor: pointer; font-size: 13px; }
 .chip .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 5px; }
 .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--bg); font-weight: 600; }
-.count { margin-left: auto; font-size: 13px; color: var(--muted); font-variant-numeric: tabular-nums; }
-.clear { border: 0; background: none; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 0 6px 6px; text-decoration: underline; }
-@media (max-width: 480px) { .pick { flex: 1 1 46%; } .count { margin-left: 0; } }
+.clear { margin-left: auto; border: 0; background: none; color: var(--accent); font-size: 13px; font-weight: 600; cursor: pointer; padding: 6px 0 6px 6px; text-decoration: underline; }
+.clear[hidden] { display: none; }
 .sort { margin-left: auto; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
 .search { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; width: 100%; }
 

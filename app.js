@@ -29,16 +29,17 @@ let filter = "standouts", sort = "newest", query = "", shown = PAGE;
 // will do both) or missing when no advert says.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
 // The filters under the tabs. They apply on every tab, on top of the tab's own rule.
-// Rent is one dropdown (first option: no limit). Furnishing is a set of chips: pick any number, none means all.
+// Rent is a box for the most we'd pay a month: type any figure, or pick one of the suggestions. Furnishing is a
+// set of chips: pick any number, none means all.
 // A home the landlord will let either way counts as both furnished and unfurnished; one whose adverts don't say
 // is "unknown", its own chip, so nobody has to guess which way we filed it.
-const RENTS = [["any", "Any rent"], ["3600", "Up to £3,600 (£900 each)"], ["4000", "Up to £4,000 (£1,000 each)"],
-  ["4400", "Up to £4,400 (£1,100 each)"], ["4800", "Up to £4,800 (£1,200 each)"]];
+const RENTS = [[3600, "£900 each"], [4000, "£1,000 each"], [4400, "£1,100 each"], [4800, "£1,200 each"]];
 const FURNISH = [["furnished", "Furnished"], ["part", "Part furnished"], ["unfurnished", "Unfurnished"], ["unknown", "Unknown"]];
 const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnished"] : [FURNISHED[r.furnished] ? r.furnished : "unknown"];
 // Until someone picks otherwise: everything that is or might be furnished (Seb, 2 Dec). "Clear filters" shows all.
-const picked = { rent: "any", furnish: ["furnished", "part", "unknown"] };
-const rentOk = (r) => picked.rent === "any" || (r.rent && r.rent <= +picked.rent);
+const picked = { rent: null, furnish: ["furnished", "part", "unknown"] };
+// A figure under £1,000 is someone still typing ("4" on the way to "4200"), not a limit.
+const rentOk = (r) => !(picked.rent >= 1000) || (r.rent && r.rent <= picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
@@ -46,9 +47,9 @@ try {
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
 } catch {}
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
-if (!RENTS.some(([k]) => k === picked.rent)) picked.rent = "any";
+picked.rent = +picked.rent || null;
 picked.furnish = (Array.isArray(picked.furnish) ? picked.furnish : []).filter((k) => FURNISH.some(([f]) => f === k));
-const filtered = () => picked.rent !== "any" || picked.furnish.length > 0;
+const filtered = () => picked.rent >= 1000 || picked.furnish.length > 0;
 function save() {
   shown = PAGE;
   try { localStorage.setItem("fgoh-picked2", JSON.stringify(picked)); } catch {}
@@ -140,14 +141,28 @@ function renderTabs() {
   bar.append(s);
 }
 
-// The rent dropdown, the furnishing chips (each with how many homes on this tab it would show), the number of
-// homes left and a way to clear the lot.
-function renderFilters(n) {
-  const bar = $("filters"); bar.textContent = "";
-  const s = el("select", "pick" + (picked.rent !== "any" ? " on" : "")); s.setAttribute("aria-label", "Rent");
-  for (const [k, l] of RENTS) { const o = el("option", null, l); o.value = k; o.selected = picked.rent === k; s.append(o); }
-  s.onchange = () => { picked.rent = s.value; save(); };
-  const chips = el("div", "chips"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Furnishing");
+// The rent box, the furnishing chips (each with how many homes on this tab it would show) and a way to clear the
+// lot. The number of homes left is on the tab itself. The rent box is made once and kept, so typing in it
+// doesn't lose the cursor each time the list redraws.
+let rentBox;
+function renderFilters() {
+  const bar = $("filters");
+  if (!rentBox) {
+    const wrap = el("label", "rent"); wrap.append(el("span", null, "Max £"));
+    rentBox = el("input"); rentBox.type = "number"; rentBox.inputMode = "numeric"; rentBox.min = 1000; rentBox.step = 50;
+    rentBox.placeholder = "any"; rentBox.setAttribute("aria-label", "Most rent a month, in pounds"); rentBox.setAttribute("list", "rents");
+    const list = el("datalist"); list.id = "rents";
+    for (const [v, l] of RENTS) { const o = el("option", null, l); o.value = v; list.append(o); }
+    rentBox.value = picked.rent || "";
+    rentBox.oninput = () => { picked.rent = +rentBox.value || null; save(); };
+    wrap.append(rentBox, list);
+    const chips = el("div", "chips"); chips.id = "chips"; chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Furnishing");
+    const c = el("button", "clear", "Clear"); c.id = "clear"; c.type = "button";
+    c.onclick = () => { picked.rent = null; picked.furnish = []; rentBox.value = ""; save(); };
+    bar.append(wrap, chips, c);
+  }
+  rentBox.parentNode.classList.toggle("on", picked.rent >= 1000);
+  const chips = $("chips"); chips.textContent = "";
   const pool = rows.filter((r) => matches(r, true));  // this tab, search and rent, whatever the furnishing
   for (const [k, l] of FURNISH) {
     const on = picked.furnish.includes(k);
@@ -156,12 +171,7 @@ function renderFilters(n) {
     b.onclick = () => { picked.furnish = on ? picked.furnish.filter((x) => x !== k) : [...picked.furnish, k]; save(); };
     chips.append(b);
   }
-  bar.append(s, chips, el("span", "count", `${n} ${n === 1 ? "home" : "homes"}`));
-  if (filtered()) {
-    const c = el("button", "clear", "Clear filters"); c.type = "button";
-    c.onclick = () => { picked.rent = "any"; picked.furnish = []; save(); };
-    bar.append(c);
-  }
+  $("clear").hidden = !filtered();
 }
 
 function card(r) {
@@ -247,7 +257,7 @@ function render() {
   renderTabs();
   const list = $("list"); list.textContent = "";
   const items = visible();
-  renderFilters(items.length);
+  renderFilters();
   if (!items.length) {
     const e = el("div", "empty"); e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
     list.append(e); return;
