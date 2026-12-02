@@ -2,7 +2,8 @@ name: Ingest listing emails
 
 on:
   schedule:
-    - cron: "*/15 * * * *"
+    # off the hour and half hour: GitHub drops the most scheduled runs at its busiest minutes
+    - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -16,7 +17,10 @@ jobs:
   ingest:
     runs-on: ubuntu-latest
     steps:
+      # main, not the commit the schedule fired on: a run queued behind another starts after it has pushed
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"

@@ -26,7 +26,7 @@ from pathlib import Path
 from curl_cffi import CurlHttpVersion, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-from ingest_alerts import same_price, shown_rent  # noqa: E402
+from ingest_alerts import furnish_word, same_price, shown_rent  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "data" / "listings.json"
@@ -170,6 +170,35 @@ def asking(url, html):
     return None
 
 
+FURNISH = {  # site -> where its advert page states the furnishing
+    "rightmove": r"Furnish type: </dt><dd>([^<]*)<",
+    "onthemarket": r'"lettingDetails":\{"items":\[[^\]]*?"([^"]*furnished[^"]*)"',
+    "zoopla": r'furnished_?[sS]tate\\?":\\?"(\w+)',
+    "openrent": r"Furnishing</td>\s*<td>\s*([^<]*?)\s*<",
+}
+
+
+def furnishing(url, html):
+    """What a live advert says about furniture (see furnish_word), or None when it doesn't say or we can't tell."""
+    site = site_of(url)
+    if site == "foxtons":  # "No", "Semi", "Yes" or "Flexible" in the page data
+        m = re.search(r'"furnished":"(\w+)"', html)
+        return m and {"no": "unfurnished", "semi": "part", "part": "part", "yes": "furnished", "full": "furnished",
+                      "flexible": "either", "either": "either"}.get(m.group(1).lower())
+    m = FURNISH.get(site) and re.search(FURNISH[site], html, re.I)
+    return furnish_word(m.group(1)) if m else None
+
+
+def furnished(said):
+    """One answer for a home from what its adverts said. They often differ (an agent ticks "Furnished" on one
+    site and "Part furnished" on another), so the most furnished answer wins: missing a furnished home
+    costs more than opening one that turns out part furnished."""
+    said = set(said) - {None}
+    if "either" in said or {"furnished", "unfurnished"} <= said:
+        return "either"
+    return next((w for w in ("furnished", "part", "unfurnished") if w in said), None)
+
+
 def reprice(home, asks, today, day):
     """Record what each live advert asks and show the lowest current price. True when the rent changed.
 
@@ -218,11 +247,28 @@ def hold(home, today):
     return (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(first)).days < HOLD_DAYS
 
 
+VOUCH_DAYS = 2  # a sweep saying live this recently keeps a home off the warning list: see vouched
+
+
+def vouched(home, today):
+    """True when the ChatGPT sweep opened this home's unread adverts in the last VOUCH_DAYS and found it live.
+
+    Such a home (readable adverts down, a Zoopla/OpenRent/agent one live) used to get the "not checked yet"
+    warning every morning and lose it every evening. Now it stays clean and is only listed for the sweep
+    to open again (`recheck`); if the sweep stops vouching for it, the warning and the 5 days start."""
+    try:
+        seen = datetime.date.fromisoformat(home.get("sweep_live", "")[:10])
+    except ValueError:  # none, or a date the sweep wrote badly
+        return False
+    return (datetime.date.fromisoformat(today) - seen).days <= VOUCH_DAYS
+
+
 def write_recheck(listings):
-    """data/recheck.json: held homes the ChatGPT sweep should open (adverts GitHub can't read)."""
-    rows = [{"id": h["id"], "title": h["title"], "rent": h.get("rent"), "why": h["off_market"]["why"],
+    """data/recheck.json: homes the ChatGPT sweep should open (adverts GitHub can't read): held ones, and
+    ones it vouched for lately (`recheck`)."""
+    rows = [{"id": h["id"], "title": h["title"], "rent": h.get("rent"), "why": h.get("recheck") or h["off_market"]["why"],
              "since": h.get("unconfirmed"), "links": [u for u in h.get("links", []) if u not in h.get("down", [])]}
-            for h in listings if h.get("off_market", {}).get("unconfirmed") and h.get("status") not in ("gone", "no")]
+            for h in listings if (h.get("off_market", {}).get("unconfirmed") or h.get("recheck")) and h.get("status") not in ("gone", "no")]
     json.dump(rows, open(RECHECK, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     return len(rows)
 
@@ -261,12 +307,13 @@ def main():
             continue
         if home.get("status") == "gone" and not mine and not flagged:
             continue
-        results, asks = {}, {}
+        results, asks, said = {}, {}, []
         links = [u for u in home.get("links") or [home.get("url")] if u]
         for url in links:
             code, final, html = fetch(url)
             results[url] = verdict(url, code, final, html)
             if results[url] == "live":
+                said.append(furnishing(url, html))
                 pic = None if home.get("photo") else photo(url, html)
                 if pic:
                     home["photo"] = pic
@@ -296,7 +343,14 @@ def main():
         unknown = [u for u, v in results.items() if v is None]
         if live or not (let or removed):
             home.pop("unconfirmed", None)
-        if (let or removed) and not live and unknown and not flagged and was not in ("gone", "no") and hold(home, today):
+        home.pop("recheck", None)
+        if (let or removed) and not live and unknown and not flagged and was not in ("gone", "no") and vouched(home, today):
+            # The sweep read the adverts we can't and found it live: no warning, just ask it to look again.
+            home.pop("unconfirmed", None)
+            if home.get("off_market", {}).get("unconfirmed"):
+                home.pop("off_market")
+            home["recheck"] = f"{'Let agreed' if let else 'Taken down'} on {name((let or removed)[0])}; only the sweep can read {name(unknown[0])}"
+        elif (let or removed) and not live and unknown and not flagged and was not in ("gone", "no") and hold(home, today):
             # (a home already ruled out isn't on the site, so it isn't worth the sweep's time to recheck)
             # Down where we can read, but other adverts (Zoopla, OpenRent, agents block GitHub) might still be
             # live: keep it listed with a warning, and list it in data/recheck.json for the ChatGPT sweep.
@@ -350,6 +404,8 @@ def main():
                 gone += 1
                 print(f"gone  {home['title'][:40]:40} {why}")
         home.pop("sweep_gone", None)
+        if furnished(said):
+            home["furnished"] = furnished(said)
         if asks and live and home.get("rent"):
             if reprice(home, asks, today, day):
                 repriced += 1

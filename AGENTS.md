@@ -82,6 +82,12 @@ Read README.md first: it explains the search, the data and every script and work
   `stations.py` rules out homes south of the line (`search_area.south_out`): 39 on the first run.
   OpenRent's 3 km Wimbledon alert still runs (Chrome is signed out of OpenRent); its southern homes get
   ruled out automatically. Held homes that are already ruled out are no longer sent to ChatGPT to recheck.
+- 2 Dec check: all three workflows and the daily sweep healthy since 11 Nov (one failed run, 27 Nov). Fixed:
+  scheduled runs checked out the commit they were queued on, so one queued behind another clashed on push
+  (now `ref: main`); crons moved off :00/:15 (alert runs had thinned to one a day); N/NW/E postcodes excluded
+  (two Tottenham adverts pinned in W12); homes live only on Zoopla/OpenRent got "not checked yet" every
+  morning (now `sweep_live`/`recheck`, see README). New `furnished` field and a furnishing dropdown on the site;
+  the ChatGPT task's CSV has a `furnished` column for homes GitHub can't read.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## Next steps

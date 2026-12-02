@@ -45,7 +45,8 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .tab { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 13px; font-weight: 600; }
 .tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 4px; }
-.sort { margin-left: auto; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
+.tools { margin-left: auto; display: flex; gap: 6px; flex-wrap: wrap; }
+.sort { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
 .search { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; width: 100%; }
 
 .list { display: flex; flex-direction: column; gap: 10px; }

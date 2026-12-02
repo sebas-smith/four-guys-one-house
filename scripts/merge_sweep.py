@@ -23,7 +23,7 @@ import re
 import sys
 from pathlib import Path
 
-from ingest_alerts import excluded, merge_price, record_price, same_home, same_price, site_name
+from ingest_alerts import excluded, furnish_word, merge_price, record_price, same_home, same_price, site_name
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "data" / "listings.json"
@@ -132,6 +132,7 @@ def main(src, dry, path=LISTINGS, ids_out=None):
         rent = num(row["monthly_rent_gbp"])
         avail = row["availability"].strip()
         avail = "" if avail.lower() in ("not stated", "unavailable", "ask agent") else avail[:40]
+        furnish = furnish_word(row.get("furnished"))  # optional column: furnished / part furnished / unfurnished / either
 
         url = next((u for k in ("rightmove", "zoopla", "onthemarket", "openrent") for u in links if k in u), links[0] if links else "")
         match = by_id.get(lid) or next((by_key[k] for k in keys(links) if k in by_key), None)
@@ -161,6 +162,8 @@ def main(src, dry, path=LISTINGS, ids_out=None):
             portal_history(match, row, rent, site_name(url))
             if avail:
                 match["available"] = avail
+            if furnish and not match.get("furnished"):  # check_live.py's own reading of the adverts stands
+                match["furnished"] = furnish
             for u in links:
                 if u in match["links"]:
                     continue
@@ -197,11 +200,14 @@ def main(src, dry, path=LISTINGS, ids_out=None):
                     match["ruled_out"] = why_no
                 else:
                     match.pop("ruled_out", None)
-            if row["status"].strip().lower() == "live" and match.get("off_market", {}).get("unconfirmed"):
-                # check_live.py held this home: its readable adverts were down but it couldn't read the rest
-                match.pop("off_market")
+            if row["status"].strip().lower() == "live" and (match.get("off_market", {}).get("unconfirmed") or match.get("recheck")):
+                # check_live.py held this home: its readable adverts were down but it couldn't read the rest.
+                # sweep_live stops tomorrow morning's check putting the warning straight back (check_live.vouched).
+                if match.get("off_market", {}).get("unconfirmed"):
+                    match.pop("off_market")
+                    note(f"ChatGPT sweep says live: still available ({checked}).")
                 match.pop("unconfirmed", None)
-                note(f"ChatGPT sweep says live: still available ({checked}).")
+                match["sweep_live"] = checked
             match["checked"] = checked
             updated += 1
         else:
@@ -218,6 +224,8 @@ def main(src, dry, path=LISTINGS, ids_out=None):
             }
             if why_no:
                 rec["ruled_out"] = why_no
+            if furnish:
+                rec["furnished"] = furnish
             record_price(rec, rent, rec["added"], site_name(url))
             portal_history(rec, row, rent, site_name(url))
             listings.append(rec)

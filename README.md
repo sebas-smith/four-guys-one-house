@@ -15,6 +15,7 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   Stockwell (SW9) and Pimlico (SW1V) homes the OpenRent radius picks up (agreed 3 Nov).
 - Excluded: Isleworth, Osterley, New Malden, Hounslow, Twickenham, Whitton, Brixton, Streatham
   (TW, KT3, SW2, SW16 and SE postcodes), and Acton W3 and Notting Hill W10/W11 at the drawn area's edge.
+  North and east London too (N, NW and E postcodes, Tottenham): agents sometimes pin those adverts inside our area.
   The check reads the title and the postcode in an advert link's path (OpenRent: `...-mitcham-lane-sw16/3037368`).
 - Rent cuts can take a home below £3,000; it stays on the list (agreed 3 Nov).
 - Whole property, 4+ bedrooms, £3,000 to £5,000 pcm tracked (recommend up to £4,800).
@@ -50,7 +51,13 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   listed with an `off_market` warning ("... advert not checked yet", `unconfirmed: true`, and
   `unconfirmed` holding the first day) and goes into `data/recheck.json`, which the ChatGPT sweep opens
   each evening. A sweep row saying live clears the warning (`merge_sweep.py`); saying let marks it gone;
-  after 5 days (`HOLD_DAYS`) with neither, it's marked gone.
+  after 5 days (`HOLD_DAYS`) with neither, it's marked gone. A sweep saying live also sets `sweep_live`; for the
+  next 2 days (`VOUCH_DAYS`) the morning check leaves such a home clean and only lists it again in
+  `data/recheck.json` (`recheck`), so a home that's live only on Zoopla doesn't get the warning every morning.
+  While it reads a live advert it also notes the furnishing (`furnished`): Rightmove's "Furnish type",
+  OnTheMarket's letting details, Zoopla's and Foxtons' page data, OpenRent's table. Adverts for one home often
+  disagree, so the most furnished answer wins. `stations.py` reads it for a new home at once; the sweep CSV's
+  optional `furnished` column fills homes GitHub can't read (Zoopla- or agent-only).
 - `scripts/agent_feeds.py` runs with the email reader and adds Marsh & Parsons homes straight from its
   website (many never reach the portals), keeping only those inside the drawn area. Its rents are
   weekly whole pounds, so £1,154 pw is read as £5,000, not £5,001.
@@ -130,7 +137,9 @@ no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,
 say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no"` are hidden from
 Active and In budget whatever their status. Cards show a photo, the time a home was added, the move-in
-date when the advert gives one, and price history; notes stay in the data but aren't shown.
+date when the advert gives one, the furnishing, and price history; notes stay in the data but aren't shown.
+The furnishing dropdown filters every tab: "Furnished only" keeps `furnished` and `either`; "Furnished or not
+stated" also keeps homes whose adverts don't say.
 Standouts leave out homes with an `off_market` warning (an advert let agreed while another site is live).
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
@@ -147,4 +156,7 @@ have none), `photo` (advert image URL), `ruled_out` (why the scripts set `no`),
 title or an advert link), `off_market` (`{why, checked}`, set by `check_live.py`; one that only says
 "ChatGPT sweep says ..." is undone by a later sweep saying live), `down` (links found let or taken down
 while the home is still live, set by `check_live.py`),
-`not_same` (ids of homes that look alike but aren't; `dedupe.py` never merges them).
+`not_same` (ids of homes that look alike but aren't; `dedupe.py` never merges them),
+`furnished` (`furnished` / `part` / `unfurnished` / `either` when the landlord will do both; missing when no
+advert says), `sweep_live` (the last day a sweep found a held home live) and `recheck` (why the sweep should
+open it again; both set by the scripts).

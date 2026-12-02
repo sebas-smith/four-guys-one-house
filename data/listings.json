@@ -2825,7 +2825,8 @@
   },
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/09f8e572a6846e648a5a82e125e71615c865780e.jpg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "groves-2544",
@@ -4948,7 +4949,8 @@
    "tritax": 51,
    "q5": 40,
    "wentworth": 50
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "kfh-12270",
@@ -5606,7 +5608,8 @@
    "http://media.onthemarket.com/properties/20408114/1654121247/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/19662505/1619907425/image-0-480x320.jpg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "openrent-2924031",
@@ -6072,7 +6075,8 @@
   "down": [
    "https://www.rightmove.co.uk/properties/95099775",
    "https://www.onthemarket.com/details/20742044/"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "openrent-3006244",
@@ -6206,7 +6210,8 @@
   "photos_seen": [
    "http://media.onthemarket.com/properties/20472941/1649637216/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/5b68e4f7fb1729d8a72db0383b8aba4c53255f20.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "openrent-3009117",
@@ -6495,7 +6500,8 @@
   "photos_seen": [
    "http://media.onthemarket.com/properties/20205412/1639623224/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/264d04c65/92658141/264d04c65a042667b6fb224fb249ad59_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "openrent-3018466",
@@ -6788,7 +6794,8 @@
   "photos_seen": [
    "http://media.onthemarket.com/properties/16589505/1661628304/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f7a2e7fa3/95079150/f7a2e7fa3032fe5758497ecf7ba8b65b_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "openrent-3029005",
@@ -7195,7 +7202,8 @@
    "tritax": 50,
    "q5": 40,
    "wentworth": 45
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "openrent-3054795",
@@ -7605,7 +7613,8 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93968652"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "openrent-3063443",
@@ -7762,7 +7771,8 @@
   "not_same": [
    "openrent-3055584",
    "zoopla-71454331"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "openrent-654973",
@@ -7922,7 +7932,8 @@
    "http://media.onthemarket.com/properties/15240088/1659348378/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3e399e08c/95466834/3e399e08cdc801b31e864be8eb6db3ee_max_296x197.jpeg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b025a63d7/150435635/b025a63d74b58e23403f1013dc0e4b32_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-162782246",
@@ -9826,7 +9837,8 @@
    "tritax": 46,
    "q5": 35,
    "wentworth": 48
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "rightmove-93037332",
@@ -9891,7 +9903,8 @@
    "tritax": 48,
    "q5": 47,
    "wentworth": 55
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-93106824",
@@ -11564,7 +11577,8 @@
    "tritax": 60,
    "q5": 51,
    "wentworth": 42
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-93960771",
@@ -11631,7 +11645,8 @@
   },
   "not_same": [
    "onthemarket-20789672"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-93981180",
@@ -11864,7 +11879,8 @@
    "tritax": 47,
    "q5": 38,
    "wentworth": 44
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-93995352",
@@ -12817,7 +12833,8 @@
    "tritax": 46,
    "q5": 45,
    "wentworth": 48
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-68064873",
@@ -12942,7 +12959,8 @@
   ],
   "photos_seen": [
    "http://media.onthemarket.com/properties/15776036/1659223518/image-0-480x320.jpg"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "zoopla-68443899",
@@ -15748,7 +15766,8 @@
    "tritax": 49,
    "q5": 47,
    "wentworth": 48
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "zoopla-74238873",
@@ -16859,7 +16878,8 @@
   },
   "not_same": [
    "onthemarket-18198277"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "zoopla-74430828",
@@ -17198,7 +17218,8 @@
   ],
   "not_same": [
    "onthemarket-20776881"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "openrent-3005963",
@@ -18271,7 +18292,8 @@
    "tritax": 50,
    "q5": 49,
    "wentworth": 55
-  }
+  },
+  "furnished": "either"
  },
  {
   "id": "rightmove-94297608",
@@ -18412,7 +18434,9 @@
   "down": [
    "https://www.onthemarket.com/details/20550409/",
    "https://www.rightmove.co.uk/properties/94297608"
-  ]
+  ],
+  "furnished": "furnished",
+  "sweep_live": "2026-12-02"
  },
  {
   "id": "onthemarket-20530138",
@@ -19167,7 +19191,8 @@
    "tritax": 35,
    "q5": 34,
    "wentworth": 57
-  }
+  },
+  "furnished": "either"
  },
  {
   "id": "rightmove-94432608",
@@ -19401,7 +19426,8 @@
    "tritax": 37,
    "q5": 36,
    "wentworth": 56
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "jacksons-20841003",
@@ -20347,7 +20373,8 @@
    "tritax": 63,
    "q5": 54,
    "wentworth": 40
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "rightmove-94306125",
@@ -20458,7 +20485,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e7e43ed7/94306125/9e7e43ed70a7295f649a369329d1e0e1_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/ff0fbadbaca1dab49f5d321e6c1ac5dbaff0a2f8.jpg",
    "http://media.onthemarket.com/properties/17725282/1652096148/image-0-480x320.jpg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74516794",
@@ -21409,7 +21437,8 @@
    "tritax": 63,
    "q5": 54,
    "wentworth": 41
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74509791",
@@ -22067,7 +22096,8 @@
    "tritax": 47,
    "q5": 45,
    "wentworth": 47
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "jacksons-21049857",
@@ -22181,7 +22211,8 @@
   },
   "photos_seen": [
    "http://media.onthemarket.com/properties/20553364/1659347845/image-0-480x320.jpg"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20462346",
@@ -22366,7 +22397,8 @@
    "tritax": 46,
    "q5": 44,
    "wentworth": 49
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20462317",
@@ -22597,7 +22629,8 @@
    "tritax": 50,
    "q5": 50,
    "wentworth": 48
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20462332",
@@ -23064,7 +23097,8 @@
    "tritax": 43,
    "q5": 41,
    "wentworth": 48
-  }
+  },
+  "furnished": "either"
  },
  {
   "id": "onthemarket-20040553",
@@ -23158,7 +23192,8 @@
    "tritax": 44,
    "q5": 42,
    "wentworth": 48
-  }
+  },
+  "furnished": "either"
  },
  {
   "id": "onthemarket-20239106",
@@ -23299,7 +23334,8 @@
    "tritax": 47,
    "q5": 46,
    "wentworth": 48
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "openrent-3040857",
@@ -23353,7 +23389,8 @@
   },
   "not_same": [
    "rightmove-174678032"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "cound-cound_005301",
@@ -25114,7 +25151,8 @@
    "http://media.onthemarket.com/properties/17937659/1655355127/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d710b478f/94460625/d710b478fd4fe73a697d63eeb5bdb6f4_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/e055523a2ac76e205b462be7d69c0ff66c2f8552.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74546235",
@@ -25265,7 +25303,8 @@
    "http://media.onthemarket.com/properties/20593768/1653494393/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/b3b9412faec48e7578f50bc4eaa0e71bcc1a5f38.jpg",
    "https://media.rightmove.co.uk/property-photo/c553069fa/94523199/c553069fa322be933ca59c1df244ced4.jpeg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "john-d-wood-22229341",
@@ -25775,7 +25814,9 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/94604028"
-  ]
+  ],
+  "furnished": "furnished",
+  "sweep_live": "2026-12-02"
  },
  {
   "id": "rightmove-94611774",
@@ -26498,7 +26539,8 @@
    "tritax": 49,
    "q5": 50,
    "wentworth": 47
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-18656989",
@@ -26707,7 +26749,8 @@
   },
   "not_same": [
    "rightmove-95917044"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-94314492",
@@ -26867,7 +26910,8 @@
   },
   "not_same": [
    "onthemarket-20776881"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74588671",
@@ -26924,7 +26968,8 @@
   "not_same": [
    "onthemarket-20846730",
    "onthemarket-20847870"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "foxtons-chpk2207750",
@@ -27090,7 +27135,8 @@
    "tritax": 41,
    "q5": 40,
    "wentworth": 36
-  }
+  },
+  "furnished": "either"
  },
  {
   "id": "zoopla-74314978",
@@ -27156,7 +27202,8 @@
   },
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/23f704436/94804185/23f704436283ca41a905ed2710e49452_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "marsh-parsons-csz161121",
@@ -27248,7 +27295,8 @@
    "tritax": 48,
    "q5": 47,
    "wentworth": 37
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "marsh-parsons-bkl070196",
@@ -27508,7 +27556,8 @@
    "http://media.onthemarket.com/properties/20725672/1657650954/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/490672461/95300265/490672461d8829b1febdd59012a640e6_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/fe58f618b86ed348c35d2cdd36319a8b84aff327.jpg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "rightmove-94605714",
@@ -27769,7 +27818,8 @@
   },
   "not_same": [
    "rightmove-95375640"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20629394",
@@ -28167,7 +28217,8 @@
   "off_market": {
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
    "checked": "2026-12-01"
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20630963",
@@ -28231,7 +28282,8 @@
   ],
   "not_same": [
    "onthemarket-20778647"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20631317",
@@ -28424,7 +28476,8 @@
    "tritax": 43,
    "q5": 43,
    "wentworth": 37
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20594022",
@@ -28476,7 +28529,8 @@
    "tritax": 38,
    "q5": 36,
    "wentworth": 38
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20577848",
@@ -28663,7 +28717,8 @@
   "photo": "https://media.rightmove.co.uk/dir/property-photo/05e9b153a/94578009/05e9b153ac45dbc5ba1d99347660febe_max_476x317.jpeg",
   "not_same": [
    "onthemarket-18735490"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-73581398",
@@ -28899,7 +28954,8 @@
   ],
   "not_same": [
    "onthemarket-20495570"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "foxtons-ptny6431059",
@@ -29007,7 +29063,8 @@
    "tritax": 43,
    "q5": 54,
    "wentworth": 39
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "foxtons-chpk2315177",
@@ -29128,7 +29185,8 @@
    "tritax": 43,
    "q5": 53,
    "wentworth": 40
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20601917",
@@ -29188,7 +29246,8 @@
   },
   "not_same": [
    "openrent-3039135"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74625691",
@@ -30029,7 +30088,9 @@
    "https://www.rightmove.co.uk/properties/95457312",
    "https://www.rightmove.co.uk/properties/95459865",
    "https://www.onthemarket.com/details/20757113/"
-  ]
+  ],
+  "furnished": "furnished",
+  "sweep_live": "2026-12-02"
  },
  {
   "id": "onthemarket-20605689",
@@ -30539,7 +30600,8 @@
    "https://www.onthemarket.com/details/20627851/",
    "https://www.rightmove.co.uk/properties/94748538",
    "https://www.onthemarket.com/details/20629408/"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-94740525",
@@ -30609,7 +30671,8 @@
    "tritax": 41,
    "q5": 52,
    "wentworth": 40
-  }
+  },
+  "furnished": "part"
  },
  {
   "id": "rightmove-94709247",
@@ -30883,7 +30946,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c14d748ee/94212078/c14d748ee9a4f1bfc26f91d1f36be95d_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/20812331/1660457065/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/b0a44a2d9ced4cbb57eb75303ad3ec1d94bac4d7.jpg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "rightmove-94585347",
@@ -30939,7 +31003,8 @@
   },
   "not_same": [
    "rightmove-94359414"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "rightmove-94359414",
@@ -31112,7 +31177,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/6cce7714f/94042167/6cce7714f7930de1e1c77588fe574b71_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/8ebbaba338ee3adb54c69b5d348e3d99ae754a4a.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-93713910",
@@ -31382,7 +31448,8 @@
    "http://media.onthemarket.com/properties/20710688/1657889654/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a5c8de9d0/95978619/a5c8de9d0fbb371b090e145d3b7276d9_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/51c56bf40b869eafd3ff9d6c4c059121a1a9d1fe.jpg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "rightmove-92270673",
@@ -31707,7 +31774,8 @@
    "wentworth": 48
   },
   "photo": "https://media.onthemarket.com/properties/20665648/1655884170/image-0-1024x1024.jpg",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "either"
  },
  {
   "id": "openrent-3088683",
@@ -31757,7 +31825,8 @@
    "tritax": 52,
    "q5": 49,
    "wentworth": 55
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-47543343",
@@ -32140,7 +32209,8 @@
    "http://media.onthemarket.com/properties/20679740/1656333939/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/4717531e1d1d3b0cdd7611c9556d28c603790454.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/234bf80bb/95049693/234bf80bb91d4eb312db9c4a525e7830_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20681902",
@@ -32192,7 +32262,8 @@
    "q5": 43,
    "wentworth": 42
   },
-  "photo": "https://media.onthemarket.com/properties/20681902/1656371125/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20681902/1656371125/image-0-1024x1024.jpg",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-18863172",
@@ -32264,7 +32335,8 @@
   "not_same": [
    "onthemarket-20742584",
    "onthemarket-20760282"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "foxtons-ptny5244025",
@@ -32342,7 +32414,8 @@
   ],
   "not_same": [
    "jorgensen-turner-4269"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20683714",
@@ -32629,7 +32702,8 @@
    "tritax": 47,
    "q5": 45,
    "wentworth": 53
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74689037",
@@ -32754,7 +32828,8 @@
    "wentworth": 50
   },
   "checked": "2026-12-02",
-  "photo": "https://media.onthemarket.com/properties/17971169/1656831877/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/17971169/1656831877/image-0-1024x1024.jpg",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20698810",
@@ -33305,7 +33380,8 @@
    "wentworth": 44
   },
   "photo": "https://media.onthemarket.com/properties/15025111/1657125380/image-0-1024x1024.jpg",
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20710650",
@@ -33433,7 +33509,8 @@
    "tritax": 44,
    "q5": 43,
    "wentworth": 51
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20721171",
@@ -33485,7 +33562,8 @@
    "q5": 48,
    "wentworth": 33
   },
-  "photo": "https://media.onthemarket.com/properties/20721171/1657518771/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20721171/1657518771/image-0-1024x1024.jpg",
+  "furnished": "part"
  },
  {
   "id": "onthemarket-20719552",
@@ -34130,7 +34208,8 @@
   ],
   "down": [
    "https://www.rightmove.co.uk/properties/95327973"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-59529898",
@@ -34239,7 +34318,8 @@
   "checked": "2026-12-01",
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/924951aa24f2884d54244b4da2b546d73e79cb0f.jpg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-781011",
@@ -34415,7 +34495,8 @@
    "wentworth": 41
   },
   "checked": "2026-12-01",
-  "photo": "https://lid.zoocdn.com/u/480/360/82a8ec10f26d41ccd2b1251043285396262ce36b.png"
+  "photo": "https://lid.zoocdn.com/u/480/360/82a8ec10f26d41ccd2b1251043285396262ce36b.png",
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74745564",
@@ -34503,7 +34584,8 @@
   "not_same": [
    "onthemarket-20605689",
    "zoopla-74882073"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95375640",
@@ -34774,7 +34856,8 @@
    "q5": 55,
    "wentworth": 42
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "part"
  },
  {
   "id": "rightmove-95423547",
@@ -34937,7 +35020,8 @@
   "down": [
    "https://www.onthemarket.com/details/20744762/",
    "https://www.zoopla.co.uk/to-rent/details/74753990/"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74756477",
@@ -34991,7 +35075,8 @@
   "photo": "https://lid.zoocdn.com/645/430/25498d43802b71c9ba1cd11a3609b075b35b5ce3.jpg",
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/74756479/"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rampton-baseley-22307051",
@@ -35359,7 +35444,8 @@
    "http://media.onthemarket.com/properties/17032431/1658640066/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/db32c4647/88124880/db32c4647c248519c6e287c57605390b_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/f6e93848653dce1bf40224813e8c06a423d42bf5.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-95488119",
@@ -35484,7 +35570,8 @@
    "q5": 56,
    "wentworth": 43
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20767295",
@@ -35545,7 +35632,8 @@
    "http://media.onthemarket.com/properties/20767295/1658955210/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/e8d997613/95536524/e8d997613826816c2ac8d8cede654003_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/d0badef0652ec82b538976f2713917e1b6179c3e.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20766281",
@@ -35603,7 +35691,8 @@
    "http://media.onthemarket.com/properties/20766281/1658937698/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3585612ae/95532252/3585612ae26e58988378c4b62393f214_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/29bd1ab0615c463755a2bc5865d0cec5cb097ffb.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20761370",
@@ -35790,7 +35879,8 @@
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/28ffef9d09f34c47a9ef29126913e51082229fdf.jpg"
   ],
-  "photo": "https://lid.zoocdn.com/645/430/28ffef9d09f34c47a9ef29126913e51082229fdf.jpg"
+  "photo": "https://lid.zoocdn.com/645/430/28ffef9d09f34c47a9ef29126913e51082229fdf.jpg",
+  "furnished": "furnished"
  },
  {
   "id": "openrent-3112998",
@@ -35824,7 +35914,8 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "furnished": "furnished"
  },
  {
   "id": "openrent-3113509",
@@ -35868,7 +35959,8 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20767446",
@@ -35992,7 +36084,8 @@
    "q5": 52,
    "wentworth": 32
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20773432",
@@ -36236,7 +36329,8 @@
   ],
   "not_same": [
    "onthemarket-12219314"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-89648727",
@@ -36310,7 +36404,8 @@
    "q5": 48,
    "wentworth": 38
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20776881",
@@ -36468,7 +36563,8 @@
    "q5": 46,
    "wentworth": 44
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74798404",
@@ -36552,7 +36648,8 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "furnished": "part"
  },
  {
   "id": "rightmove-95626656",
@@ -36623,7 +36720,8 @@
   "off_market": {
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
    "checked": "2026-12-01"
-  }
+  },
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20782224",
@@ -36685,7 +36783,8 @@
    "q5": 57,
    "wentworth": 42
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95640420",
@@ -36750,7 +36849,8 @@
    "q5": 38,
    "wentworth": 49
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20785680",
@@ -36812,7 +36912,8 @@
    "q5": 48,
    "wentworth": 46
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20786240",
@@ -36876,7 +36977,8 @@
    "q5": 54,
    "wentworth": 34
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95657874",
@@ -36961,7 +37063,8 @@
    "q5": 53,
    "wentworth": 31
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20780779",
@@ -37072,7 +37175,8 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20789672",
@@ -37141,7 +37245,8 @@
   "checked": "2026-12-01",
   "down": [
    "https://www.rightmove.co.uk/properties/95670834"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "onthemarket-20793864",
@@ -37198,7 +37303,8 @@
    "http://media.onthemarket.com/properties/20793864/1659789842/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/4bf8d2ef639d151608f633a2f4041c5551e2e21a.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9c3efd06e/95697654/9c3efd06e232d9b7b2afb2d5de10bb22_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20794094",
@@ -37255,7 +37361,8 @@
    "http://media.onthemarket.com/properties/20794094/1659793490/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/38ff7407553b536e86d0b0b9b57129464feac3b5.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b9681ace8/95699082/b9681ace8b0f0c351b36fb365c4ae1db_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "zoopla-74816875",
@@ -37299,7 +37406,8 @@
    "tritax": 56,
    "q5": 55,
    "wentworth": 50
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20796236",
@@ -37354,7 +37462,8 @@
    "q5": 55,
    "wentworth": 51
   },
-  "photo": "https://media.onthemarket.com/properties/20796236/1659821174/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20796236/1659821174/image-0-1024x1024.jpg",
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74818304",
@@ -37464,7 +37573,8 @@
    "http://media.onthemarket.com/properties/19340363/1659789208/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/7256af9ca0c006a28cc2d83a8c3489e5c0ab06aa.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/db343f043/95697261/db343f04331dea4a1dc4c559ac529509_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95690313",
@@ -37530,7 +37640,8 @@
   "checked": "2026-12-01",
   "down": [
    "https://www.rightmove.co.uk/properties/95690313"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20795803",
@@ -37592,7 +37703,8 @@
    "q5": 53,
    "wentworth": 49
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "part"
  },
  {
   "id": "jorgensen-turner-4030",
@@ -37697,7 +37809,8 @@
    "q5": 41,
    "wentworth": 47
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "winkworth-too260623",
@@ -37765,7 +37878,8 @@
    "https://media.rightmove.co.uk/property-photo/2c43e8385/95779014/2c43e83854db0b3c32c457ea945ae073.jpeg",
    "https://lid.zoocdn.com/645/430/8a6a39bcbaa44e92c8590446fe709184cd9302a3.jpg"
   ],
-  "photo": "http://media.onthemarket.com/properties/20806854/1660273942/image-0-480x320.jpg"
+  "photo": "http://media.onthemarket.com/properties/20806854/1660273942/image-0-480x320.jpg",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20802643",
@@ -37956,7 +38070,8 @@
    "q5": 32,
    "wentworth": 53
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20818144",
@@ -38013,7 +38128,8 @@
    "http://media.onthemarket.com/properties/20818144/1660669249/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9d53cbb27/95844474/9d53cbb2767b6539089a54de0b14a9ad_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/fd8669dd9234ce1ef8a06275c96c0491fe0a7a88.jpg"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "rightmove-95847972",
@@ -38024,7 +38140,7 @@
   "baths": null,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "no",
   "url": "https://www.rightmove.co.uk/properties/95847972",
   "links": [
    "https://www.rightmove.co.uk/properties/95847972",
@@ -38034,7 +38150,8 @@
   "added": "2026-11-25",
   "added_at": "2026-11-25T20:25Z",
   "notes": [
-   "From an email on 2026-11-25: fourguys, we've found you 1 property in SW London house v4"
+   "From an email on 2026-11-25: fourguys, we've found you 1 property in SW London house v4",
+   "Ruled out: Tottenham (N15), outside the search area; the advert's map pin is wrong."
   ],
   "prices": [
    [
@@ -38068,7 +38185,8 @@
    "q5": 49,
    "wentworth": 44
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "ruled_out": "excluded area"
  },
  {
   "id": "onthemarket-20495570",
@@ -38178,7 +38296,8 @@
    "q5": 45,
    "wentworth": 47
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "onthemarket-20347585",
@@ -38233,7 +38352,8 @@
    "q5": 60,
    "wentworth": 39
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20824993",
@@ -38290,7 +38410,8 @@
    "http://media.onthemarket.com/properties/20824993/1660991981/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/91e14a010/95884185/91e14a0109fed9329c2bf33ca9065e4f_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/c54da089965829e1ebbbda309478b0126aefec34.jpg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95881362",
@@ -38417,7 +38538,8 @@
    "q5": 55,
    "wentworth": 50
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-95917044",
@@ -38476,7 +38598,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce77899e0/95917044/ce77899e032988c52e3df248f691d6e4_max_296x197.jpeg",
    "https://imagescdn.openrent.co.uk/listings/3127491/o_1k8ek23utfogdcj1sarllp1ntm1.JPG"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "jorgensen-turner-4183",
@@ -38532,7 +38655,8 @@
   },
   "down": [
    "https://www.onthemarket.com/details/19053402/"
-  ]
+  ],
+  "sweep_live": "2026-12-02"
  },
  {
   "id": "jorgensen-turner-4079",
@@ -38637,7 +38761,8 @@
    "http://media.onthemarket.com/properties/12219314/1661167499/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/8ca0c63c88b00229771391ccc705dc7e100d0a18.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e11260b2/95910951/9e11260b203b9b87125bdba87e31ac77_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74865556",
@@ -38691,7 +38816,8 @@
    "q5": 49,
    "wentworth": 41
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74865541",
@@ -38702,7 +38828,7 @@
   "baths": null,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "no",
   "url": "https://www.zoopla.co.uk/to-rent/details/74865541/",
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74865541/",
@@ -38713,7 +38839,8 @@
   "added_at": "2026-11-27T12:42Z",
   "notes": [
    "From an email on 2026-11-27: New listings: 6 new properties to rent in Putney",
-   "Price cut: £3,500 to £3,250 on the live adverts (1 Dec)."
+   "Price cut: £3,500 to £3,250 on the live adverts (1 Dec).",
+   "Ruled out: Tottenham (N15), outside the search area; the advert's map pin is wrong."
   ],
   "prices": [
    [
@@ -38752,7 +38879,8 @@
    "q5": 49,
    "wentworth": 42
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "ruled_out": "excluded area"
  },
  {
   "id": "zoopla-74858809",
@@ -38853,7 +38981,8 @@
    "q5": 49,
    "wentworth": 55
   },
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "furnished": "either"
  },
  {
   "id": "onthemarket-20835580",
@@ -38910,7 +39039,8 @@
    "q5": 34,
    "wentworth": 56
   },
-  "checked": "2026-12-01"
+  "checked": "2026-12-01",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20351578",
@@ -39044,7 +39174,8 @@
    "http://media.onthemarket.com/properties/20840518/1661624071/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/881cabf26/95973462/881cabf26d69028c6501a80287cc4c48_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/3b26c3b6b141563ae2e0ade9a7aa9bd24255fa9a.jpg"
-  ]
+  ],
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-95980371",
@@ -39098,7 +39229,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/45109555655f56961603376de368bd17dd0710b2.jpg"
-  ]
+  ],
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20841546",
@@ -39272,7 +39404,8 @@
   },
   "down": [
    "https://www.onthemarket.com/details/19482009/"
-  ]
+  ],
+  "sweep_live": "2026-12-02"
  },
  {
   "id": "onthemarket-20850151",
@@ -39327,7 +39460,8 @@
   "photo": "https://media.onthemarket.com/properties/20850151/1661861638/image-0-1024x1024.png",
   "photos_seen": [
    "https://lid.zoocdn.com/354/255/5b7770a564e06e4988a44aba76c262a4c681b0fe.jpg"
-  ]
+  ],
+  "furnished": "either"
  },
  {
   "id": "zoopla-74881177",
@@ -39446,7 +39580,8 @@
    "tritax": 44,
    "q5": 44,
    "wentworth": 38
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20857187",
@@ -39498,6 +39633,7 @@
    "q5": 45,
    "wentworth": 47
   },
-  "photo": "https://media.onthemarket.com/properties/20857187/1662085855/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/20857187/1662085855/image-0-1024x1024.jpg",
+  "furnished": "part"
  }
 ]

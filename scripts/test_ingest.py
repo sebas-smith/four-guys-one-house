@@ -51,6 +51,11 @@ def sweep_links():
         assert out["foxtons-1"]["links"] == other["links"]
         relist = dict(row, listing_urls="https://www.openrent.co.uk/1234567|https://www.rightmove.co.uk/properties/12")
         assert "https://www.rightmove.co.uk/properties/12" in run([relist], [home])["openrent-1"]["links"]
+        # optional furnished column fills a home that has none; a live row for a held home vouches for it
+        held = dict(home, off_market={"why": "Taken down on Rightmove; OpenRent advert not checked yet", "unconfirmed": True}, unconfirmed="2026-10-24")
+        got = run([dict(row, furnished="Part furnished")], [held])["openrent-1"]
+        assert got["furnished"] == "part" and got["sweep_live"] == "2026-10-25" and "off_market" not in got and "unconfirmed" not in got, got
+        assert run([dict(row, furnished="Furnished")], [dict(home, furnished="unfurnished")])["openrent-1"]["furnished"] == "unfurnished"
         cheaper = dict(relist, monthly_rent_gbp="3500")
         assert "https://www.rightmove.co.uk/properties/12" not in run([cheaper], [home])["openrent-1"]["links"]
 
@@ -327,8 +332,10 @@ def test_check_live():
     otm = "https://www.onthemarket.com/details/{}/"
     pad = "x" * 6000
     page = {  # url -> (code, html)
-        rm.format(1): (410, ""), rm.format(2): (200, pad + "content='4 bedroom house for rent in A Road, SW18 for £3,850 pcm. Marketed by X'"),
-        otm.format(3): (200, pad + '"http-status":"200","status":"live" "priceRaw":3800,'),
+        rm.format(1): (410, ""), rm.format(2): (200, pad + "content='4 bedroom house for rent in A Road, SW18 for £3,850 pcm. Marketed by X'"
+                                    "<dt>Furnish type: </dt><dd>Part furnished</dd>"),
+        otm.format(3): (200, pad + '"http-status":"200","status":"live" "priceRaw":3800,'
+                                   '"lettingDetails":{"items":["Available now","Furnished","Deposit: £4326.00"]}'),
         rm.format(4): (200, pad + '<span>LET AGREED</span>'), rm.format(5): (200, pad + "content='4 bedroom house for rent in B Road for £4,000 pcm'"),
         rm.format(6): (200, pad + '<span>LET AGREED</span>'), otm.format(7): (200, pad + '"http-status":"200","status":"live" "priceRaw":4000,'),
         rm.format(8): (410, ""),
@@ -337,6 +344,7 @@ def test_check_live():
         rm.format(11): (200, pad + '<span>LET AGREED</span>'),
         rm.format(12): (410, ""), rm.format(14): (410, ""),
         "https://www.zoopla.co.uk/to-rent/details/13/": (403, ""), "https://www.zoopla.co.uk/to-rent/details/15/": (403, ""),
+        rm.format(16): (410, ""), "https://www.zoopla.co.uk/to-rent/details/17/": (403, ""),
     }
     homes = [
         {"id": "relisted", "title": "A Road", "rent": 3350, "beds": 4, "status": "new", "links": [rm.format(1), rm.format(2), otm.format(3)],
@@ -358,6 +366,9 @@ def test_check_live():
         # held for HOLD_DAYS already with no sweep saying live: now gone
         {"id": "held-long", "title": "I Road", "rent": 4000, "beds": 4, "status": "new", "unconfirmed": "2020-01-01",
          "links": [rm.format(14), "https://www.zoopla.co.uk/to-rent/details/15/"]},
+        # the same, but last night's sweep opened the Zoopla advert and found it live: no warning, just rechecked
+        {"id": "vouched", "title": "J Road", "rent": 4000, "beds": 4, "status": "new", "sweep_live": cl.datetime.date.today().isoformat(),
+         "links": [rm.format(16), "https://www.zoopla.co.uk/to-rent/details/17/"]},
     ]
     with tempfile.TemporaryDirectory() as d:
         f = Path(d) / "l.json"
@@ -374,8 +385,22 @@ def test_check_live():
             cl.fetch, cl.time.sleep, sys.argv = real
         out = {h["id"]: h for h in json.load(open(f, encoding="utf-8"))}
     summary = next(x for x in log.getvalue().splitlines() if " homes checked: " in x)
-    assert summary.startswith("9 homes checked: 2 newly off the market,"), summary  # "gone", "held-long"; not "ruled-out"
-    assert "1 newly held" in summary and "Zoopla 2" in log.getvalue(), log.getvalue()
+    assert summary.startswith("10 homes checked: 2 newly off the market,"), summary  # "gone", "held-long"; not "ruled-out"
+    assert "1 newly held" in summary and "Zoopla 3" in log.getvalue(), log.getvalue()
+    v = out["vouched"]
+    assert v["status"] == "new" and "off_market" not in v and "unconfirmed" not in v and "Zoopla" in v["recheck"], v
+    assert out["relisted"]["furnished"] == "furnished", out["relisted"]  # Rightmove says part, OnTheMarket furnished
+    assert "furnished" not in out["gone"]
+    for words, want in (("Furnished or unfurnished, landlord is flexible", "either"), ("part_furnished", "part"), ("Ask agent", None),
+                        ("At tenant choice", "either"), ("Unfurnished", "unfurnished"), ("Fully Furnished", "furnished"),
+                        ("Part furnished or unfurnished", "part"), ("furnished_or_unfurnished", "either"), ("", None), (None, None)):
+        assert cl.furnish_word(words) == want, (words, cl.furnish_word(words))
+    assert cl.furnishing("https://www.zoopla.co.uk/to-rent/details/1/", 'x\\"furnishedState\\":\\"unfurnished\\"') == "unfurnished"
+    assert cl.furnishing("https://www.openrent.co.uk/1234567", "<td>Furnishing</td>  <td>Furnished</td>") == "furnished"
+    assert cl.furnishing("https://www.foxtons.co.uk/properties-to-rent/w12/chpk1", '"furnished":"Semi","priceFrom"') == "part"
+    assert cl.furnished(["furnished", None, "unfurnished"]) == "either" and cl.furnished([None]) is None
+    assert ia.excluded("Portland Road, Tottenham, Haringey, London, N15") and ia.excluded("Grove Park Road, London N15")
+    assert not ia.excluded("Lime Grove, London, W12 8EE") and not ia.excluded("Elsenham Street, Southfields, London SW18")
     h = out["held"]
     assert h["status"] == "new" and h["off_market"]["unconfirmed"] and h["unconfirmed"], h
     assert h["off_market"]["why"] == "Taken down on Rightmove; Zoopla advert not checked yet", h

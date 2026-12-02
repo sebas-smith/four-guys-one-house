@@ -50,7 +50,24 @@ JITTER = 4  # a £5 change is a real cut (£3,500 -> £3,495 happens)
 def same_price(a, b):
     """True when two monthly rents are within JITTER of each other (a weekly conversion, not a real change)."""
     return abs(a - b) <= JITTER
-EXCLUDED_AREAS = re.compile(r"isleworth|osterley|new malden|hounslow|twickenham|whitton|brixton|streatham|\b(TW\d{1,2}|KT3|SW2|SW16|SE\d{1,2}|W3|W1[01])\b", re.I)
+
+
+def furnish_word(text):
+    """'furnished', 'part', 'unfurnished', 'either' (the landlord will do both) or None, from an advert's own words:
+    "Part furnished", "furnished_or_unfurnished", "At tenant choice", "Ask agent"."""
+    t = re.sub(r"[-_/]", " ", (text or "").lower())
+    if re.search(r"tenant'?s? choice|flexible", t):
+        return "either"
+    un = "unfurnished" in t
+    part = bool(re.search(r"\b(part|partly|partially|semi)\s*furnished", t))
+    full = "furnished" in re.sub(r"unfurnished|\b(part|partly|partially|semi)\s*furnished", "", t)
+    if full:
+        return "either" if un else "furnished"
+    return "part" if part else "unfurnished" if un else None
+
+
+EXCLUDED_AREAS = re.compile(r"isleworth|osterley|new malden|hounslow|twickenham|whitton|brixton|streatham|tottenham|haringey|"
+                            r"\b(TW\d{1,2}|KT3|SW2|SW16|SE\d{1,2}|W3|W1[01]|N\d{1,2}|NW\d{1,2}|E\d{1,2})\b", re.I)
 
 
 def excluded(text, *urls):

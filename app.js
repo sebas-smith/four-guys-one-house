@@ -24,9 +24,15 @@ const SITE = {
 const $ = (id) => document.getElementById(id);
 
 let rows = [];
-let filter = "standouts", sort = "newest", query = "", shown = PAGE;
+let filter = "standouts", sort = "newest", furnish = "any", query = "", shown = PAGE;
+// `furnished` is read from the adverts by check_live.py: "furnished", "part", "unfurnished", "either" (landlord
+// will do both) or missing when no advert says. "Furnished" keeps furnished and either; "or not stated" adds the unknowns.
+const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
+const FURNISH = [["any", "Any furnishing"], ["furnished", "Furnished only"], ["maybe", "Furnished or not stated"]];
+const furnishOk = (r) => furnish === "any" || r.furnished === "furnished" || r.furnished === "either" || (furnish === "maybe" && !r.furnished);
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["budget", "In budget"], ["gone", "Gone"], ["all", "Everything"]];
-try { filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort; } catch {}
+try { filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort; furnish = localStorage.getItem("fgoh-furnish") || furnish; } catch {}
+if (!FURNISH.some(([k]) => k === furnish)) furnish = "any";
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" tab from before
 
 const gbp = (n) => "£" + Math.round(n).toLocaleString("en-GB");
@@ -80,6 +86,7 @@ function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.
 
 function matches(r) {
   if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
+  if (!furnishOk(r)) return false;
   const open = !CLOSED.includes(r.status) && r.sharers !== "no";
   if (filter === "active") return open;
   if (filter === "standouts") return standout(r);
@@ -106,12 +113,16 @@ function renderTabs() {
     b.onclick = () => { filter = k; shown = PAGE; try { localStorage.setItem("fgoh-filter", k); } catch {} render(); };
     bar.append(b);
   }
+  const f = el("select", "sort"); f.setAttribute("aria-label", "Furnishing");
+  for (const [k, l] of FURNISH) { const o = el("option", null, l); o.value = k; o.selected = furnish === k; f.append(o); }
+  f.onchange = () => { furnish = f.value; shown = PAGE; try { localStorage.setItem("fgoh-furnish", furnish); } catch {} render(); };
   const s = el("select", "sort"); s.setAttribute("aria-label", "Sort");
   for (const [k, l] of [["newest", "Newest first"], ["cheapest", "Cheapest first"]]) {
     const o = el("option", null, l); o.value = k; o.selected = sort === k; s.append(o);
   }
   s.onchange = () => { sort = s.value; try { localStorage.setItem("fgoh-sort", sort); } catch {} render(); };
-  bar.append(s);
+  const tools = el("span", "tools"); tools.append(f, s);  // kept together when the bar wraps
+  bar.append(tools);
 }
 
 function card(r) {
@@ -129,7 +140,7 @@ function card(r) {
   if (standout(r)) meta.append(el("span", "tag star", "Standout"));
   if (STATUS[r.status]) meta.append(el("span", "tag status", STATUS[r.status]));
   const avail = (r.available || "").replace(/^(availability date|available( from)?)\s*:?\s*/i, "");
-  for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, avail && `Available ${/^\d{4}-\d\d-\d\d$/.test(avail) ? day(avail) : avail}`]) {
+  for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, FURNISHED[r.furnished], avail && `Available ${/^\d{4}-\d\d-\d\d$/.test(avail) ? day(avail) : avail}`]) {
     if (b) meta.append(el("span", null, b));
   }
   if (r.station) meta.append(el("span", r.station.walk <= STANDOUT.walk ? "near" : null, `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`));
