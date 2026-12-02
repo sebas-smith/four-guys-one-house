@@ -86,9 +86,17 @@ Read README.md first: it explains the search, the data and every script and work
   scheduled runs checked out the commit they were queued on, so one queued behind another clashed on push
   (now `ref: main`); crons moved off :00/:15 (alert runs had thinned to one a day); N/NW/E postcodes excluded
   (two Tottenham adverts pinned in W12); homes live only on Zoopla/OpenRent got "not checked yet" every
-  morning (now `sweep_live`/`recheck`, see README). New `furnished` field and a furnishing dropdown on the site;
+  morning (now `sweep_live`/`recheck`, see README). New `furnished` field; the site got a filter row (rent dropdown, multi-select furnishing chips);
   the ChatGPT task's CSV has a `furnished` column for homes GitHub can't read.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
+
+## The site has to be good (Seb, 2 Dec)
+
+The housemates use the site every day, so design each control properly the first time rather than shipping
+the quickest thing and waiting to be corrected. For a filter: use chips you can multi-select when the values
+aren't exclusive (furnishing), give "unknown" its own choice instead of folding it into another, show counts,
+and leave out filters nobody asked for (the beds and station-walk dropdowns and the In budget tab were removed
+the same day). Check it in the browser before saying it's done.
 
 ## Next steps
 

@@ -28,29 +28,27 @@ let filter = "standouts", sort = "newest", query = "", shown = PAGE;
 // `furnished` is read from the adverts by check_live.py: "furnished", "part", "unfurnished", "either" (landlord
 // will do both) or missing when no advert says.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
-// The dropdowns under the tabs. They apply on every tab, on top of the tab's own rule; the first option is "no filter".
-// test(home, picked value) says whether the home stays. "Furnished" keeps the homes that don't say (Seb, 2 Dec:
-// can't tell counts as furnished), so only part furnished and unfurnished homes drop out.
-const FILTERS = [
-  { key: "rent", label: "Rent", test: (r, v) => r.rent && r.rent <= +v,
-    opts: [["any", "Any rent"], ["3600", "Up to £3,600 (£900 each)"], ["4000", "Up to £4,000 (£1,000 each)"],
-      ["4400", "Up to £4,400 (£1,100 each)"], ["4800", "Up to £4,800 (£1,200 each)"]] },
-  { key: "furnish", label: "Furnishing", test: (r, v) => v === "unfurnished" ? ["unfurnished", "part", "either"].includes(r.furnished)
-      : !r.furnished || r.furnished === "furnished" || r.furnished === "either",
-    opts: [["any", "Any furnishing"], ["furnished", "Furnished"], ["unfurnished", "Unfurnished or part"]] },
-];
-const picked = Object.fromEntries(FILTERS.map((f) => [f.key, "any"]));
+// The filters under the tabs. They apply on every tab, on top of the tab's own rule.
+// Rent is one dropdown (first option: no limit). Furnishing is a set of chips: pick any number, none means all.
+// A home the landlord will let either way counts as both furnished and unfurnished; one whose adverts don't say
+// is "unknown", its own chip, so nobody has to guess which way we filed it.
+const RENTS = [["any", "Any rent"], ["3600", "Up to £3,600 (£900 each)"], ["4000", "Up to £4,000 (£1,000 each)"],
+  ["4400", "Up to £4,400 (£1,100 each)"], ["4800", "Up to £4,800 (£1,200 each)"]];
+const FURNISH = [["furnished", "Furnished"], ["part", "Part furnished"], ["unfurnished", "Unfurnished"], ["unknown", "Unknown"]];
+const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnished"] : [FURNISHED[r.furnished] ? r.furnished : "unknown"];
+const picked = { rent: "any", furnish: [] };
+const rentOk = (r) => picked.rent === "any" || (r.rent && r.rent <= +picked.rent);
+const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
   filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort;
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked") || "{}"));
 } catch {}
 if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
-for (const f of FILTERS) if (!f.opts.some(([k]) => k === picked[f.key])) picked[f.key] = "any";
-const filtered = () => FILTERS.some((f) => picked[f.key] !== "any");
-const passes = (r) => FILTERS.every((f) => picked[f.key] === "any" || f.test(r, picked[f.key]));
-function pick(key, value) {
-  if (key) picked[key] = value; else for (const f of FILTERS) picked[f.key] = "any";
+if (!RENTS.some(([k]) => k === picked.rent)) picked.rent = "any";
+picked.furnish = (Array.isArray(picked.furnish) ? picked.furnish : []).filter((k) => FURNISH.some(([f]) => f === k));
+const filtered = () => picked.rent !== "any" || picked.furnish.length > 0;
+function save() {
   shown = PAGE;
   try { localStorage.setItem("fgoh-picked", JSON.stringify(picked)); } catch {}
   render();
@@ -105,9 +103,9 @@ function deadSites(r) {
 }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
-function matches(r) {
+function matches(r, anyFurnish) {
   if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
-  if (!passes(r)) return false;
+  if (!rentOk(r) || !(anyFurnish || furnishOk(r))) return false;
   const open = !CLOSED.includes(r.status) && r.sharers !== "no";
   if (filter === "active") return open;
   if (filter === "standouts") return standout(r);
@@ -120,11 +118,11 @@ function visible() {
     newest: (a, b) => (b.added_at || b.added || "").localeCompare(a.added_at || a.added || ""),
     cheapest: (a, b) => (a.rent || 9e9) - (b.rent || 9e9),
   }[sort];
-  return rows.filter(matches).sort(by);
+  return rows.filter((r) => matches(r)).sort(by);
 }
 
 function renderTabs() {
-  const count = (f) => { const keep = filter; filter = f; const n = rows.filter(matches).length; filter = keep; return n; };
+  const count = (f) => { const keep = filter; filter = f; const n = rows.filter((r) => matches(r)).length; filter = keep; return n; };
   const tabs = TABS;
   const bar = $("tabs"); bar.textContent = "";
   for (const [k, label] of tabs) {
@@ -141,18 +139,26 @@ function renderTabs() {
   bar.append(s);
 }
 
-// One dropdown per FILTERS entry (highlighted when set), then how many homes are left and a way to clear them.
+// The rent dropdown, the furnishing chips (each with how many homes on this tab it would show), the number of
+// homes left and a way to clear the lot.
 function renderFilters(n) {
   const bar = $("filters"); bar.textContent = "";
-  for (const f of FILTERS) {
-    const s = el("select", "pick" + (picked[f.key] !== "any" ? " on" : "")); s.setAttribute("aria-label", f.label);
-    for (const [k, l] of f.opts) { const o = el("option", null, l); o.value = k; o.selected = picked[f.key] === k; s.append(o); }
-    s.onchange = () => pick(f.key, s.value);
-    bar.append(s);
+  const s = el("select", "pick" + (picked.rent !== "any" ? " on" : "")); s.setAttribute("aria-label", "Rent");
+  for (const [k, l] of RENTS) { const o = el("option", null, l); o.value = k; o.selected = picked.rent === k; s.append(o); }
+  s.onchange = () => { picked.rent = s.value; save(); };
+  const chips = el("div", "chips"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Furnishing");
+  const pool = rows.filter((r) => matches(r, true));  // this tab, search and rent, whatever the furnishing
+  for (const [k, l] of FURNISH) {
+    const on = picked.furnish.includes(k);
+    const b = el("button", "chip", l); b.type = "button"; b.setAttribute("aria-pressed", String(on));
+    b.append(el("span", "n", pool.filter((r) => furnishKinds(r).includes(k)).length));
+    b.onclick = () => { picked.furnish = on ? picked.furnish.filter((x) => x !== k) : [...picked.furnish, k]; save(); };
+    chips.append(b);
   }
-  bar.append(el("span", "count", `${n} ${n === 1 ? "home" : "homes"}`));
+  bar.append(s, chips, el("span", "count", `${n} ${n === 1 ? "home" : "homes"}`));
   if (filtered()) {
-    const c = el("button", "clear", "Clear filters"); c.type = "button"; c.onclick = () => pick();
+    const c = el("button", "clear", "Clear filters"); c.type = "button";
+    c.onclick = () => { picked.rent = "any"; picked.furnish = []; save(); };
     bar.append(c);
   }
 }

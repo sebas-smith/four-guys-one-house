@@ -138,10 +138,11 @@ A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it 
 say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no"` are hidden from
 Active whatever their status (the In budget tab went on 2 Dec: the rent dropdown does that). Cards show a photo, the time a home was added, the move-in
 date when the advert gives one, the furnishing, and price history; notes stay in the data but aren't shown.
-A row of dropdowns under the tabs (`FILTERS` in `app.js`) narrows every tab: rent (up to £3,600 / £4,000 /
-£4,400 / £4,800) and furnishing, with a count and "Clear
-filters"; the choices are remembered in the browser. "Furnished" keeps `furnished`, `either` and homes whose
-adverts don't say (can't tell counts as furnished, Seb 2 Dec); "Unfurnished or part" keeps those and `either`.
+A filter row under the tabs narrows every tab: a rent dropdown (up to £3,600 / £4,000 / £4,400 / £4,800) and
+furnishing chips (Furnished, Part furnished, Unfurnished, Unknown). Pick any number of chips; none means all.
+Each chip shows how many homes it would add on the current tab. `either` homes count as both furnished and
+unfurnished; homes whose adverts don't say are Unknown. There's a count of homes left and "Clear filters", and
+the choices are remembered in the browser.
 Standouts leave out homes with an `off_market` warning (an advert let agreed while another site is live).
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
