@@ -46,18 +46,37 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 4px; }
 .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.rent { flex: 1 1 170px; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 9px; font-size: 13px; cursor: pointer; }
+/* Fixed widths throughout, so nothing in the row moves while the slider is dragged and the counts change. */
+.rent { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 9px; font-size: 13px; cursor: pointer; }
 .rent.on { border-color: var(--accent); }
-.rent .says { min-width: 5.6em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
-.rent input { flex: 1; width: 60px; min-width: 60px; margin: 0; height: 30px; accent-color: var(--accent); cursor: pointer; }
-@media (max-width: 480px) { .rent { flex: 1 1 100%; } }
+.rent .says { width: 6em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rent input { -webkit-appearance: none; appearance: none; width: 92px; height: 30px; margin: 0; background: none; cursor: pointer; --p: 100%; }
+.rent input::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, var(--accent) var(--p), var(--line) var(--p)); }
+.rent input::-moz-range-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, var(--accent) var(--p), var(--line) var(--p)); }
+.rent input::-webkit-slider-thumb { -webkit-appearance: none; width: 18px; height: 18px; margin-top: -7px; border-radius: 50%; background: var(--accent); border: 2px solid var(--card); }
+.rent input::-moz-range-thumb { width: 14px; height: 14px; border-radius: 50%; background: var(--accent); border: 2px solid var(--card); }
+.rent input:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; border-radius: 4px; }
 .chips { display: flex; gap: 6px; flex-wrap: wrap; }
-.chip { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 6px; padding: 6px 9px; cursor: pointer; font-size: 13px; }
-.chip .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 5px; }
+.chip { border: 1px solid var(--line); background: var(--card); color: inherit; border-radius: 6px; padding: 6px 7px; cursor: pointer; font-size: 13px; }
+.chip .n { display: inline-block; min-width: 3ch; text-align: right; opacity: .6; font-variant-numeric: tabular-nums; margin-left: 3px; }
 .chip[aria-pressed="true"] { border-color: var(--accent); background: var(--accent); color: var(--bg); font-weight: 600; }
-.clear { border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 6px; font-size: 13px; line-height: 1; cursor: pointer; padding: 0 9px; align-self: stretch; }
+.clear { margin-left: auto; border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 6px; font-size: 13px; line-height: 1; cursor: pointer; padding: 0 9px; align-self: stretch; }
 .clear:hover { color: var(--ink); border-color: var(--ink); }
 .clear[hidden] { display: none; }
+/* Phones: the slider gets the full width and a thumb big enough for a finger; the chips become a 2 by 2 grid of
+   large buttons. */
+@media (max-width: 640px) {
+  .rent { order: 0; flex: 1 1 0; min-width: 0; padding: 0 12px; font-size: 15px; }
+  .rent .says { width: 6.2em; }
+  .rent input { flex: 1; width: auto; min-width: 0; height: 46px; }
+  .rent input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; }
+  .rent input::-moz-range-track { height: 6px; border-radius: 3px; }
+  .rent input::-webkit-slider-thumb { width: 28px; height: 28px; margin-top: -11px; }
+  .rent input::-moz-range-thumb { width: 24px; height: 24px; }
+  .clear { order: 1; margin-left: 0; padding: 0 16px; font-size: 16px; }
+  .chips { order: 2; flex: 1 1 100%; display: grid; grid-template-columns: 1fr 1fr; }
+  .chip { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 8px 12px; font-size: 14px; text-align: left; }
+}
 .sort { margin-left: auto; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
 .search { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; width: 100%; }
 

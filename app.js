@@ -158,6 +158,7 @@ function renderFilters() {
     bar.append(wrap, chips, c);
   }
   rentSays.textContent = picked.rent ? `Up to ${gbp(picked.rent)}` : "Any rent";
+  rentBox.style.setProperty("--p", `${((picked.rent || RENT.max) - RENT.min) / (RENT.max - RENT.min) * 100}%`);  // the filled part of the track
   rentBox.setAttribute("aria-label", "Most rent a month");
   rentBox.setAttribute("aria-valuetext", picked.rent ? `${gbp(picked.rent)} a month, ${gbp(picked.rent / PEOPLE)} each` : "Any rent");
   rentBox.parentNode.title = picked.rent ? `${gbp(picked.rent / PEOPLE)} each` : "Drag left to set the most you'd pay a month";
