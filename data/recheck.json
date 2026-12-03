@@ -1,16 +1,5 @@
 [
  {
-  "id": "rightmove-93149787",
-  "title": "Sefton Street",
-  "rent": 4500,
-  "why": "Let agreed on Rightmove; Savills advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://search.savills.com/property-detail/gbpurepul200095l",
-   "https://www.zoopla.co.uk/to-rent/details/62855339/"
-  ]
- },
- {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -19,16 +8,6 @@
   "links": [
    "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305",
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
-  ]
- },
- {
-  "id": "zoopla-66815210",
-  "title": "Mascotte Road, London SW15",
-  "rent": 3748,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/66815210/"
   ]
  },
  {
@@ -78,38 +57,6 @@
   ]
  },
  {
-  "id": "onthemarket-20698810",
-  "title": "Links Road, London SW17",
-  "rent": 3800,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74691938/"
-  ]
- },
- {
-  "id": "onthemarket-15859378",
-  "title": "Stonells Road, London, SW11",
-  "rent": 5000,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/68390242/",
-   "https://search.savills.com/property-detail/gbndllndl240063l",
-   "https://www.douglasandgordon.com/rent/property-details/32905/stonells-road-sw11/"
-  ]
- },
- {
-  "id": "rightmove-95327973",
-  "title": "Tooting Bec, London, SW17, SW17 7NE",
-  "rent": 4750,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74735584/"
-  ]
- },
- {
   "id": "rightmove-95423547",
   "title": "Aristotle Road, \nClapham North, SW4, SW4 7UZ",
   "rent": 4500,
@@ -118,17 +65,6 @@
   "links": [
    "https://www.chestertons.co.uk/properties/22308829/lettings/JCC260066",
    "https://www.zoopla.co.uk/to-rent/details/74758203/"
-  ]
- },
- {
-  "id": "john-d-wood-22318481",
-  "title": "Southfield Road, Chiswick, W4 1AZ",
-  "rent": 3950,
-  "why": "Let agreed on OnTheMarket; johndwood advert not checked yet",
-  "since": "2026-12-02",
-  "links": [
-   "https://www.johndwood.co.uk/properties/22318481/lettings/CHI240014",
-   "https://www.zoopla.co.uk/to-rent/details/74784648/"
   ]
  },
  {
@@ -149,6 +85,16 @@
   "since": null,
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/"
+  ]
+ },
+ {
+  "id": "douglas-gordon-81158",
+  "title": "Kersfield Road, SW15, SW15 3HQ",
+  "rent": 3500,
+  "why": "Taken down on OnTheMarket; douglasandgordon advert not checked yet",
+  "since": "2026-12-03",
+  "links": [
+   "https://www.douglasandgordon.com/rent/property-details/81158/kersfield-road-sw15/"
   ]
  }
 ]
