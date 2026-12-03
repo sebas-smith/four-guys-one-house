@@ -2759,7 +2759,7 @@
   "id": "foxtons-ptny0057089",
   "title": "Oakhill Court",
   "area": "East Putney",
-  "rent": 3750,
+  "rent": 3500,
   "beds": 4,
   "baths": 1,
   "available": "",
@@ -2777,7 +2777,9 @@
   "notes": [
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-10-08.",
    "Price cut on Onthemarket: £4,000 to £3,750 (2026-11-04).",
-   "Price cut on Rightmove: £4,000 to £3,750 (2026-11-04)."
+   "Price cut on Rightmove: £4,000 to £3,750 (2026-11-04).",
+   "Price cut on Onthemarket: £3,750 to £3,500 (2026-12-03).",
+   "Price cut on Rightmove: £3,750 to £3,500 (2026-12-03)."
   ],
   "checked": "2026-12-02",
   "station": {
@@ -2810,6 +2812,16 @@
     "2026-11-04",
     3750,
     "rightmove"
+   ],
+   [
+    "2026-12-03",
+    3500,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3500,
+    "rightmove"
    ]
   ],
   "photo": "https://web-prod-page-assets.foxtons.co.uk/protog/1791910266/98/07/500/ptny0057089/edited_ptny0057089-20.jpg",
@@ -2824,7 +2836,9 @@
    "wentworth": 44
   },
   "photos_seen": [
-   "https://lid.zoocdn.com/645/430/09f8e572a6846e648a5a82e125e71615c865780e.jpg"
+   "https://lid.zoocdn.com/645/430/09f8e572a6846e648a5a82e125e71615c865780e.jpg",
+   "http://media.onthemarket.com/properties/20545472/1652751270/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/0819e6a46/94272069/0819e6a4661b8ad47969e6a552ecf50e_max_296x197.jpeg"
   ],
   "furnished": "unfurnished"
  },
@@ -7849,7 +7863,8 @@
    "Price cut: £3,900 to £3,850 on the live adverts (19 Nov).",
    "Price cut: £3,850 to £3,750 on the live adverts (24 Nov).",
    "Price rise on Onthemarket: £3,750 to £3,800 (2026-11-24).",
-   "Price cut on Onthemarket: £3,800 to £3,750 (2026-11-24)."
+   "Price cut on Onthemarket: £3,800 to £3,750 (2026-11-24).",
+   "Price cut on Zoopla: £3,900 to £3,750 (2026-12-03)."
   ],
   "checked": "2026-12-02",
   "station": {
@@ -7912,6 +7927,11 @@
     "2026-11-24",
     3750,
     "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3750,
+    "zoopla"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/b025a63d7/150435635/b025a63d74b58e23403f1013dc0e4b32_max_476x317.jpeg",
@@ -9849,7 +9869,7 @@
   "id": "rightmove-93037332",
   "title": "Queensville Road",
   "area": "Balham",
-  "rent": 4700,
+  "rent": 4500,
   "beds": 4,
   "baths": 1,
   "available": "2027-09-09",
@@ -9870,7 +9890,8 @@
    "Let agreed on Rightmove (18 Oct).",
    "Let agreed on OnTheMarket (24 Oct).",
    "Advert taken down on Rightmove (31 Oct).",
-   "Advert live on OnTheMarket (28 Nov)."
+   "Advert live on OnTheMarket (28 Nov).",
+   "Price cut on Rightmove: £4,700 to £4,500 (2026-12-03)."
   ],
   "checked": "2026-12-02",
   "station": {
@@ -9888,6 +9909,11 @@
     "2026-11-28",
     4700,
     "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    4500,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -9900,7 +9926,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/24351a87a/95922705/24351a87a0a2b0c7f156618f3ebf65e7_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/17520222/1661277094/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/851b0bff6142c94dd5faf6d64d48dcadaa3de36a.jpg"
+   "https://lid.zoocdn.com/645/430/851b0bff6142c94dd5faf6d64d48dcadaa3de36a.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/dea1fa404/95922705/dea1fa4048e38d75e0a5ad834067b03c_max_296x197.jpeg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/24351a87a/95922705/24351a87a0a2b0c7f156618f3ebf65e7_max_296x197.jpeg",
   "commute": {
@@ -11832,7 +11859,7 @@
   "id": "rightmove-93989001",
   "title": "Upper Richmond Road",
   "area": "Putney",
-  "rent": 3750,
+  "rent": 3550,
   "beds": 4,
   "baths": 1,
   "available": "Ask agent",
@@ -11852,7 +11879,9 @@
    "Found by ChatGPT sweep (live).",
    "Price cut on Rightmove: £4,000 to £3,900 (2026-10-28).",
    "Price cut on Onthemarket: £3,900 to £3,750 (2026-11-04).",
-   "Price cut on Rightmove: £3,900 to £3,750 (2026-11-04)."
+   "Price cut on Rightmove: £3,900 to £3,750 (2026-11-04).",
+   "Price cut on Onthemarket: £3,750 to £3,550 (2026-12-03).",
+   "Price cut on Rightmove: £3,750 to £3,550 (2026-12-03)."
   ],
   "checked": "2026-12-02",
   "station": {
@@ -11885,6 +11914,16 @@
     "2026-11-04",
     3750,
     "rightmove"
+   ],
+   [
+    "2026-12-03",
+    3550,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3550,
+    "rightmove"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_476x317.jpeg",
@@ -11898,7 +11937,11 @@
    "q5": 38,
    "wentworth": 44
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20486439/1650007354/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_296x197.jpeg"
+  ]
  },
  {
   "id": "rightmove-93995352",
@@ -25295,7 +25338,8 @@
    "Price cut on Onthemarket: £5,000 to £4,675 (2026-11-05).",
    "Price cut: £4,675 to £4,500 on the live adverts (12 Nov).",
    "Price cut on Onthemarket: £4,675 to £4,500 (2026-11-13).",
-   "Price rise on Zoopla: £4,500 to £4,675 (2026-11-13)."
+   "Price rise on Zoopla: £4,500 to £4,675 (2026-11-13).",
+   "Price cut on Zoopla: £4,675 to £4,500 (2026-12-03)."
   ],
   "prices": [
    [
@@ -28076,7 +28120,9 @@
    "https://www.zoopla.co.uk/to-rent/details/74895249/",
    "https://www.onthemarket.com/details/20846909/",
    "https://www.zoopla.co.uk/to-rent/details/74902866/",
-   "https://www.onthemarket.com/details/20854943/"
+   "https://www.onthemarket.com/details/20854943/",
+   "https://www.onthemarket.com/details/20860500/",
+   "https://www.zoopla.co.uk/to-rent/details/74912225/"
   ],
   "source": "agent",
   "added": "2026-10-26",
@@ -28288,7 +28334,8 @@
    "http://media.onthemarket.com/properties/20835441/1661344613/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20839843/1661613323/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20846909/1661814714/image-0-480x320.jpg",
-   "http://media.onthemarket.com/properties/20854943/1662037771/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20854943/1662037771/image-0-480x320.jpg",
+   "http://media.onthemarket.com/properties/20860500/1662260897/image-0-480x320.jpg"
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
@@ -28737,7 +28784,7 @@
   "id": "barnardmarcus-22233505",
   "title": "Magnolia Road, Chiswick",
   "area": "Chiswick",
-  "rent": 4250,
+  "rent": 4000,
   "beds": 4,
   "baths": 2,
   "available": "",
@@ -28755,7 +28802,10 @@
   "added": "2026-10-27",
   "checked": "2026-12-02",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Zoopla: £4,250 to £4,000 (2026-12-03).",
+   "Price cut on Onthemarket: £4,250 to £4,000 (2026-12-03).",
+   "Price cut on Rightmove: £4,250 to £4,000 (2026-12-03)."
   ],
   "prices": [
    [
@@ -28772,6 +28822,26 @@
     "2026-11-15",
     4250,
     "onthemarket"
+   ],
+   [
+    "",
+    4250,
+    "zoopla"
+   ],
+   [
+    "2026-12-03",
+    4000,
+    "zoopla"
+   ],
+   [
+    "2026-12-03",
+    4000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    4000,
+    "rightmove"
    ]
   ],
   "station": {
@@ -28794,7 +28864,12 @@
   "not_same": [
    "onthemarket-18735490"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/994c0e759326ec832e6b241e268f8e5ff3847662.jpg",
+   "http://media.onthemarket.com/properties/20599647/1653621379/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/05e9b153a/94578009/05e9b153ac45dbc5ba1d99347660febe_max_296x197.jpeg"
+  ]
  },
  {
   "id": "zoopla-73581398",
@@ -32508,7 +32583,8 @@
   "photos_seen": [
    "http://media.onthemarket.com/properties/20844282/1661768239/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/property-photo/c7be554a2/95993484/c7be554a2008668b6ba0338da498ced2.jpeg",
-   "https://lid.zoocdn.com/645/430/fc752248613f524931503bd51cb3205d9bec59c0.jpg"
+   "https://lid.zoocdn.com/645/430/fc752248613f524931503bd51cb3205d9bec59c0.jpg",
+   "http://media.onthemarket.com/properties/20844282/1662114807/image-0-480x320.jpg"
   ],
   "not_same": [
    "jorgensen-turner-4269"
@@ -34413,7 +34489,8 @@
   "added_at": "2026-11-10T14:25Z",
   "notes": [
    "From an email on 2026-11-10: New properties in London (drawn area)",
-   "Price cut: £4,000 to £3,750 on the live adverts (2 Dec)."
+   "Price cut: £4,000 to £3,750 on the live adverts (2 Dec).",
+   "Price cut on Zoopla: £4,000 to £3,750 (2026-12-03)."
   ],
   "prices": [
    [
@@ -34440,6 +34517,11 @@
     "2026-12-02",
     3750,
     "rightmove"
+   ],
+   [
+    "2026-12-03",
+    3750,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -37056,7 +37138,7 @@
   "id": "onthemarket-20786240",
   "title": "Beaumont Road, LONDON",
   "area": "",
-  "rent": 4200,
+  "rent": 4000,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -37072,7 +37154,9 @@
   "added": "2026-11-19",
   "added_at": "2026-11-19T13:06Z",
   "notes": [
-   "From an email on 2026-11-19: New properties in London (drawn area)"
+   "From an email on 2026-11-19: New properties in London (drawn area)",
+   "Price cut on Onthemarket: £4,200 to £4,000 (2026-12-03).",
+   "Price cut on Rightmove: £4,200 to £4,000 (2026-12-03)."
   ],
   "prices": [
    [
@@ -37088,6 +37172,16 @@
    [
     "2026-11-19",
     4200,
+    "rightmove"
+   ],
+   [
+    "2026-12-03",
+    4000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    4000,
     "rightmove"
    ]
   ],
@@ -38452,7 +38546,7 @@
   "id": "onthemarket-20347585",
   "title": "Sir Alexander Road, LONDON",
   "area": "",
-  "rent": 3500,
+  "rent": 3250,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -38467,7 +38561,9 @@
   "added": "2026-11-26",
   "added_at": "2026-11-26T13:13Z",
   "notes": [
-   "From an email on 2026-11-26: New properties in London (drawn area)"
+   "From an email on 2026-11-26: New properties in London (drawn area)",
+   "Price cut on Onthemarket: £3,500 to £3,250 (2026-12-03).",
+   "Price cut on Rightmove: £3,500 to £3,250 (2026-12-03)."
   ],
   "prices": [
    [
@@ -38478,6 +38574,16 @@
    [
     "2026-11-26",
     3500,
+    "rightmove"
+   ],
+   [
+    "2026-12-03",
+    3250,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3250,
     "rightmove"
    ]
   ],
@@ -39724,7 +39830,8 @@
    ]
   ],
   "photos_seen": [
-   "http://media.onthemarket.com/properties/20846730/1661811125/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20846730/1661811125/image-0-480x320.jpg",
+   "http://media.onthemarket.com/properties/20847870/1661830506/image-0-480x320.jpg"
   ],
   "photo": "http://media.onthemarket.com/properties/20846730/1661811125/image-0-480x320.jpg",
   "loc": [
@@ -39971,7 +40078,9 @@
   "url": "https://www.onthemarket.com/details/20858870/",
   "links": [
    "https://www.onthemarket.com/details/20858870/",
-   "https://www.rightmove.co.uk/properties/96096336"
+   "https://www.rightmove.co.uk/properties/96096336",
+   "https://www.zoopla.co.uk/to-rent/details/74909978/",
+   "https://www.openrent.co.uk/806186"
   ],
   "source": "alert",
   "added": "2026-12-02",
@@ -39989,11 +40098,22 @@
     "2026-12-02",
     4900,
     "rightmove"
+   ],
+   [
+    "2026-12-03",
+    4900,
+    "zoopla"
+   ],
+   [
+    "2026-12-03",
+    4900,
+    "openrent"
    ]
   ],
   "photos_seen": [
    "http://media.onthemarket.com/properties/20858870/1662118006/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/bc8c74d18/96096336/bc8c74d1842b252348b1f867e7819d2d_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/bc8c74d18/96096336/bc8c74d1842b252348b1f867e7819d2d_max_296x197.jpeg",
+   "https://imagescdn.openrent.co.uk/listings/806186/o_1k8rmgpbgk2i165v12foknrsah1.JPG"
   ],
   "photo": "http://media.onthemarket.com/properties/20858870/1662118006/image-0-480x320.jpg",
   "furnished": "unfurnished",
@@ -40067,7 +40187,11 @@
    "q5": 44,
    "wentworth": 56
   },
-  "photo": "https://media.onthemarket.com/properties/18107237/1662325679/image-0-1024x1024.jpg"
+  "photo": "https://media.onthemarket.com/properties/18107237/1662325679/image-0-1024x1024.jpg",
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/18107237/1662325679/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/274992b32/96124335/274992b32520d0e0f645b235291f1f68_max_296x197.jpeg"
+  ]
  },
  {
   "id": "rightmove-96126732",
@@ -40113,7 +40237,10 @@
    "q5": 40,
    "wentworth": 55
   },
-  "photo": "https://media.rightmove.co.uk/dir/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_476x317.jpeg"
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_476x317.jpeg",
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_296x197.jpeg"
+  ]
  },
  {
   "id": "douglas-gordon-81158",
@@ -40128,7 +40255,9 @@
   "url": "https://www.onthemarket.com/details/18226595/",
   "links": [
    "https://www.douglasandgordon.com/rent/property-details/81158/kersfield-road-sw15/",
-   "https://www.onthemarket.com/details/18226595/"
+   "https://www.onthemarket.com/details/18226595/",
+   "https://www.onthemarket.com/details/20862884/",
+   "https://www.rightmove.co.uk/properties/96115803"
   ],
   "source": "sweep",
   "added": "2026-12-03",
@@ -40144,6 +40273,11 @@
     "2026-12-03",
     3500,
     "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3500,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -40169,6 +40303,244 @@
    "why": "Taken down on OnTheMarket; douglasandgordon advert not checked yet",
    "checked": "2026-12-03",
    "unconfirmed": true
+  },
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20862884/1662294995/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5309fa2e3/96115803/5309fa2e336ea330caceac79a449892d_max_296x197.jpeg"
+  ],
+  "photo": "http://media.onthemarket.com/properties/20862884/1662294995/image-0-480x320.jpg"
+ },
+ {
+  "id": "onthemarket-20859624",
+  "title": "Marmion Road, London, SW11",
+  "area": "SW11",
+  "rent": 5000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20859624/",
+  "links": [
+   "https://www.onthemarket.com/details/20859624/",
+   "https://www.zoopla.co.uk/to-rent/details/74910908/",
+   "https://www.rightmove.co.uk/properties/96106110",
+   "https://www.openrent.co.uk/3130209"
+  ],
+  "source": "alert",
+  "added": "2026-12-03",
+  "added_at": "2026-12-03T02:37Z",
+  "notes": [
+   "From an email on 2026-12-03: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-03",
+    5000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "zoopla"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "rightmove"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "openrent"
+   ]
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20859624/1662200096/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/a6bf63495a76ff4115322a9019ce9ff9e765409e.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d63f0d5d9/96106110/d63f0d5d9e825f86f768f286ca5740b1_max_296x197.jpeg",
+   "https://imagescdn.openrent.co.uk/listings/3130209/o_1k8sbg9d41ut01oa3gmq12oq77p1.JPG"
+  ],
+  "photo": "http://media.onthemarket.com/properties/20859624/1662200096/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.463052,
+   -0.152923
+  ],
+  "station": {
+   "name": "Clapham Common",
+   "kind": "Tube",
+   "walk": 18
+  },
+  "commute": {
+   "lcp": 44,
+   "tritax": 42,
+   "q5": 40,
+   "wentworth": 52
+  }
+ },
+ {
+  "id": "zoopla-74912460",
+  "title": "Letchworth Street, Tooting SW17",
+  "area": "Tooting",
+  "rent": 5000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/74912460/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74912460/",
+   "https://www.onthemarket.com/details/20860922/",
+   "https://www.rightmove.co.uk/properties/96107607"
+  ],
+  "source": "alert",
+  "added": "2026-12-03",
+  "added_at": "2026-12-03T10:47Z",
+  "notes": [
+   "From an email on 2026-12-03: New listing: 1 new property to rent in Putney"
+  ],
+  "prices": [
+   [
+    "2026-12-03",
+    5000,
+    "zoopla"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/49363ebe18d34bad1d5a39d1518bc1385b6cca8f.jpg",
+   "http://media.onthemarket.com/properties/20860922/1662273810/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/4303a77cf/96107607/4303a77cf7abaa0829740dc662b3e6ce_max_296x197.jpeg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/49363ebe18d34bad1d5a39d1518bc1385b6cca8f.jpg",
+  "furnished": "either",
+  "loc": [
+   51.430593,
+   -0.164667
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 7
+  },
+  "commute": {
+   "lcp": 46,
+   "tritax": 45,
+   "q5": 44,
+   "wentworth": 48
+  }
+ },
+ {
+  "id": "onthemarket-20862885",
+  "title": "Kersfield Road, SW15",
+  "area": "SW15",
+  "rent": 5000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20862885/",
+  "links": [
+   "https://www.onthemarket.com/details/20862885/",
+   "https://www.rightmove.co.uk/properties/96115809"
+  ],
+  "source": "alert",
+  "added": "2026-12-03",
+  "added_at": "2026-12-03T12:44Z",
+  "notes": [
+   "From an email on 2026-12-03: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-03",
+    5000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20862885/1662294996/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5309fa2e3/96115809/5309fa2e336ea330caceac79a449892d_max_296x197.jpeg"
+  ],
+  "photo": "http://media.onthemarket.com/properties/20862885/1662294996/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.453501,
+   -0.218556
+  ],
+  "station": {
+   "name": "East Putney",
+   "kind": "Tube",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 59,
+   "tritax": 58,
+   "q5": 49,
+   "wentworth": 43
+  }
+ },
+ {
+  "id": "openrent-3131471",
+  "title": "Smeaton Road, SW18",
+  "area": "SW18",
+  "rent": 3800,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.openrent.co.uk/3131471",
+  "links": [
+   "https://www.openrent.co.uk/3131471"
+  ],
+  "source": "alert",
+  "added": "2026-12-03",
+  "added_at": "2026-12-03T17:23Z",
+  "notes": [
+   "From an email on 2026-12-03: New properties found for your search: Wandsworth, London"
+  ],
+  "prices": [
+   [
+    "2026-12-03",
+    3800,
+    "openrent"
+   ]
+  ],
+  "photos_seen": [
+   "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG"
+  ],
+  "photo": "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG",
+  "loc": [
+   51.4482389,
+   -0.2009595
+  ],
+  "station": {
+   "name": "Southfields",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 55,
+   "tritax": 54,
+   "q5": 51,
+   "wentworth": 45
   }
  }
 ]
