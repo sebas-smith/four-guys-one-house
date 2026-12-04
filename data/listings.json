@@ -9937,7 +9937,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/24351a87a/95922705/24351a87a0a2b0c7f156618f3ebf65e7_max_296x197.jpeg",
    "http://media.onthemarket.com/properties/17520222/1661277094/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/851b0bff6142c94dd5faf6d64d48dcadaa3de36a.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/dea1fa404/95922705/dea1fa4048e38d75e0a5ad834067b03c_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/dea1fa404/95922705/dea1fa4048e38d75e0a5ad834067b03c_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/17520222/1662415723/image-0-480x320.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/24351a87a/95922705/24351a87a0a2b0c7f156618f3ebf65e7_max_296x197.jpeg",
   "commute": {
@@ -11950,7 +11951,8 @@
   "furnished": "unfurnished",
   "photos_seen": [
    "http://media.onthemarket.com/properties/20486439/1650007354/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/2175c630e5ce3db96427f8112a037062631f881a.jpg"
   ]
  },
  {
@@ -40285,7 +40287,8 @@
   "photo": "https://media.onthemarket.com/properties/18107237/1662325679/image-0-1024x1024.jpg",
   "photos_seen": [
    "http://media.onthemarket.com/properties/18107237/1662325679/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/274992b32/96124335/274992b32520d0e0f645b235291f1f68_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/274992b32/96124335/274992b32520d0e0f645b235291f1f68_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/de428ef67bcd71658d8f0dfdfcec5ff17452910c.jpg"
   ]
  },
  {
@@ -40301,7 +40304,8 @@
   "url": "https://www.rightmove.co.uk/properties/96126732",
   "links": [
    "https://www.rightmove.co.uk/properties/96126732",
-   "https://www.zoopla.co.uk/to-rent/details/74917656/"
+   "https://www.zoopla.co.uk/to-rent/details/74917656/",
+   "https://www.onthemarket.com/details/20867293/"
   ],
   "source": "sweep",
   "added": "2026-12-03",
@@ -40315,6 +40319,11 @@
     "2026-12-03",
     5000,
     "rightmove"
+   ],
+   [
+    "2026-12-04",
+    5000,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -40334,7 +40343,9 @@
   },
   "photo": "https://media.rightmove.co.uk/dir/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_476x317.jpeg",
   "photos_seen": [
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_296x197.jpeg",
+   "http://media.onthemarket.com/properties/20867293/1662402262/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/3bf0cd69d0bdfb178d7a56e34d490c140c8206b5.jpg"
   ]
  },
  {
@@ -40620,6 +40631,49 @@
    "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG",
+  "loc": [
+   51.4482389,
+   -0.2009595
+  ],
+  "station": {
+   "name": "Southfields",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 55,
+   "tritax": 54,
+   "q5": 51,
+   "wentworth": 45
+  }
+ },
+ {
+  "id": "zoopla-74920382",
+  "title": "Smeaton Road, London SW18",
+  "area": "SW18",
+  "rent": 3900,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/74920382/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74920382/"
+  ],
+  "source": "alert",
+  "added": "2026-12-04",
+  "added_at": "2026-12-04T10:17Z",
+  "notes": [
+   "From an email on 2026-12-04: New listings: 3 new properties to rent in Putney"
+  ],
+  "prices": [
+   [
+    "2026-12-04",
+    3900,
+    "zoopla"
+   ]
+  ],
   "loc": [
    51.4482389,
    -0.2009595
