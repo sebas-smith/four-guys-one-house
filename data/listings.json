@@ -28160,7 +28160,9 @@
    "https://www.zoopla.co.uk/to-rent/details/74902866/",
    "https://www.onthemarket.com/details/20854943/",
    "https://www.onthemarket.com/details/20860500/",
-   "https://www.zoopla.co.uk/to-rent/details/74912225/"
+   "https://www.zoopla.co.uk/to-rent/details/74912225/",
+   "https://www.zoopla.co.uk/to-rent/details/74928554/",
+   "https://www.onthemarket.com/details/20873721/"
   ],
   "source": "agent",
   "added": "2026-10-26",
@@ -28375,7 +28377,8 @@
    "http://media.onthemarket.com/properties/20839843/1661613323/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20846909/1661814714/image-0-480x320.jpg",
    "http://media.onthemarket.com/properties/20854943/1662037771/image-0-480x320.jpg",
-   "http://media.onthemarket.com/properties/20860500/1662260897/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20860500/1662260897/image-0-480x320.jpg",
+   "http://media.onthemarket.com/properties/20873721/1662677481/image-0-480x320.jpg"
   ],
   "furnished": "unfurnished"
  },
@@ -40759,7 +40762,8 @@
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c5d4396ad/96147936/c5d4396add41065e40204a46ebb703d2_max_476x317.jpeg",
   "photos_seen": [
    "https://media.rightmove.co.uk/property-photo/c5d4396ad/96147936/c5d4396add41065e40204a46ebb703d2.jpeg",
-   "http://media.onthemarket.com/properties/17914833/1662595154/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/17914833/1662595154/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/0045948cad4a74b4383e92fe650a87fa09fa3305.jpg"
   ]
  },
  {
@@ -40774,7 +40778,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20872670/",
   "links": [
-   "https://www.onthemarket.com/details/20872670/"
+   "https://www.onthemarket.com/details/20872670/",
+   "https://www.zoopla.co.uk/to-rent/details/74927347/"
   ],
   "source": "alert",
   "added": "2026-12-04",
@@ -40787,10 +40792,16 @@
     "2026-12-04",
     3950,
     "onthemarket"
+   ],
+   [
+    "2026-12-05",
+    3950,
+    "zoopla"
    ]
   ],
   "photos_seen": [
-   "http://media.onthemarket.com/properties/20872670/1662571731/image-0-480x320.jpg"
+   "http://media.onthemarket.com/properties/20872670/1662571731/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/a1389b556db0a049d042f40a4c6cd9944d5010d7.jpg"
   ],
   "photo": "http://media.onthemarket.com/properties/20872670/1662571731/image-0-480x320.jpg",
   "furnished": "furnished",
