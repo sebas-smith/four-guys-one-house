@@ -40927,5 +40927,60 @@
    "wentworth": 48
   },
   "checked": "2026-12-05"
+ },
+ {
+  "id": "onthemarket-20874583",
+  "title": "Vanderbilt Road, London, SW18",
+  "area": "SW18",
+  "rent": 4500,
+  "beds": 5,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20874583/",
+  "links": [
+   "https://www.onthemarket.com/details/20874583/",
+   "https://www.rightmove.co.uk/properties/96178524"
+  ],
+  "source": "alert",
+  "added": "2026-12-05",
+  "added_at": "2026-12-05T13:35Z",
+  "notes": [
+   "From an email on 2026-12-05: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-05",
+    4500,
+    "onthemarket"
+   ],
+   [
+    "2026-12-05",
+    4500,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "http://media.onthemarket.com/properties/20874583/1662694990/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/d87a5fcf6/96178524/d87a5fcf63edf46356877bf3a0ca29fb.jpeg"
+  ],
+  "photo": "http://media.onthemarket.com/properties/20874583/1662694990/image-0-480x320.jpg",
+  "furnished": "part",
+  "loc": [
+   51.444771,
+   -0.186389
+  ],
+  "station": {
+   "name": "Earlsfield",
+   "kind": "Rail",
+   "walk": 5
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 48,
+   "q5": 37,
+   "wentworth": 49
+  }
  }
 ]
