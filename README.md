@@ -94,7 +94,7 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
 ## Alert emails
 
 Portal alerts go straight to the bot Gmail, 4guysonehouse@gmail.com (no Google Group: nobody wanted
-the emails). Housemates can read that inbox through Gmail delegation. Every 15 minutes (GitHub actually runs it 3–8 times a day, gaps up to about 8 hours), `.github/workflows/alerts.yml` runs
+the emails). Housemates can read that inbox through Gmail delegation. About every 10 minutes (each run starts the next one itself, the `again` job; GitHub's own schedule only fires a few times a day and is kept as a restart), `.github/workflows/alerts.yml` runs
 `scripts/ingest_alerts.py`. That reads the bot inbox, adds any new Rightmove, Zoopla, OnTheMarket or
 OpenRent listing link to `data/listings.json`, and commits. Forward any listing email to the bot
 address and it gets added too.

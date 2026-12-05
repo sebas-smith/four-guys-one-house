@@ -10,7 +10,7 @@ Read README.md first: it explains the search, the data and every script and work
   Since 18 Oct its instructions say to open each advert and only call it live with no "Let agreed"/
   "Under offer" label, else "unverified" (merged as To review). `check_live.py` still double-checks.
 - Bot Gmail 4guysonehouse@gmail.com is set up (repo secrets `GMAIL_ADDRESS`, `GMAIL_APP_PASSWORD`);
-  `alerts.yml` reads it (GitHub actually runs it every 1–4 hours, not 15 minutes). Its password
+  `alerts.yml` reads it about every 10 minutes (see 5 Dec). Its password
   was reset on 25 Oct, so the app password was remade the same day; if the Google password
   changes again, the app password dies and the Action logs "skipping" or fails at login.
   Seb is signed in to the bot Gmail in Chrome as the second account (`mail.google.com/mail/u/1/`).
@@ -94,6 +94,10 @@ Read README.md first: it explains the search, the data and every script and work
   gallery (always "same"). All 29 photo merges on live homes were re-checked against the real galleries from
   Seb's PC: 28 confirmed; Somerset Road W4's OpenRent advert (one photo, same street and £4,650) can't be proved
   either way and stays merged. Running `stations.py` and `photo_dupes.py` locally settles what GitHub can't read.
+- 5 Dec check: Rightmove and OnTheMarket area searches (121 live adverts each) compared with the list: one home
+  missing, listed that day. GitHub was running the 15-minute alerts schedule only two or three times a day, so
+  `alerts.yml` now chains itself: its `again` job sleeps 10 minutes and dispatches the next run, only if no newer
+  run exists. The cron stays as a restart. `listings` concurrency moved to the `ingest` job for that.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

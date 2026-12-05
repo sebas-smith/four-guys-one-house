@@ -2,20 +2,20 @@ name: Ingest listing emails
 
 on:
   schedule:
-    # off the hour and half hour: GitHub drops the most scheduled runs at its busiest minutes
+    # Only a restart for the chain below: GitHub runs this two or three times a day, not every 15 minutes.
     - cron: "7,22,37,52 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
 
-concurrency:
-  group: listings
-  cancel-in-progress: false
-
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    # on the job, not the workflow, so the waiting "again" job doesn't hold up the other workflows
+    concurrency:
+      group: listings
+      cancel-in-progress: false
     steps:
       # main, not the commit the schedule fired on: a run queued behind another starts after it has pushed
       - uses: actions/checkout@v4
@@ -70,3 +70,22 @@ jobs:
       - name: Fail if an email couldn't be read
         if: steps.ingest.outcome == 'failure' || steps.agents.outcome == 'failure'
         run: exit 1
+
+  # GitHub drops most scheduled runs, so every run starts the next one itself 10 minutes later.
+  # Only the newest run does it, so a scheduled or manual run takes the chain over instead of doubling it.
+  again:
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - run: sleep 600
+      - name: Start the next run unless a newer one exists
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          newest=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/alerts.yml/runs?per_page=1" --jq '.workflow_runs[0].id')
+          if [ "$newest" = "$GITHUB_RUN_ID" ]; then
+            gh workflow run alerts.yml --repo "$GITHUB_REPOSITORY" --ref main
+          else
+            echo "Run $newest is newer: it carries the chain on"
+          fi
