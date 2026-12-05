@@ -115,8 +115,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .pp { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pp b { font-weight: 700; }
 .each.good b { color: var(--good); } .each.warn b { color: var(--warn); } .each.bad b { color: var(--bad); }
-.was { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; }
-.was s { text-decoration: none; }
+/* Earlier rents, crossed out as they were before the redesign (Seb, 5 Dec). */
+.was { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; text-decoration: line-through; }
+.was s { text-decoration: inherit; }
 .tags { flex: none; display: flex; align-items: center; gap: 6px; align-self: center; }
 .tag { font-size: 11px; font-weight: 700; line-height: 16px; text-transform: uppercase; letter-spacing: .05em; padding: 1px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
 .tag.status { color: var(--ink); }
@@ -161,7 +162,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   .pp { grid-area: pp; justify-self: start; min-width: 0; max-width: 100%; }
   .was { order: 2; }
   .was .word, .was .older, .alt .word { display: none; }
-  .was s { text-decoration: line-through; }
   .meta { grid-area: meta; }
   .fact.train { grid-area: walk; justify-self: start; max-width: 100%; }
   .tags { position: absolute; top: 20px; right: 20px; max-width: calc(100% - 40px); flex-wrap: wrap; justify-content: flex-end; }
