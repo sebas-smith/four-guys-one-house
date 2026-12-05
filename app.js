@@ -41,7 +41,7 @@ const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnishe
 const picked = { rent: null, furnish: ["furnished", "part", "unknown"] };
 const rentOk = (r) => !picked.rent || (r.rent && r.rent <= picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
-const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
+const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "All"]];
 try {
   sort = localStorage.getItem("fgoh-sort") || sort;
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
@@ -137,7 +137,8 @@ function renderTabs() {
     const o = el("option", null, l); o.value = k; o.selected = sort === k; s.append(o);
   }
   s.onchange = () => { sort = s.value; try { localStorage.setItem("fgoh-sort", sort); } catch {} render(); };
-  bar.append(s);
+  // Beside the search box. A browser still holding the page from before that box existed puts it after the tabs.
+  const box = $("sortbox"); if (box) { box.textContent = ""; box.append(s); } else bar.append(s);
 }
 
 // The rent slider, the furnishing chips (each with how many homes on this tab it would show) and a way to clear
@@ -191,6 +192,9 @@ const ICON = {
   bath: '<path d="M1.5 8.5h13V10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3zM3.5 8.5V4a1.5 1.5 0 0 1 3 0M4.5 13l-.6 1.5M11.5 13l.6 1.5"/>',
   sofa: '<path d="M3.5 7.5v-2A1.5 1.5 0 0 1 5 4h6a1.5 1.5 0 0 1 1.5 1.5v2M1.5 9a1.5 1.5 0 0 1 3 0v1.5h7V9a1.5 1.5 0 0 1 3 0v3.5h-13zM3 12.5V14M13 12.5V14"/>',
   date: '<rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/>',
+  home: '<path d="M2 7.5L8 2.5l6 5M3.5 6.5v7h9v-7M6.5 13.5v-4h3v4"/>',
+  chart: '<path d="M2 3.5l4 4 3-2.5 5 6M14 8v3h-3"/>',
+  clock: '<circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.3 1.5"/>',
   train: '<rect x="3.5" y="1.5" width="9" height="10" rx="2"/><path d="M3.5 7.5h9M5.5 14.5l1.5-3M10.5 14.5L9 11.5M6.2 9.6h.01M9.8 9.6h.01"/>',
 };
 // One fact: its icon, then the value. `strong` is the part to pick out (the count, the minutes); `word` is what
@@ -218,49 +222,28 @@ function photos(r) {
   return out;
 }
 
+// Every card is the same four lines beside (on a phone: under) a photo frame of one size, so cards are all the
+// same height and each thing is in the same place on every card:
+//   1  street                                   rent a month
+//   2  beds, baths, furnishing, move-in         rent each (and "was" after a cut)
+//   3  walk to the station                      labels: Standout, Sharers OK, warnings
+//   4  Open on ..., Also on ...                 when it was added
+// Nothing wraps: a long street or station is cut with "..." (the full text is its tooltip), and extra adverts
+// sit behind "+2".
+const FURNISH_SHORT = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or not" };
+const ALSO = 2;  // up to this many other adverts are all named; with more, one is named and the rest sit behind "+N"
+
+// A street line short enough for one line: "Elms Crescent, London, SW4, SW4 8QE" -> "Elms Crescent, SW4 8QE".
+// Drops "London" and a postcode district that the full postcode after it repeats; the tooltip keeps it all.
+function shortAddress(t) {
+  return t.replace(/\s+/g, " ").replace(/,?\s*\bLondon\b\s*,?\s*/gi, ", ").replace(/\b([A-Z]{1,2}\d{1,2}),? (?=\1 ?\d[A-Z]{2}\b)/g, "")
+    .replace(/\s+,/g, ",").replace(/(,\s*)+/g, ", ").replace(/^[, ]+|[, ]+$/g, "");
+}
+
 function card(r) {
   const row = el("article", "row" + (CLOSED.includes(r.status) ? " dim" : ""));
-  const pics = photos(r);
-  if (pics.length) {
-    const img = el("img", "photo"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-    // a photo that won't load gives way to the next one; the frame goes only when none is left
-    img.onerror = () => { if (pics.length) img.src = pics.shift(); else { img.remove(); row.classList.remove("has-photo"); } };
-    img.src = pics.shift();
-    row.classList.add("has-photo"); row.append(img);
-  }
-  const where = el("div", "where");
-  where.append(el("h2", "addr", r.title));
-  // The facts you choose a house on get a line to themselves; the labels (Standout, warnings) sit under it.
-  const meta = el("div", "meta"), tags = el("div", "tags");
-  if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
-  if (standout(r)) tags.append(el("span", "tag star", "Standout"));
-  if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
-  // The area, unless it's only the postcode district the street line already ends with ("..., SW18").
-  if (r.area && !(/^[A-Z]{1,2}\d{1,2}$/.test(r.area) && (r.title || "").includes(r.area))) meta.append(fact("pin", "", r.area));
-  if (r.beds) meta.append(fact("bed", r.beds, "", r.beds > 1 ? "bedrooms" : "bedroom"));
-  if (r.baths) meta.append(fact("bath", r.baths, "", r.baths > 1 ? "bathrooms" : "bathroom"));
-  if (FURNISHED[r.furnished]) meta.append(fact("sofa", "", FURNISHED[r.furnished]));
-  if (moveIn(r)) meta.append(fact("date", "", moveIn(r).replace(/^Available (?!now)/, "From ")));
-  // The station walk has a line to itself; only the minutes turn green when it's a short walk.
-  if (r.station) meta.append(fact("train", `${r.station.walk} min`, `walk to ${r.station.name} (${r.station.kind})`, "", "train" + (r.station.walk <= STANDOUT.walk ? " near" : "")));
-  if (r.off_market) tags.append(el("span", "tag warn", `${r.off_market.why} (${day(r.off_market.checked)})`));
-  if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
-  if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));
-  where.append(meta, tags);
+  const link = (u, cls, text) => { const a = el("a", cls, text); a.href = u; a.target = "_blank"; a.rel = "noopener"; return a; };
 
-  const price = el("div", "price");
-  if (r.rent) {
-    const pp = r.rent / PEOPLE;
-    price.append(el("div", "total", gbp(r.rent)));
-    const p = el("div", "pp " + (pp <= TARGET_PP ? "good" : pp <= MAX_PP ? "warn" : "bad"));
-    p.append(el("b", null, gbp(pp)), " each");
-    price.append(p);
-    // Struck-through only when the same site dropped its price.
-    const was = previous(r);
-    if (was && was > r.rent) price.append(el("div", "was", `was ${gbp(was)}`));
-  } else price.append(el("div", "pp", "Price unknown"));
-
-  const actions = el("div", "actions");
   // Open a live advert at the current price: Rightmove or OnTheMarket first (they say when a home is let).
   const links = (r.links || []).map(safe).filter(Boolean);
   const dead = deadSites(r), rank = ["rightmove", "onthemarket"];
@@ -272,35 +255,103 @@ function card(r) {
   const total = {}, nth = new Map();
   for (const u of links) { total[site(u)] = (total[site(u)] || 0) + 1; nth.set(u, total[site(u)]); }
   const named = (u) => site(u) + (total[site(u)] > 1 ? ` ${nth.get(u)}` : "");
-  if (main) {
-    const a = el("a", "open", `Open on ${named(main)} ↗`); a.href = main; a.target = "_blank"; a.rel = "noopener";
-    actions.append(a);
-  }
-  const others = links.filter((u) => u !== main);
-  if (others.length) {
-    const alt = el("span", "alt", "Also on ");
-    others.forEach((u, i) => {
-      const a = el("a", null, named(u)); a.href = u; a.target = "_blank"; a.rel = "noopener";
-      alt.append(i ? ", " : "", a);
-    });
-    actions.append(alt);
-  }
-  // When it reached the list: housekeeping, so at the foot of the card and out of the facts.
-  if (r.added) actions.append(el("span", "when", `Added ${added(r)}`));
-  row.append(where, price, actions);
 
-  // Price history, one line per site, so two sites asking different rents isn't read as a change.
+  // The photo frame is always there, the same size; with no photo it holds a house outline.
+  const shot = main ? link(main, "shot", "") : el("div", "shot");
+  if (main) shot.setAttribute("aria-label", `Open ${r.title} on ${named(main)}`);
+  const empty = () => { shot.classList.add("none"); shot.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON.home}</svg>`; };
+  const pics = photos(r);
+  if (pics.length) {
+    const img = el("img"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    // a photo that won't load gives way to the next one
+    img.onerror = () => { if (pics.length) img.src = pics.shift(); else { img.remove(); empty(); } };
+    img.src = pics.shift(); shot.append(img);
+  } else empty();
+
+  const line = (cls, ...kids) => { const d = el("div", "line " + cls); d.append(...kids); return d; };
+
+  // 1. Street (with the area when the street line doesn't already say it) and the rent.
+  const full = r.area && !(r.title || "").toLowerCase().includes(r.area.toLowerCase()) ? `${r.title}, ${r.area}` : r.title || "";
+  const addr = el("h2", "addr", shortAddress(full)); addr.title = full;
+  const rent = el("div", "total", r.rent ? gbp(r.rent) : "");
+
+  // 2. The facts, and the rent each.
+  const meta = el("div", "meta");
+  if (r.beds) meta.append(fact("bed", r.beds, "", r.beds > 1 ? "bedrooms" : "bedroom"));
+  if (r.baths) meta.append(fact("bath", r.baths, "", r.baths > 1 ? "bathrooms" : "bathroom"));
+  if (FURNISH_SHORT[r.furnished]) { const f = fact("sofa", "", FURNISH_SHORT[r.furnished]); f.title = FURNISHED[r.furnished]; meta.append(f); }
+  if (moveIn(r)) {
+    const when = moveIn(r).replace(/^Available /, ""), f = fact("date", "", when[0].toUpperCase() + when.slice(1), "move-in");
+    f.title = moveIn(r); meta.append(f);
+  }
+  const pp = el("div", "pp");
+  // Price history, one line per site, so two sites asking different rents isn't read as a change. It opens
+  // under the card from the small chart button beside the rent each.
   const hist = new Map([...bySite(r)].map(([s, h]) => [s, h.filter((x, i) => !i || x[1] !== h[i - 1][1])]));
   const changed = [...hist.values()].some((h) => h.length > 1);
   const differ = new Set([...hist.values()].map((h) => h[h.length - 1][1])).size > 1;
   const label = changed ? "Price history" : differ ? "Prices by site" : "";
-  if (label) {
-    const d = el("details", "notes");
-    d.append(el("summary", null, label));
-    for (const [where, h] of hist) d.append(el("p", "history", `${siteName(where)}: ` +
-      h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")));
-    row.append(d);
+  let notes = null;
+  if (r.rent) {
+    const each = r.rent / PEOPLE, was = previous(r);  // struck through only when the same site dropped its price
+    if (label) {
+      notes = el("div", "notes"); notes.hidden = true;
+      for (const [where, h] of hist) notes.append(el("p", "history", `${siteName(where)}: ` +
+        h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")));
+      const b = el("button", "hist"); b.type = "button"; b.title = label; b.setAttribute("aria-expanded", "false");
+      b.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON.chart}</svg>`;
+      b.append(el("span", "sr", label));
+      if (was && was > r.rent) b.append(el("span", "was", `was ${gbp(was)}`));
+      b.onclick = () => { notes.hidden = !notes.hidden; b.setAttribute("aria-expanded", String(!notes.hidden)); };
+      pp.append(b);
+    }
+    const e = el("span", "each " + (each <= TARGET_PP ? "good" : each <= MAX_PP ? "warn" : "bad"));
+    e.append(el("b", null, gbp(each)), " each"); pp.append(e);
+  } else pp.append("Price unknown");
+
+  // 3. The station walk (only the minutes turn green when it's short), and the labels on the right.
+  const walk = r.station
+    ? fact("train", `${r.station.walk} min`, `walk to ${r.station.name} (${r.station.kind})`, "", "train" + (r.station.walk <= STANDOUT.walk ? " near" : ""))
+    : el("span", "fact train");
+  if (r.station) walk.title = `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`;
+  const tags = el("div", "tags");
+  if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
+  if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
+  if (r.off_market) {  // "Taken down on OnTheMarket; Zoopla advert not checked yet" -> the first part, the rest in its tooltip
+    const t = el("span", "tag warn", r.off_market.why.split(/[;,]/)[0]);
+    t.title = `${r.off_market.why} (${day(r.off_market.checked)})`; tags.append(t);
   }
+  if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));
+  if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
+  if (standout(r)) tags.append(el("span", "tag star", "Standout"));
+
+  // 4. The adverts, and when the home reached the list.
+  const foot = el("div", "line links");
+  if (main) foot.append(link(main, "open", `Open on ${named(main)} ↗`));
+  // The other adverts that are still up (one home has 60 dead relists); all of them only if none is known live.
+  const others = (ok.length ? ok : links).filter((u) => u !== main), alt = el("span", "alt");
+  const also = (list) => { alt.textContent = ""; alt.append(el("span", null, "Also on")); list.forEach((u) => alt.append(link(u, null, named(u)))); };
+  if (others.length) {
+    const shown = others.length > ALSO ? 1 : others.length;
+    also(others.slice(0, shown));
+    if (others.length > shown) {
+      const more = el("button", "more-links", `+${others.length - shown}`); more.type = "button";
+      more.title = `${others.length - shown} more adverts`; more.setAttribute("aria-label", more.title);
+      more.onclick = () => { also(others); row.classList.add("all-links"); };
+      alt.append(more);
+    }
+  }
+  foot.append(alt);
+  if (r.added) {  // "Added 4 Dec, 18:07"; on a phone a clock stands in for the word, to leave room for the adverts
+    const w = el("span", "when"); w.title = `Added ${added(r)}`;
+    w.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON.clock}</svg>`;
+    w.append(el("span", "word", "Added "), added(r)); foot.append(w);
+  }
+
+  const body = el("div", "body");
+  body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, tags), foot);
+  row.append(shot, body);
+  if (notes) row.append(notes);
   return row;
 }
 

@@ -140,6 +140,10 @@ Then open http://localhost:8000.
 
 ## Statuses
 
+Each card is a photo frame of one size and four fixed lines (street and rent; icon facts and rent each; station
+walk and labels; adverts and when it was added), so every card is the same height and nothing wraps. On a phone
+the photo is on top with the labels on its corner. Adverts that are down aren't listed on the card.
+
 The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,

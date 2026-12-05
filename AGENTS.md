@@ -121,6 +121,14 @@ Read README.md first: it explains the search, the data and every script and work
   a larger size, then the saved one, then the email photos; `stations.py` saves a new home's photo on arrival;
   `check_live.photo()` reads Rightmove .png and only the advert's own photo. Two Chestertons-only homes have none
   (their site returns 403).
+- 5 Dec (night): Seb asked for everything aligned, Standout on the right and every card the same size. `card()` now
+  builds four fixed lines beside a photo frame of one size (street | rent; facts | rent each; station | labels;
+  adverts | added). Nothing wraps: long text is cut with "..." (full text in the tooltip, `shortAddress` trims
+  "London" and a repeated postcode district), other adverts beyond two sit behind "+N", price history opens
+  from the chart button by the rent each, a home with no photo gets a house outline. On phones (640px and
+  under) the photo is on top, the labels sit on its top right corner and there are five lines. Measured: all 60
+  cards on a page are the same height at 1084, 390 and 360px wide. Tabs are four equal boxes on phones
+  ("Everything" is now "All"); the sort box is beside the search box.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

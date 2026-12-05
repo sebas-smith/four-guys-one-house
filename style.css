@@ -41,15 +41,15 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .about dd { margin: 0; }
 @media (max-width: 520px) { .about dl { grid-template-columns: 1fr; } .about dd { margin-bottom: 6px; } }
 
-.tabs { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
-.tab { border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px; cursor: pointer; font-size: 13px; font-weight: 600; }
+.tabs { display: flex; gap: 6px; align-items: center; }
+.tab { flex: 0 1 auto; white-space: nowrap; border: 1px solid var(--line); background: var(--card); border-radius: 999px; padding: 6px 12px; line-height: 18px; cursor: pointer; font-size: 13px; font-weight: 600; }
 .tab[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
 .tab .n { opacity: .6; font-variant-numeric: tabular-nums; margin-left: 4px; }
 .filters { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
 /* Fixed widths throughout, so nothing in the row moves while the slider is dragged and the counts change. */
 .rent { flex: 0 0 auto; display: flex; align-items: center; gap: 8px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 9px; font-size: 13px; cursor: pointer; }
 .rent.on { border-color: var(--accent); }
-.rent .says { width: 6em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.rent .says { width: 7em; font-weight: 600; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .rent input { -webkit-appearance: none; appearance: none; width: 92px; height: 30px; margin: 0; background: none; cursor: pointer; --p: 100%; }
 .rent input::-webkit-slider-runnable-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, var(--accent) var(--p), var(--line) var(--p)); }
 .rent input::-moz-range-track { height: 4px; border-radius: 2px; background: linear-gradient(to right, var(--accent) var(--p), var(--line) var(--p)); }
@@ -67,7 +67,7 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
    large buttons. */
 @media (max-width: 640px) {
   .rent { order: 0; flex: 1 1 0; min-width: 0; padding: 0 12px; font-size: 15px; }
-  .rent .says { width: 6.2em; }
+  .rent .says { width: 7em; }
   .rent input { flex: 1; width: auto; min-width: 0; height: 46px; }
   .rent input::-webkit-slider-runnable-track { height: 6px; border-radius: 3px; }
   .rent input::-moz-range-track { height: 6px; border-radius: 3px; }
@@ -77,56 +77,108 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   .chips { order: 2; flex: 1 1 100%; display: grid; grid-template-columns: 1fr 1fr; }
   .chip { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 8px 12px; font-size: 14px; text-align: left; }
 }
-.sort { margin-left: auto; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 8px; font-size: 13px; }
-.search { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; width: 100%; }
+.find { display: flex; gap: 6px; align-items: stretch; }
+.find #sortbox { display: flex; }
+.sort { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 8px; font-size: 13px; }
+.search { flex: 1; min-width: 0; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 10px; }
 
 .list { display: flex; flex-direction: column; gap: 10px; }
-.row { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 1fr auto; gap: 6px 16px; }
+/* A card: a photo frame of one size and four lines beside it. The lines are spread so the first sits level with
+   the top of the photo and the last with its bottom; left edges share one line, right edges another. Nothing
+   wraps, so every card is the same height. */
+.row { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px; display: grid;
+  grid-template-columns: 152px minmax(0, 1fr); gap: 0 16px; }
 .row.dim { opacity: .55; }
-.row.has-photo { grid-template-columns: 132px 1fr auto; }
-.photo { grid-row: span 2; width: 132px; height: 99px; object-fit: cover; border-radius: 6px; background: var(--chip); }
-.row.has-photo .actions, .row.has-photo details.notes { grid-column: 2 / -1; }
-.where { min-width: 0; }
-.addr { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 19px; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
-/* The facts under the street: an icon and a value each, in the text colour. The icon says what the number is,
-   so "4" and "3" need no words, and marks where each fact starts. */
-.meta { color: var(--ink); font-size: 13.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 6px; }
-.fact { display: inline-flex; align-items: center; gap: 5px; }
-.fact svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.shot { display: block; width: 152px; height: 108px; border-radius: 6px; overflow: hidden; background: var(--chip); }
+.shot img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.shot.none { display: grid; place-items: center; }
+.shot.none svg { width: 34px; height: 34px; fill: none; stroke: var(--muted); stroke-width: 1; stroke-linecap: round; stroke-linejoin: round; opacity: .7; }
+/* The first line's capitals sit level with the photo's top edge and the last line's baseline with its bottom:
+   the text boxes' own leading above the capitals and below the baseline is pulled outside the frame. */
+.body { min-width: 0; display: grid; align-content: space-between; padding-right: 4px; margin: -4px 0 -6px; }
+.line { display: flex; align-items: baseline; justify-content: space-between; gap: 14px; min-width: 0; white-space: nowrap; }
+.addr { flex: 0 1 auto; min-width: 0; font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 19px; line-height: 1.2; margin: 0;
+  overflow: hidden; text-overflow: ellipsis; }
+.total { flex: none; font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1.04; font-variant-numeric: tabular-nums; }
+/* The facts: an icon and a value each, in the text colour. The icon says what the number is, so "4" and "3"
+   need no words, and marks where each fact starts. */
+.meta { flex: 0 1 auto; min-width: 0; overflow: hidden; display: flex; align-items: baseline; gap: 14px; font-size: 13.5px; line-height: 1.5; }
+.fact { flex: none; display: inline-flex; align-items: baseline; gap: 5px; font-size: 13.5px; line-height: 1.5; }
+.fact svg, .hist svg { flex: none; align-self: center; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .fact b { font-weight: 700; }
-.fact.train { flex-basis: 100%; }
-.fact.near b, .fact.near svg { color: var(--accent); stroke: var(--accent); }
-.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.price { text-align: right; font-variant-numeric: tabular-nums; }
-.total { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1; }
-.pp { font-size: 13px; color: var(--muted); margin-top: 2px; }
-.pp b { font-weight: 600; }
-.pp.good b { color: var(--good); } .pp.warn b { color: var(--warn); } .pp.bad b { color: var(--bad); }
-.actions { grid-column: 1 / -1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 14px; margin-top: 4px; }
-.open { font-weight: 600; color: var(--accent); text-decoration: none; padding: 4px 0; }
-.open:hover { text-decoration: underline; }
-.alt { color: var(--muted); font-size: 13px; }
-.alt a { color: inherit; }
-.when { color: var(--muted); font-size: 13px; margin-left: auto; }
-.tags { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; }
-.tags:empty { display: none; }
-.tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 2px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
+.fact.train { flex: 0 1 auto; min-width: 0; }
+.fact.train > span { overflow: hidden; text-overflow: ellipsis; }
+.fact.near b { color: var(--accent); }
+.fact.near svg { stroke: var(--accent); }
+.fact, .hist { position: relative; }
+.sr { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.pp { flex: none; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pp b { font-weight: 700; }
+.each.good b { color: var(--good); } .each.warn b { color: var(--warn); } .each.bad b { color: var(--bad); }
+.hist { display: inline-flex; align-items: baseline; gap: 4px; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; color: var(--muted); font-size: 12px; }
+.hist:hover svg, .hist[aria-expanded="true"] svg { stroke: var(--ink); }
+.was { text-decoration: line-through; }
+.tags { flex: none; display: flex; align-items: center; gap: 6px; align-self: center; }
+.tag { font-size: 11px; font-weight: 700; line-height: 16px; text-transform: uppercase; letter-spacing: .05em; padding: 1px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
 .tag.status { color: var(--ink); }
 .tag.warn { color: var(--warn); }
 .tag.star { background: var(--accent); color: var(--bg); }
-.tag.pending { background: transparent; border: 1px dashed var(--muted); }
-.was { font-size: 12px; color: var(--muted); text-decoration: line-through; }
+.tag.pending { background: transparent; box-shadow: inset 0 0 0 1px var(--muted); }
+.links { justify-content: flex-start; line-height: 1.5; }
+.open { flex: none; font-weight: 600; color: var(--accent); text-decoration: none; }
+.open:hover { text-decoration: underline; }
+.alt { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; gap: 6px; color: var(--muted); font-size: 13px; overflow: hidden; }
+.alt > span { flex: none; }
+.alt a { flex: 0 1 auto; min-width: 2.5em; overflow: hidden; text-overflow: ellipsis; color: inherit; }
+.more-links { flex: none; align-self: center; border: 0; box-shadow: inset 0 0 0 1px var(--line); background: none; color: var(--muted); border-radius: 999px; padding: 0 7px; font-size: 12px; line-height: 17px; cursor: pointer; }
+.more-links:hover { color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); }
+.when { flex: none; margin-left: auto; display: inline-flex; align-items: baseline; gap: 4px; color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
+.when svg { display: none; align-self: center; width: 14px; height: 14px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+/* "+2" was pressed: this card shows every advert, on as many lines as that takes. */
+.row.all-links .links { flex-wrap: wrap; row-gap: 2px; }
+.row.all-links .alt { flex: 1 1 100%; order: 3; flex-wrap: wrap; white-space: normal; overflow: visible; }
+.row.all-links .alt a { overflow: visible; }
+.notes { grid-column: 1 / -1; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; }
+.notes[hidden] { display: none; }
+.notes p { margin: 2px 0 0; overflow-wrap: anywhere; white-space: normal; }
 .history { color: var(--ink); font-weight: 600; }
-details.notes { grid-column: 1 / -1; font-size: 13px; color: var(--muted); }
-details.notes summary { cursor: pointer; }
-details.notes p { margin: 4px 0 0; overflow-wrap: anywhere; }
 .empty { text-align: center; color: var(--muted); padding: 40px 16px; border: 1px dashed var(--line); border-radius: 10px; }
 .empty strong { display: block; color: var(--ink); font-family: var(--display); font-size: 20px; margin-bottom: 6px; }
 .more { align-self: center; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
-.foot { color: var(--muted); font-size: 12px; }
+/* Narrow screens: the photo goes on top, full width, and the same four lines follow. The other adverts get a
+   line of their own under "Open on", kept even when empty so cards stay the same height. */
+/* Phones: the four tabs share the width equally, the count under the name. */
 @media (max-width: 480px) {
-  .row, .row.has-photo { grid-template-columns: 1fr; }
-  .photo { grid-row: auto; width: 100%; height: 180px; }
-  .row.has-photo .actions, .row.has-photo details.notes { grid-column: 1 / -1; }
-  .price { text-align: left; display: flex; gap: 10px; align-items: baseline; }
+  .tabs { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .tab { display: flex; flex-direction: column; align-items: center; padding: 6px 4px; border-radius: 10px; line-height: 17px; }
+  .tab .n { margin-left: 0; }
 }
+@media (max-width: 640px) {
+  .row { position: relative; grid-template-columns: minmax(0, 1fr); gap: 10px 0; }
+  .shot { width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  /* Five lines, each thing still in one fixed place: street; rent and rent each; facts; station; adverts.
+     The labels (Standout and the rest) sit on the photo's top right corner, so they take no line. */
+  .body { margin: 0; padding: 0; grid-template-columns: auto minmax(0, 1fr); column-gap: 10px; row-gap: 3px; align-content: start; align-items: baseline;
+    grid-template-areas: "addr addr" "total pp" "meta meta" "walk walk" "links links"; }
+  .line.one, .line.two, .line.three { display: contents; }
+  .addr { grid-area: addr; }
+  .total { grid-area: total; }
+  .pp { grid-area: pp; justify-self: start; }
+  .meta { grid-area: meta; }
+  .fact.train { grid-area: walk; justify-self: start; max-width: 100%; }
+  .tags { position: absolute; top: 20px; right: 20px; max-width: calc(100% - 40px); flex-wrap: wrap; justify-content: flex-end; }
+  .tag { box-shadow: 0 1px 4px rgb(0 0 0 / .35); }
+  /* "Open on" has a line to itself; under it the other adverts on the left and when it was added on the right. */
+  .links { grid-area: links; flex-wrap: wrap; align-items: center; row-gap: 2px; margin-top: 2px; }
+  .alt { align-items: center; }
+  .open { flex: 1 1 100%; overflow: hidden; text-overflow: ellipsis; }
+  .alt { flex: 1 1 0; min-height: 1.5em; }
+  .addr { font-size: 18px; }
+  .when .word { display: none; }
+  .when svg { display: block; }
+}
+/* Very narrow phones: let the facts take a second line sooner than lose one. */
+@media (max-width: 359px) {
+  .meta { flex-wrap: wrap; row-gap: 2px; white-space: normal; }
+}
+.foot { color: var(--muted); font-size: 12px; }
