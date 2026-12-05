@@ -353,11 +353,36 @@ function card(r) {
   return row;
 }
 
+// List or map: the same tab, filters and search decide which homes are shown either way. The switch sits beside
+// the search box; "#map" in the address opens straight on the map. (map.js draws it; a browser still holding a
+// page from before the map existed has no place for it and just keeps the list.)
+let view = location.hash === "#map" ? "map" : "list";
+const canMap = () => !!(window.HouseMap && $("mapview") && $("viewbox"));
+function renderView() {
+  if (!canMap()) return;
+  const box = $("viewbox"); box.textContent = "";
+  for (const [k, label] of [["list", "List"], ["map", "Map"]]) {
+    const b = el("button", "viewbtn", label); b.type = "button"; b.setAttribute("aria-pressed", String(view === k));
+    b.onclick = () => { view = k; history.replaceState(null, "", k === "map" ? "#map" : location.pathname + location.search); render(); };
+    box.append(b);
+  }
+  $("sortbox").hidden = view === "map";  // the order of a list means nothing on a map
+}
+
 function render() {
   renderTabs();
   const list = $("list"); list.textContent = "";
   const items = visible();
   renderFilters();
+  renderView();
+  const mapOn = view === "map" && canMap();
+  list.hidden = mapOn;
+  if (canMap()) $("mapview").hidden = !mapOn;
+  if (mapOn) {
+    HouseMap.show($("mapview"), items, { card, standout, each: (r) => r.rent ? r.rent / PEOPLE : null })
+      .catch(() => { $("mapview").innerHTML = '<div class="empty"><strong>Couldn\'t load the map</strong>Check the connection and reload, or switch back to the list.</div>'; });
+    return;
+  }
   if (!items.length) {
     const e = el("div", "empty"); e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
     list.append(e); return;

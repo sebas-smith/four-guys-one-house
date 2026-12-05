@@ -39,10 +39,12 @@
   <div class="find">
     <input class="search" id="search" type="search" placeholder="Search street or area" aria-label="Search street or area">
     <span id="sortbox"></span>
+    <span id="viewbox" role="group" aria-label="View"></span>
   </div>
+  <div class="mapview" id="mapview" hidden></div>
   <div class="list" id="list"><div class="empty"><strong>Loading listings…</strong></div></div>
   <p class="foot" id="foot"></p>
 </div>
-<script>document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');</script>
+<script>document.write('<script src="map.js?v=' + Date.now() + '"><\/script><script src="app.js?v=' + Date.now() + '"><\/script>');</script>
 </body>
 </html>

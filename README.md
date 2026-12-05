@@ -145,6 +145,10 @@ walk and labels; adverts and when it was added), so every card is the same heigh
 the photo is on top with the labels on its corner. A rent that has changed shows the first rent crossed out beside
 today's; pressing it opens each site's price steps under the card. Adverts that are down aren't listed on the card.
 
+The List | Map switch beside the search box shows the same homes (same tab, filters and search) on a map
+(`map.js`): a pin per home, coloured like the rent each on the cards, with the number once zoomed in. "Pins show"
+swaps the number for the minutes to one of the four workplaces. Tapping a pin shows the home's card under the map.
+
 The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,
