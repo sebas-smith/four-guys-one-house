@@ -36,14 +36,31 @@ jobs:
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
         run: python scripts/ingest_alerts.py
       - run: pip install curl_cffi pillow
+      # Emails are read every run (about every 10 minutes); agent and portal websites only once in each 3-hour slot.
+      # The cache entry is the "already read in this slot" marker, saved when the job succeeds.
+      - id: slot
+        run: echo "slot=$(( $(date +%s) / 10800 ))" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: agents_read
+        with:
+          path: .agents-read
+          key: agents-read-${{ steps.slot.outputs.slot }}
       - name: Read agent websites
         id: agents
+        if: steps.agents_read.outputs.cache-hit != 'true'
         continue-on-error: true
-        run: python scripts/agent_feeds.py
+        run: |
+          date > .agents-read
+          python scripts/agent_feeds.py
       - name: Nearest stations for new homes
         continue-on-error: true
         run: python scripts/stations.py
+      # Its retries of pairs it couldn't tell apart re-read portal photos, so: only when this run
+      # brought something new, or once in the 3-hour slot.
+      - id: changed
+        run: git diff --quiet -- data/ || echo "yes=true" >> "$GITHUB_OUTPUT"
       - name: Merge duplicate homes by their photos
+        if: steps.changed.outputs.yes == 'true' || steps.agents_read.outputs.cache-hit != 'true'
         continue-on-error: true
         timeout-minutes: 20
         run: python scripts/photo_dupes.py

@@ -97,7 +97,9 @@ Read README.md first: it explains the search, the data and every script and work
 - 5 Dec check: Rightmove and OnTheMarket area searches (121 live adverts each) compared with the list: one home
   missing, listed that day. GitHub was running the 15-minute alerts schedule only two or three times a day, so
   `alerts.yml` now chains itself: its `again` job sleeps 10 minutes and dispatches the next run, only if no newer
-  run exists. The cron stays as a restart. `listings` concurrency moved to the `ingest` job for that.
+  run exists. The cron stays as a restart. `listings` concurrency moved to the `ingest` job for that. Agent websites
+  and photo_dupes' retries still run only once every 3 hours (a cache entry per 3-hour slot marks them done), or
+  when a run brings something new, at Seb's request: the 10-minute runs otherwise only read the Gmail inbox.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
