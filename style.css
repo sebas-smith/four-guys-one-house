@@ -115,9 +115,15 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .pp { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pp b { font-weight: 700; }
 .each.good b { color: var(--good); } .each.warn b { color: var(--warn); } .each.bad b { color: var(--bad); }
-/* Earlier rents, crossed out as they were before the redesign (Seb, 5 Dec). */
-.was { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; text-decoration: line-through; }
-.was s { text-decoration: inherit; }
+/* A changed rent: the earlier one crossed out beside today's. It is a button: pressing it opens the steps. */
+.rentbox { flex: none; display: flex; align-items: baseline; gap: 8px; }
+.old { border: 0; background: none; padding: 0; margin: 0; cursor: pointer; position: relative; font-family: var(--display); font-weight: 500; font-size: 15px;
+  line-height: 1; color: var(--muted); text-decoration: line-through; font-variant-numeric: tabular-nums; }
+.old:hover, .old[aria-expanded="true"] { color: var(--ink); }
+.notes { grid-column: 1 / -1; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; }
+.notes[hidden] { display: none; }
+.notes p { margin: 2px 0 0; overflow-wrap: anywhere; }
+.history { color: var(--ink); font-weight: 600; }
 .tags { flex: none; display: flex; align-items: center; gap: 6px; align-self: center; }
 .tag { font-size: 11px; font-weight: 700; line-height: 16px; text-transform: uppercase; letter-spacing: .05em; padding: 1px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
 .tag.status { color: var(--ink); }
@@ -158,10 +164,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
     grid-template-areas: "addr addr" "total pp" "meta meta" "walk walk" "links links"; }
   .line.one, .line.two, .line.three { display: contents; }
   .addr { grid-area: addr; }
-  .total { grid-area: total; }
+  .rentbox { grid-area: total; flex-direction: row-reverse; }
   .pp { grid-area: pp; justify-self: start; min-width: 0; max-width: 100%; }
-  .was { order: 2; }
-  .was .word, .was .older, .alt .word { display: none; }
+  .alt .word { display: none; }
   .meta { grid-area: meta; }
   .fact.train { grid-area: walk; justify-self: start; max-width: 100%; }
   .tags { position: absolute; top: 20px; right: 20px; max-width: calc(100% - 40px); flex-wrap: wrap; justify-content: flex-end; }

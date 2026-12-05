@@ -223,8 +223,8 @@ function photos(r) {
 
 // Every card is the same four lines beside (on a phone: under) a photo frame of one size, so cards are all the
 // same height and each thing is in the same place on every card:
-//   1  street                                   rent a month
-//   2  beds, baths, furnishing, move-in         earlier rents ("was £4,500 → £3,700"), rent each
+//   1  street                                   earlier rent crossed out (if it changed), rent a month
+//   2  beds, baths, furnishing, move-in         rent each
 //   3  walk to the station                      labels: Standout, Sharers OK, warnings
 //   4  Open on ..., Also on ...                 when it was added
 // Nothing wraps: a long street or station is cut with "..." (the full text is its tooltip), and extra adverts
@@ -272,7 +272,24 @@ function card(r) {
   // 1. Street (with the area when the street line doesn't already say it) and the rent.
   const full = r.area && !(r.title || "").toLowerCase().includes(r.area.toLowerCase()) ? `${r.title}, ${r.area}` : r.title || "";
   const addr = el("h2", "addr", shortAddress(full)); addr.title = full;
-  const rent = el("div", "total", r.rent ? gbp(r.rent) : "");
+  const rent = el("div", "rentbox");
+  // A rent that has changed: the first rent it was listed at, crossed out beside today's (Seb, 5 Dec). Pressing
+  // it opens every step, site by site, under the card. Changes under £5 are weekly-rent rounding, not cuts; a
+  // home back at its first rent after a cut and a rise shows nothing crossed out.
+  const hist = new Map([...bySite(r)].map(([s, h]) => [s, h.filter((x, i) => !i || Math.abs(x[1] - h[i - 1][1]) > 4)]));
+  const trail = r.rent ? atRent(r).map((s) => hist.get(s).slice(0, -1).map((x) => x[1])).sort((x, y) => y.length - x.length)[0] || [] : [];
+  let notes = null;
+  if (trail.length && Math.abs(trail[0] - r.rent) > 4) {
+    const old = el("button", "old", gbp(trail[0]));
+    old.type = "button"; old.title = "Price history"; old.setAttribute("aria-expanded", "false");
+    old.append(el("span", "sr", " first rent, show the price history"));
+    notes = el("div", "notes"); notes.hidden = true;
+    for (const [where, h] of hist) notes.append(el("p", "history", `${siteName(where)}: ` +
+      h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")));
+    old.onclick = () => { notes.hidden = !notes.hidden; old.setAttribute("aria-expanded", String(!notes.hidden)); };
+    rent.append(old);
+  }
+  rent.append(el("div", "total", r.rent ? gbp(r.rent) : ""));
 
   // 2. The facts, and the rent each.
   const meta = el("div", "meta");
@@ -285,21 +302,6 @@ function card(r) {
   }
   const pp = el("div", "pp");
   if (r.rent) {
-    // The price history, in the card: the earlier rents of the site now asking the current one, oldest first
-    // ("was £4,500 → £3,700"). Changes under £5 are weekly-rent rounding, not cuts. Every site's own history is
-    // the tooltip, so two sites asking different rents isn't read as a change.
-    const hist = new Map([...bySite(r)].map(([s, h]) => [s, h.filter((x, i) => !i || Math.abs(x[1] - h[i - 1][1]) > 4)]));
-    const trail = atRent(r).map((s) => hist.get(s).slice(0, -1).map((x) => x[1])).sort((x, y) => y.length - x.length)[0] || [];
-    if (trail.length) {
-      // up to three earlier rents; a phone has room for the last two, struck through in place of the word "was"
-      const last = trail.slice(-3), was = el("span", "was");
-      was.append(el("span", "word", "was "));
-      if (last.length > 2) was.append(el("span", "older", `${gbp(last[0])} → `));
-      was.append(el("s", null, last.slice(-2).map(gbp).join(" → ")));
-      was.title = [...hist].map(([where, h]) => `${siteName(where)}: ` +
-        h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")).join("\n");
-      pp.append(was);
-    }
     const each = r.rent / PEOPLE;
     const e = el("span", "each " + (each <= TARGET_PP ? "good" : each <= MAX_PP ? "warn" : "bad"));
     e.append(el("b", null, gbp(each)), " each"); pp.append(e);
@@ -347,6 +349,7 @@ function card(r) {
   const body = el("div", "body");
   body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, tags), foot);
   row.append(shot, body);
+  if (notes) row.append(notes);
   return row;
 }
 
