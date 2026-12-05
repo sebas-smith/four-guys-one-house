@@ -387,7 +387,7 @@ function render() {
   if (canMap()) $("mapview").hidden = !mapOn;
   if (mapOn) {
     const pick = showOnMap; showOnMap = null;
-    HouseMap.show($("mapview"), items, { card, standout, pick, each: (r) => r.rent ? r.rent / PEOPLE : null })
+    HouseMap.show($("mapview"), items, { card, standout, pick, target: TARGET_PP, max: MAX_PP, each: (r) => r.rent ? r.rent / PEOPLE : null })
       .catch(() => { $("mapview").innerHTML = '<div class="empty"><strong>Couldn\'t load the map</strong>Check the connection and reload, or switch back to the list.</div>'; });
     return;
   }

@@ -1,12 +1,15 @@
 // The map view of the main site (window.HouseMap). app.js shows it in place of the list when "Map" is picked:
-// the same tab and filters decide which homes are on it.
+// the same tab, filters and search decide which homes are on it.
 //
-//   HouseMap.show(box, homes, { card, each, standout, onSelect })   draw (or redraw) the homes in `box`
+//   HouseMap.show(box, homes, { card, each, standout, target, max, pick })   draw (or redraw) the homes in `box`
+//     card(home) -> the home's card element; each(home) -> rent each or null; standout(home) -> true/false;
+//     target / max -> the rent-each limits for green and amber; pick -> a home id to open the map on.
 //
-// What you see: a calm background, the search area outlined, Tube and rail lines in their own colours, stations
-// as small dots, the four workplaces, and one pin per home. Zoomed out a pin is a dot; zoomed in it is the rent
-// each ("£875") or, when "Pins show" is set to a workplace, the minutes to get there. Tap a pin and the home's
-// usual card appears under the map, with a dotted line from the home to its station. Tap the map to close it.
+// What you see: a calm background, the search area outlined, the Tube and rail lines that run through it,
+// its stations (once zoomed in a little), the workplaces, and one pin per home. Zoomed out a pin is a dot;
+// zoomed in it is a number: the rent each, or the minutes to a workplace when one is picked from the row of
+// chips above the map. A key in the corner says what the colours mean. Tap a pin and the home's usual card
+// appears under the map, with a dotted line from the home to its station. Tap the map to close it.
 //
 // Leaflet is only loaded the first time the map is opened, so the list stays fast.
 (function () {
@@ -22,6 +25,11 @@
     [51.4150, -0.1650], [51.4160, -0.1750], [51.4310, -0.1750], [51.4320, -0.1930], [51.4400, -0.1930], [51.4400, -0.2150],
     [51.4430, -0.2500], [51.4550, -0.2550], [51.4650, -0.2450],
   ];
+  // Lines and stations are only drawn inside the area and about a kilometre around it.
+  const lats = AREA.map((p) => p[0]), lons = AREA.map((p) => p[1]);
+  const NEAR = { s: Math.min(...lats) - 0.010, n: Math.max(...lats) + 0.010, w: Math.min(...lons) - 0.016, e: Math.max(...lons) + 0.016 };
+  const near = (lat, lon) => lat >= NEAR.s && lat <= NEAR.n && lon >= NEAR.w && lon <= NEAR.e;
+
   // Backgrounds. The default needs no key. "?bg=name" in the address tries another; those marked `key` also need
   // "&key=..." (without it they fall back to the default). CARTO's tiles print "API key required" across the map
   // without one (checked 5 Dec 2026), which is why they aren't the default.
@@ -41,65 +49,87 @@
   };
   const DEFAULT_BG = "grey";
   const WEIGHT = { Tube: 3, Overground: 3, Elizabeth: 3, Rail: 1.6, Tram: 2, DLR: 2 };
-  const ZOOM_PRICES = 12.5;  // from this zoom a pin shows its number; below it, a dot
-  const MODES = [["rent", "Rent each"]];  // + one "Minutes to <workplace>" per workplace, once they're loaded
+  const ZOOM_NUMBERS = 12.5;  // from this zoom a pin shows its number (and stations appear); below it, a dot
+  const ZOOM_NAMES = 14;      // from this zoom stations are named
+  const MINUTES = [40, 55];   // journey time: green up to the first, amber up to the second
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
   const dark = () => matchMedia("(prefers-color-scheme: dark)").matches;
+  const phone = () => matchMedia("(max-width: 640px)").matches;
   const query = new URLSearchParams(location.search);
+  const money = (n) => "£" + Math.round(n).toLocaleString("en-GB");
 
-  let leaflet;  // promise for window.L
+  let leaflet;  // promise for window.L; cleared if the load fails, so the next try starts again
   function loadLeaflet() {
     if (!leaflet) leaflet = new Promise((ok, fail) => {
       const css = el("link"); css.rel = "stylesheet"; css.href = LEAFLET + ".css"; document.head.append(css);
-      const js = el("script"); js.src = LEAFLET + ".js"; js.onload = () => ok(window.L); js.onerror = fail; document.head.append(js);
+      const js = el("script"); js.src = LEAFLET + ".js"; js.onload = () => ok(window.L); js.onerror = () => { js.remove(); fail(new Error("Leaflet didn't load")); };
+      document.head.append(js);
     });
     return leaflet;
   }
   const getJSON = (name) => fetch(`data/${name}.json`).then((r) => r.ok ? r.json() : Promise.reject(r.status));
 
-  let map, L, box, layer, pins = new Map(), homes = [], opt = {}, picked = null, mode = "rent", walk, workplaces = [], stations = [], note, cardBox, modeBox;
+  let map, L, box, canvas, layer, pins = new Map(), homes = [], opt = {}, picked = null, walk, workplaces = [], stations = [], lines = [], cardBox, chips, key;
+  let mode = "rent";
+  try { mode = localStorage.getItem("fgoh-pins") || "rent"; } catch {}
 
   // What a pin says and its colour, in the current mode.
   function says(r) {
     if (mode === "rent") {
       const e = opt.each(r);
-      return e == null ? { text: "?", tone: "none" } : { text: "£" + Math.round(e).toLocaleString("en-GB"), tone: e <= 1000 ? "good" : e <= 1200 ? "warn" : "bad" };
+      return e == null ? { text: "?", tone: "none" } : { text: money(e), tone: e <= opt.target ? "good" : e <= opt.max ? "warn" : "bad" };
     }
     const m = r.commute && r.commute[mode];
-    return m == null ? { text: "?", tone: "none" } : { text: m + " min", tone: m <= 40 ? "good" : m <= 55 ? "warn" : "bad" };
+    return m == null ? { text: "?", tone: "none" } : { text: m + " min", tone: m <= MINUTES[0] ? "good" : m <= MINUTES[1] ? "warn" : "bad" };
   }
-  function icon(r) {
-    const s = says(r), on = picked === r.id, big = on || map.getZoom() >= ZOOM_PRICES;
+  // Homes pinned on exactly the same spot (a postcode's centre) are fanned out by a few pixels, whatever the
+  // zoom, so each can be tapped: `n` is the home's place in its stack (0 for a home on its own).
+  function stacks(list) {
+    const at = new Map();
+    for (const r of [...list].sort((a, b) => a.id.localeCompare(b.id))) {
+      const k = r.loc.map((x) => x.toFixed(4)).join(); at.set(k, (at.get(k) || []).concat(r.id));
+    }
+    const n = new Map();
+    for (const ids of at.values()) ids.forEach((id, i) => n.set(id, i));
+    return n;
+  }
+  function icon(r, n) {
+    const s = says(r), on = picked === r.id, big = on || map.getZoom() >= ZOOM_NUMBERS;
+    const dx = big ? 0 : [0, 13, -13, 0, 13, -13][n % 6], dy = big ? -22 * n : [0, -9, -9, -18, -27, -27][n % 6];
     const cls = `pin ${big ? "pill" : "dot"} ${s.tone}${on ? " on" : ""}${opt.standout(r) ? " star" : ""}`;
-    return L.divIcon({ className: "", html: `<span class="${cls}">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
+    return L.divIcon({ className: "", html: `<span class="${cls}" style="--dx:${dx}px;--dy:${dy}px">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
   }
-  // Homes pinned on exactly the same spot (a postcode's centre) are fanned out a little so each can be tapped.
-  function spread(list) {
-    const seen = new Map();
-    return list.map((r) => {
-      const k = r.loc.map((n) => n.toFixed(4)).join(), n = seen.get(k) || 0; seen.set(k, n + 1);
-      if (!n) return [r, r.loc];
-      const a = n * 2.4, d = 0.00022 * Math.ceil(n / 6);
-      return [r, [r.loc[0] + d * Math.sin(a), r.loc[1] + d * 1.6 * Math.cos(a)]];
-    });
-  }
+  const rank = (r) => picked === r.id ? 2000 : opt.standout(r) ? 500 : 0;
   function draw() {
     layer.clearLayers(); pins.clear();
-    for (const [r, at] of spread(homes)) {
-      const m = L.marker(at, { icon: icon(r), keyboard: true, title: r.title, riseOnHover: true, zIndexOffset: opt.standout(r) ? 500 : 0 });
-      m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, [m, r]);
+    const n = stacks(homes);
+    for (const r of homes) {
+      const m = L.marker(r.loc, { icon: icon(r, n.get(r.id)), keyboard: true, title: r.title, zIndexOffset: rank(r) });
+      m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, [m, r, n.get(r.id)]);
     }
-    if (picked && !pins.has(picked)) select(null); else if (picked) pins.get(picked)[0].setZIndexOffset(2000);
-    caption();
+    if (picked && !pins.has(picked)) select(null); else walkLine();
+    hint();
   }
-  function restyle() { for (const [m, r] of pins.values()) m.setIcon(icon(r)); if (picked && pins.has(picked)) pins.get(picked)[0].setZIndexOffset(2000); }
-  function caption() {
-    const n = homes.length, what = mode === "rent"
-      ? "Pins show the rent each: green up to £1,000, amber up to £1,200, red above."
-      : `Pins show minutes to ${(workplaces.find((w) => w.id === mode) || {}).name}${mode === "wentworth" ? " by car" : " by public transport"}: green up to 40, amber up to 55, red above.`;
-    note.textContent = `${n} ${n === 1 ? "home" : "homes"} on the map. ${what} Zoom in to see the numbers.`;
+  function restyle() { for (const [m, r, n] of pins.values()) { m.setIcon(icon(r, n)); m.setZIndexOffset(rank(r)); } }
+
+  // The key in the map's corner, and the line under the map when no home is picked.
+  function legend() {
+    const work = workplaces.find((w) => w.id === mode);
+    const rows = mode === "rent"
+      ? [["good", `up to ${money(opt.target)} each`], ["warn", `up to ${money(opt.max)}`], ["bad", "more"]]
+      : [["good", `up to ${MINUTES[0]} min to ${work ? work.name : ""}`], ["warn", `up to ${MINUTES[1]}`], ["bad", "longer"]];
+    key.textContent = "";
+    for (const [tone, text] of rows) { const row = el("span", "keyrow"); row.append(el("i", "keydot " + tone), text); key.append(row); }
+    const star = el("span", "keyrow"); star.append(el("i", "keydot star"), "Standout"); key.append(star);
+    if (work && work.mode === "drive") key.append(el("span", "keyrow", "by car"));
   }
-  // The dotted line from the picked home to its station (redrawn when the stations arrive after the pick).
+  function hint() {
+    if (picked) return;
+    const n = homes.length;
+    cardBox.textContent = "";
+    cardBox.append(el("p", "maphint", n ? `${n} ${n === 1 ? "home" : "homes"} on the map. Tap one to see it.` : "No homes match. Try another tab or filter."));
+  }
+  // The dotted line from the picked home to its station (redrawn when stations arrive, or the pins are redrawn).
   function walkLine() {
     if (walk) { walk.remove(); walk = null; }
     if (!picked || !pins.has(picked)) return;
@@ -108,87 +138,112 @@
   }
   function select(id) {
     const before = picked; picked = id && pins.has(id) ? id : null;
+    for (const k of new Set([before, picked])) if (k && pins.has(k)) { const [m, r, n] = pins.get(k); m.setIcon(icon(r, n)); m.setZIndexOffset(rank(r)); }
+    canvas.classList.toggle("picking", !!picked);  // the other pins step back
     walkLine();
-    for (const k of [before, picked]) if (k && pins.has(k)) { const [m, r] = pins.get(k); m.setIcon(icon(r)); m.setZIndexOffset(k === picked ? 2000 : opt.standout(r) ? 500 : 0); }
-    cardBox.textContent = "";
-    if (!picked) { cardBox.append(el("p", "maphint", "Tap a pin to see the home.")); if (opt.onSelect) opt.onSelect(null); return; }
+    if (!picked) { hint(); return; }
     const [m, r] = pins.get(picked);
-    map.panInside(m.getLatLng(), { padding: [70, 50] });
-    cardBox.append(opt.card(r));
-    if (opt.onSelect) opt.onSelect(r);
-    // on a phone the card is under the fold: bring it into view without losing the pin
-    requestAnimationFrame(() => cardBox.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+    map.panInside(m.getLatLng(), { padding: [70, 60] });
+    cardBox.textContent = ""; cardBox.append(opt.card(r));
+    // on a phone the card is under the fold: bring it up beneath the map, which stays put at the top
+    if (phone()) requestAnimationFrame(() => cardBox.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+  }
+  function setMode(next) {
+    mode = next; try { localStorage.setItem("fgoh-pins", mode); } catch {}
+    modes(); restyle(); legend();
+  }
+  // "Pins show": one chip for the rent each and one per workplace; one is always on.
+  function modes() {
+    chips.textContent = "";
+    chips.append(el("span", "pinslab", "Pins show"));
+    const all = [["rent", "Rent each", "The rent each"]].concat(workplaces.map((w) => [w.id, w.name, `Minutes to ${w.full}`]));
+    const now = all.some(([k]) => k === mode) ? mode : "rent";
+    for (const [k, label, title] of all) {
+      const b = el("button", "chip", label); b.type = "button"; b.title = title; b.setAttribute("aria-pressed", String(now === k));
+      b.onclick = () => setMode(k); chips.append(b);
+    }
   }
 
   async function build(target) {
     L = await loadLeaflet();
     box = target; box.textContent = "";
-    const frame = el("div", "mapframe"), canvas = el("div", "mapcanvas");
-    const bar = el("div", "mapbar");
-    modeBox = el("select", "mapmode"); modeBox.setAttribute("aria-label", "Pins show");
+    chips = el("div", "pinsbar"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Pins show");
+    const frame = el("div", "mapframe"); canvas = el("div", "mapcanvas");
     const fit = el("button", "mapbtn", "Whole area"); fit.type = "button"; fit.onclick = () => map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
-    const lab = el("label", "maplab"); lab.append(el("span", null, "Pins show"), modeBox);
-    bar.append(lab, fit); frame.append(canvas, bar);
-    note = el("p", "mapnote"); cardBox = el("div", "mapcard");
-    box.append(frame, cardBox, note);
+    key = el("div", "mapkey");
+    frame.append(canvas, fit, key);
+    cardBox = el("div", "mapcard");
+    box.append(chips, frame, cardBox);
+    lines = [];
 
     map = L.map(canvas, { zoomControl: false, attributionControl: true, minZoom: 10, maxZoom: 18, zoomSnap: 0.5 });
     L.control.zoom({ position: "bottomright" }).addTo(map);
     map.attributionControl.setPrefix(false);
-    const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, key = query.get("key") || "";
+    for (const [n, z] of [["lines", 350], ["names", 355], ["area", 360], ["stops", 370]]) { map.createPane(n).style.zIndex = z; map.getPane(n).style.pointerEvents = "none"; }
+    const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, apiKey = query.get("key") || "";
     let tiles = [];
     const paint = () => {
       const shade = dark() ? "dark" : "light";
       let bg = BACKGROUNDS[name][shade];
-      if (bg.key && !key) bg = BACKGROUNDS[DEFAULT_BG][shade];
+      if (bg.key && !apiKey) bg = BACKGROUNDS[DEFAULT_BG][shade];
       tiles.forEach((t) => t.remove());
       const o = { subdomains: bg.sub || "abc", maxZoom: 18, maxNativeZoom: bg.native || 18 };
-      tiles = [L.tileLayer(bg.url.replace("{key}", encodeURIComponent(key)), { ...o, attribution: bg.by + "; lines from OpenStreetMap" }).addTo(map)];
+      tiles = [L.tileLayer(bg.url.replace("{key}", encodeURIComponent(apiKey)), { ...o, attribution: bg.by + "; lines from OpenStreetMap" }).addTo(map)];
       if (bg.labels) tiles.push(L.tileLayer(bg.labels, { ...o, pane: "names" }).addTo(map));  // place names, above the lines
     };
-    map.createPane("names").style.zIndex = 355; map.getPane("names").style.pointerEvents = "none";
     paint(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paint);
-    for (const [n, z] of [["lines", 350], ["area", 360], ["stops", 370]]) map.createPane(n).style.zIndex = z;
     L.polygon(AREA, { pane: "area", className: "maparea", fill: false, weight: 2, dashArray: "6 6", interactive: false }).addTo(map);
     layer = L.layerGroup().addTo(map);
     map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
-    map.on("zoomend", () => { canvas.classList.toggle("near", map.getZoom() >= 14); restyle(); });
+    const zoomed = () => {
+      const z = map.getZoom();
+      canvas.classList.toggle("numbers", z >= ZOOM_NUMBERS); canvas.classList.toggle("names", z >= ZOOM_NAMES);
+      for (const l of lines) l.setStyle({ opacity: (z >= ZOOM_NUMBERS ? 1 : 0.5) * l.options.full });  // fainter in the first, wide view
+    };
+    map.on("zoomend", () => { zoomed(); restyle(); });
     map.on("click", () => select(null));
-    modeBox.onchange = () => { mode = modeBox.value; restyle(); caption(); };
+    modes(); zoomed();
 
     // The furniture arrives after the pins; none of it is needed for the map to work.
     getJSON("lines").then((d) => {
-      const canvasLines = L.canvas({ pane: "lines", padding: 0.3 });
-      for (const l of d.lines || []) L.polyline(l.paths, { renderer: canvasLines, color: l.colour, weight: WEIGHT[l.kind] || 2, opacity: l.kind === "Rail" ? 0.55 : 0.8, interactive: false }).addTo(map);
+      const paper = L.canvas({ pane: "lines", padding: 0.3 });
+      for (const l of d.lines || []) {
+        // only the stretches inside the area and just around it
+        const parts = [];
+        for (const path of l.paths) {
+          let run = [];
+          for (const p of path) { if (near(p[0], p[1])) run.push(p); else { if (run.length > 1) parts.push(run); run = []; } }
+          if (run.length > 1) parts.push(run);
+        }
+        if (!parts.length) continue;
+        const full = l.kind === "Rail" ? 0.6 : 0.85;
+        lines.push(L.polyline(parts, { renderer: paper, color: l.colour, weight: WEIGHT[l.kind] || 2, opacity: full, full, interactive: false }).addTo(map));
+      }
+      zoomed();
     }).catch(() => {});
     getJSON("stations").then((d) => {
       stations = d;
-      for (const s of d) L.circleMarker([s.lat, s.lon], { pane: "stops", className: "mapstop", radius: 3.5, weight: 1.5 })
-        .bindTooltip(s.name, { permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(map);
+      for (const s of d.filter((s) => near(s.lat, s.lon))) L.circleMarker([s.lat, s.lon], { pane: "stops", className: "mapstop", radius: 3.5, weight: 1.5, interactive: false })
+        .bindTooltip(s.name, { pane: "stops", permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(map);
       walkLine();
     }).catch(() => {});
     getJSON("workplaces").then((d) => {
       workplaces = d;
-      for (const w of d) {
-        L.marker([w.lat, w.lon], { icon: L.divIcon({ className: "", html: `<span class="work">${w.name}</span>`, iconSize: [0, 0] }), title: w.full, interactive: false, zIndexOffset: -100 }).addTo(map);
-        MODES.push([w.id, `Minutes to ${w.name}`]);
-      }
-      fill();
-    }).catch(fill);
-    function fill() { modeBox.textContent = ""; for (const [k, l] of MODES) { const o = el("option", null, l); o.value = k; o.selected = k === mode; modeBox.append(o); } }
-    fill();
+      for (const w of d) L.marker([w.lat, w.lon], { icon: L.divIcon({ className: "", html: `<span class="work">${w.name}</span>`, iconSize: [0, 0] }), interactive: false, keyboard: false, zIndexOffset: -100 }).addTo(map);
+      modes(); legend(); restyle();
+    }).catch(() => {});
   }
 
-  let building;
+  let building, host;
   window.HouseMap = {
     async show(target, list, options) {
       opt = options; homes = list.filter((r) => Array.isArray(r.loc));
-      if (!building || box !== target) building = build(target);
-      await building;
-      map.invalidateSize(); draw();
+      // build once per place; again only if that place was emptied (after a failed load)
+      if (!building || host !== target || (host === box && !target.contains(canvas))) { host = target; building = build(target); }
+      try { await building; } catch (e) { building = null; leaflet = null; throw e; }
+      map.invalidateSize(); legend(); draw();
       // opened from a card in the list: go to that home, close enough to see its street and station
       if (opt.pick && pins.has(opt.pick)) { map.setView(pins.get(opt.pick)[0].getLatLng(), Math.max(map.getZoom(), 14.5), { animate: false }); select(opt.pick); }
-      else if (!picked) select(null);
     },
   };
 })();

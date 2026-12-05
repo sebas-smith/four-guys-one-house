@@ -197,35 +197,46 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 
 /* ---- The map view (map.js) ---- */
 .mapview { display: flex; flex-direction: column; gap: 8px; }
+/* "Pins show": the rent each, or the minutes to one of the workplaces. Same chips as the furnishing filter. */
+.pinsbar { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.pinslab { font-size: 13px; font-weight: 600; margin-right: 2px; }
 .mapframe { position: relative; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--chip); }
 .mapcanvas { height: clamp(340px, 62vh, 620px); background: var(--chip); font-family: var(--body); z-index: 0; }
-.mapbar { position: absolute; z-index: 2; top: 10px; left: 10px; right: 10px; display: flex; gap: 6px; justify-content: space-between; align-items: stretch; pointer-events: none; }
-.mapbar > * { pointer-events: auto; }
-.maplab { display: flex; align-items: center; gap: 8px; background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 0 0 0 10px; font-size: 13px; font-weight: 600;
-  box-shadow: 0 1px 6px rgb(0 0 0 / .18); }
-.mapmode { border: 0; background: none; padding: 7px 6px; font-size: 13px; font-weight: 400; max-width: 46vw; }
-.mapbtn { border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 0 10px; font-size: 13px; font-weight: 600; cursor: pointer; box-shadow: 0 1px 6px rgb(0 0 0 / .18); }
-.mapnote { margin: 0; color: var(--muted); font-size: 12.5px; }
+.mapbtn { position: absolute; z-index: 2; top: 10px; right: 10px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 10px; font-size: 13px; font-weight: 600;
+  cursor: pointer; box-shadow: 0 1px 6px rgb(0 0 0 / .18); }
+/* the key: what the pin colours mean */
+.mapkey { position: absolute; z-index: 2; left: 10px; bottom: 10px; display: flex; flex-direction: column; gap: 2px; background: color-mix(in srgb, var(--card) 92%, transparent);
+  border: 1px solid var(--line); border-radius: 6px; padding: 6px 9px; font-size: 12px; line-height: 1.35; box-shadow: 0 1px 6px rgb(0 0 0 / .18); pointer-events: none; }
+.keyrow { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
+.keydot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); box-sizing: border-box; }
+.keydot.good { background: #1d7a43; } .keydot.warn { background: #b06a00; } .keydot.bad { background: #b3261e; }
+.keydot.star { background: none; border: 2px solid var(--sign); }
 .maphint { margin: 0; padding: 18px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; }
-/* A home's pin: a dot when zoomed out, its number when zoomed in. Colours as on the cards. */
-.pin { position: absolute; transform: translate(-50%, -50%); display: block; box-sizing: border-box; cursor: pointer; white-space: nowrap; font-family: var(--body);
-  --tone: var(--muted); border: 2px solid var(--card); background: var(--tone); color: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); }
+/* A home's pin: a dot when zoomed out, its number when zoomed in. Colours as on the cards. --dx/--dy fan out
+   homes that share a spot. The ::before is an invisible, finger-sized target around the pin. */
+.pin { position: absolute; transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px))); display: block; box-sizing: border-box; cursor: pointer; white-space: nowrap;
+  font-family: var(--body); --tone: var(--muted); border: 2px solid var(--card); background: var(--tone); color: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); transition: opacity .15s; }
+.pin::before { content: ""; position: absolute; inset: -11px; border-radius: 999px; }
+.pin.pill::before { inset: -7px -4px; }
 .pin.good { --tone: #1d7a43; } .pin.warn { --tone: #b06a00; } .pin.bad { --tone: #b3261e; }
 .pin.dot { width: 14px; height: 14px; border-radius: 50%; }
 .pin.dot.star { width: 17px; height: 17px; }
 .pin.pill { border-radius: 999px; padding: 2px 8px; font-size: 12.5px; font-weight: 700; line-height: 16px; font-variant-numeric: tabular-nums; }
 .pin.star { border-color: var(--sign); }
-.pin.on { background: var(--ink); color: var(--bg); border-color: var(--tone); transform: translate(-50%, -50%) scale(1.15); }
+/* the picked home: bigger, ringed, and the others step back */
+.mapcanvas.picking .pin:not(.on) { opacity: .5; }
+.pin.on { font-size: 14px; padding: 4px 11px; border-color: #fff; box-shadow: 0 0 0 3px var(--ink), 0 3px 10px rgb(0 0 0 / .5); }
 .work { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; background: var(--sign); color: var(--sign-ink); font-family: var(--display); font-stretch: 80%;
   font-weight: 800; font-size: 12px; line-height: 16px; padding: 1px 6px; border-radius: 3px; box-shadow: 0 1px 4px rgb(0 0 0 / .4); }
 .maparea { stroke: var(--ink); stroke-opacity: .45; }
 .walkline { stroke: var(--ink); }
-.mapstop { stroke: var(--ink); fill: var(--card); fill-opacity: 1; }
-/* station names only once zoomed in enough for them not to pile up */
+/* stations appear with the numbers, their names once zoomed in enough not to pile up */
+.mapstop { stroke: var(--ink); fill: var(--card); fill-opacity: 1; display: none; }
+.mapcanvas.numbers .mapstop { display: inline; }
 .leaflet-tooltip.stopname { display: none; background: none; border: 0; box-shadow: none; padding: 0; color: var(--ink); font-family: var(--body); font-size: 11.5px; font-weight: 600;
   text-shadow: 0 0 3px var(--card), 0 0 3px var(--card), 0 0 3px var(--card); }
 .leaflet-tooltip.stopname::before { display: none; }
-.mapcanvas.near .leaflet-tooltip.stopname { display: block; }
+.mapcanvas.names .leaflet-tooltip.stopname { display: block; }
 .leaflet-container a { color: inherit; }
 .leaflet-control-attribution { background: color-mix(in srgb, var(--card) 80%, transparent) !important; color: var(--muted) !important; font-size: 10px !important; }
 .leaflet-bar a { background: var(--card) !important; color: var(--ink) !important; border-color: var(--line) !important; }
@@ -234,7 +245,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
      card are in view together. */
   .mapframe { position: sticky; top: 0; z-index: 5; }
   .mapcanvas { height: 44vh; min-height: 260px; }
-  .maplab { padding-left: 4px; }
-  .maplab > span { display: none; }
+  .pinslab { flex: 1 1 100%; }
+  .pinsbar .chip { flex: 1 1 auto; min-height: 36px; padding: 6px 8px; justify-content: center; text-align: center; }
+  .mapkey { font-size: 11px; padding: 4px 7px; }
+  .leaflet-control-attribution { max-width: 55%; }
   .search { min-width: 0; }
 }

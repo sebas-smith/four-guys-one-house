@@ -131,9 +131,10 @@ Read README.md first: it explains the search, the data and every script and work
   ("Everything" is now "All"); the sort box is beside the search box.
 - 5 Dec (late): the main site has a map view (Seb: simple and easy to use). A List | Map switch beside the search
   box (`#map` in the address opens it); `map.js` (`HouseMap.show`) draws the homes the current tab and filters
-  give: a dot per home, the rent each once zoomed in, or minutes to a workplace from the "Pins show" menu. Tapping
-  a pin puts the normal card under the map (on phones the map stays pinned at the top). Leaflet loads only when
-  the map is first opened. Background: Esri grey canvas, the only clean keyless one (CARTO now prints "API key
+  give: a dot per home, the rent each once zoomed in, or minutes to a workplace from the "Pins show" chips (the
+  choice is remembered). A key in the corner explains the colours. Tapping a pin puts the normal card under the
+  map (on phones the map stays pinned at the top); a card's station line in the list opens the map on that home.
+  Lines and stations are drawn only in and just around the area. Leaflet loads only when the map is first opened. Background: Esri grey canvas, the only clean keyless one (CARTO now prints "API key
   required" without a key); `?bg=osm|smooth|calm|transport` (+`&key=`) tries others. `designs/map` and
   `designs/b` are the older mock-ups, kept for reference.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
