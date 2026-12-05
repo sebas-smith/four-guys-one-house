@@ -150,7 +150,7 @@ A filter row under the tabs narrows every tab: a rent slider (the most we'd pay 
 any number of chips; none means all. A first visit starts with Furnished, Part furnished and Unknown picked.
 Each chip shows how many homes it would add on the current tab; the tab shows how many are left. `either` homes
 count as both furnished and unfurnished; homes whose adverts don't say are Unknown. The ✕ button resets the row, and
-the choices are remembered in the browser.
+the choices are remembered in the browser. The tab isn't: every visit opens on Active.
 Standouts leave out homes with an `off_market` warning (an advert let agreed while another site is live).
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.

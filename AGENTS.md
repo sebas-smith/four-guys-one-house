@@ -4,7 +4,7 @@ Read README.md first: it explains the search, the data and every script and work
 
 ## Where things stand (27 Oct 2026)
 
-- Site live: https://sebas-smith.github.io/four-guys-one-house/ (Standouts tab first).
+- Site live: https://sebas-smith.github.io/four-guys-one-house/ (always opens on the Active tab, Seb 5 Dec).
 - ChatGPT scheduled task "SW London house sweep" runs daily 18:00 Europe/London and commits
   `sweeps/YYYY-MM-DD.csv` through its GitHub connector. It also checks the previous sweep merged.
   Since 18 Oct its instructions say to open each advert and only call it live with no "Let agreed"/

@@ -24,7 +24,8 @@ const SITE = {
 const $ = (id) => document.getElementById(id);
 
 let rows = [];
-let filter = "standouts", sort = "newest", query = "", shown = PAGE;
+// Every visit opens on Active (Seb, 5 Dec): the tab picked last time isn't remembered.
+let filter = "active", sort = "newest", query = "", shown = PAGE;
 // `furnished` is read from the adverts by check_live.py: "furnished", "part", "unfurnished", "either" (landlord
 // will do both) or missing when no advert says.
 const FURNISHED = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or unfurnished" };
@@ -42,10 +43,9 @@ const rentOk = (r) => !picked.rent || (r.rent && r.rent <= picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
 const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "Everything"]];
 try {
-  filter = localStorage.getItem("fgoh-filter") || filter; sort = localStorage.getItem("fgoh-sort") || sort;
+  sort = localStorage.getItem("fgoh-sort") || sort;
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
 } catch {}
-if (!TABS.some(([k]) => k === filter)) filter = "standouts";  // e.g. a saved "shortlist" or "budget" tab from before
 picked.rent = +picked.rent >= RENT.min && +picked.rent < RENT.max ? +picked.rent : null;
 picked.furnish = (Array.isArray(picked.furnish) ? picked.furnish : []).filter((k) => FURNISH.some(([f]) => f === k));
 const filtered = () => !!picked.rent || picked.furnish.length > 0;
@@ -129,7 +129,7 @@ function renderTabs() {
   for (const [k, label] of tabs) {
     const b = el("button", "tab", label); b.type = "button"; b.setAttribute("aria-pressed", String(filter === k));
     b.append(el("span", "n", count(k)));
-    b.onclick = () => { filter = k; shown = PAGE; try { localStorage.setItem("fgoh-filter", k); } catch {} render(); };
+    b.onclick = () => { filter = k; shown = PAGE; render(); };
     bar.append(b);
   }
   const s = el("select", "sort"); s.setAttribute("aria-label", "Sort");
