@@ -186,19 +186,23 @@ function moveIn(r) {
 
 // Small line icons for the facts, drawn in the text's own colour (16px grid, 1.5px strokes).
 const ICON = {
-  pin: '<path d="M8 14.5s4.5-4.2 4.5-8A4.5 4.5 0 0 0 3.5 6.5c0 3.800 4.500 8 4.500 8z"/><circle cx="8" cy="6.500" r="1.600"/>',
-  bed: '<path d="M1.500 13V4M1.500 10h13v3M14.500 10V8.500a2 2 0 0 0-2-2H7V10"/><circle cx="4.250" cy="7.400" r="1.250"/>',
-  bath: '<path d="M1.500 8.500h13V10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3zM3.500 8.500V4a1.500 1.500 0 0 1 3 0M4.500 13l-.600 1.500M11.500 13l.600 1.500"/>',
-  sofa: '<path d="M3.500 7.500V5.500A1.500 1.500 0 0 1 5 4h6a1.500 1.500 0 0 1 1.500 1.500v2M1.500 9a1.500 1.500 0 0 1 3 0v1.500h7V9a1.500 1.500 0 0 1 3 0v3.500h-13zM3 12.500V14M13 12.500V14"/>',
-  date: '<rect x="2" y="3" width="12" height="11" rx="1.500"/><path d="M2 6.500h12M5 1.500v3M11 1.500v3"/>',
-  train: '<rect x="3.500" y="1.500" width="9" height="10" rx="2"/><path d="M3.500 7.500h9M5.500 14.500l1.500-3M10.500 14.500L9 11.500M6.200 9.600h.010M9.800 9.600h.010"/>',
+  pin: '<path d="M8 14.5s4.5-4.2 4.5-8a4.5 4.5 0 0 0-9 0c0 3.8 4.5 8 4.5 8z"/><circle cx="8" cy="6.5" r="1.6"/>',
+  bed: '<path d="M1.5 13V4M1.5 10h13v3M14.5 10V8.5a2 2 0 0 0-2-2H7V10"/><circle cx="4.25" cy="7.4" r="1.25"/>',
+  bath: '<path d="M1.5 8.5h13V10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3zM3.5 8.5V4a1.5 1.5 0 0 1 3 0M4.5 13l-.6 1.5M11.5 13l.6 1.5"/>',
+  sofa: '<path d="M3.5 7.5v-2A1.5 1.5 0 0 1 5 4h6a1.5 1.5 0 0 1 1.5 1.5v2M1.5 9a1.5 1.5 0 0 1 3 0v1.5h7V9a1.5 1.5 0 0 1 3 0v3.5h-13zM3 12.5V14M13 12.5V14"/>',
+  date: '<rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/>',
+  train: '<rect x="3.5" y="1.5" width="9" height="10" rx="2"/><path d="M3.5 7.5h9M5.5 14.5l1.5-3M10.5 14.5L9 11.5M6.2 9.6h.01M9.8 9.6h.01"/>',
 };
-// One fact: its icon, the value, and for screen readers the word the icon stands for ("4 bedrooms").
-function fact(icon, text, word, cls) {
+// One fact: its icon, then the value. `strong` is the part to pick out (the count, the minutes); `word` is what
+// the icon stands for, for screen readers only ("4 bedrooms,").
+function fact(icon, strong, rest, word, cls) {
   const s = el("span", "fact" + (cls ? " " + cls : ""));
   s.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON[icon]}</svg>`;
+  const text = el("span");
+  if (strong) text.append(el("b", null, strong));
+  if (rest) text.append(strong ? " " + rest : rest);
+  text.append(el("span", "sr", (word ? " " + word : "") + ","));
   s.append(text);
-  if (word) s.append(el("span", "sr", " " + word));
   return s;
 }
 // The photo to show, best first: a larger size of the saved one, the saved one, then any photo an alert email
@@ -231,12 +235,14 @@ function card(r) {
   if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
   if (standout(r)) tags.append(el("span", "tag star", "Standout"));
   if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
-  if (r.area) meta.append(fact("pin", r.area));
-  if (r.beds) meta.append(fact("bed", r.beds, r.beds > 1 ? "bedrooms" : "bedroom"));
-  if (r.baths) meta.append(fact("bath", r.baths, r.baths > 1 ? "bathrooms" : "bathroom"));
-  if (FURNISHED[r.furnished]) meta.append(fact("sofa", FURNISHED[r.furnished]));
-  if (moveIn(r)) meta.append(fact("date", moveIn(r).replace(/^Available (?!now)/, "From ")));
-  if (r.station) meta.append(fact("train", `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`, "", r.station.walk <= STANDOUT.walk ? "near" : ""));
+  // The area, unless it's only the postcode district the street line already ends with ("..., SW18").
+  if (r.area && !(/^[A-Z]{1,2}\d{1,2}$/.test(r.area) && (r.title || "").includes(r.area))) meta.append(fact("pin", "", r.area));
+  if (r.beds) meta.append(fact("bed", r.beds, "", r.beds > 1 ? "bedrooms" : "bedroom"));
+  if (r.baths) meta.append(fact("bath", r.baths, "", r.baths > 1 ? "bathrooms" : "bathroom"));
+  if (FURNISHED[r.furnished]) meta.append(fact("sofa", "", FURNISHED[r.furnished]));
+  if (moveIn(r)) meta.append(fact("date", "", moveIn(r).replace(/^Available (?!now)/, "From ")));
+  // The station walk has a line to itself; only the minutes turn green when it's a short walk.
+  if (r.station) meta.append(fact("train", `${r.station.walk} min`, `walk to ${r.station.name} (${r.station.kind})`, "", "train" + (r.station.walk <= STANDOUT.walk ? " near" : "")));
   if (r.off_market) tags.append(el("span", "tag warn", `${r.off_market.why} (${day(r.off_market.checked)})`));
   if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
   if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));
