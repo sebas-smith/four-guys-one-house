@@ -480,7 +480,8 @@ def main():
                 if m:
                     known[(p, m.group(1))] = r
 
-    imap = imaplib.IMAP4_SSL("imap.gmail.com")
+    # a timeout, so a connection Gmail leaves hanging fails the step instead of holding the queue for hours
+    imap = imaplib.IMAP4_SSL("imap.gmail.com", timeout=60)
     imap.login(os.environ["GMAIL_ADDRESS"], os.environ["GMAIL_APP_PASSWORD"])
     imap.select("INBOX", readonly=True)
     since = (dt.date.today() - dt.timedelta(days=int(os.environ.get("LOOKBACK_DAYS", "7")))).strftime("%d-%b-%Y")

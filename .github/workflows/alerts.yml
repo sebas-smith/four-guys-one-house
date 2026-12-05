@@ -12,6 +12,7 @@ permissions:
 jobs:
   ingest:
     runs-on: ubuntu-latest
+    timeout-minutes: 45
     # on the job, not the workflow, so the waiting "again" job doesn't hold up the other workflows
     concurrency:
       group: listings
@@ -31,6 +32,7 @@ jobs:
       - name: Read inbox
         id: ingest
         continue-on-error: true
+        timeout-minutes: 6
         env:
           GMAIL_ADDRESS: ${{ secrets.GMAIL_ADDRESS }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
@@ -90,7 +92,11 @@ jobs:
 
   # GitHub drops most scheduled runs, so every run starts the next one itself 10 minutes later.
   # Only the newest run does it, so a scheduled or manual run takes the chain over instead of doubling it.
+  # It waits for this run's own ingest job first: one that runs long (or hangs) then delays the chain instead of
+  # piling up queued runs, which GitHub cancels in favour of the newest and which once cancelled a sweep merge.
   again:
+    needs: ingest
+    if: always()
     runs-on: ubuntu-latest
     permissions:
       actions: write
