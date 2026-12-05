@@ -13050,8 +13050,7 @@
    "wentworth": 48
   },
   "not_same": [
-   "rightmove-94271229",
-   "rightmove-95881362"
+   "rightmove-94271229"
   ],
   "photos_seen": [
    "http://media.onthemarket.com/properties/15776036/1659223518/image-0-480x320.jpg"
@@ -18363,7 +18362,8 @@
    "https://www.openrent.co.uk/property-to-rent/london/5-bed-detached-house-lexton-gardens-sw12/3085002",
    "https://www.openrent.co.uk/property-to-rent/london/5-bed-detached-house-lexton-gardens-sw12/3086268",
    "https://www.openrent.co.uk/3097907",
-   "https://www.openrent.co.uk/3103524"
+   "https://www.openrent.co.uk/3103524",
+   "https://www.openrent.co.uk/3127601"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -18373,7 +18373,9 @@
    "From an email on 2026-11-03: New properties found for your search: Wandsworth, London",
    "Merged in openrent-3097907: the same house (3 Nov audit).",
    "From an email on 2026-11-08: New properties found for your search: Wandsworth, London",
-   "Same house as openrent-3103524 by its photos; merged (10 Nov)."
+   "Same house as openrent-3103524 by its photos; merged (10 Nov).",
+   "From an email on 2026-11-27: New properties found for your search: Wandsworth, London",
+   "Same house as openrent-3127601: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec)."
   ],
   "station": {
    "name": "Streatham Hill",
@@ -18400,6 +18402,11 @@
     "2026-11-08",
     4500,
     "openrent"
+   ],
+   [
+    "2026-11-27",
+    4500,
+    "openrent"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -18414,10 +18421,7 @@
    "q5": 49,
    "wentworth": 55
   },
-  "furnished": "either",
-  "not_same": [
-   "openrent-3127601"
-  ]
+  "furnished": "either"
  },
  {
   "id": "rightmove-94297608",
@@ -27162,7 +27166,6 @@
   },
   "not_same": [
    "onthemarket-20846730",
-   "onthemarket-20847870",
    "zoopla-54944677"
   ],
   "furnished": "furnished"
@@ -28439,14 +28442,18 @@
   "links": [
    "https://www.onthemarket.com/details/20630963/",
    "https://www.rightmove.co.uk/properties/94757757",
-   "https://www.zoopla.co.uk/to-rent/details/74796806/"
+   "https://www.zoopla.co.uk/to-rent/details/74796806/",
+   "https://www.onthemarket.com/details/20778647/",
+   "https://www.rightmove.co.uk/properties/95608572"
   ],
   "source": "alert",
   "added": "2026-10-26",
   "notes": [
    "From an email on 2026-10-26: New properties in London (drawn area)",
    "Details read from the advert (27 Oct).",
-   "From an email on 2026-10-27: fourguys, we've found you 2 properties in SW London house v2"
+   "From an email on 2026-10-27: fourguys, we've found you 2 properties in SW London house v2",
+   "From an email on 2026-11-18: New properties in London (drawn area)",
+   "Same house as onthemarket-20778647: by its photos; merged (05 Dec)."
   ],
   "prices": [
    [
@@ -28463,6 +28470,16 @@
     "2026-11-18",
     3450,
     "zoopla"
+   ],
+   [
+    "2026-11-18",
+    3450,
+    "onthemarket"
+   ],
+   [
+    "2026-11-18",
+    3450,
+    "rightmove"
    ]
   ],
   "checked": "2026-12-05",
@@ -28484,9 +28501,6 @@
   },
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/5180248b9fcf3c9b229ceafd381ac67acab26493.jpg"
-  ],
-  "not_same": [
-   "onthemarket-20778647"
   ],
   "furnished": "furnished"
  },
@@ -30423,7 +30437,6 @@
    "wentworth": 34
   },
   "not_same": [
-   "zoopla-74745564",
    "zoopla-74882073"
   ],
   "down": [
@@ -31235,7 +31248,10 @@
    "http://media.onthemarket.com/properties/20812331/1660457065/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/b0a44a2d9ced4cbb57eb75303ad3ec1d94bac4d7.jpg"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "not_same": [
+   "rightmove-95361237"
+  ]
  },
  {
   "id": "rightmove-94585347",
@@ -31899,7 +31915,6 @@
    "wentworth": 31
   },
   "not_same": [
-   "onthemarket-8737954",
    "rightmove-95657874"
   ]
  },
@@ -32573,7 +32588,13 @@
    "https://www.onthemarket.com/details/20690713/",
    "https://www.rightmove.co.uk/properties/95116407",
    "https://www.zoopla.co.uk/to-rent/details/74681097/",
-   "https://www.hamptons.co.uk/properties/22286754/lettings/P331362"
+   "https://www.hamptons.co.uk/properties/22286754/lettings/P331362",
+   "https://www.onthemarket.com/details/20742584/",
+   "https://www.rightmove.co.uk/properties/95391579",
+   "https://www.zoopla.co.uk/to-rent/details/74750855/",
+   "https://www.onthemarket.com/details/20760282/",
+   "https://www.openrent.co.uk/3112998",
+   "https://www.zoopla.co.uk/to-rent/details/74773767/"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -32581,7 +32602,15 @@
   "checked": "2026-12-05",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Merged in onthemarket-20690713: the same flat (same photos; Barnard Marcus and Hamptons adverts) (4 Nov check)."
+   "Merged in onthemarket-20690713: the same flat (same photos; Barnard Marcus and Hamptons adverts) (4 Nov check).",
+   "From an email on 2026-11-12: New properties in London (drawn area)",
+   "Same house as onthemarket-20742584: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec).",
+   "From an email on 2026-11-16: New properties in London (drawn area)",
+   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London",
+   "Same house as openrent-3112998 by its photos; merged (02 Dec).",
+   "From an email on 2026-11-16: New listings: 6 new properties to rent in Putney",
+   "Same house as zoopla-74773767 by its photos; merged (02 Dec).",
+   "Same house as onthemarket-20760282: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec)."
   ],
   "prices": [
    [
@@ -32603,6 +32632,41 @@
     "2026-11-04",
     3600,
     "onthemarket"
+   ],
+   [
+    "2026-11-12",
+    3600,
+    "onthemarket"
+   ],
+   [
+    "2026-11-12",
+    3600,
+    "rightmove"
+   ],
+   [
+    "2026-11-13",
+    3600,
+    "zoopla"
+   ],
+   [
+    "2026-11-16",
+    3600,
+    "onthemarket"
+   ],
+   [
+    "2026-11-16",
+    3600,
+    "openrent"
+   ],
+   [
+    "2026-11-16",
+    3600,
+    "zoopla"
+   ],
+   [
+    "2026-11-17",
+    3600,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -32621,11 +32685,6 @@
    "wentworth": 42
   },
   "photo": "https://media.onthemarket.com/properties/18863172/1656384495/image-0-1024x1024.jpg",
-  "not_same": [
-   "onthemarket-20742584",
-   "onthemarket-20760282",
-   "openrent-3112998"
-  ],
   "furnished": "furnished"
  },
  {
@@ -34718,7 +34777,6 @@
    "walk": 4
   },
   "not_same": [
-   "onthemarket-7288266",
    "rightmove-94691706"
   ],
   "commute": {
@@ -34849,7 +34907,10 @@
   },
   "checked": "2026-12-05",
   "photo": "https://lid.zoocdn.com/u/480/360/82a8ec10f26d41ccd2b1251043285396262ce36b.png",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "not_same": [
+   "rightmove-94212078"
+  ]
  },
  {
   "id": "zoopla-74745564",
@@ -34935,7 +34996,6 @@
   ],
   "photo": "http://media.onthemarket.com/properties/20738880/1657953907/image-0-480x320.jpg",
   "not_same": [
-   "onthemarket-20605689",
    "zoopla-74882073"
   ],
   "furnished": "unfurnished"
@@ -35144,74 +35204,6 @@
    "why": "ChatGPT sweep says let agreed",
    "checked": "2026-11-22"
   }
- },
- {
-  "id": "onthemarket-20742584",
-  "title": "Colebrook Close, Putney, SW15",
-  "area": "Putney",
-  "rent": 3600,
-  "beds": 4,
-  "baths": null,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/20742584/",
-  "links": [
-   "https://www.onthemarket.com/details/20742584/",
-   "https://www.rightmove.co.uk/properties/95391579",
-   "https://www.zoopla.co.uk/to-rent/details/74750855/"
-  ],
-  "source": "alert",
-  "added": "2026-11-12",
-  "added_at": "2026-11-12T09:28Z",
-  "notes": [
-   "From an email on 2026-11-12: New properties in London (drawn area)"
-  ],
-  "prices": [
-   [
-    "2026-11-12",
-    3600,
-    "onthemarket"
-   ],
-   [
-    "2026-11-12",
-    3600,
-    "rightmove"
-   ],
-   [
-    "2026-11-13",
-    3600,
-    "zoopla"
-   ]
-  ],
-  "photos_seen": [
-   "http://media.onthemarket.com/properties/20742584/1658133677/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c9c0aa078/95391579/c9c0aa07896ac58ae23db714ef9bf40a_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/4248a3ee150a9d8d53c6088271c8288b2ab75f5a.jpg"
-  ],
-  "photo": "http://media.onthemarket.com/properties/20742584/1658133677/image-0-480x320.jpg",
-  "loc": [
-   51.450711,
-   -0.219601
-  ],
-  "station": {
-   "name": "East Putney",
-   "kind": "Tube",
-   "walk": 17
-  },
-  "not_same": [
-   "onthemarket-18863172",
-   "onthemarket-20760282",
-   "openrent-3112998"
-  ],
-  "commute": {
-   "lcp": 66,
-   "tritax": 64,
-   "q5": 55,
-   "wentworth": 42
-  },
-  "checked": "2026-12-05",
-  "furnished": "part"
  },
  {
   "id": "rightmove-95423547",
@@ -35881,80 +35873,6 @@
    "why": "Advert taken down on Rightmove",
    "checked": "2026-12-05"
   }
- },
- {
-  "id": "onthemarket-20760282",
-  "title": "Putney, London, SW15",
-  "area": "Putney",
-  "rent": 3600,
-  "beds": 4,
-  "baths": 1,
-  "available": "2027-01-01",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/20760282/",
-  "links": [
-   "https://www.onthemarket.com/details/20760282/",
-   "https://www.openrent.co.uk/3112998",
-   "https://www.zoopla.co.uk/to-rent/details/74773767/"
-  ],
-  "source": "alert",
-  "added": "2026-11-16",
-  "added_at": "2026-11-16T01:14Z",
-  "notes": [
-   "From an email on 2026-11-16: New properties in London (drawn area)",
-   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London",
-   "Same house as openrent-3112998 by its photos; merged (02 Dec).",
-   "From an email on 2026-11-16: New listings: 6 new properties to rent in Putney",
-   "Same house as zoopla-74773767 by its photos; merged (02 Dec)."
-  ],
-  "prices": [
-   [
-    "2026-11-16",
-    3600,
-    "onthemarket"
-   ],
-   [
-    "2026-11-16",
-    3600,
-    "openrent"
-   ],
-   [
-    "2026-11-16",
-    3600,
-    "zoopla"
-   ],
-   [
-    "2026-11-17",
-    3600,
-    "zoopla"
-   ]
-  ],
-  "photos_seen": [
-   "http://media.onthemarket.com/properties/20760282/1658818979/image-0-480x320.jpg"
-  ],
-  "photo": "http://media.onthemarket.com/properties/20760282/1658818979/image-0-480x320.jpg",
-  "loc": [
-   51.450703,
-   -0.21967
-  ],
-  "station": {
-   "name": "East Putney",
-   "kind": "Tube",
-   "walk": 17
-  },
-  "not_same": [
-   "onthemarket-18863172",
-   "onthemarket-20742584"
-  ],
-  "commute": {
-   "lcp": 66,
-   "tritax": 64,
-   "q5": 56,
-   "wentworth": 43
-  },
-  "checked": "2026-12-05",
-  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20767295",
@@ -36850,66 +36768,8 @@
    "q5": 47,
    "wentworth": 38
   },
-  "checked": "2026-12-05"
- },
- {
-  "id": "onthemarket-20778647",
-  "title": "Arcadian Place, Southfields, London, SW18",
-  "area": "Southfields",
-  "rent": 3450,
-  "beds": 4,
-  "baths": null,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/20778647/",
-  "links": [
-   "https://www.onthemarket.com/details/20778647/",
-   "https://www.rightmove.co.uk/properties/95608572"
-  ],
-  "source": "alert",
-  "added": "2026-11-18",
-  "added_at": "2026-11-18T12:48Z",
-  "notes": [
-   "From an email on 2026-11-18: New properties in London (drawn area)"
-  ],
-  "prices": [
-   [
-    "2026-11-18",
-    3450,
-    "onthemarket"
-   ],
-   [
-    "2026-11-18",
-    3450,
-    "rightmove"
-   ]
-  ],
-  "photos_seen": [
-   "http://media.onthemarket.com/properties/20778647/1659336329/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/7bf813e33/95608572/7bf813e33fd0cf15631ec2789338fc7f_max_296x197.jpeg"
-  ],
-  "photo": "http://media.onthemarket.com/properties/20778647/1659336329/image-0-480x320.jpg",
-  "loc": [
-   51.447338,
-   -0.207561
-  ],
-  "station": {
-   "name": "Southfields",
-   "kind": "Tube",
-   "walk": 3
-  },
-  "not_same": [
-   "onthemarket-20630963"
-  ],
-  "commute": {
-   "lcp": 52,
-   "tritax": 50,
-   "q5": 46,
-   "wentworth": 44
-  },
   "checked": "2026-12-05",
-  "furnished": "furnished"
+  "furnished": "unfurnished"
  },
  {
   "id": "zoopla-74798404",
@@ -36964,7 +36824,8 @@
    "q5": 50,
    "wentworth": 41
   },
-  "checked": "2026-12-05"
+  "checked": "2026-12-05",
+  "furnished": "either"
  },
  {
   "id": "zoopla-74796157",
@@ -38926,16 +38787,14 @@
    "kind": "Rail",
    "walk": 15
   },
-  "not_same": [
-   "zoopla-68271860"
-  ],
   "commute": {
    "lcp": 55,
    "tritax": 53,
    "q5": 49,
    "wentworth": 48
   },
-  "checked": "2026-12-05"
+  "checked": "2026-12-05",
+  "furnished": "furnished"
  },
  {
   "id": "onthemarket-20827203",
@@ -39407,58 +39266,6 @@
   }
  },
  {
-  "id": "openrent-3127601",
-  "title": "Lexton Gardens, SW12",
-  "area": "SW12",
-  "rent": 4500,
-  "beds": 5,
-  "baths": 2,
-  "available": "2026-11-30",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.openrent.co.uk/3127601",
-  "links": [
-   "https://www.openrent.co.uk/3127601"
-  ],
-  "source": "alert",
-  "added": "2026-11-27",
-  "added_at": "2026-11-27T17:36Z",
-  "notes": [
-   "From an email on 2026-11-27: New properties found for your search: Wandsworth, London"
-  ],
-  "prices": [
-   [
-    "2026-11-27",
-    4500,
-    "openrent"
-   ]
-  ],
-  "photos_seen": [
-   "https://imagescdn.openrent.co.uk/listings/3127601/o_1k8ep5h9st9frna13jbupv1rb68.JPG"
-  ],
-  "photo": "https://imagescdn.openrent.co.uk/listings/3127601/o_1k8ep5h9st9frna13jbupv1rb68.JPG",
-  "loc": [
-   51.4444967,
-   -0.132011
-  ],
-  "station": {
-   "name": "Streatham Hill",
-   "kind": "Rail",
-   "walk": 12
-  },
-  "commute": {
-   "lcp": 52,
-   "tritax": 50,
-   "q5": 49,
-   "wentworth": 55
-  },
-  "checked": "2026-12-04",
-  "furnished": "either",
-  "not_same": [
-   "zoopla-73897773"
-  ]
- },
- {
   "id": "onthemarket-20835580",
   "title": "Statham House, Stewarts Road,Battersea, Wandsworth, London,SW8",
   "area": "Battersea",
@@ -39888,7 +39695,7 @@
   "id": "onthemarket-20850151",
   "title": "Smeaton Road, London SW18, SW18 5JH",
   "area": "Wandsworth",
-  "rent": 3900,
+  "rent": 3800,
   "beds": 4,
   "baths": 3,
   "available": "2027-02-01",
@@ -39898,14 +39705,22 @@
   "links": [
    "https://www.onthemarket.com/details/20850151/",
    "https://www.rightmove.co.uk/properties/96026505",
-   "https://www.zoopla.co.uk/to-rent/details/74898077/"
+   "https://www.zoopla.co.uk/to-rent/details/74898077/",
+   "https://www.openrent.co.uk/3131471",
+   "https://www.zoopla.co.uk/to-rent/details/74920382/",
+   "https://www.onthemarket.com/details/20870322/"
   ],
   "source": "sweep",
   "added": "2026-12-01",
   "added_at": "2026-12-01T18:11Z",
   "checked": "2026-12-05",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Prices differ across sites: £3,900 vs £3,800. Showing the lower; see price history.",
+   "From an email on 2026-12-03: New properties found for your search: Wandsworth, London",
+   "Same house as openrent-3131471: by its photos; merged (05 Dec).",
+   "From an email on 2026-12-04: New listings: 3 new properties to rent in Putney",
+   "Same house as zoopla-74920382: by its photos; merged (05 Dec)."
   ],
   "prices": [
    [
@@ -39915,6 +39730,21 @@
    ],
    [
     "2026-12-01",
+    3900,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    3800,
+    "openrent"
+   ],
+   [
+    "2026-12-04",
+    3900,
+    "zoopla"
+   ],
+   [
+    "2026-12-05",
     3900,
     "onthemarket"
    ]
@@ -40713,106 +40543,6 @@
    "wentworth": 43
   },
   "checked": "2026-12-05"
- },
- {
-  "id": "openrent-3131471",
-  "title": "Smeaton Road, SW18",
-  "area": "SW18",
-  "rent": 3800,
-  "beds": 4,
-  "baths": 3,
-  "available": "2027-01-27",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.openrent.co.uk/3131471",
-  "links": [
-   "https://www.openrent.co.uk/3131471"
-  ],
-  "source": "alert",
-  "added": "2026-12-03",
-  "added_at": "2026-12-03T17:23Z",
-  "notes": [
-   "From an email on 2026-12-03: New properties found for your search: Wandsworth, London"
-  ],
-  "prices": [
-   [
-    "2026-12-03",
-    3800,
-    "openrent"
-   ]
-  ],
-  "photos_seen": [
-   "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG"
-  ],
-  "photo": "https://imagescdn.openrent.co.uk/listings/3131471/o_1k8rq4ncv14hd1ah61stcr61tjr0.JPG",
-  "loc": [
-   51.4482389,
-   -0.2009595
-  ],
-  "station": {
-   "name": "Southfields",
-   "kind": "Tube",
-   "walk": 8
-  },
-  "commute": {
-   "lcp": 55,
-   "tritax": 54,
-   "q5": 51,
-   "wentworth": 45
-  },
-  "checked": "2026-12-04"
- },
- {
-  "id": "zoopla-74920382",
-  "title": "Smeaton Road, London SW18",
-  "area": "SW18",
-  "rent": 3900,
-  "beds": 4,
-  "baths": 3,
-  "available": "2027-02-01",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.zoopla.co.uk/to-rent/details/74920382/",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74920382/",
-   "https://www.onthemarket.com/details/20870322/"
-  ],
-  "source": "alert",
-  "added": "2026-12-04",
-  "added_at": "2026-12-04T10:17Z",
-  "notes": [
-   "From an email on 2026-12-04: New listings: 3 new properties to rent in Putney"
-  ],
-  "prices": [
-   [
-    "2026-12-04",
-    3900,
-    "zoopla"
-   ],
-   [
-    "2026-12-05",
-    3900,
-    "onthemarket"
-   ]
-  ],
-  "loc": [
-   51.4482389,
-   -0.2009595
-  ],
-  "station": {
-   "name": "Southfields",
-   "kind": "Tube",
-   "walk": 8
-  },
-  "commute": {
-   "lcp": 55,
-   "tritax": 54,
-   "q5": 51,
-   "wentworth": 45
-  },
-  "checked": "2026-12-05",
-  "photo": "https://media.onthemarket.com/properties/20870322/1662536521/image-0-1024x1024.png",
-  "furnished": "part"
  },
  {
   "id": "zoopla-71419260",

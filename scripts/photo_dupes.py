@@ -11,8 +11,13 @@ photos by difference hash, so a resized or recompressed copy of the same photo s
 
 - 3+ photos in common, or 2 when the smaller gallery has 4 or fewer: the same house, merged into the
   home added first (dedupe.absorb).
-- Both galleries have 4+ photos and at most 1 in common (a shared street or building shot): different
-  houses, recorded in both homes' `not_same` so they're never compared or merged again.
+- Both galleries have 4+ photos and at most 1 in common (a shared street or building shot), on different
+  streets: different houses, recorded in both homes' `not_same` so they're never compared or merged again.
+- On the same street, different photos prove nothing: a second agent, or a relist, brings its own photo
+  shoot (Colebrook Close was listed by three agents with three sets of photos). So a "tight twin" (same
+  beds, rent within £50, same street within 200 m, or pins within 60 m when one advert has no street) is
+  merged even though the photos differ or can't be read; a same-street pair further apart in rent is left
+  undecided. To keep two such homes apart, put each id in the other's `not_same` by hand.
 - A gallery that can't be read (Zoopla and OpenRent block GitHub): the photo from the alert email
   (`photos_seen`, saved by ingest_alerts.py) counts when it's near-identical to one of the other home's
   photos and the rents are within £50. One photo is never enough to call two homes different.
@@ -47,12 +52,20 @@ def gallery(url, html):
     """Up to MAX_PHOTOS small photo URLs from an advert page, one per photo, in page order."""
     html = html.replace("\\u002F", "/").replace("\\/", "/")
     site = site_of(url)
+    # Rightmove and OnTheMarket: only this advert's own photos (a removed advert's page shows other homes
+    # instead, and every page has a "similar homes" strip), and whatever the format (some galleries are .png).
+    own = (re.search(r"/(?:properties|details)/(\d+)", url) or [None, ""])[1]
     if site == "rightmove":
-        found = [f"https://media.rightmove.co.uk/dir/property-photo/{a}/{b}/{c}_max_476x317.jpeg" for a, b, c in
-                 re.findall(r"media\.rightmove\.co\.uk/(?:dir/)?property-photo/(\w+)/(\d+)/(\w+?)(?:_max_\d+x\d+)?\.jpe?g", html)]
+        found = [f"https://media.rightmove.co.uk/dir/property-photo/{a}/{b}/{c}_max_476x317.{'png' if ext == 'png' else 'jpeg'}"
+                 for a, b, c, ext in
+                 re.findall(r"media\.rightmove\.co\.uk/(?:dir/)?property-photo/(\w+)/(\d+)/(\w+?)(?:_max_\d+x\d+)?\.(jpe?g|png)", html)
+                 if b == own]
     elif site == "onthemarket":
-        found = [f"https://media.onthemarket.com/properties/{p}/image-{n}-480x320.jpg" for p, n in
-                 re.findall(r"media\.onthemarket\.com/properties/(\d+/\d+)/image-(\d+)-", html)]
+        found = [f"https://media.onthemarket.com/properties/{p}/image-{n}-480x320.webp" for p, n in
+                 re.findall(r"media\.onthemarket\.com/properties/(\d+/\d+)/image-(\d+)-", html)
+                 if p.split("/")[0] == own]
+        if not found:
+            return []  # no photos of its own: never fall back to the page's og:image (another home's)
     elif site == "zoopla":
         found = [f"https://lid.zoocdn.com/u/480/360/{h}.jpg" for h in re.findall(r"lid\.zoocdn\.com/u/\d+/\d+/(\w{40})\.jpg", html)]
     elif site == "openrent":
@@ -168,6 +181,20 @@ def candidates(listings):
 
 
 VAGUE_DAYS = 14
+TWIN_RENT = 50      # a tight twin's rents are this close,
+TWIN_STREET_M = 200  # its pins this close when both adverts name the same street,
+TWIN_PIN_M = 60     # and this close when one advert has no street at all ("Putney, London, SW15")
+
+
+def tight_twin(a, b):
+    """Two adverts so alike that they're one home even when the photos differ: see the module docstring."""
+    if not a.get("beds") or a.get("beds") != b.get("beds") or abs(a["rent"] - b["rent"]) > TWIN_RENT:
+        return False
+    sa, sb = street(a.get("title")), street(b.get("title"))
+    gap = metres(a["loc"], b["loc"]) if a.get("loc") and b.get("loc") else None
+    if sa and sb:
+        return sa == sb and (gap is None or gap <= TWIN_STREET_M)
+    return gap is not None and gap <= TWIN_PIN_M
 
 
 def district(home):
@@ -209,12 +236,17 @@ def main(dry, path=LISTINGS):
                 # (each home's email photo against the OTHER home's photos: against its own gallery it always matches)
                 if (sa and common(sa, (hb or []) + sb, SINGLE_BITS)) or (sb and common(sb, (ha or []) + sa, SINGLE_BITS)):
                     result = "same"
+            why = "by its photos"
+            if result != "same" and tight_twin(a, b):
+                result, why = "same", "same street, beds and rent (another agent's or a relisted advert)"
+            elif result == "different" and street(a.get("title")) and street(a.get("title")) == street(b.get("title")):
+                result = None  # same street, rents further apart: a different photo shoot proves nothing
             label = f"{b['id']} ({b['title'][:35]}) / {a['id']} ({a['title'][:35]})"
             if result == "same":
                 absorb(a, b, False)
                 if not street(a.get("title")) and street(b.get("title")):  # "London SW17" + "Hereward Road"
                     a["title"] = b["title"]
-                a.setdefault("notes", []).append(f"Same house as {b['id']} by its photos; merged ({dt.date.today():%d %b}).")
+                a.setdefault("notes", []).append(f"Same house as {b['id']}: {why}; merged ({dt.date.today():%d %b}).")
                 gone_ids.add(b["id"])
                 merged.append(label)
             elif result == "different":
@@ -228,7 +260,7 @@ def main(dry, path=LISTINGS):
         json.dump(cache, open(CACHE, "w", encoding="utf-8"), indent=0, sort_keys=True)
     if not dry:
         json.dump(listings, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
-    for title, rows in (("merged (same photos)", merged), ("different houses", split), ("couldn't tell", unsure)):
+    for title, rows in (("merged (same house)", merged), ("different houses", split), ("couldn't tell", unsure)):
         for row in rows:
             print(f"  {title}: {row}")
     print(f"photo check: {len(merged)} merged, {len(split)} marked different, {len(unsure)} couldn't tell")

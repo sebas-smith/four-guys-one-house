@@ -233,9 +233,18 @@ def main():
     assert pd.judge(["0000000000000000", "ffffffffffffffff", "00000000ffffffff", "ffffffff00000000"],
                     ["0f0f0f0f0f0f0f0f", "f0f0f0f0f0f0f0f0", "00ff00ff00ff00ff", "ff00ff00ff00ff00"]) == "different"
     assert pd.judge(["0000000000000000"], ["0f0f0f0f0f0f0f0f"]) is None  # too few photos to say
-    assert pd.gallery(rm, '"https://media.rightmove.co.uk/dir/property-photo/ab1/95291706/cd2_max_135x100.jpeg" '
-                          '"https://media.rightmove.co.uk/property-photo/ab1/95291706/cd2.jpeg"') == \
-        ["https://media.rightmove.co.uk/dir/property-photo/ab1/95291706/cd2_max_476x317.jpeg"]
+    # only the advert's own photos (not the "similar homes" strip), whether .jpeg or .png
+    got = pd.gallery(rm, '"https://media.rightmove.co.uk/dir/property-photo/ab1/90369216/cd2_max_135x100.jpeg" '
+                         '"https://media.rightmove.co.uk/property-photo/ab1/90369216/cd2.jpeg" '
+                         '"https://media.rightmove.co.uk/property-photo/ef3/90369216/ef3.png" '
+                         '"https://media.rightmove.co.uk/property-photo/zz9/11111111/zz9.jpeg"')
+    assert got == ["https://media.rightmove.co.uk/dir/property-photo/ab1/90369216/cd2_max_476x317.jpeg",
+                   "https://media.rightmove.co.uk/dir/property-photo/ef3/90369216/ef3_max_476x317.png"], got
+    otm_page = ('"https://media.onthemarket.com/properties/5/99/image-0-1024x1024.png" '
+                '"https://media.onthemarket.com/properties/7/88/image-0-480x320.jpg"')
+    assert pd.gallery("https://www.onthemarket.com/details/5/", otm_page) == ["https://media.onthemarket.com/properties/5/99/image-0-480x320.webp"]
+    # a removed advert's page shows other homes: none of them are its photos, og:image included
+    assert pd.gallery("https://www.onthemarket.com/details/6/", otm_page + '<meta property="og:image" content="https://x/y.jpg">') == []
     # each listing's photo from its email card (Zoopla's checked against the real adverts, 10 Nov)
     for name, portal, pid, want in [("zoopla_new", "zoopla", "74612934", "f77d7c2bc0e281276849441b59b418956bd5a79d.jpg"),
                                     ("zoopla_new", "zoopla", "72461747", "d147eb46e72a9420c802e55f23842357bf590c84.jpg"),
@@ -397,6 +406,15 @@ def test_check_live():
         assert cl.furnish_word(words) == want, (words, cl.furnish_word(words))
     assert cl.furnishing("https://www.zoopla.co.uk/to-rent/details/1/", 'x\\"furnishedState\\":\\"unfurnished\\"') == "unfurnished"
     assert cl.furnishing("https://www.openrent.co.uk/1234567", "<td>Furnishing</td>  <td>Furnished</td>") == "furnished"
+    # the portal's field is empty or "Ask agent": the advert's own tags, bullets and description still count
+    ask = "Furnish type: </dt><dd>Ask agent</dd>"
+    assert cl.furnishing(rm.format(1), ask) is None
+    assert cl.furnishing(rm.format(1), ask + "<div>two bathrooms and private garden. Property comes furnished.</div>") == "furnished"
+    assert cl.furnishing(rm.format(1), ask + "<div>Offered part-furnished, available now</div>") == "part"
+    assert cl.furnishing("https://www.zoopla.co.uk/to-rent/details/1/", '"furnished_state":""<span>Furnished/unfurnished ~ available 10th</span>') == "either"
+    assert cl.furnishing("https://www.zoopla.co.uk/to-rent/details/1/", '<span class="attributeText">Furnished</span>') == "furnished"
+    assert cl.furnishing("https://www.onthemarket.com/details/1/", '"furnished":null Available Now<br/>Unfurnished<br/>Holding Deposit') == "unfurnished"
+    assert cl.furnishing(rm.format(1), ask + '"UFURNISH_SHOPPABLE" <a>Furnished lettings in London</a> beautifully furnished throughout') is None
     assert cl.furnishing("https://www.foxtons.co.uk/properties-to-rent/w12/chpk1", '"furnished":"Semi","priceFrom"') == "part"
     assert cl.furnished(["furnished", None, "unfurnished"]) == "either" and cl.furnished([None]) is None
     assert ia.excluded("Portland Road, Tottenham, Haringey, London, N15") and ia.excluded("Grove Park Road, London N15")
@@ -441,7 +459,8 @@ def test_photo_dupes():
     # A's email photo matches A's own gallery, which must not count as a match with B.
     a = {"id": "onthemarket-7", "title": "Colebrook Close, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-12",
          "links": ["https://www.onthemarket.com/details/7/"], "photos_seen": ["https://x/a.jpg"]}
-    b = {"id": "zoopla-8", "title": "Colebrook Close, SW15", "rent": 3600, "beds": 4, "status": "new", "added": "2026-11-16",
+    # (B's beds aren't known, so the pair isn't a tight twin, which would merge whatever the photos.)
+    b = {"id": "zoopla-8", "title": "Colebrook Close, SW15", "rent": 3600, "beds": None, "status": "new", "added": "2026-11-16",
          "links": ["https://www.zoopla.co.uk/to-rent/details/8/"]}
     import json
     import tempfile
@@ -457,6 +476,32 @@ def test_photo_dupes():
         finally:
             pd.CACHE, pd.advert_hashes, pd.image_hash = real
         assert len(json.load(open(f, encoding="utf-8"))) == 2, "merged a home with a different one on its own email photo"
+    # Tight twins: one home listed by two agents, each with its own photo shoot (Colebrook Close, 5 Dec).
+    c1 = {"id": "onthemarket-10", "title": "Colebrook Close, Putney, SW15 3HZ", "rent": 3600, "beds": 4, "loc": [51.45048, -0.21915]}
+    c2 = dict(c1, id="onthemarket-11", title="Colebrook Close, Putney, SW15", loc=[51.450711, -0.219601])
+    vague = dict(c1, id="onthemarket-12", title="Putney, London, SW15", loc=[51.450703, -0.21967])
+    assert pd.tight_twin(c1, c2) and pd.tight_twin(c1, vague) and pd.tight_twin(c2, vague)
+    assert not pd.tight_twin(c1, dict(c2, rent=3700))                      # Deeside Road: 100 apart, left undecided
+    assert not pd.tight_twin(c1, dict(c2, beds=5)) and not pd.tight_twin(c1, dict(c2, beds=None))
+    assert not pd.tight_twin(c1, dict(c2, loc=[51.4560, -0.2196]))         # same street name, 600 m away
+    assert not pd.tight_twin(c1, dict(c2, title="Everington Street, W6"))  # two streets, however close the pins
+    assert not pd.tight_twin(c1, dict(vague, loc=[51.4515, -0.2196]))      # no street and 110 m away
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "l.json"
+        homes = [dict(h, status="new", added="2026-11-1%d" % i, links=["https://www.onthemarket.com/details/1%d/" % i])
+                 for i, h in enumerate([c1, c2, dict(c2, id="onthemarket-13", rent=3700)])]
+        json.dump(homes, open(f, "w", encoding="utf-8"))
+        real = pd.CACHE, pd.advert_hashes
+        pd.CACHE = Path(d) / "photos.json"
+        shoots = {"10": ["0000000000000000"] * 5, "11": ["ffffffffffffffff"] * 5, "12": ["00ff00ff00ff00ff"] * 5}
+        pd.advert_hashes = lambda u, cache: shoots[u.rstrip("/")[-2:]]
+        try:
+            pd.main(False, f)
+        finally:
+            pd.CACHE, pd.advert_hashes = real
+        left = json.load(open(f, encoding="utf-8"))
+        assert [h["id"] for h in left] == ["onthemarket-10", "onthemarket-13"], [h["id"] for h in left]  # the twin merged
+        assert not any(h.get("not_same") for h in left), "same street, different photos: undecided, never 'different'"
 
 
 if __name__ == "__main__":

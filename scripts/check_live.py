@@ -186,7 +186,25 @@ def furnishing(url, html):
         return m and {"no": "unfurnished", "semi": "part", "part": "part", "yes": "furnished", "full": "furnished",
                       "flexible": "either", "either": "either"}.get(m.group(1).lower())
     m = FURNISH.get(site) and re.search(FURNISH[site], html, re.I)
-    return furnish_word(m.group(1)) if m else None
+    word = furnish_word(m.group(1)) if m else None
+    if word or site not in FURNISH:
+        return word
+    # The portal's own field is empty or "Ask agent", but the advert still says: as a feature tag or bullet
+    # (Zoopla's "Furnished" tag, "Furnished/unfurnished ~ available 18th of February") or in the description
+    # ("offered fully furnished"). Only wording about this home: a tag or bullet that starts with the word, or
+    # the word after offered/available/let/provided.
+    for rx in FURNISH_SAID:
+        m = re.search(rx, html, re.I)
+        if m:
+            return furnish_word(m.group(1))
+    return None
+
+
+_F = r"(?:fully |part(?:ly|ially)?[ -]?|semi[ -]?|un)?furnished(?:\s*(?:or|/|and)\s*(?:part[ -]?|un)?furnished)?"
+FURNISH_SAID = [
+    r"(?:<li[^>]*>|<span[^>]*>|<p[^>]*>|<br ?/?>|\\n|\n)\s*(?:-|•|\*)?\s*(" + _F + r")\b(?![^<]{0,30}\b(?:option|negotiable|by (?:arrangement|negotiation)))",
+    r"\b(?:offered|available|let|provided|supplied|comes?|rented)\s+(?:either\s+|as\s+)?(" + _F + r")\b",
+]
 
 
 def furnished(said):

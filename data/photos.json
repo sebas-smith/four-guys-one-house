@@ -188,843 +188,101 @@
 "https://www.onthemarket.com/details/10566174/": {
 "hashes": [
 "f3539929294bde9e",
-"67c76d2bf2262636",
+"67c76d2bf2262637",
 "5933276666627b7b",
 "048dcdcdd2618f1f",
 "4d8db282bce4f7e7",
 "6f3e85a596b13174",
 "24ccacbcf0cc2c4c",
 "326466ec8d4f7327",
-"1921197172f28b26",
-"1921197172f28b26",
+"1901197172f28b26",
+"1901197172f28b26",
 "f372f362a3b33038",
-"9f76717759d98ddc"
+"9f5e717759d98ddd"
 ],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/12219314/": {
-"hashes": [
-"f0600b8646200c4e",
-"3e9c9a181a1ada78",
-"c6a3e36363646663",
-"751ddb5b4b1b3ad1",
-"37161c156565790d",
-"c75d69e6c18cccad",
-"2f8d092d37132f6b",
-"351bcb1b13602731",
-"6cec8059bd8d0f13",
-"e43d0c3d3539bd37",
-"8dcdecd54164e426",
-"b11787c94d636109"
-],
-"read": "2026-11-27"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/13243862/": {
 "hashes": [
 "3b7cc414d26b90f9",
-"04060b4bca859717"
+"04060b4bca859757"
 ],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/15240088/": {
-"hashes": [
-"73367cc8d852119a",
-"3e1f1a8b9f9a1a1f",
-"270d9d0d0d1378ee",
-"1183c66ac64b2c26",
-"3b8f9eb69c7c3360",
-"8d4931b3b3ab9b83",
-"8583c6c79b2dcf97",
-"079b9b1b1b436160",
-"89792514938184ab",
-"3883b0f8f0dafc8c",
-"b414529aeaaa2a24"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/15369481/": {
-"hashes": [
-"1c058b1bbacb0e0e",
-"410b132e2a363747",
-"bb8e165e180c050c",
-"0f93339387833b3f",
-"0f67a7a33b676e8e",
-"6e6c6c6e66676564",
-"0111191909093531",
-"6f27172626252521",
-"8f67470f1777ce0f",
-"cc6c4e6f6f6f61cc",
-"1f31715133c9983f",
-"3d7e3939290e0f0f"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/15581944/": {
-"hashes": [
-"46263696b090840c",
-"d8716bc8cf63f2d9",
-"39390b963393222b",
-"87870307c727f0d8",
-"4f171717955d7832",
-"e4f4f87098f8f0ed",
-"3b2b22340c18989a",
-"d0d3d3e7d5d6bebc",
-"d3d3d3575323c243",
-"3353531333332f99",
-"1d3f3e3d8dcceced",
-"e4f4f87098f8f0ed"
-],
-"read": "2026-11-10"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/15776036/": {
 "hashes": [
 "3883b0f8f0dafc8c",
 "1b41636561723603",
-"c8c94959d9f86d8d",
+"c8c94959d9f86c8d",
 "6c2d3939a9a9220f",
 "98d8d8d8989958d8",
 "6c6c767656737373",
-"a7a3a3a3a3c7c7c1",
-"98d8d8d8989958d8",
+"a7a3a3a3a3c7c3c1",
+"9ad8d8d8989958d8",
 "3c8ccccccc9c3919"
 ],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/16222723/": {
-"hashes": [
-"0f0323272b3bc02e",
-"7e5549393aea6b49",
-"4e3c949e377e1b3b",
-"3d3d3d3d1d3bf9cb",
-"8141414141d1d1c9",
-"6c36939b279e1b33",
-"0e7c34141470d414",
-"8f83a3a7a5c9d836",
-"9d99994989c9c1c1",
-"47676733231377c5",
-"073c3c3c3c3876c2",
-"0f3f1b1b131974c6"
-],
-"read": "2026-11-18"
-},
-"https://www.onthemarket.com/details/16589505/": {
-"hashes": [
-"246069686aa9cfcc",
-"1d39535329198381",
-"070d3332b3e9666c",
-"0767336533333131",
-"c10f3c2524298d99",
-"0787b39594901c0c",
-"07357f5e5d5b6343",
-"0f2618183838cdce",
-"704f6c6561f1a511",
-"2733b3b3b12f0627"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/17394532/": {
-"hashes": [
-"6cd8d23a91b23e16",
-"75099f13184b0bc7",
-"673f3f3f2f3bf933",
-"7faf5f5f3f9f3f73",
-"c6e6260f4f3272fa"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/17937659/": {
-"hashes": [
-"0e8ccc5df34363e5",
-"3efadadeb6c71313",
-"130555a5ad8c90b0",
-"0f26a28663497039",
-"2e4da58d5c4ae3c7",
-"9193d35365b7db97",
-"496c647438755659"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/18198277/": {
-"hashes": [
-"4c4c344474308e27",
-"e2e7c9eecec6e1f1",
-"0fcd2c1e1e66f71b",
-"1997a6b69f696c36",
-"1f1c376747b767c7",
-"cbcf4b5f4d75d309",
-"2f33373737397d71",
-"1d467656763a1f73",
-"0f4d15656599e7cb"
-],
-"read": "2026-11-23"
-},
-"https://www.onthemarket.com/details/18735490/": {
-"hashes": [
-"330f4f4b5f534f8f",
-"5fb3abcbcb638d1d",
-"878dcdcdc5c4ccbc",
-"cbcfcbcbedccd8d8",
-"050c2d25cdcdc705",
-"0f0e9c8c8dc9dd1e",
-"0707262e2e2d2506",
-"9fc6c6c6c69c9c3e",
-"0f0dc94d4d05c98d",
-"239fe246d26a5667",
-"8fcfcacccdc6c789",
-"4c2bb39393971313"
-],
-"read": "2026-11-17"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/18863172/": {
 "hashes": [
-"c6ccd13137528c4d",
+"c6ccd13337528c4d",
 "8143435b3386c626",
 "1b1b8b4b024bc946",
-"329ba7b6b61e1a93",
+"329bb7b6b61e1a93",
 "070d69692a2a343c",
 "5dfbb3b33119cbcb",
-"9d9ddef5a519017b"
+"9d9ddef5a519117b",
+"e5a644d252a4c388"
 ],
-"read": "2026-11-12"
-},
-"https://www.onthemarket.com/details/19039243/": {
-"hashes": [
-"47071a1a8a89093d",
-"0b27363674f6b777",
-"3e1fb5b19a9f3770",
-"0d0e999c95171b3b",
-"0d19991999cfcf6d",
-"830d030bc9c92386",
-"2973336f7373b333",
-"08084020001c1c9c",
-"37b7179767476340",
-"3883b0f8f0dafc8c",
-"0e8ccc5df34363e5"
-],
-"read": "2026-11-11"
-},
-"https://www.onthemarket.com/details/19482009/": {
-"hashes": [
-"6c362638799d9319",
-"99b9a9a93979b53d",
-"27d3d33353cb5c46",
-"0dc9cbc9c9e4ac33",
-"161a1a1a12636607",
-"ac1c0c1c1cdc5e56",
-"97191c1c1c1e1e9e",
-"676f6b6b5b5b4b4b",
-"071a3232c2a35d7b",
-"071d1d1d14101836",
-"27675243d7494eee"
-],
-"read": "2026-12-01"
-},
-"https://www.onthemarket.com/details/19773630/": {
-"hashes": [
-"4c343a37391b3b71",
-"8fc7c3c7c38f062f",
-"131f9f935b4e2d35",
-"0005303030948692",
-"0f0f0b83984e0f37",
-"1399a12125a77a56",
-"0c31616131656360",
-"0f9fe767679999d9",
-"7f3fcfcfcf276176",
-"1f9ffbfbfb7bce3e",
-"4d3f8696966ece87",
-"1f17c7cf87931b1b"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/19817340/": {
-"hashes": [
-"d38fa7e593236973",
-"0f0e76d676395bc7",
-"07875b5b5b99b083",
-"31631c3430648606",
-"d38fa7e3839d8f03",
-"1b27a0b5ace682eb",
-"178eb1b5d19e8f53",
-"3c33591b0bcb7b66",
-"0f0e76d61628f8be",
-"010f0d4ad3ce373e",
-"301bae8f6e0e0d0e",
-"3c33195a1b497f7f"
-],
-"read": "2026-11-24"
-},
-"https://www.onthemarket.com/details/19898236/": {
-"hashes": [
-"3336584b6b6f67c7",
-"7a899d9e9a929c24",
-"b99b8d2d8dcdcc8e",
-"4607272323272343",
-"9e9ccee6e0c69e37",
-"67734d4d4c494b4d",
-"7ffaf2dc1c2c4c48"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/19972217/": {
-"hashes": [
-"f1d1232c2c3cad23",
-"1989981c2d98b8e1",
-"8f2f3a3d37623f79",
-"29733bb1b435a53c",
-"1973321b73dd1726",
-"47173b1b199aac8c",
-"ad37266cee262c4c",
-"710783c3c493983e",
-"370f3b2b2b2363af",
-"230f1332b368cc98",
-"576434646533e18c",
-"151e0b154c7a9124"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20146250/": {
-"hashes": [
-"73367cc8d852119a",
-"1183c66ac64b2ca6",
-"8583c6c79b2dcf97",
-"3b8f9eb69cfc3360",
-"3e1f1a8b8f9a1a1f",
-"270d9d0d0d13787e",
-"8d4931b3b32b9b93",
-"079b9b1b19436160",
-"89792514938184ba",
-"350f879b9d9cb838"
-],
-"read": "2026-11-13"
-},
-"https://www.onthemarket.com/details/20184337/": {
-"hashes": [
-"e76fa4e466666ce0",
-"034246d7773c6446",
-"4347091c5c2e38f1",
-"2f4e733c3c6bcb63",
-"274c49123b072e1f",
-"4c60f5f5a9b3130d",
-"743416d6521236a6",
-"666465ddb0d4d0f0",
-"bcd9d1336c7a793e"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20205412/": {
-"hashes": [
-"2f43ca44c59f9f9b",
-"00270d2d2e2a4d00",
-"004b1717bb286e00",
-"0123341c1c330787",
-"8692440c75859f1b",
-"0e0e0e0e0e0c140c",
-"0e0e0e06060c0c0e",
-"ff3f24d092dab0e3",
-"0bcf6767f18c9727",
-"ccd0f1f1e9497839",
-"6c6c6068e8e8e4c0",
-"07501158c4c9c9e3"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20251327/": {
-"hashes": [
-"4f5d5e1c3e371f7f",
-"09031b03ccccc6c6",
-"1f0f4747474b0f4f",
-"0306060b011d32f3",
-"1e46a643c3024c06",
-"061d1b1b1b1c1719",
-"49697959595b59d9",
-"6f2f2f2f2f2f2f6f",
-"0d0d151711537171",
-"021b0b0b0b1b1b1b",
-"0f271713193c3e5d",
-"1f97a7b333372f47"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20266565/": {
-"hashes": [
-"73bcfc74a6b6e64e",
-"7f198494d4648468",
-"ff3e965455d71521",
-"677c6860b04cf138",
-"3ecd63e3c3d38b1b"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20306454/": {
-"hashes": [
-"8ba2646c2c2d3626",
-"f1e2e6d66656163e",
-"dbe753b0b4bcb0b9",
-"3991f37131e0c168",
-"0d0d14353434f4ec",
-"0f8d696d6d35f9cc",
-"ab3707078e075b93",
-"c04d9a9adadad233"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20376299/": {
-"hashes": [
-"6b6b0f2e2e4f570f",
-"631747534f0e0f03",
-"0402038ccc8c8f33",
-"d3cf624ae2a29d9d",
-"3f3f1f1e16d91b19",
-"0304ccacacbc8c03",
-"18996f79670f066e",
-"11330a0810d00a23",
-"c3d7979b9aa2a74f",
-"3f9d5d79ac9b9938",
-"03c6f3635676c6c7",
-"8f67331717132327"
-],
-"read": "2026-11-16"
-},
-"https://www.onthemarket.com/details/20397950/": {
-"hashes": [
-"cfa7369e9c2e260e",
-"363634367e0e1f1d",
-"07330e94c1091111",
-"370f7fcfcfc3d99d",
-"06063636b6960e0e",
-"071513171b5b2f33",
-"1c85018dda5f1f1f",
-"899b8d9792d60869",
-"ad26c6f561192d4b"
-],
-"read": "2026-11-16"
-},
-"https://www.onthemarket.com/details/20406560/": {
-"hashes": [
-"f6969796bb2b4f03"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20427281/": {
-"hashes": [
-"16ce29a6320ba317",
-"86c44414549d2367",
-"4f27ad5959444d19",
-"5b3b3333331307cd",
-"1b5bdd692345cccd",
-"5eccacad6862695d",
-"98dccc1c07735b4d",
-"afacc9c9cd8ecb9b",
-"271e38c781346486",
-"0f36b2d24b33ec8c",
-"a6c7743c3683cd4f",
-"0719d959751723d0"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20429980/": {
-"hashes": [
-"009a9ab8f8dcc600",
-"004d4ddda3c39f00",
-"00b1b39195c3db00",
-"00a3a3abbb2b8b00",
-"919594363f1b9a9b",
-"3130c0c684240098"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20461776/": {
-"hashes": [
-"83824d068e8d2d2c",
-"2396969eae9a1a1a",
-"1b1f1ebcb4d4923b",
-"3d1993adacea9386",
-"474d7863c58c9b53",
-"7f0dc9593999b367",
-"cb6f6d6c6663cd1e",
-"331f0cde878f8126",
-"d31234d48636624a"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20468697/": {
-"hashes": [
-"1fa737474fc33a3e",
-"4bf3b3b3b3b3f3f1",
-"141615151999b9e9",
-"5657573766666a59",
-"0707060e9ed88c9c",
-"99dfd34747ec8cbc",
-"3883b0f8f0dafc8c"
-],
-"read": "2026-11-23"
-},
-"https://www.onthemarket.com/details/20472941/": {
-"hashes": [
-"5cccd8726b69fb18",
-"a6725270b1999a18",
-"27b692d6daf2f2cc",
-"1d96979392c6c919",
-"8b12cc5cd4d1502c",
-"809183cd69cbe4e6",
-"03232f17a5ac8084",
-"2c9c94d092c69c94",
-"f9f1982e6fc6fcfc",
-"6539191961627234",
-"a2d2cacec2cbc3c0",
-"d3c65252d3c7c7c4"
-],
-"read": "2026-11-20"
-},
-"https://www.onthemarket.com/details/20475831/": {
-"hashes": [
-"5b66ac9ddcd4c5c5",
-"33a5a6eeecbe66f4",
-"319b495d5d0d5d38",
-"f979b993a4949c92",
-"d4f5e2f2cac2c2de",
-"03132b2b6bc1ccce",
-"8bc9919393949090",
-"060d199bb7a31bd9",
-"643cb4bcb4b4e5b0",
-"9b8fe5d5d5d1c894",
-"9ecb32322162264c"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20478914/": {
-"hashes": [
-"c04d9a9adadad233",
-"109ced3cf2db1514",
-"3f1f6f3566c78396",
-"34b49b4eded8def2",
-"1d1c0c10d08e0f0f",
-"1f2b3b3f374e4ece",
-"0766b6a6b6ac8e0f",
-"e4747474b4f0b4cc",
-"20c0e82820e4d018",
-"8ba2646c2c2d3626"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20480305/": {
-"hashes": [
-"171f1f33262e3931",
-"0f3193cedcb42c4d",
-"370f19919d4d3493",
-"02223a39396b6363",
-"330dc501a4e0f931",
-"3103860918889d0f",
-"4d071c7851c70368"
-],
-"read": "2026-11-19"
-},
-"https://www.onthemarket.com/details/20494281/": {
-"hashes": [
-"e3232f8e2631c928",
-"e033261451607072",
-"f2323ed9d1f0f2f3",
-"248d999531f1c991",
-"87c6c9a7b7bc2e2b",
-"90d8a7a6e6d9bca3",
-"3eae8c8c8c2cecb8",
-"938fdcd45cccc4cc",
-"fc76beee8ebcacec",
-"e00020a027195b79",
-"1888a0a222a2a2e2"
-],
-"read": "2026-11-27"
-},
-"https://www.onthemarket.com/details/20495570/": {
-"hashes": [
-"6d33bf9ccc961313",
-"55736f5b1bbe3333",
-"4d3393979c1e3733",
-"171b1b3339ad9d3b",
-"d37614356cccf4f6",
-"2f0fbfc7cf4f4793",
-"0f07cdcbcb5bcf8b",
-"0307b6b69292928e",
-"0f4d3d1c1832b0fc",
-"0e3cc466c49cc626",
-"070648495bb38bcb",
-"574f2f27232fef27"
-],
-"read": "2026-11-26"
-},
-"https://www.onthemarket.com/details/20506854/": {
-"hashes": [
-"c15e363378f6e6e2",
-"efa7a7eb8f87c74e",
-"b0b4b4b0c0c20301",
-"f6f6e6e7c60e0e03",
-"29191919998d979e",
-"6c25969e1b569694",
-"e0e860e0f0d89c3c",
-"09495b5a5ac8e66c"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20521087/": {
-"hashes": [
-"3130c0c684240098",
-"3333334d8e3e9c9c",
-"6f6fd971911c2e1e",
-"e56162e3e062f391",
-"995e1e1c5879786a",
-"2f82c890919c39e9",
-"009a9ab8f8dcc600"
-],
-"read": "2026-11-10"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20526997/": {
 "hashes": [
 "a9a9b5cccdd9998d",
 "e3e7714cc4e464e2",
 "0b0f89a325280c76",
-"676f3474b41040c0",
+"656f3474b41040c0",
 "19193626fe8cdfc7",
-"33773e3135357027",
+"33373e3135357227",
 "372e38235a4e4686",
-"130761d113c08401",
+"130761d113c08403",
 "279bc723b91d9c8c"
 ],
-"read": "2026-11-14"
-},
-"https://www.onthemarket.com/details/20545150/": {
-"hashes": [
-"b414529aeaaa2a24",
-"353d104061d8db8d",
-"191fcee5d90f978d",
-"94002a18143636e2",
-"249cd0e864d69c9a",
-"330e5292db695873",
-"ce65a1465432588f",
-"716325581b3c3329",
-"32032dd9a086cc69",
-"2f9d1f9d9cacacde",
-"b6bcf9d9f6e6e7bb",
-"8c8e8e8e8e0e3231"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20564028/": {
-"hashes": [
-"974ced6c4ccedf07",
-"311c36220a0bc363",
-"23272727a7276737",
-"0e76363533232329",
-"1f3323637333e286",
-"8783e0e0f4e3999c",
-"0f93c3633dc3939c",
-"07333c393174e282",
-"07262614150b2b99",
-"3b383c7070703b78",
-"27030757815dcd8c",
-"099ccc2e2d253e3e"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20575161/": {
-"hashes": [
-"edd8b0312b7878b9",
-"4306262636ba6ec7",
-"6d3b331347c39eaf",
-"999dbcbd1e1e4fcb",
-"637335290363871f",
-"672b33135743dbbe",
-"061707333b1e1616"
-],
-"read": "2026-11-17"
-},
-"https://www.onthemarket.com/details/20577848/": {
-"hashes": [
-"899b8d9792d60869",
-"13141c9c6c6cc406",
-"8769393129a14126",
-"332f85a7a7b3387e",
-"1fc7787a3371ef97",
-"0f0d092d2921080c",
-"7b74e959513af9f9",
-"5b6373331e1e1f4f",
-"ad26c6f561192d4b"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20581507/": {
-"hashes": [
-"3e2f271f3ab6a6a6",
-"3f1e4a0959598e94",
-"3f73733b313037ec",
-"1e0c098b990c1c38",
-"0f1c180c18340d0c",
-"8f03079b9b1b1e1b",
-"8392969796b6363d",
-"101c1c1c4c39337c",
-"195a3a3b1adaca0b",
-"7a6a6a6b6b8496c3"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20593727/": {
-"hashes": [
-"8fa7b667eac8b0c0",
-"e9993c9cdccc4838",
-"5f7e38142c38727e",
-"3a1c52504c4cba39",
-"c82cecece48c88cd",
-"3f3f2622964a489a",
-"e12387cd67f3d8b2",
-"3ebeb6869a9c9e16",
-"0302020ec3cb4664",
-"621cfc8b0dc5cd38",
-"3090ced23030326e",
-"9a1e989abcc9e281"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20599647/": {
-"hashes": [
-"603624ac2c3cb0b3",
-"e2d4c4e4cc4d0f9a",
-"251f1717169ed6ce",
-"8f06068684d9d9e6",
-"7c766e66725e4664",
-"ec6c686868e99d06",
-"7e4ee6ba9a862e2e",
-"974f4f4fcf6c6ecf"
-],
-"read": "2026-11-17"
-},
-"https://www.onthemarket.com/details/20601917/": {
-"hashes": [
-"a2a75d555c546769",
-"9b87358ccc6c5189",
-"642333d2963f3f2e",
-"83660eb63612938b",
-"652652993c2e2a93",
-"996b6b79f7931b7b",
-"269ea9a9ed24331c",
-"0b0e9eb62c26a321",
-"2d3971316949c6e2",
-"4b3c1527a7969ef2"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20605689/": {
-"hashes": [
-"5327cd7159f16367",
-"27171c3cb6f18c8f",
-"67730cecacacbcfc",
-"466a2a6a6a131349",
-"11880909490d0506",
-"476a72b952193561",
-"dc9c643696375767",
-"057f6c4d1d352d2d",
-"0163889b9b98962f",
-"4133cfc7c3f9bb89",
-"da668cdbcb63b2b3",
-"91476979d3b92c2e"
-],
-"read": "2026-11-10"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20612186/": {
 "hashes": [
-"1c0c0f0f1f1b0b4d",
-"8bdbd91814c3c7c7",
-"c6e2303143033be1",
-"241a361676265ece",
-"2d0e8e9e2cca9e9f",
-"375f5355d171e482",
-"9490a0b1b2b2f086",
-"062e3a123230e292",
-"b89392b2b1b4ce9a",
-"1e0c1e160e262a0e",
-"2e0c3c1a7a4cdede",
-"1c30749c9b52cbac"
+"6c3b234374355dcd",
+"f3e36666d25a62c7",
+"ce72222624ca838b",
+"173ea3e3d9e12737",
+"1b429a989899e003",
+"8ab71d4467376466",
+"3b2b999193a3737b",
+"9189899191911936",
+"4f1b1b1b5b73cec6",
+"3633333347433067",
+"9f9fb7a7b6b2d49f",
+"2323333727232d6c"
 ],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20615935/": {
-"hashes": [
-"8e8d3eaeb1323130",
-"c9c3cbc94c3ebfbb",
-"be999a9fc7cdc1e3",
-"4d6b6794a626860e",
-"3cac2ccc9cbcbeb2",
-"25272e2cc7c38733",
-"b2969212069d9c9c",
-"2fdbb3f34b1e3774"
-],
-"read": "2026-12-01"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20630963/": {
 "hashes": [
-"9c5e22586b3b3418",
-"1f5e8b9b91939486",
+"9c5a22586b3b3418",
+"1b5e8b9b91939486",
 "8387ab87cec696a3",
 "c7d9cd4dcd4d0d3b",
 "0dc3cbdbfa6efbd3",
 "39ddad8ddcf0b839",
 "6373736767466667",
 "5d4c4e0f6f6f9f0b",
-"696b4b62626b4c2b",
+"69694b62626b4c2b",
 "20b3b39293938a89",
-"33715d4d4cc68c44",
-"2b6f266e6cfa6524"
+"33715d4d4cc68cc4",
+"2b6f262e6cfa6564"
 ],
-"read": "2026-11-18"
-},
-"https://www.onthemarket.com/details/20659623/": {
-"hashes": [
-"4f076d2d0d979e3f",
-"26b0383c989199b4",
-"1f939393919ccc1e",
-"664a62ab92c48e3f",
-"8d8f93838f8792df",
-"25252c5463730f1b",
-"a309bba9686c1c3e",
-"b2f5a5cb83630f9f",
-"df5f3765393fceae",
-"5858cd8999998938",
-"06363636a48f0200",
-"1759515953523207"
-],
-"read": "2026-11-13"
-},
-"https://www.onthemarket.com/details/20681244/": {
-"hashes": [
-"0f0eb96e9c26cec7",
-"3821333c2c34031d",
-"0f0f66d4c4d39e3e",
-"fc71271978dccd7e",
-"95343cdbd3593333",
-"31304a703605848b",
-"c8b199d1a968d898",
-"0c193a1e3ee6c1c8",
-"30e0c898381a5090",
-"32361a18363cb96d",
-"131e08081c362673",
-"8b4f5b3bdbe3bbb9"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20683714/": {
-"hashes": [
-"9333141473616121",
-"0c343d5d5e5f9f1f",
-"69391999511b1b99",
-"03c42c4cd4d11100",
-"3796ceccc4ac1813",
-"6778595d9b1d3edd",
-"61a5e163e3c38223",
-"33353d3d233470f0",
-"673626e6c6d3c98c",
-"0c18595c69a99c37",
-"4fa387879b9b272d",
-"7070243f6565616c"
-],
-"read": "2026-11-10"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20690713/": {
 "hashes": [
@@ -1032,8 +290,8 @@
 "0b2b276d2959181d",
 "9f4f26a1e95c4268",
 "0f0d49090c646687",
-"158f92d2ed4e1f97",
-"98c59191d1d5b1b1",
+"158f92d2ec4e1f97",
+"98c5d191d1d5b1b3",
 "074d49c9728e8f0f",
 "3f2969e9c964c79d",
 "3b17b72f321f2737",
@@ -1041,303 +299,60 @@
 "d3939393931be7e5",
 "8f4f0306840c5607"
 ],
-"read": "2026-11-12"
-},
-"https://www.onthemarket.com/details/20693269/": {
-"hashes": [
-"0f0d131b193a6707",
-"101c0f1f27a79d1e",
-"3e3f276747c7c464"
-],
-"read": "2026-11-19"
-},
-"https://www.onthemarket.com/details/20698810/": {
-"hashes": [
-"12466b6be2664c6f",
-"2b33373763589e8b",
-"06062634387e4601",
-"03879397999c8701",
-"6333290362061f1b",
-"9bbebd1c9e09cb8b",
-"3883b0f8f0dafc8c",
-"b414529aeaaa2a24",
-"350f879b9d9cb838",
-"0d670c0d0d0d0c34",
-"c1782fb939d8d45b"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20701356/": {
-"hashes": [
-"0d670c0d0d0d0c34",
-"0f21732f4fd3b83f",
-"0f3933131d58e383",
-"0e71331719f8c697",
-"3719392373ec1f7f",
-"8799c9cca919872b"
-],
-"read": "2026-11-13"
-},
-"https://www.onthemarket.com/details/20710650/": {
-"hashes": [
-"0249689bc3d81923",
-"3f1b676b496734bc",
-"060424c415d9b2e6",
-"978fcfdd901c3260",
-"dfc79393b3a72725",
-"4e1e2c8c862e9ad2",
-"9f8ec6c44a202835",
-"f85858a3a3898603",
-"c71793f616662e5e",
-"16ce29a6320ba317"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20710688/": {
-"hashes": [
-"73bcfc74a6b6e64e",
-"ff3e965455d71521",
-"677c6860b04cf138",
-"998f465d5496969f",
-"41220763a794b776"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20718540/": {
-"hashes": [
-"0b0333c3c9bbf0f0",
-"1dbd71e76362351d",
-"092119597961043f",
-"071b3b3393cb9e36",
-"1f1123313cbea687",
-"d1b1b9b1bb1b4e4d",
-"e42c1e7af2390d14"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20721743/": {
-"hashes": [
-"68aa4d56565d7df9",
-"13142cfc6c6e1636",
-"3c71c151692f63e3",
-"876b3a3229a13132",
-"3b2f84a9ac344e4c",
-"1bc778796363f3f3",
-"0f0d092d292335b6",
-"1911355b591319b8",
-"7b74e859521af3a7",
-"ad26c6f561192d4b"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20725149/": {
-"hashes": [
-"3e2f271f3ab6a6a6",
-"3f1e4a0959598c94",
-"7a6a6a6b6b8496c3",
-"0f1c180c18340d0c",
-"1e0c098b990c1c38",
-"1f737339333034ec",
-"101c1c1c4c39307c",
-"8392969796b6363d"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/20725672/": {
-"hashes": [
-"594dcd5d554d4d11",
-"08914d29e9c9094d",
-"1d2f2c2d9cbc3c3e",
-"4e7b373736cccc0d",
-"064c686c661b7bf3",
-"291b1b1b93872360"
-],
-"read": "2026-11-10"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20738880/": {
 "hashes": [
 "cccc8ccecc2de8d1",
-"77b6a6b6e9d99cae",
-"3103290d0f93cf87",
-"773572f2764b6707",
 "5179393d3d32e292",
-"21034b4c74580e03",
+"77b6a6b6e9d99cae",
+"773572f2764b6707",
+"3103290d0f93cf87",
+"21034b4c74588e03",
 "9366525250516cc6",
 "050d3913193178c6",
-"0b031a4a9170cc8a",
-"2f1b83871474040d",
+"0b031a4b9170cc8a",
+"2b1b83871474040d",
 "9692d3da982d7115"
 ],
-"read": "2026-11-11"
-},
-"https://www.onthemarket.com/details/20740872/": {
-"hashes": [
-"8b8b4d57d256290d",
-"9b151c9c6c6cc407",
-"876f393939394d66",
-"0fc90b232121080c",
-"3bc77a7a7b636cdf",
-"3d79391959c99939",
-"5b4762721e161f2f"
-],
-"read": "2026-11-11"
-},
-"https://www.onthemarket.com/details/20742044/": {
-"hashes": [
-"0f0eb96e9c26cec7",
-"31304a703605848b",
-"8b4f5b1bdbe3bbb9",
-"0f0f66d4c4d39e3e",
-"32361a18363cb96d",
-"fc71271978cccd7e",
-"381c3c79c9342c1c",
-"376b636f36321c9c",
-"30e0c898381a5090",
-"4f692b1b196b7371",
-"c8b199d1a968d898",
-"3821333c2c34031d"
-],
-"read": "2026-11-12"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20742584/": {
 "hashes": [
 "c9212597170d0d0d",
 "f823665a796c2636",
-"31098989e1d98e2e",
+"31098989e9d98e2e",
 "6434b3584c624e3e",
-"e5e52735218c0c3a",
+"ede52735210c0c1a",
 "0b0fcbcb4e6dccc6",
 "3517212426393537",
 "cf665a5ac8c662d8",
 "6d2d2d2d2d173372",
 "0d09232127233739",
-"f3f26a1b5b9b73f3",
+"d3f26a1b5b9b73f3",
 "c96a331317250703"
 ],
-"read": "2026-11-12"
-},
-"https://www.onthemarket.com/details/20744762/": {
-"hashes": [
-"08249aeaaccb6d2c",
-"33333132b2b7e979",
-"6f2634376767c7d1",
-"193656d3d36423b1",
-"7f3c9c4c66e4c61b",
-"7ffc7332b6948e3f",
-"f9e3e3f31d470732",
-"01d86860e464e418",
-"774d272f6e6f6fc7"
-],
-"read": "2026-11-18"
-},
-"https://www.onthemarket.com/details/20757113/": {
-"hashes": [
-"4f076d2d0d979e3f",
-"25252d5463730f1b",
-"664a62ab92c48c3f",
-"b6f5a5cb83630f9f",
-"26b0383c989199b4",
-"1f5b5b5a5e1e0f0f",
-"8d8f93938f8793df",
-"df5f3765393fceae",
-"1759515953523207",
-"cdcdcdc9895c19f9",
-"3c7c7c751837191a"
-],
-"read": "2026-11-14"
-},
-"https://www.onthemarket.com/details/20759595/": {
-"hashes": [
-"0fcfd1d9d94c0c5b",
-"4f7575743673d2c6",
-"271d272723f37339",
-"018a888bbdf0414f",
-"82aaababb9a4a693",
-"3818587838303726",
-"cbd2d29253a7d398",
-"0d8d8d0d8d87a772"
-],
-"read": "2026-11-23"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20760282/": {
 "hashes": [
-"6469992362032bb9",
-"3fe95941498baa6b",
-"008fab9bf4c70736",
-"29878969294a66c4",
-"5119999945a5aba5",
+"646d992362032bb9",
+"bfe95941498baa6b",
+"208fab9bf4c70716",
+"29878969294a6644",
+"5119999965a5aba5",
 "931c090ba927333b",
-"fcf94363c34e3f9d",
+"fcf14363c34e3f9d",
 "4eac2c2e661e1b38",
-"332cacac4c03b3b1",
+"33acacac4c23b3b1",
 "30b8eee6a7adbc70"
 ],
-"read": "2026-11-16"
-},
-"https://www.onthemarket.com/details/20761370/": {
-"hashes": [
-"b9b34d994d65878a",
-"0d273b2b73e88ebb",
-"7d3b1c8cf0981030",
-"0713252931f1890f",
-"4d8357d79731c806",
-"0d0d87c731f43e1b",
-"13174f4d4d950146"
-],
-"read": "2026-11-27"
-},
-"https://www.onthemarket.com/details/20767295/": {
-"hashes": [
-"3fbfb787b179d2d3",
-"4c340c5c96286c60",
-"3f3f8ccf2f3478f0",
-"1e323a3a62263a3b",
-"13222626263c7878",
-"99d99999d9d9c9c5",
-"031317171363dddf",
-"64686060783a63ce",
-"0604242c24ec6252"
-],
-"read": "2026-11-16"
-},
-"https://www.onthemarket.com/details/20775989/": {
-"hashes": [
-"3223cd89ddad3368",
-"9b9fc2c62bb3947c",
-"393232336a6b250c",
-"ec6e4ec3cd0d2d4c",
-"331a313323333327",
-"3eb6b63fabab49ce",
-"0393521372dcc6e6",
-"d97b0a6acad3909c",
-"4c6d66f6e6a7a3c1",
-"4ad6d4d6d6868c9d",
-"8ccc6434182761d0",
-"677b6a3ae9494e1e"
-],
-"read": "2026-11-27"
-},
-"https://www.onthemarket.com/details/20776881/": {
-"hashes": [
-"6fbdbb8dabcb9c3f",
-"6464249cd944c052",
-"0fa9b199dbdad97d",
-"fe8ecee76dcd4f3d",
-"dccc7fce66d0d8a0",
-"d4626368f0e0e0b8",
-"c6e633d39270ee9a",
-"eefcf2f2e8d8f4e4",
-"b8b2b3aa9ae6b262",
-"f0e1c3d3d2f8f4ec",
-"1b4b0d090b282979",
-"f3d6ce6ece662633"
-],
-"read": "2026-11-18"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20778647/": {
 "hashes": [
 "0b1303332a08070f",
-"ff3b6f696a6a6e7f",
+"ff3f6f696a6a6e7f",
 "c7770b0b2f2b3737",
 "6a687a8eae8a1406",
 "25818392d2e3e3a0",
@@ -1345,359 +360,60 @@
 "0e22223333312406",
 "4eca0606369e4e06",
 "06365276646474d9",
-"9f8f8f0e3ecf4b31"
+"9f8f8f0e2ecf4b31"
 ],
-"read": "2026-11-18"
-},
-"https://www.onthemarket.com/details/20779832/": {
-"hashes": [
-"0607270696064707",
-"0607270696064707"
-],
-"read": "2026-11-18"
-},
-"https://www.onthemarket.com/details/20786240/": {
-"hashes": [
-"9f8cadb3ad39e88e",
-"0709f179cb270550",
-"2109890949212179",
-"8c9c9d1c34272034",
-"161c1fc76c0e3b33",
-"303337928e91d968",
-"8242a4181c149496",
-"603624ac2c3cb0b3"
-],
-"read": "2026-11-19"
-},
-"https://www.onthemarket.com/details/20788551/": {
-"hashes": [
-"b2b2b151560f0f1b",
-"ce4e4dce4d2d6c6c",
-"1f3e3e4e9ed2e363",
-"c143372737f3c387",
-"b98b73b1b4b4f5c7",
-"13371393c6462623",
-"1c9c99dbdb694f93",
-"a52d093f3135b4d5",
-"5b0a0e0e0a03383b",
-"0747564c8c9c9e1e",
-"b343056548062479",
-"f30616d2c2468f87"
-],
-"read": "2026-11-19"
-},
-"https://www.onthemarket.com/details/20789672/": {
-"hashes": [
-"178d6968888a362e",
-"9c61646771f0bc26",
-"204694cec7313cbe",
-"37b7ac8b384f8b99",
-"a9b1933f0d8c3663",
-"d3f1a14971794b8d",
-"8bcff792e260f098",
-"8e2e3a361834a4b8",
-"8dc1d393d3f1bcd8",
-"84c256d01213b080",
-"3f1c8786cccc890c",
-"1113113333313121"
-],
-"read": "2026-11-19"
-},
-"https://www.onthemarket.com/details/20793864/": {
-"hashes": [
-"f978f1b3c0642a0c",
-"cfd7f6ccfcb030c0",
-"1063aeb8fa7c6d2e",
-"8d0d8c8f8784c444",
-"31e1e3253471d1d1",
-"4966676666b0b3b1",
-"e6cceddee6e6e7c3",
-"13132971f8686869",
-"328484a4a480b92c",
-"0366666666271e76",
-"4fffb3333b3b77b8",
-"b03018dcdcfeefcc"
-],
-"read": "2026-11-20"
-},
-"https://www.onthemarket.com/details/20796236/": {
-"hashes": [
-"0f1f0f0bc3830f6d",
-"b83932723aba3b34",
-"c6d4f4e0f2f2c0c4",
-"138793939db8e681",
-"a793939b98870305",
-"0b9c991c1ccbcbd9",
-"b7b333939391c0d0",
-"9887b3b373f8ffbd",
-"6508a70eadad2e33",
-"09090d4c0d0e6a65",
-"0d670c0d0d0d0c34",
-"b9b34d994d65878a"
-],
-"read": "2026-11-20"
-},
-"https://www.onthemarket.com/details/20809784/": {
-"hashes": [
-"164f4c083c6ecbc9",
-"0a0e0a021250c8cc",
-"e47171367a6c6d71",
-"05131b223b194406",
-"9b8393d5346dc3e3",
-"6483d3c3d5edcdc9",
-"17ed6b6d653e9749",
-"243b33132b31f1b8",
-"274d51d1d2b39f9e",
-"869494947073b387",
-"1f0f1b667c1c8e1a",
-"13066c6d73612821"
-],
-"read": "2026-11-26"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20812331/": {
 "hashes": [
 "abe9555d5b59199e",
 "e3e7714cc4e464e2",
-"0b0f89a325280c76",
+"0b4f89a325280c76",
 "676f3474b41040c0",
-"130761d113e08401",
+"130761d133e08401",
 "19193626fe8cdfc7",
 "44ad9b9f97cec4f4",
 "2f9bc723b91d9c8c",
 "372e38235a4e4686",
 "33773e3535357027"
 ],
-"read": "2026-11-24"
-},
-"https://www.onthemarket.com/details/20824133/": {
-"hashes": [
-"819090522686c9ea",
-"3d544c983ccccb6b",
-"100e8a820250cccc",
-"68618cb462606609",
-"36381e3b2eb62708",
-"37961e5e4d6ccfcd",
-"2d2cd4d696e6e6cd",
-"2c925343ca1a53e5",
-"6e96966e9bbbfaca",
-"9ac9d9f1b1f9f854",
-"8d8bd2f8d7d2e3e5",
-"f027ccd25acfc384"
-],
-"read": "2026-11-26"
-},
-"https://www.onthemarket.com/details/20827203/": {
-"hashes": [
-"b4b4f5b5a567cb1d",
-"676b7a7b7acad2b6",
-"c686868783c7a264",
-"3f3dadada7256d9d",
-"727832313c040606",
-"1f15143537272727",
-"6775713567763ee7",
-"c6c7c7c7cd0f3db2",
-"999a9a9eae86948e",
-"0501010101010111",
-"323236b6773f0e26",
-"3a3a3a3a383824cc"
-],
-"read": "2026-11-26"
-},
-"https://www.onthemarket.com/details/20835580/": {
-"hashes": [
-"1717606431fe3279",
-"2e0e66326f831313",
-"067060e4c60d76e6",
-"1f337af2fab3b19a",
-"2e0e66326f831313",
-"0d8d0c028c8c3339",
-"4d8d8d8d2b2f693c",
-"6d2f8edb8b9e9b89",
-"07273c37192d6ce3",
-"0f0c654565341c4c",
-"3b1e36443c98b1b0",
-"0c19d9696989888c"
-],
-"read": "2026-11-28"
-},
-"https://www.onthemarket.com/details/20840518/": {
-"hashes": [
-"8ecc662c6d6db736",
-"3f0e761d16767b5f",
-"efaf84b1a1bc194b",
-"6383111949cc87a5",
-"2f635767671575c1",
-"118b25b939e48607",
-"059b864e8e8787a7",
-"b3bfefa533463f3e",
-"27919314143170c3"
-],
-"read": "2026-11-30"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20841546/": {
 "hashes": [
-"da939c833636ad4c",
-"08262624a69070e9",
-"c78babcb2c7068cc",
-"1920262cac868226",
-"830222a2a4e2f229",
-"9e4e4e4e4c8e86ce",
-"666e6e6e6e64e050",
+"08222624a69070e9",
+"c78babcb0c7068cc",
+"1d20262cac868226",
+"8e4e4e4e4c8e86ce",
+"830222a224e2f229",
+"666c6e6e6e64e050",
 "6c64074564626232",
-"31b82e0139170696",
-"43c7872674746777"
+"31b82e0139170696"
 ],
-"read": "2026-11-30"
+"read": "2026-12-05"
 },
 "https://www.onthemarket.com/details/20844148/": {
 "hashes": [
 "9c8e88e96ddd1f2d"
 ],
-"read": "2026-12-01"
+"read": "2026-12-05"
 },
-"https://www.onthemarket.com/details/20844282/": {
+"https://www.onthemarket.com/details/20870322/": {
 "hashes": [
-"9ecede0e1666c785",
-"c3d3c3474503384d",
-"3d44640607371deb",
-"070f9989f1f21371",
-"36053ebc3d4c4e76",
-"004746a66d86868c",
-"0000c0215a7a6b53",
-"3fdfbc98b1f99e07",
-"1bb3278793272733",
-"4c2c2c2e2e5c7e6a",
-"0106331366656476",
-"93fb290333b72dca"
+"cf6b33f361143131",
+"d65e26e4c989a191",
+"1818642432707879",
+"a78d84848c86cc6c",
+"ccccccccb5a181cc",
+"21101898dcec9999",
+"45078f1bdb939f8f",
+"ce4666c2ce6a4a0a",
+"2041a33333646663",
+"1f4f676f4f377b79",
+"3386444c54d1f5f3",
+"080c0d1d9c952565"
 ],
-"read": "2026-12-01"
-},
-"https://www.onthemarket.com/details/20846730/": {
-"hashes": [
-"92f27333324350f3",
-"9cf1d795deac9479",
-"8cc941e989446c31",
-"03467c529c9ce4c3",
-"47764c4e4f19b8f6",
-"4d7333d31729ece4",
-"1b132b6b273b77e7",
-"1307a7c9979f4979",
-"1c86c96c72c33612",
-"797477430b0b781e",
-"75bb97498991d20b",
-"737342424645c535"
-],
-"read": "2026-12-02"
-},
-"https://www.onthemarket.com/details/20847870/": {
-"hashes": [
-"92f27333324350f3",
-"9cf1d795deac9479",
-"8cc941e989446c31",
-"03467c529c9ce4c3",
-"47764c4e4f19b8f6",
-"4d7333d31729ece4",
-"1b132b6b273b77e7",
-"1307a7c9979f4979",
-"1c86c96c72c33612",
-"797477430b0b781e",
-"75bb97498991d20b",
-"737342424645c535"
-],
-"read": "2026-12-01"
-},
-"https://www.onthemarket.com/details/20850151/": {
-"hashes": [
-"13cce16f67eb5959",
-"0181b1b163e38701",
-"07872333e1c8b233",
-"6e9b89f1d9d85431",
-"0f2e3b3d2c013038",
-"1e94e5e4e0cc4c70",
-"1f8f3767474d2d3b",
-"0e53535d76366262"
-],
-"read": "2026-12-04"
-},
-"https://www.onthemarket.com/details/20857913/": {
-"hashes": [
-"6e9b89f1d9d85431",
-"030fa8aac8582148",
-"160c2a0c363e3c5e",
-"1bc7f37367f17c27",
-"679ed05551cca721",
-"290fec3d79197cdd",
-"4f56c7afbb8f175f"
-],
-"read": "2026-12-02"
-},
-"https://www.onthemarket.com/details/20858870/": {
-"hashes": [
-"66c7eed292d2d62e",
-"377f7763b7676673",
-"36b2bbdb4b6161d8",
-"4c7cb456cec82130",
-"3bf531313ac7e3c6",
-"37f7f5f7e5dfc6ef",
-"ee292cccedfdf5e6",
-"de9ab667e73f0ec6",
-"dd6868696172903a",
-"cd5dcdcfcd1d159c",
-"13070d0969331708",
-"3e5e5e9efe92b1a4"
-],
-"read": "2026-12-02"
-},
-"https://www.onthemarket.com/details/7288266/": {
-"hashes": [
-"0f4943674d859d9c",
-"3a9ca0acaec19786",
-"8d4f1f8beb929b1f",
-"0f273dfcd2930b26",
-"4f777b28aaba94a6",
-"074d3841c3969a59",
-"930f5e97878c2423",
-"391f99997b336343",
-"8f1d929d9993b537",
-"1c64745cd8932b09",
-"694d0dcf569f68ce",
-"01870a04066cec2d"
-],
-"read": "2026-11-11"
-},
-"https://www.onthemarket.com/details/781011/": {
-"hashes": [
-"b89e46675e445416",
-"3e1cc58b93161613",
-"379f9a1b1a8fb135",
-"61a5d1d9d98f1b1b",
-"a9899dd99d275b59",
-"f07b3f0d1ddbcf59",
-"179fa3a76fcbab29",
-"3f8fef1d1ab3991b",
-"f1677d5313654449",
-"3d3d391919175399",
-"3d35234b8d932956",
-"557c2465376d1676"
-],
-"read": "2026-11-10"
-},
-"https://www.onthemarket.com/details/8737954/": {
-"hashes": [
-"394b4c5b58fc784d",
-"675b5a6e6a71c5cd",
-"b2b593ddcdcc8713",
-"db5b0fcf1eaea696",
-"85072f8b99920a0e",
-"5c28984868489e37",
-"49093d3578678b31",
-"198baca4a08f174f",
-"8f0f160c284c4759",
-"979b33734391250f",
-"525656575359b3a9",
-"405158585a56c626"
-],
-"read": "2026-11-20"
+"read": "2026-12-05"
 },
 "https://www.openrent.co.uk/3093543": {
 "hashes": [
@@ -1849,6 +565,23 @@
 "9c9c8ae96d590945"
 ],
 "read": "2026-12-02"
+},
+"https://www.openrent.co.uk/3131471": {
+"hashes": [
+"1818662632707879",
+"2b2b2b2b03030b0f",
+"cf6b33f361143131",
+"d65e26e4c989a191",
+"878d84848c86cc6c",
+"1f4f676b4f377b79",
+"21101818dcec9999",
+"3041a33333646663",
+"45278f1bdb939f8f",
+"ce4666c2ce6a4a0a",
+"33864c4c54d1f5f3",
+"0007482949c3c3c9"
+],
+"read": "2026-12-05"
 },
 "https://www.openrent.co.uk/property-to-rent/london/4-bed-end-terrace-seely-road-sw17/3016979": {
 "hashes": [
@@ -2195,6 +928,23 @@
 "66343637749a82c2"
 ],
 "read": "2026-11-10"
+},
+"https://www.rightmove.co.uk/properties/91669116": {
+"hashes": [
+"59b394cb6b6b4526",
+"3d2d65a5252b5b67",
+"80860c2e6c212f0c",
+"4d29a736a79f3e33",
+"290b13316212333f",
+"9fd3d2da5b85161d",
+"36262c2cba2e343a",
+"33174631610d3207",
+"061612327262f61b",
+"86c48e8eac2c3c18",
+"252d25b129a39b97",
+"6c69373399873737"
+],
+"read": "2026-12-05"
 },
 "https://www.rightmove.co.uk/properties/91831659": {
 "hashes": [
@@ -3026,6 +1776,23 @@
 ],
 "read": "2026-11-10"
 },
+"https://www.rightmove.co.uk/properties/95361237": {
+"hashes": [
+"0f0f9fd7d3d1f010",
+"3f0f1b536931995a",
+"2715c9cad8c94d2e",
+"86cc4ce4e4e3d393",
+"cee8f0f0382f0f6f",
+"8386b1b1b1279a9c",
+"436d6d25616e6765",
+"8cf062515179496c",
+"644559dbd2536753",
+"f6f673e5a9292a32",
+"15392b1b4b23282c",
+"1f0eb8b1a1f34e6e"
+],
+"read": "2026-12-05"
+},
 "https://www.rightmove.co.uk/properties/95371002": {
 "hashes": [
 "cccc8ccecc2da8f1",
@@ -3528,6 +2295,23 @@
 ],
 "read": "2026-12-02"
 },
+"https://www.rightmove.co.uk/properties/96026505": {
+"hashes": [
+"1818622632707879",
+"cf6b33f361143131",
+"d65e26e4c989a191",
+"a78d84848c86cc6c",
+"0eccccdca1818c96",
+"1f4f676b4f377b79",
+"21101898dcec9999",
+"3041a33333646663",
+"41278f1bdb939f8f",
+"ce4666c2ce6a4a0a",
+"33864c4c54d1f5f3",
+"231fa3a5b4346416"
+],
+"read": "2026-12-05"
+},
 "https://www.rightmove.co.uk/properties/96059874": {
 "hashes": [
 "06616307a1b6b231",
@@ -3976,6 +2760,14 @@
 ],
 "read": "2026-12-02"
 },
+"https://www.zoopla.co.uk/to-rent/details/74796806/": {
+"hashes": [
+"0b1303332a08070f",
+"ff3f6f696a2a6e7f",
+"c7770b0b2f2b3737"
+],
+"read": "2026-12-05"
+},
 "https://www.zoopla.co.uk/to-rent/details/74798239/": {
 "hashes": [
 "0607270696064707"
@@ -4061,47 +2853,11 @@
 ],
 "read": "2026-12-02"
 },
-"img:http://media.onthemarket.com/properties/20397950/1659100126/image-0-480x320.jpg": {
+"https://www.zoopla.co.uk/to-rent/details/74920382/": {
 "hashes": [
-"cfa7369e9c2e260e"
+"1018642432707879"
 ],
-"read": "2026-11-17"
-},
-"img:http://media.onthemarket.com/properties/20738880/1657953907/image-0-480x320.jpg": {
-"hashes": [
-"cccc8ccecc2de8d1"
-],
-"read": "2026-12-01"
-},
-"img:http://media.onthemarket.com/properties/20742584/1658133677/image-0-480x320.jpg": {
-"hashes": [
-"c9212597170d0d0d"
-],
-"read": "2026-12-02"
-},
-"img:http://media.onthemarket.com/properties/20744762/1658166129/image-0-480x320.jpg": {
-"hashes": [
-"08249aeaaccb6d2c"
-],
-"read": "2026-11-18"
-},
-"img:http://media.onthemarket.com/properties/20779832/1659353817/image-0-480x320.jpg": {
-"hashes": [
-"0607270696064707"
-],
-"read": "2026-11-18"
-},
-"img:http://media.onthemarket.com/properties/20827203/1661032084/image-0-480x320.jpg": {
-"hashes": [
-"b4b4f5b5a567cb1d"
-],
-"read": "2026-11-26"
-},
-"img:http://media.onthemarket.com/properties/20844148/1661743892/image-0-480x320.jpg": {
-"hashes": [
-"9c8e88e96ddd1f2d"
-],
-"read": "2026-12-01"
+"read": "2026-12-05"
 },
 "img:https://imagescdn.openrent.co.uk/listings/3108274/o_1k75g3vou1v9k16r31c011e731sdr0.JPG": {
 "hashes": [
