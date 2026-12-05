@@ -40885,7 +40885,8 @@
   "url": "https://www.onthemarket.com/details/20872670/",
   "links": [
    "https://www.onthemarket.com/details/20872670/",
-   "https://www.zoopla.co.uk/to-rent/details/74927347/"
+   "https://www.zoopla.co.uk/to-rent/details/74927347/",
+   "https://www.openrent.co.uk/1952393"
   ],
   "source": "alert",
   "added": "2026-12-04",
@@ -40903,6 +40904,11 @@
     "2026-12-05",
     3950,
     "zoopla"
+   ],
+   [
+    "2026-12-05",
+    3950,
+    "openrent"
    ]
   ],
   "photos_seen": [
