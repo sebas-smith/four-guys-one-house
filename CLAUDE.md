@@ -115,6 +115,12 @@ Read README.md first: it explains the search, the data and every script and work
   separation": the facts line is now in the text colour with a hairline between facts (never at the start of a
   wrapped line), tags sit on their own line under it and "Added" is at the card's foot. `designs/cards` is kept
   for reference only.
+- 5 Dec (evening): Seb asked for icons on the card's facts and for photos to always appear. `app.js` `fact()`/`ICON`
+  draw an icon and a value per fact (pin, bed, bath, sofa, calendar, train). Photos: 168 saved `http://`
+  OnTheMarket addresses were being dropped by the site (now https, and saved as https from here on); the card tries
+  a larger size, then the saved one, then the email photos; `stations.py` saves a new home's photo on arrival;
+  `check_live.photo()` reads Rightmove .png and only the advert's own photo. Two Chestertons-only homes have none
+  (their site returns 403).
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

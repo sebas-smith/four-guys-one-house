@@ -18,7 +18,7 @@ const SITE = {
   grovesresidential: "Groves", cound: "Cound", marshandparsons: "Marsh & Parsons", hawesandco: "Hawes & Co",
   savills: "Savills", knightfrank: "Knight Frank", chestertons: "Chestertons", winkworth: "Winkworth",
   johndwood: "John D Wood", barnardmarcus: "Barnard Marcus", douglasandgordon: "Douglas & Gordon",
-  robertholmes: "Robert Holmes", andrewsonline: "Andrews", bairstoweves: "Bairstow Eves",
+  robertholmes: "Robert Holmes", jorgensenturner: "Jorgensen Turner", jamesanderson: "James Anderson", andrewsonline: "Andrews", bairstoweves: "Bairstow Eves",
   ramptonbaseley: "Rampton Baseley", goodfellows: "Goodfellows",
 };
 const $ = (id) => document.getElementById(id);
@@ -184,12 +184,44 @@ function moveIn(r) {
   return /^(now|today|immediate)/i.test(t) ? "Available now" : `Available ${t}`;
 }
 
+// Small line icons for the facts, drawn in the text's own colour (16px grid, 1.5px strokes).
+const ICON = {
+  pin: '<path d="M8 14.5s4.5-4.2 4.5-8A4.5 4.5 0 0 0 3.5 6.5c0 3.800 4.500 8 4.500 8z"/><circle cx="8" cy="6.500" r="1.600"/>',
+  bed: '<path d="M1.500 13V4M1.500 10h13v3M14.500 10V8.500a2 2 0 0 0-2-2H7V10"/><circle cx="4.250" cy="7.400" r="1.250"/>',
+  bath: '<path d="M1.500 8.500h13V10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3zM3.500 8.500V4a1.500 1.500 0 0 1 3 0M4.500 13l-.600 1.500M11.500 13l.600 1.500"/>',
+  sofa: '<path d="M3.500 7.500V5.500A1.500 1.500 0 0 1 5 4h6a1.500 1.500 0 0 1 1.500 1.500v2M1.500 9a1.500 1.500 0 0 1 3 0v1.500h7V9a1.500 1.500 0 0 1 3 0v3.500h-13zM3 12.500V14M13 12.500V14"/>',
+  date: '<rect x="2" y="3" width="12" height="11" rx="1.500"/><path d="M2 6.500h12M5 1.500v3M11 1.500v3"/>',
+  train: '<rect x="3.500" y="1.500" width="9" height="10" rx="2"/><path d="M3.500 7.500h9M5.500 14.500l1.500-3M10.500 14.500L9 11.500M6.200 9.600h.010M9.800 9.600h.010"/>',
+};
+// One fact: its icon, the value, and for screen readers the word the icon stands for ("4 bedrooms").
+function fact(icon, text, word, cls) {
+  const s = el("span", "fact" + (cls ? " " + cls : ""));
+  s.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON[icon]}</svg>`;
+  s.append(text);
+  if (word) s.append(el("span", "sr", " " + word));
+  return s;
+}
+// The photo to show, best first: a larger size of the saved one, the saved one, then any photo an alert email
+// carried. Saved http:// addresses are tried as https (the portals serve both).
+function photos(r) {
+  const out = [];
+  for (const u of [r.photo, ...(r.photos_seen || [])]) {
+    const s = safe((u || "").replace(/^http:\/\//, "https://"));
+    if (!s) continue;
+    const big = s.replace(/_max_\d+x\d+(\.\w+)$/, "_max_656x437$1").replace(/(lid\.zoocdn\.com)\/\d+\/\d+\//, "$1/645/430/");
+    for (const x of [big, s]) if (!out.includes(x)) out.push(x);
+  }
+  return out;
+}
+
 function card(r) {
   const row = el("article", "row" + (CLOSED.includes(r.status) ? " dim" : ""));
-  const pic = safe(r.photo);
-  if (pic) {
-    const img = el("img", "photo"); img.src = pic; img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
-    img.onerror = () => { img.remove(); row.classList.remove("has-photo"); };
+  const pics = photos(r);
+  if (pics.length) {
+    const img = el("img", "photo"); img.alt = ""; img.loading = "lazy"; img.referrerPolicy = "no-referrer";
+    // a photo that won't load gives way to the next one; the frame goes only when none is left
+    img.onerror = () => { if (pics.length) img.src = pics.shift(); else { img.remove(); row.classList.remove("has-photo"); } };
+    img.src = pics.shift();
     row.classList.add("has-photo"); row.append(img);
   }
   const where = el("div", "where");
@@ -199,10 +231,12 @@ function card(r) {
   if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
   if (standout(r)) tags.append(el("span", "tag star", "Standout"));
   if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
-  for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, FURNISHED[r.furnished], moveIn(r)]) {
-    if (b) meta.append(el("span", null, b));
-  }
-  if (r.station) meta.append(el("span", r.station.walk <= STANDOUT.walk ? "near" : null, `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`));
+  if (r.area) meta.append(fact("pin", r.area));
+  if (r.beds) meta.append(fact("bed", r.beds, r.beds > 1 ? "bedrooms" : "bedroom"));
+  if (r.baths) meta.append(fact("bath", r.baths, r.baths > 1 ? "bathrooms" : "bathroom"));
+  if (FURNISHED[r.furnished]) meta.append(fact("sofa", FURNISHED[r.furnished]));
+  if (moveIn(r)) meta.append(fact("date", moveIn(r).replace(/^Available (?!now)/, "From ")));
+  if (r.station) meta.append(fact("train", `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`, "", r.station.walk <= STANDOUT.walk ? "near" : ""));
   if (r.off_market) tags.append(el("span", "tag warn", `${r.off_market.why} (${day(r.off_market.checked)})`));
   if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
   if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));

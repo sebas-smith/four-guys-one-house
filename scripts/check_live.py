@@ -120,15 +120,25 @@ def verdict(url, code, final, html):
 
 
 def photo(url, html):
-    """The advert's main photo, or None: Rightmove's first property photo, else the page's og:image."""
-    m = re.search(r"https://media\.rightmove\.co\.uk/dir/property-photo/[^\"'\s\\]+?\.jpe?g", html)
-    if m:
-        return re.sub(r"_max_\d+x\d+", "_max_476x317", m.group(0))
+    """The advert's own main photo, or None: Rightmove's first photo of this advert (.jpeg or .png), else the page's og:image.
+
+    Only this advert's photos count: a removed advert's page shows other homes (and every page has a
+    "similar homes" strip), so a Rightmove photo's property id must match the URL's, and an OnTheMarket
+    og:image must carry the advert's own id."""
+    own = (re.search(r"/(?:properties|details)/(\d+)", url) or [None, ""])[1]
+    site = site_of(url)
+    if site == "rightmove":
+        for a, b, c, ext in re.findall(r"media\.rightmove\.co\.uk/(?:dir/)?property-photo/(\w+)/(\d+)/(\w+?)(?:_max_\d+x\d+)?\.(jpe?g|png)", html.replace("\u002F", "/").replace("\/", "/")):
+            if b == own:
+                return f"https://media.rightmove.co.uk/dir/property-photo/{a}/{b}/{c}_max_476x317.{'png' if ext == 'png' else 'jpeg'}"
+        return None
     m = re.search(r'<meta[^>]+property="og:image"[^>]+content="([^"]+)"|<meta[^>]+content="([^"]+)"[^>]+property="og:image"', html)
     pic = m and (m.group(1) or m.group(2))
     if pic and pic.startswith("/"):
         pic = re.match(r"https://[^/]+", url).group(0) + pic
     if not pic or not pic.startswith("https://") or re.search(r"logo|share-graphic|placeholder|default", pic, re.I):
+        return None
+    if site == "onthemarket" and f"/properties/{own}/" not in pic:
         return None
     return pic
 

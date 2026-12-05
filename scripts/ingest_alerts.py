@@ -168,7 +168,7 @@ def photo_near(raw, portal, pid, pos, next_pos):
     photo_dupes.py compares it when GitHub can't open the advert itself (Zoopla, OpenRent)."""
     for m in EMAIL_PHOTO.finditer(raw[pos:next_pos or len(raw)][:30000]):
         if portal == "zoopla" or f"/{pid}/" in m.group(0):
-            return html.unescape(m.group(0))
+            return re.sub(r"^http://", "https://", html.unescape(m.group(0)))  # the site only shows https photos
     return None
 
 

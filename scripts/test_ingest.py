@@ -216,8 +216,16 @@ def main():
     fx = "https://www.foxtons.co.uk/properties-to-rent/sw12/chpk3403623"
     assert cl.verdict(fx, 200, "https://www.foxtons.co.uk/properties-to-rent/sw12#gone", pad) == "removed"
     assert cl.verdict(fx, 200, "https://www.foxtons.co.uk/properties-to-rent/sw12", pad) is None  # slow, not gone
-    assert cl.photo(rm, 'x "https://media.rightmove.co.uk/dir/property-photo/1a/2/3_max_135x100.jpeg" y').endswith("3_max_476x317.jpeg")
-    assert cl.photo(otm, '<meta property="og:image" content="https://media.onthemarket.com/p/1.jpg"/>') == "https://media.onthemarket.com/p/1.jpg"
+    assert cl.photo(otm, '<meta property="og:image" content="https://media.onthemarket.com/properties/8848009/1/image-0-480x320.jpg"/>') == "https://media.onthemarket.com/properties/8848009/1/image-0-480x320.jpg"
+    # Rightmove: .png photos too, and only the advert's own (property id in the path = id in the URL)
+    import re
+    rm_id = re.search(r"/properties/(\d+)", rm).group(1)
+    assert cl.photo(rm, f'"https://media.rightmove.co.uk/dir/property-photo/ab/{rm_id}/cd_max_135x100.png"').endswith(f"/{rm_id}/cd_max_476x317.png")
+    assert cl.photo(rm, f'x "https://media.rightmove.co.uk/dir/property-photo/1a/{rm_id}/3_max_135x100.jpeg" y').endswith("3_max_476x317.jpeg")
+    assert cl.photo(rm, '"https://media.rightmove.co.uk/dir/property-photo/ab/11111111/cd_max_135x100.jpeg"') is None
+    # a removed OnTheMarket advert's page shows another advert's og:image
+    assert cl.photo("https://www.onthemarket.com/details/5/", '<meta property="og:image" content="https://media.onthemarket.com/properties/7/88/image-0-480x320.jpg"/>') is None
+    assert cl.photo("https://www.onthemarket.com/details/5/", '<meta property="og:image" content="https://media.onthemarket.com/properties/5/88/image-0-480x320.jpg"/>').startswith("https://")
     assert cl.photo(otm, '<meta property="og:image" content="http://staticcdn.openrent.co.uk/images/logos/share-graphic-2.jpg"/>') is None
     # the home's map pin from its advert page (real page fragments, 10 Nov)
     assert cl.coords(rm, r'\"showMap\":6},51.463152,-0.165146,0,15,\"ACCURATE_POINT\",{') == [51.463152, -0.165146]
@@ -257,6 +265,7 @@ def main():
         nxt = min((p for p in found.values() if p > at), default=None)
         got = ia.photo_near(raw, portal, pid, at, nxt)
         assert (got is None and want is None) or (got and want and got.endswith(want)), (name, pid, got)
+        assert got is None or got.startswith("https://"), (name, pid, got)  # emails carry http:// photos; stored as https
     assert pd.common(["0f0f0f0f0f0f0f0f"], ["0f0f0f0f0f0f0f00"], pd.SINGLE_BITS) == 1
     assert pd.common(["0f0f0f0f0f0f0f0f"], ["0f0f0f0f0f0f00ff"], pd.SINGLE_BITS) == 0  # 8 bits: too far for one photo
     # parser edge cases

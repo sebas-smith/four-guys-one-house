@@ -88,14 +88,13 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .row.has-photo .actions, .row.has-photo details.notes { grid-column: 2 / -1; }
 .where { min-width: 0; }
 .addr { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 19px; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
-/* The facts under the street: each one in the text colour, with a hairline between neighbours so they read as
-   separate items. The hairline hangs to the left of each item and the row is clipped by the same amount, so a
-   wrapped line never starts with one. */
-.meta { --sep: 9px; color: var(--ink); font-size: 13.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px 0; margin: 5px 0 0 calc(-2 * var(--sep) - 1px);
-  clip-path: inset(0 0 0 calc(2 * var(--sep) + 1px)); }
-.meta > * { position: relative; margin-left: calc(2 * var(--sep) + 1px); }
-.meta > *::before { content: ""; position: absolute; left: calc(-1 * var(--sep) - 1px); top: 50%; width: 1px; height: 1.05em; transform: translateY(-50%);
-  background: color-mix(in srgb, var(--muted) 50%, transparent); }
+/* The facts under the street: an icon and a value each, in the text colour. The icon says what the number is,
+   so "4" and "3" need no words, and marks where each fact starts. */
+.meta { color: var(--ink); font-size: 13.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 14px; margin-top: 6px; }
+.fact { display: inline-flex; align-items: center; gap: 5px; }
+.fact svg { flex: none; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.fact.near svg { stroke: currentColor; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .price { text-align: right; font-variant-numeric: tabular-nums; }
 .total { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1; }
 .pp { font-size: 13px; color: var(--muted); margin-top: 2px; }
