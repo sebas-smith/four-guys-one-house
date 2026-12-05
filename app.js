@@ -175,6 +175,15 @@ function renderFilters() {
   $("clear").hidden = !filtered();
 }
 
+// "Available now" / "Available 26 Jan" from `available`, which check_live.py reads off the adverts: a date
+// (already past means now), "Now", or older free text from a sweep. Nothing when no advert says.
+function moveIn(r) {
+  const t = (r.available || "").replace(/^(availability date|available( from)?)\s*:?\s*/i, "").trim();
+  if (!t || /^ask/i.test(t)) return "";
+  if (/^\d{4}-\d\d-\d\d$/.test(t)) return t <= new Date().toISOString().slice(0, 10) ? "Available now" : `Available ${day(t)}`;
+  return /^(now|today|immediate)/i.test(t) ? "Available now" : `Available ${t}`;
+}
+
 function card(r) {
   const row = el("article", "row" + (CLOSED.includes(r.status) ? " dim" : ""));
   const pic = safe(r.photo);
@@ -189,8 +198,7 @@ function card(r) {
   if (placeholder(r)) meta.append(el("span", "tag pending", "Details pending"));
   if (standout(r)) meta.append(el("span", "tag star", "Standout"));
   if (STATUS[r.status]) meta.append(el("span", "tag status", STATUS[r.status]));
-  const avail = (r.available || "").replace(/^(availability date|available( from)?)\s*:?\s*/i, "");
-  for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, FURNISHED[r.furnished], avail && `Available ${/^\d{4}-\d\d-\d\d$/.test(avail) ? day(avail) : avail}`]) {
+  for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, FURNISHED[r.furnished], moveIn(r)]) {
     if (b) meta.append(el("span", null, b));
   }
   if (r.station) meta.append(el("span", r.station.walk <= STANDOUT.walk ? "near" : null, `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`));

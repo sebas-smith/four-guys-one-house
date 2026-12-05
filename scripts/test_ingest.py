@@ -408,6 +408,18 @@ def test_check_live():
     assert cl.furnishing("https://www.openrent.co.uk/1234567", "<td>Furnishing</td>  <td>Furnished</td>") == "furnished"
     # the portal's field is empty or "Ask agent": the advert's own tags, bullets and description still count
     ask = "Furnish type: </dt><dd>Ask agent</dd>"
+    # move-in date off the advert: a date, "now" (said so, or the date has passed) or None
+    assert cl.available(rm.format(1), "Let available date: </dt><dd>26/01/2099</dd>") == "2099-01-26"
+    assert cl.available(rm.format(1), "Let available date: </dt><dd>Now</dd>") == "now"
+    assert cl.available(rm.format(1), "Let available date: </dt><dd>01/10/2026</dd>") == "now"
+    assert cl.available(rm.format(1), "Let available date: </dt><dd>Ask agent</dd>") is None
+    assert cl.available("https://www.onthemarket.com/details/1/", '"items":["Availability date: 1 Feb 2099","Part furnished"]') == "2099-02-01"
+    assert cl.available("https://www.zoopla.co.uk/to-rent/details/1/", '<div class="x">Available from 1 February 2099</div>') == "2099-02-01"
+    assert cl.available("https://www.zoopla.co.uk/to-rent/details/1/", '"label":"Available immediately"') == "now"
+    assert cl.available("https://www.openrent.co.uk/1", '<td class="fw-medium">Available From</td> <td class="text-nowrap">27 January, 2099</td>') == "2099-01-27"
+    assert cl.move_in(["2099-02-01", "2099-01-27", "2099-02-01", None]) == "2099-02-01"  # most adverts agree
+    assert cl.move_in(["2099-02-01", "2099-01-27"]) == "2099-01-27"                      # a tie: the earliest
+    assert cl.move_in(["now", "2099-01-27"]) == "Now" and cl.move_in([None]) is None
     assert cl.furnishing(rm.format(1), ask) is None
     assert cl.furnishing(rm.format(1), ask + "<div>two bathrooms and private garden. Property comes furnished.</div>") == "furnished"
     assert cl.furnishing(rm.format(1), ask + "<div>Offered part-furnished, available now</div>") == "part"

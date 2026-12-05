@@ -58,6 +58,9 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   OnTheMarket's letting details, Zoopla's and Foxtons' page data, OpenRent's table. Adverts for one home often
   disagree, so the most furnished answer wins. `stations.py` reads it for a new home at once; the sweep CSV's
   optional `furnished` column fills homes GitHub can't read (Zoopla- or agent-only).
+  When the portal's field is empty or "Ask agent" it falls back to the advert's own tags, bullets and
+  description ("offered fully furnished"). It reads the move-in date the same way (`available`: a date, or
+  "Now" when the advert says now or the date has passed; the answer most adverts give, earliest on a tie).
 - `scripts/agent_feeds.py` runs with the email reader and adds Marsh & Parsons homes straight from its
   website (many never reach the portals), keeping only those inside the drawn area. Its rents are
   weekly whole pounds, so £1,154 pw is read as £5,000, not £5,001.

@@ -91,7 +91,7 @@ def from_advert(home):
     More exact than looking up the street, and works when the title has no street OpenStreetMap knows
     ("High Street, SW18" is "Wandsworth High Street" there; "Boundaries Mansions"; "Tooting Bec, SW17 7NE")."""
     try:
-        from check_live import blocked, coords, fetch, furnishing
+        from check_live import available, blocked, coords, fetch, furnishing, move_in
     except ImportError:  # curl_cffi not installed: street lookup only
         return None
     down = set(home.get("down") or [])
@@ -101,6 +101,8 @@ def from_advert(home):
             # while the page is open: a new home's furnishing, so it doesn't wait for the morning check
             if not home.get("furnished") and furnishing(url, html):
                 home["furnished"] = furnishing(url, html)
+            if not home.get("available") and available(url, html):  # and its move-in date
+                home["available"] = move_in([available(url, html)])
             where = coords(url, html)
             if where:
                 return where

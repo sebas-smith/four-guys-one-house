@@ -100,6 +100,16 @@ Read README.md first: it explains the search, the data and every script and work
   run exists. The cron stays as a restart. `listings` concurrency moved to the `ingest` job for that. Agent websites
   and photo_dupes' retries still run only once every 3 hours (a cache entry per 3-hour slot marks them done), or
   when a run brings something new, at Seb's request: the 10-minute runs otherwise only read the Gmail inbox.
+- 5 Dec (later): "Putney SW15" was still there three times: Colebrook Close listed by three agents, each with
+  its own photos, so `photo_dupes.py` had marked them different. Now a tight twin (same street, beds, rent
+  within £50; or no street and pins within 60 m) merges whatever the photos, and same-street pairs are never
+  marked different (`tight_twin`; keep two apart by hand with `not_same`). `gallery()` read no .png photos and,
+  on a removed OnTheMarket advert, other homes' photos: fixed, OnTheMarket hashes re-read. Merged by eye:
+  Colebrook Close x3, Smeaton Road x3, Lexton Gardens, Arcadian Place. Deeside Road (£3,300/£3,400) and
+  Somerset Road (£4,900/£4,650) pairs are unproven and stay apart.
+- 5 Dec: `check_live.py` reads the move-in date off live adverts (`available`: a date or "Now"; `stations.py`
+  does it for new homes) and falls back to the advert's tags and description for furnishing when the portal
+  field is empty or "Ask agent". The site shows "Available now" / "Available 26 Jan".
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

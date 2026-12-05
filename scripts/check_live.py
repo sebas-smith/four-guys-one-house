@@ -26,7 +26,7 @@ from pathlib import Path
 from curl_cffi import CurlHttpVersion, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
-from ingest_alerts import furnish_word, same_price, shown_rent  # noqa: E402
+from ingest_alerts import avail_date, furnish_word, same_price, shown_rent  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 LISTINGS = ROOT / "data" / "listings.json"
@@ -207,6 +207,36 @@ FURNISH_SAID = [
 ]
 
 
+AVAILABLE = {  # site -> where its advert page states the move-in date
+    "rightmove": r"Let available date: </dt><dd>([^<]*)<",
+    "onthemarket": r"Availability date: ([^\"<]*)",
+    "zoopla": r"Available (from [^<\"\\]+|immediately|now)",
+    "openrent": r"Available From</td>\s*<td[^>]*>\s*([^<]*?)\s*<",
+}
+
+
+def available(url, html):
+    """When a live advert says the home is free: '2027-01-26', 'now' (it says now, or a date already past) or
+    None when it doesn't say ("Ask agent")."""
+    m = AVAILABLE.get(site_of(url)) and re.search(AVAILABLE[site_of(url)], html, re.I)
+    if not m:
+        return None
+    when = avail_date(m.group(1))
+    if when:
+        return when if when > datetime.date.today().isoformat() else "now"
+    return "now" if re.search(r"\b(now|immediate(ly)?|today)\b", m.group(1), re.I) else None
+
+
+def move_in(dates):
+    """One answer for a home from its adverts' move-in dates: the one most of them give, the earliest on a tie
+    (an agent often updates one portal and not another)."""
+    dates = [d for d in dates if d]
+    if not dates:
+        return None
+    best = max(set(dates), key=lambda d: (dates.count(d), d == "now", [-ord(c) for c in d]))
+    return "Now" if best == "now" else best
+
+
 def furnished(said):
     """One answer for a home from what its adverts said. They often differ (an agent ticks "Furnished" on one
     site and "Part furnished" on another), so the most furnished answer wins: missing a furnished home
@@ -325,13 +355,14 @@ def main():
             continue
         if home.get("status") == "gone" and not mine and not flagged:
             continue
-        results, asks, said = {}, {}, []
+        results, asks, said, free = {}, {}, [], []
         links = [u for u in home.get("links") or [home.get("url")] if u]
         for url in links:
             code, final, html = fetch(url)
             results[url] = verdict(url, code, final, html)
             if results[url] == "live":
                 said.append(furnishing(url, html))
+                free.append(available(url, html))
                 pic = None if home.get("photo") else photo(url, html)
                 if pic:
                     home["photo"] = pic
@@ -424,6 +455,8 @@ def main():
         home.pop("sweep_gone", None)
         if furnished(said):
             home["furnished"] = furnished(said)
+        if move_in(free):
+            home["available"] = move_in(free)
         if asks and live and home.get("rent"):
             if reprice(home, asks, today, day):
                 repriced += 1
