@@ -124,8 +124,8 @@ Read README.md first: it explains the search, the data and every script and work
 - 5 Dec (night): Seb asked for everything aligned, Standout on the right and every card the same size. `card()` now
   builds four fixed lines beside a photo frame of one size (street | rent; facts | rent each; station | labels;
   adverts | added). Nothing wraps: long text is cut with "..." (full text in the tooltip, `shortAddress` trims
-  "London" and a repeated postcode district), other adverts beyond two sit behind "+N", price history opens
-  from the chart button by the rent each, a home with no photo gets a house outline. On phones (640px and
+  "London" and a repeated postcode district), other adverts beyond two sit behind "+N", the price history is on the card
+  beside the rent each as "was £4,000 → £3,600" (Seb: in the card, not behind a button), a home with no photo gets a house outline. On phones (640px and
   under) the photo is on top, the labels sit on its top right corner and there are five lines. Measured: all 60
   cards on a page are the same height at 1084, 390 and 360px wide. Tabs are four equal boxes on phones
   ("Everything" is now "All"); the sort box is beside the search box.

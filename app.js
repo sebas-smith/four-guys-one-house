@@ -193,7 +193,6 @@ const ICON = {
   sofa: '<path d="M3.5 7.5v-2A1.5 1.5 0 0 1 5 4h6a1.5 1.5 0 0 1 1.5 1.5v2M1.5 9a1.5 1.5 0 0 1 3 0v1.5h7V9a1.5 1.5 0 0 1 3 0v3.5h-13zM3 12.5V14M13 12.5V14"/>',
   date: '<rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/>',
   home: '<path d="M2 7.5L8 2.5l6 5M3.5 6.5v7h9v-7M6.5 13.5v-4h3v4"/>',
-  chart: '<path d="M2 3.5l4 4 3-2.5 5 6M14 8v3h-3"/>',
   clock: '<circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.3 1.5"/>',
   train: '<rect x="3.5" y="1.5" width="9" height="10" rx="2"/><path d="M3.5 7.5h9M5.5 14.5l1.5-3M10.5 14.5L9 11.5M6.2 9.6h.01M9.8 9.6h.01"/>',
 };
@@ -225,7 +224,7 @@ function photos(r) {
 // Every card is the same four lines beside (on a phone: under) a photo frame of one size, so cards are all the
 // same height and each thing is in the same place on every card:
 //   1  street                                   rent a month
-//   2  beds, baths, furnishing, move-in         rent each (and "was" after a cut)
+//   2  beds, baths, furnishing, move-in         earlier rents ("was £4,500 → £3,700"), rent each
 //   3  walk to the station                      labels: Standout, Sharers OK, warnings
 //   4  Open on ..., Also on ...                 when it was added
 // Nothing wraps: a long street or station is cut with "..." (the full text is its tooltip), and extra adverts
@@ -285,26 +284,23 @@ function card(r) {
     f.title = moveIn(r); meta.append(f);
   }
   const pp = el("div", "pp");
-  // Price history, one line per site, so two sites asking different rents isn't read as a change. It opens
-  // under the card from the small chart button beside the rent each.
-  const hist = new Map([...bySite(r)].map(([s, h]) => [s, h.filter((x, i) => !i || x[1] !== h[i - 1][1])]));
-  const changed = [...hist.values()].some((h) => h.length > 1);
-  const differ = new Set([...hist.values()].map((h) => h[h.length - 1][1])).size > 1;
-  const label = changed ? "Price history" : differ ? "Prices by site" : "";
-  let notes = null;
   if (r.rent) {
-    const each = r.rent / PEOPLE, was = previous(r);  // struck through only when the same site dropped its price
-    if (label) {
-      notes = el("div", "notes"); notes.hidden = true;
-      for (const [where, h] of hist) notes.append(el("p", "history", `${siteName(where)}: ` +
-        h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")));
-      const b = el("button", "hist"); b.type = "button"; b.title = label; b.setAttribute("aria-expanded", "false");
-      b.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON.chart}</svg>`;
-      b.append(el("span", "sr", label));
-      if (was && was > r.rent) b.append(el("span", "was", `was ${gbp(was)}`));
-      b.onclick = () => { notes.hidden = !notes.hidden; b.setAttribute("aria-expanded", String(!notes.hidden)); };
-      pp.append(b);
+    // The price history, in the card: the earlier rents of the site now asking the current one, oldest first
+    // ("was £4,500 → £3,700"). Changes under £5 are weekly-rent rounding, not cuts. Every site's own history is
+    // the tooltip, so two sites asking different rents isn't read as a change.
+    const hist = new Map([...bySite(r)].map(([s, h]) => [s, h.filter((x, i) => !i || Math.abs(x[1] - h[i - 1][1]) > 4)]));
+    const trail = atRent(r).map((s) => hist.get(s).slice(0, -1).map((x) => x[1])).sort((x, y) => y.length - x.length)[0] || [];
+    if (trail.length) {
+      // up to three earlier rents; a phone has room for the last two, struck through in place of the word "was"
+      const last = trail.slice(-3), was = el("span", "was");
+      was.append(el("span", "word", "was "));
+      if (last.length > 2) was.append(el("span", "older", `${gbp(last[0])} → `));
+      was.append(el("s", null, last.slice(-2).map(gbp).join(" → ")));
+      was.title = [...hist].map(([where, h]) => `${siteName(where)}: ` +
+        h.map(([when, rent]) => `${gbp(rent)}${when ? " (" + day(when) + ")" : ""}`).join(" → ")).join("\n");
+      pp.append(was);
     }
+    const each = r.rent / PEOPLE;
     const e = el("span", "each " + (each <= TARGET_PP ? "good" : each <= MAX_PP ? "warn" : "bad"));
     e.append(el("b", null, gbp(each)), " each"); pp.append(e);
   } else pp.append("Price unknown");
@@ -330,7 +326,7 @@ function card(r) {
   if (main) foot.append(link(main, "open", `Open on ${named(main)} ↗`));
   // The other adverts that are still up (one home has 60 dead relists); all of them only if none is known live.
   const others = (ok.length ? ok : links).filter((u) => u !== main), alt = el("span", "alt");
-  const also = (list) => { alt.textContent = ""; alt.append(el("span", null, "Also on")); list.forEach((u) => alt.append(link(u, null, named(u)))); };
+  const also = (list) => { alt.textContent = ""; const lead = el("span", null, "Also"); lead.append(el("span", "word", " on")); alt.append(lead); list.forEach((u) => alt.append(link(u, null, named(u)))); };
   if (others.length) {
     const shown = others.length > ALSO ? 1 : others.length;
     also(others.slice(0, shown));
@@ -351,7 +347,6 @@ function card(r) {
   const body = el("div", "body");
   body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, tags), foot);
   row.append(shot, body);
-  if (notes) row.append(notes);
   return row;
 }
 

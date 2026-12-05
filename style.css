@@ -104,20 +104,19 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
    need no words, and marks where each fact starts. */
 .meta { flex: 0 1 auto; min-width: 0; overflow: hidden; display: flex; align-items: baseline; gap: 14px; font-size: 13.5px; line-height: 1.5; }
 .fact { flex: none; display: inline-flex; align-items: baseline; gap: 5px; font-size: 13.5px; line-height: 1.5; }
-.fact svg, .hist svg { flex: none; align-self: center; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.fact svg { flex: none; align-self: center; width: 16px; height: 16px; fill: none; stroke: var(--muted); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
 .fact b { font-weight: 700; }
 .fact.train { flex: 0 1 auto; min-width: 0; }
 .fact.train > span { overflow: hidden; text-overflow: ellipsis; }
 .fact.near b { color: var(--accent); }
 .fact.near svg { stroke: var(--accent); }
-.fact, .hist { position: relative; }
+.fact { position: relative; }
 .sr { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-.pp { flex: none; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
+.pp { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pp b { font-weight: 700; }
 .each.good b { color: var(--good); } .each.warn b { color: var(--warn); } .each.bad b { color: var(--bad); }
-.hist { display: inline-flex; align-items: baseline; gap: 4px; border: 0; background: none; padding: 0; margin: 0; cursor: pointer; color: var(--muted); font-size: 12px; }
-.hist:hover svg, .hist[aria-expanded="true"] svg { stroke: var(--ink); }
-.was { text-decoration: line-through; }
+.was { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; font-size: 12.5px; }
+.was s { text-decoration: none; }
 .tags { flex: none; display: flex; align-items: center; gap: 6px; align-self: center; }
 .tag { font-size: 11px; font-weight: 700; line-height: 16px; text-transform: uppercase; letter-spacing: .05em; padding: 1px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
 .tag.status { color: var(--ink); }
@@ -138,10 +137,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .row.all-links .links { flex-wrap: wrap; row-gap: 2px; }
 .row.all-links .alt { flex: 1 1 100%; order: 3; flex-wrap: wrap; white-space: normal; overflow: visible; }
 .row.all-links .alt a { overflow: visible; }
-.notes { grid-column: 1 / -1; margin-top: 10px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13px; }
-.notes[hidden] { display: none; }
-.notes p { margin: 2px 0 0; overflow-wrap: anywhere; white-space: normal; }
-.history { color: var(--ink); font-weight: 600; }
 .empty { text-align: center; color: var(--muted); padding: 40px 16px; border: 1px dashed var(--line); border-radius: 10px; }
 .empty strong { display: block; color: var(--ink); font-family: var(--display); font-size: 20px; margin-bottom: 6px; }
 .more { align-self: center; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 8px 14px; cursor: pointer; font-weight: 600; }
@@ -163,7 +158,10 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   .line.one, .line.two, .line.three { display: contents; }
   .addr { grid-area: addr; }
   .total { grid-area: total; }
-  .pp { grid-area: pp; justify-self: start; }
+  .pp { grid-area: pp; justify-self: start; min-width: 0; max-width: 100%; }
+  .was { order: 2; }
+  .was .word, .was .older, .alt .word { display: none; }
+  .was s { text-decoration: line-through; }
   .meta { grid-area: meta; }
   .fact.train { grid-area: walk; justify-self: start; max-width: 100%; }
   .tags { position: absolute; top: 20px; right: 20px; max-width: calc(100% - 40px); flex-wrap: wrap; justify-content: flex-end; }
