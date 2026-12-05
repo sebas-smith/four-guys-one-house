@@ -99,15 +99,20 @@
       : `Pins show minutes to ${(workplaces.find((w) => w.id === mode) || {}).name}${mode === "wentworth" ? " by car" : " by public transport"}: green up to 40, amber up to 55, red above.`;
     note.textContent = `${n} ${n === 1 ? "home" : "homes"} on the map. ${what} Zoom in to see the numbers.`;
   }
+  // The dotted line from the picked home to its station (redrawn when the stations arrive after the pick).
+  function walkLine() {
+    if (walk) { walk.remove(); walk = null; }
+    if (!picked || !pins.has(picked)) return;
+    const [m, r] = pins.get(picked), st = r.station && stations.find((s) => s.name === r.station.name);
+    if (st) walk = L.polyline([m.getLatLng(), [st.lat, st.lon]], { className: "walkline", weight: 2.5, dashArray: "2 7", lineCap: "round", interactive: false }).addTo(map);
+  }
   function select(id) {
     const before = picked; picked = id && pins.has(id) ? id : null;
+    walkLine();
     for (const k of [before, picked]) if (k && pins.has(k)) { const [m, r] = pins.get(k); m.setIcon(icon(r)); m.setZIndexOffset(k === picked ? 2000 : opt.standout(r) ? 500 : 0); }
-    if (walk) { walk.remove(); walk = null; }
     cardBox.textContent = "";
     if (!picked) { cardBox.append(el("p", "maphint", "Tap a pin to see the home.")); if (opt.onSelect) opt.onSelect(null); return; }
     const [m, r] = pins.get(picked);
-    const st = r.station && stations.find((s) => s.name === r.station.name);
-    if (st) walk = L.polyline([m.getLatLng(), [st.lat, st.lon]], { color: "currentColor", className: "walkline", weight: 2.5, dashArray: "2 7", lineCap: "round", interactive: false }).addTo(map);
     map.panInside(m.getLatLng(), { padding: [70, 50] });
     cardBox.append(opt.card(r));
     if (opt.onSelect) opt.onSelect(r);
@@ -160,6 +165,7 @@
       stations = d;
       for (const s of d) L.circleMarker([s.lat, s.lon], { pane: "stops", className: "mapstop", radius: 3.5, weight: 1.5 })
         .bindTooltip(s.name, { permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(map);
+      walkLine();
     }).catch(() => {});
     getJSON("workplaces").then((d) => {
       workplaces = d;
@@ -180,7 +186,9 @@
       if (!building || box !== target) building = build(target);
       await building;
       map.invalidateSize(); draw();
-      if (!picked) select(null);
+      // opened from a card in the list: go to that home, close enough to see its street and station
+      if (opt.pick && pins.has(opt.pick)) { map.setView(pins.get(opt.pick)[0].getLatLng(), Math.max(map.getZoom(), 14.5), { animate: false }); select(opt.pick); }
+      else if (!picked) select(null);
     },
   };
 })();

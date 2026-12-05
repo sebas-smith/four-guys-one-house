@@ -312,6 +312,12 @@ function card(r) {
     ? fact("train", `${r.station.walk} min`, `walk to ${r.station.name} (${r.station.kind})`, "", "train" + (r.station.walk <= STANDOUT.walk ? " near" : ""))
     : el("span", "fact train");
   if (r.station) walk.title = `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`;
+  // In the list, the station line is also the way to the map: press it to see where this home is.
+  if (r.station && Array.isArray(r.loc) && view === "list" && canMap()) {
+    const go = () => { view = "map"; showOnMap = r.id; history.replaceState(null, "", "#map"); render(); $("search").scrollIntoView({ block: "start" }); };
+    walk.classList.add("tomap"); walk.setAttribute("role", "button"); walk.tabIndex = 0; walk.title += ": show on the map";
+    walk.onclick = go; walk.onkeydown = (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); go(); } };
+  }
   const tags = el("div", "tags");
   if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
   if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
@@ -357,6 +363,7 @@ function card(r) {
 // the search box; "#map" in the address opens straight on the map. (map.js draws it; a browser still holding a
 // page from before the map existed has no place for it and just keeps the list.)
 let view = location.hash === "#map" ? "map" : "list";
+let showOnMap = null;  // a home to open the map on (its station line was pressed in the list)
 const canMap = () => !!(window.HouseMap && $("mapview") && $("viewbox"));
 function renderView() {
   if (!canMap()) return;
@@ -379,7 +386,8 @@ function render() {
   list.hidden = mapOn;
   if (canMap()) $("mapview").hidden = !mapOn;
   if (mapOn) {
-    HouseMap.show($("mapview"), items, { card, standout, each: (r) => r.rent ? r.rent / PEOPLE : null })
+    const pick = showOnMap; showOnMap = null;
+    HouseMap.show($("mapview"), items, { card, standout, pick, each: (r) => r.rent ? r.rent / PEOPLE : null })
       .catch(() => { $("mapview").innerHTML = '<div class="empty"><strong>Couldn\'t load the map</strong>Check the connection and reload, or switch back to the list.</div>'; });
     return;
   }
