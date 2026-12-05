@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Price change options · Four Guys One House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;600;700&display=swap">
+<!-- Five ways to show that a home's rent has changed, each on the site's real card (its own style.css), for two
+     real homes: one cut three times, one cut once. Pick one and it moves into app.js. -->
+<script>document.write('<link rel="stylesheet" href="../../style.css?v=' + Date.now() + '">');</script>
+<style>
+  .opt { margin: 26px 0 8px; }
+  .opt h2 { font-family: var(--display); font-stretch: 85%; font-weight: 800; font-size: 20px; margin: 0; }
+  .opt p { margin: 2px 0 0; color: var(--muted); font-size: 14px; max-width: 64ch; }
+  .lede { color: var(--muted); margin: 6px 0 0; font-size: 14px; max-width: 64ch; }
+  .lede a { color: var(--accent); }
+  /* the five treatments */
+  .old { color: var(--muted); text-decoration: line-through; font-weight: 500; }
+  .line.one .old { font-family: var(--display); font-size: 15px; margin-right: 8px; }
+  .rentbox { flex: none; display: flex; align-items: baseline; }
+  .drop { flex: none; display: inline-flex; align-items: center; gap: 3px; font-size: 12px; font-weight: 700; line-height: 18px; padding: 0 7px;
+    border-radius: 999px; color: var(--good); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--good) 55%, transparent); align-self: center; }
+  .drop svg { width: 11px; height: 11px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .plain { text-decoration: none; }
+  .since { font-size: 12.5px; color: var(--muted); }
+  @media (max-width: 640px) { .rentbox { grid-area: total; } .pp .since { order: 2; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Price change options</h1>
+    <p class="lede">Five ways to show a rent that has changed, on two real homes: one cut three times, one cut once. Say which number you want; the site is unchanged until then. <a href="../../">Back to the site</a></p>
+  </header>
+  <div id="out">Loading…</div>
+</div>
+<script>
+const PEOPLE = 4;
+const ICON = {
+  bed: '<path d="M1.5 13V4M1.5 10h13v3M14.5 10V8.5a2 2 0 0 0-2-2H7V10"/><circle cx="4.25" cy="7.4" r="1.25"/>',
+  bath: '<path d="M1.5 8.5h13V10a3 3 0 0 1-3 3h-7a3 3 0 0 1-3-3zM3.5 8.5V4a1.5 1.5 0 0 1 3 0M4.5 13l-.6 1.5M11.5 13l.6 1.5"/>',
+  sofa: '<path d="M3.5 7.5v-2A1.5 1.5 0 0 1 5 4h6a1.5 1.5 0 0 1 1.5 1.5v2M1.5 9a1.5 1.5 0 0 1 3 0v1.5h7V9a1.5 1.5 0 0 1 3 0v3.5h-13zM3 12.5V14M13 12.5V14"/>',
+  train: '<rect x="3.5" y="1.5" width="9" height="10" rx="2"/><path d="M3.5 7.5h9M5.5 14.5l1.5-3M10.5 14.5L9 11.5M6.2 9.6h.01M9.8 9.6h.01"/>',
+};
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const gbp = (n) => "£" + Math.round(n).toLocaleString("en-GB");
+const svg = (name) => `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON[name]}</svg>`;
+const fact = (icon, strong, rest, cls) => { const s = el("span", "fact" + (cls ? " " + cls : "")); s.innerHTML = svg(icon); const t = el("span"); if (strong) t.append(el("b", null, strong)); if (rest) t.append((strong ? " " : "") + rest); s.append(t); return s; };
+const DOWN = '<svg viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2v8M2.5 6.5L6 10l3.5-3.5"/></svg>';
+const short = (iso) => new Date(iso + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+
+const OPTIONS = [
+  ["1", "Old rent crossed out beside the new one", "The shop price-tag: the first asking rent struck through, right next to the rent it is now.",
+    (h) => ({ rent: [el("span", "old", gbp(h.first))] })],
+  ["2", "A green “down £1,000” badge", "Says how much it has come down in total, without listing the steps.",
+    (h) => ({ pp: [drop(`${gbp(h.first - h.now)}`)] })],
+  ["3", "Crossed-out old rent and the badge together", "Options 1 and 2 combined: what it was, and how much is off.",
+    (h) => ({ rent: [el("span", "old", gbp(h.first))], pp: [drop(`${gbp(h.first - h.now)}`)] })],
+  ["4", "“was £4,000” crossed out, small, by the rent each", "How the site showed it until yesterday: one earlier rent, struck through.",
+    (h) => ({ pp: [el("span", "was", `was ${gbp(h.first)}`)] })],
+  ["5", "Every step, not crossed out", "The whole history in order, plain text, ending at today's rent on the line above.",
+    (h) => { const s = el("span", "was plain", h.steps.map(gbp).join(" → ") + " →"); return { pp: [s] }; }],
+];
+function drop(text) { const d = el("span", "drop"); d.innerHTML = DOWN; d.append(text); d.title = "Total drop since it was first listed"; return d; }
+
+function card(r, h, extra) {
+  const row = el("article", "row"), shot = el("div", "shot");
+  if (r.photo) { const i = el("img"); i.src = r.photo.replace(/^http:/, "https:"); i.alt = ""; i.referrerPolicy = "no-referrer"; shot.append(i); }
+  const line = (cls, ...kids) => { const d = el("div", "line " + cls); d.append(...kids); return d; };
+  const addr = el("h2", "addr", r.title.replace(/,?\s*London\b,?/i, ",").replace(/,\s*,/g, ","));
+  const rent = el("div", "rentbox"); rent.append(...(extra.rent || []), el("div", "total", gbp(h.now)));
+  const meta = el("div", "meta");
+  if (r.beds) meta.append(fact("bed", r.beds));
+  if (r.baths) meta.append(fact("bath", r.baths));
+  const furn = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or not" }[r.furnished];
+  if (furn) meta.append(fact("sofa", "", furn));
+  const pp = el("div", "pp"), each = el("span", "each " + (h.now / PEOPLE <= 1000 ? "good" : h.now / PEOPLE <= 1200 ? "warn" : "bad"));
+  each.append(el("b", null, gbp(h.now / PEOPLE)), " each"); pp.append(...(extra.pp || []), each);
+  const walk = r.station ? fact("train", `${r.station.walk} min`, `walk to ${r.station.name} (${r.station.kind})`, "train" + (r.station.walk <= 10 ? " near" : "")) : el("span", "fact train");
+  const links = el("div", "line links"); links.append(el("span", "open", "Open on Rightmove ↗"));
+  const when = el("span", "when", `Added ${short(r.added)}`); links.append(el("span", "alt"), when);
+  const body = el("div", "body"); body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, el("div", "tags")), links);
+  row.append(shot, body); return row;
+}
+// The earlier rents of one site, oldest first, ignoring changes under £5 (weekly-rent rounding).
+function history(r) {
+  const by = {};
+  for (const [when, rent, site] of r.prices || []) if (site && site !== "search") (by[site] = by[site] || []).push([when, rent]);
+  let best = [];
+  for (const h of Object.values(by)) {
+    const steps = h.filter((x, i) => !i || Math.abs(x[1] - h[i - 1][1]) > 4);
+    if (steps[steps.length - 1][1] === r.rent && steps.length > best.length) best = steps;
+  }
+  return best.length > 1 ? { first: Math.max(...best.slice(0, -1).map((x) => x[1])), steps: best.slice(0, -1).map((x) => x[1]), now: r.rent, since: best[0][0] } : null;
+}
+fetch("../../data/listings.json?v=" + Date.now()).then((r) => r.json()).then((all) => {
+  const cut = all.filter((r) => r.status === "new" && r.rent && r.photo).map((r) => [r, history(r)]).filter(([, h]) => h && h.first > h.now);
+  const many = cut.filter(([, h]) => h.steps.length >= 3).sort((a, b) => b[1].steps.length - a[1].steps.length)[0] || cut[0];
+  const once = cut.find(([r, h]) => h.steps.length === 1 && r !== many[0]) || cut[1];
+  const out = document.getElementById("out"); out.textContent = "";
+  for (const [n, name, why, make] of OPTIONS) {
+    const head = el("div", "opt"); head.append(el("h2", null, `${n}. ${name}`), el("p", null, why)); out.append(head);
+    const list = el("div", "list");
+    for (const [r, h] of [many, once]) list.append(card(r, h, make(h)));
+    out.append(list);
+  }
+}).catch(() => { document.getElementById("out").textContent = "Couldn't load the listings. Reload to try again."; });
+</script>
+</body>
+</html>
