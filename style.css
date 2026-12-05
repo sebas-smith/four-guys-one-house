@@ -88,7 +88,14 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .row.has-photo .actions, .row.has-photo details.notes { grid-column: 2 / -1; }
 .where { min-width: 0; }
 .addr { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 19px; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
-.meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; }
+/* The facts under the street: each one in the text colour, with a hairline between neighbours so they read as
+   separate items. The hairline hangs to the left of each item and the row is clipped by the same amount, so a
+   wrapped line never starts with one. */
+.meta { --sep: 9px; color: var(--ink); font-size: 13.5px; display: flex; flex-wrap: wrap; align-items: center; gap: 5px 0; margin: 5px 0 0 calc(-2 * var(--sep) - 1px);
+  clip-path: inset(0 0 0 calc(2 * var(--sep) + 1px)); }
+.meta > * { position: relative; margin-left: calc(2 * var(--sep) + 1px); }
+.meta > *::before { content: ""; position: absolute; left: calc(-1 * var(--sep) - 1px); top: 50%; width: 1px; height: 1.05em; transform: translateY(-50%);
+  background: color-mix(in srgb, var(--muted) 50%, transparent); }
 .price { text-align: right; font-variant-numeric: tabular-nums; }
 .total { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1; }
 .pp { font-size: 13px; color: var(--muted); margin-top: 2px; }
@@ -99,6 +106,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .open:hover { text-decoration: underline; }
 .alt { color: var(--muted); font-size: 13px; }
 .alt a { color: inherit; }
+.when { color: var(--muted); font-size: 13px; margin-left: auto; }
+.tags { display: flex; flex-wrap: wrap; gap: 4px 6px; margin-top: 6px; }
+.tags:empty { display: none; }
 .tag { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .05em; padding: 2px 6px; border-radius: 3px; background: var(--chip); color: var(--muted); }
 .tag.status { color: var(--ink); }
 .tag.warn { color: var(--warn); }

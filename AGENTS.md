@@ -111,7 +111,10 @@ Read README.md first: it explains the search, the data and every script and work
   does it for new homes) and falls back to the advert's tags and description for furnishing when the portal
   field is empty or "Ask agent". The site shows "Available now" / "Available 26 Jan".
 - 5 Dec: `designs/cards` shows three card layouts (fact grid, table, price first) beside the current card, on live
-  data, because the cards had become hard to read. Waiting for Seb to pick; then it moves into `app.js`/`style.css`.
+  data, because the cards had become hard to read. Seb preferred the current card with "a tiny bit more
+  separation": the facts line is now in the text colour with a hairline between facts (never at the start of a
+  wrapped line), tags sit on their own line under it and "Added" is at the card's foot. `designs/cards` is kept
+  for reference only.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

@@ -194,19 +194,19 @@ function card(r) {
   }
   const where = el("div", "where");
   where.append(el("h2", "addr", r.title));
-  const meta = el("div", "meta");
-  if (placeholder(r)) meta.append(el("span", "tag pending", "Details pending"));
-  if (standout(r)) meta.append(el("span", "tag star", "Standout"));
-  if (STATUS[r.status]) meta.append(el("span", "tag status", STATUS[r.status]));
+  // The facts you choose a house on get a line to themselves; the labels (Standout, warnings) sit under it.
+  const meta = el("div", "meta"), tags = el("div", "tags");
+  if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
+  if (standout(r)) tags.append(el("span", "tag star", "Standout"));
+  if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
   for (const b of [r.area, r.beds && `${r.beds} bed`, r.baths && `${r.baths} bath`, FURNISHED[r.furnished], moveIn(r)]) {
     if (b) meta.append(el("span", null, b));
   }
   if (r.station) meta.append(el("span", r.station.walk <= STANDOUT.walk ? "near" : null, `${r.station.walk} min walk to ${r.station.name} (${r.station.kind})`));
-  if (r.added) meta.append(el("span", null, `Added ${added(r)}`));
-  if (r.off_market) meta.append(el("span", "tag warn", `${r.off_market.why} (${day(r.off_market.checked)})`));
-  if (r.sharers === "ok") meta.append(el("span", "tag", "Sharers OK"));
-  if (r.sharers === "no") meta.append(el("span", "tag warn", "No sharers"));
-  where.append(meta);
+  if (r.off_market) tags.append(el("span", "tag warn", `${r.off_market.why} (${day(r.off_market.checked)})`));
+  if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
+  if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));
+  where.append(meta, tags);
 
   const price = el("div", "price");
   if (r.rent) {
@@ -245,6 +245,8 @@ function card(r) {
     });
     actions.append(alt);
   }
+  // When it reached the list: housekeeping, so at the foot of the card and out of the facts.
+  if (r.added) actions.append(el("span", "when", `Added ${added(r)}`));
   row.append(where, price, actions);
 
   // Price history, one line per site, so two sites asking different rents isn't read as a change.
