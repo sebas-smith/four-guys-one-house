@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Card options · Four Guys One House</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,500..900&family=Public+Sans:wght@400;500;600;700&display=swap">
+<!-- Three ways to lay out a home's card, on the newest live homes, next to the card the site has now.
+     Same colours and type as the site (style.css): only the card changes. Pick one and it moves to app.js. -->
+<style>
+:root {
+  --bg: #f3f5f2; --card: #ffffff; --ink: #18201b; --muted: #5d6a62; --line: #dde3de; --accent: #00703c;
+  --sign: #ffd23f; --sign-ink: #1b1b12; --good: #1d7a43; --warn: #a86400; --bad: #b3261e; --chip: #e9eee9;
+  --display: "Archivo", "Arial Narrow", system-ui, sans-serif;
+  --body: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #111613; --card: #18201b; --ink: #e8eee9; --muted: #9aa8a0; --line: #2a352e;
+    --accent: #3fbf7a; --sign: #f2c52c; --good: #5fd08f; --warn: #f0a640; --bad: #ff8a80; --chip: #232d27; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 15px; line-height: 1.45; }
+.wrap { max-width: 760px; margin: 0 auto; padding: 24px 16px 64px; display: flex; flex-direction: column; gap: 14px; }
+h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size: clamp(26px, 6vw, 36px); line-height: 1; margin: 0; }
+.lede { color: var(--muted); margin: 0; font-size: 14px; max-width: 62ch; }
+.lede a { color: var(--accent); }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+a { color: inherit; }
+
+/* the switcher stays in reach while scrolling the list */
+.pick { position: sticky; top: 0; z-index: 2; background: var(--bg); padding: 8px 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; }
+.pick button { border: 1px solid var(--line); background: var(--card); border-radius: 8px; padding: 8px 6px; cursor: pointer; font-weight: 600; font-size: 13px; line-height: 1.2; }
+.pick button[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.says { margin: 0; font-size: 14px; color: var(--muted); max-width: 66ch; min-height: 3.2em; }
+.says b { color: var(--ink); }
+.list { display: flex; flex-direction: column; gap: 10px; }
+
+/* shared pieces */
+.street { font-family: var(--display); font-stretch: 85%; font-weight: 700; font-size: 19px; line-height: 1.15; margin: 0; overflow-wrap: anywhere; }
+.street small { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--muted); margin-left: 6px; white-space: nowrap; }
+.num { font-variant-numeric: tabular-nums; }
+.good { color: var(--good); } .warn { color: var(--warn); } .bad { color: var(--bad); }
+.quiet { color: var(--muted); }
+.open { font-weight: 600; color: var(--accent); text-decoration: none; }
+.open:hover { text-decoration: underline; }
+.alert { color: var(--warn); font-size: 13px; font-weight: 600; }
+.star { display: inline-block; font-size: 12px; font-weight: 700; color: var(--bg); background: var(--accent); border-radius: 3px; padding: 1px 6px; vertical-align: 2px; margin-left: 6px; }
+
+/* ---- 0. The card on the site now ---- */
+.now { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 132px 1fr auto; gap: 6px 16px; }
+.now img { grid-row: span 2; width: 132px; height: 99px; object-fit: cover; border-radius: 6px; background: var(--chip); }
+.now .meta { color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 4px 12px; margin-top: 4px; }
+.now .meta .near { color: var(--accent); font-weight: 600; }
+.now .price { text-align: right; }
+.now .total { font-family: var(--display); font-weight: 800; font-size: 22px; line-height: 1; }
+.now .pp { font-size: 13px; color: var(--muted); }
+.now .actions { grid-column: 2 / -1; display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13px; align-items: baseline; }
+.now .actions .open { font-size: 15px; }
+
+/* ---- 1. Fact grid: the same four facts in the same four places on every card ---- */
+.grid { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.grid .top { display: grid; grid-template-columns: 96px 1fr auto; gap: 12px; padding: 12px 14px; align-items: center; }
+.grid .top img, .grid .top .nophoto { width: 96px; height: 72px; object-fit: cover; border-radius: 6px; background: var(--chip); }
+.grid .each { font-family: var(--display); font-weight: 800; font-size: 24px; line-height: 1; text-align: right; }
+.grid .each span { font-family: var(--body); font-size: 13px; font-weight: 500; color: var(--muted); }
+.grid .total { text-align: right; font-size: 13px; color: var(--muted); margin-top: 3px; }
+.grid .facts { display: grid; grid-template-columns: 1fr 1.15fr 1fr 1.5fr; border-top: 1px solid var(--line); }
+.grid .facts div { padding: 9px 14px; font-size: 14px; font-weight: 600; border-left: 1px solid var(--line); line-height: 1.25; }
+.grid .facts div:first-child { border-left: 0; }
+.grid .facts div.quiet { font-weight: 400; }
+.grid .facts small { display: block; font-weight: 400; font-size: 12.5px; color: var(--muted); }
+.grid .foot { display: flex; flex-wrap: wrap; gap: 4px 14px; align-items: baseline; padding: 9px 14px; border-top: 1px solid var(--line); font-size: 13px; }
+.grid .foot .when { margin-left: auto; color: var(--muted); }
+
+/* ---- 2. Table: one line a home, columns you can run your eye down ---- */
+.table { background: var(--card); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.table .head, .table .line { display: grid; grid-template-columns: 78px minmax(0, 1.5fr) 52px 96px 60px minmax(0, 1.5fr); gap: 0 12px; align-items: baseline; padding: 9px 14px; }
+.table .head { font-size: 12.5px; color: var(--muted); border-bottom: 1px solid var(--line); background: var(--bg); }
+.table .line { border-top: 1px solid var(--line); text-decoration: none; font-size: 14px; }
+.table .line:first-of-type { border-top: 0; }
+.table .line:hover { background: var(--chip); }
+.table .each { font-family: var(--display); font-weight: 800; font-size: 18px; }
+.table .home { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.table .home small { font-weight: 400; color: var(--muted); margin-left: 5px; }
+.table .line .c { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.table .line .c small { color: var(--muted); margin-left: 5px; }
+.table .line .sub { grid-column: 2 / -1; font-size: 12.5px; color: var(--muted); }
+
+/* ---- 3. Price first: rent each leads, then one plain sentence ---- */
+.lead { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; grid-template-columns: 108px 1fr 88px; gap: 4px 16px; align-items: start; }
+.lead .each { font-family: var(--display); font-weight: 800; font-size: 26px; line-height: 1; }
+.lead .each + div { font-size: 12.5px; color: var(--muted); margin-top: 4px; line-height: 1.3; }
+.lead p { margin: 5px 0 0; font-size: 15px; max-width: 46ch; }
+.lead p b { font-weight: 700; }
+.lead img { width: 88px; height: 66px; object-fit: cover; border-radius: 6px; background: var(--chip); grid-row: span 2; }
+.lead .foot { grid-column: 2; font-size: 13px; display: flex; flex-wrap: wrap; gap: 2px 14px; align-items: baseline; margin-top: 4px; }
+
+@media (max-width: 560px) {
+  .pick { grid-template-columns: repeat(2, 1fr); }
+  .now { grid-template-columns: 1fr; } .now img { width: 100%; height: 170px; grid-row: auto; } .now .price { text-align: left; } .now .actions { grid-column: 1; }
+  .grid .top { grid-template-columns: 72px 1fr auto; gap: 10px; } .grid .top img, .grid .top .nophoto { width: 72px; height: 54px; }
+  .grid .each { font-size: 21px; }
+  .grid .facts { grid-template-columns: 1fr 1fr; }
+  .grid .facts div:nth-child(3) { border-left: 0; } .grid .facts div:nth-child(n+3) { border-top: 1px solid var(--line); }
+  .table .head { display: none; }
+  .table .line { grid-template-columns: 70px 1fr; gap: 0 10px; }
+  .table .line > .c { display: none; }
+  .table .line .phone { display: block; grid-column: 2; font-size: 13px; }
+  .lead { grid-template-columns: 88px 1fr; gap: 4px 12px; } .lead img { display: none; } .lead .each { font-size: 22px; }
+}
+@media (min-width: 561px) { .table .line .phone { display: none; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Card options</h1>
+  <p class="lede">The same newest live homes, laid out four ways. Switch between them and say which reads best; the site itself is unchanged until you pick. <a href="../">Other design mock-ups</a> · <a href="../../">Back to the site</a></p>
+  <div class="pick" id="pick" role="toolbar" aria-label="Card layout"></div>
+  <p class="says" id="says"></p>
+  <div class="list" id="list">Loading…</div>
+</div>
+<script>
+const PEOPLE = 4, TARGET = 1000, MAX = 1200;
+const LAYOUTS = [
+  ["now", "Now", "<b>What the site shows today.</b> Every fact sits in one grey line that wraps differently on each card, so you have to read the whole line to find the walk or the move-in date."],
+  ["grid", "1 · Fact grid", "<b>Four facts, always in the same four places:</b> beds, furnishing, move-in, station. Your eye learns where each one is. Rent each is the big number; a gap in the adverts shows as a quiet “not said”."],
+  ["table", "2 · Table", "<b>One line a home.</b> The most homes on a screen, and you can run your eye down a column to compare rent, move-in or walk. No photos; tap a line to open the advert."],
+  ["lead", "3 · Price first", "<b>Rent each leads, then one plain sentence</b> with the numbers in bold. Reads like someone telling you about the house. Fewer boxes, but facts aren’t in fixed positions."],
+];
+const SITE = { rightmove: "Rightmove", zoopla: "Zoopla", openrent: "OpenRent", onthemarket: "OnTheMarket", foxtons: "Foxtons", marshandparsons: "Marsh & Parsons",
+  savills: "Savills", chestertons: "Chestertons", hamptons: "Hamptons", kfh: "KFH", dexters: "Dexters", johndwood: "John D Wood", winkworth: "Winkworth" };
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const gbp = (n) => "£" + Math.round(n).toLocaleString("en-GB");
+const key = (u) => { try { const p = new URL(u).hostname.replace(/^www\./, "").split("."); return p.find((x) => SITE[x]) || p[0]; } catch { return ""; } };
+const site = (u) => SITE[key(u)] || key(u);
+const short = (iso) => new Date(iso + "T12:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" });
+
+// The facts every layout shows, worked out once per home.
+function facts(r) {
+  const parts = (r.title || "").split(",").map((s) => s.trim()).filter(Boolean);
+  const district = (/\b([A-Z]{1,2}\d{1,2})(?:\s?\d[A-Z]{2})?\b/.exec(r.title || "") || [])[1] || "";
+  const street = (parts[0] || "").replace(/\s+[A-Z]{1,2}\d{1,2}.*$/, "");
+  const place = [district, r.area && r.area !== district && !/^[A-Z]{1,2}\d/.test(r.area) ? r.area : ""].filter(Boolean).join(" ");
+  const each = r.rent / PEOPLE;
+  const t = (r.available || "").trim(), today = new Date().toISOString().slice(0, 10);
+  const free = !t || /^ask/i.test(t) ? "" : /^\d{4}-\d\d-\d\d$/.test(t) ? (t <= today ? "now" : short(t)) : /^(now|today|immediate)/i.test(t) ? "now" : "";
+  const furn = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or not" }[r.furnished] || "";
+  const down = r.down || [];
+  const links = (r.links || []).filter((u) => /^https:/.test(u) && !down.includes(u))
+    .sort((a, b) => (["rightmove", "onthemarket"].indexOf(key(a)) + 1 || 9) - (["rightmove", "onthemarket"].indexOf(key(b)) + 1 || 9));
+  const when = r.added_at ? new Date(r.added_at.replace(/Z$/, ":00Z")) : null;
+  const added = when && !isNaN(when) ? when.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "Europe/London" }) : short(r.added);
+  return { street, place, each, tone: each <= TARGET ? "good" : each <= MAX ? "warn" : "bad", free, furn, links, added,
+    beds: r.beds ? `${r.beds} bed` : "", baths: r.baths ? `${r.baths} bath` : "", walk: r.station ? r.station.walk : null,
+    station: r.station ? r.station.name : "", near: r.station && r.station.walk <= 10,
+    standout: r.rent <= 4100 && r.beds >= 4 && r.station && r.station.walk <= 10 && !r.off_market,
+    alert: r.off_market ? r.off_market.why : r.sharers === "no" ? "No sharers" : "" };
+}
+function photo(r) { const i = el("img"); i.src = r.photo; i.alt = ""; i.loading = "lazy"; i.referrerPolicy = "no-referrer"; i.onerror = () => { i.style.visibility = "hidden"; }; return i; }
+function title(f) { const h = el("h2", "street", f.street); if (f.place) h.append(el("small", null, f.place)); if (f.standout) h.append(el("span", "star", "Standout")); return h; }
+function linkRow(f, cls) {
+  const box = el("div", cls);
+  f.links.forEach((u, i) => { const a = el("a", i ? "quiet" : "open", i ? site(u) : `Open on ${site(u)} ↗`); a.href = u; a.target = "_blank"; a.rel = "noopener"; box.append(a); });
+  return box;
+}
+
+const draw = {
+  now(r, f) {
+    const c = el("article", "now");
+    if (r.photo) c.append(photo(r)); else c.style.gridTemplateColumns = "1fr auto";
+    const w = el("div"); w.append(el("h2", "street", r.title));
+    const m = el("div", "meta");
+    for (const b of [r.area, f.beds, f.baths, f.furn, f.free && `Available ${f.free}`]) if (b) m.append(el("span", null, b));
+    if (r.station) m.append(el("span", f.near ? "near" : null, `${f.walk} min walk to ${f.station} (${r.station.kind})`));
+    m.append(el("span", null, `Added ${f.added}`)); if (f.alert) m.append(el("span", "alert", f.alert));
+    w.append(m);
+    const p = el("div", "price num"); p.append(el("div", "total", gbp(r.rent)));
+    const pp = el("div", "pp"); pp.append(el("b", f.tone, gbp(f.each)), " each"); p.append(pp);
+    const a = linkRow(f, "actions"); if (!r.photo) a.style.gridColumn = "1 / -1";
+    c.append(w, p, a); return c;
+  },
+  grid(r, f) {
+    const c = el("article", "grid"), top = el("div", "top");
+    top.append(r.photo ? photo(r) : el("div", "nophoto"));
+    const w = el("div"); w.append(title(f)); if (f.alert) w.append(el("div", "alert", f.alert));
+    const p = el("div", "num"), e = el("div", "each " + f.tone, gbp(f.each)); e.append(el("span", null, " each"));
+    p.append(e, el("div", "total", `${gbp(r.rent)} a month`));
+    top.append(w, p);
+    const fx = el("div", "facts");
+    const cell = (main, sub, missing) => { const d = el("div", main ? null : "quiet", main || missing); if (main && sub) d.append(el("small", null, sub)); return d; };
+    fx.append(cell(f.beds, f.baths, "Beds not said"), cell(f.furn, "", "Furnishing not said"),
+      cell(f.free && (f.free === "now" ? "Free now" : `Free ${f.free}`), "", "Move-in not said"));
+    const st = cell(f.walk != null && `${f.walk} min walk`, f.station, "No station found"); if (f.near) st.classList.add("good"); fx.append(st);
+    const foot = linkRow(f, "foot"); foot.append(el("span", "when", `Added ${f.added}`));
+    c.append(top, fx, foot); return c;
+  },
+  table(r, f) {
+    const a = el("a", "line"); a.href = f.links[0] || "#"; a.target = "_blank"; a.rel = "noopener";
+    a.append(el("span", "each num " + f.tone, gbp(f.each)));
+    const h = el("span", "home", f.street); if (f.place) h.append(el("small", null, f.place)); a.append(h);
+    const c = (t, cls) => { const s = el("span", "c num " + (cls || ""), t || "–"); if (!t) s.classList.add("quiet"); return s; };
+    a.append(c(f.beds), c(f.furn.replace(" furnished", "").replace("Furnished or not", "Either")), c(f.free),
+      c(f.walk != null && `${f.walk} min`, f.near ? "good" : ""));
+    if (f.station) a.lastChild.append(el("small", null, f.station));
+    a.append(el("span", "phone quiet", [f.beds, f.furn, f.free && `free ${f.free}`, f.walk != null && `${f.walk} min ${f.station}`].filter(Boolean).join(",  ")));
+    if (f.alert) a.append(el("span", "sub alert", f.alert));
+    return a;
+  },
+  lead(r, f) {
+    const c = el("article", "lead");
+    const p = el("div", "num"); p.append(el("div", "each " + f.tone, gbp(f.each)), el("div", null, `each (${gbp(r.rent)})`));
+    const w = el("div"); w.append(title(f));
+    const s = el("p"), say = (...bits) => bits.forEach((b) => s.append(typeof b === "string" ? b : el("b", null, b[0])));
+    if (f.beds) say([f.beds], f.baths ? `, ${f.baths}` : "", f.furn ? `, ${f.furn.toLowerCase()}. ` : ". ");
+    if (f.walk != null) say([`${f.walk} min`], ` walk to ${f.station}. `);
+    if (f.free) say(f.free === "now" ? "Free " : "Free from ", [f.free], ".");
+    w.append(s); if (f.alert) w.append(el("div", "alert", f.alert));
+    c.append(p, w); if (r.photo) c.append(photo(r));
+    const foot = linkRow(f, "foot"); foot.append(el("span", "quiet", `Added ${f.added}`)); c.append(foot);
+    return c;
+  },
+};
+
+let homes = [], layout = (location.hash.slice(1) && LAYOUTS.some(([k]) => k === location.hash.slice(1))) ? location.hash.slice(1) : "grid";
+function render() {
+  const pick = document.getElementById("pick"); pick.textContent = "";
+  for (const [k, name] of LAYOUTS) {
+    const b = el("button", null, name); b.type = "button"; b.setAttribute("aria-pressed", String(k === layout));
+    b.onclick = () => { layout = k; history.replaceState(null, "", "#" + k); render(); }; pick.append(b);
+  }
+  document.getElementById("says").innerHTML = LAYOUTS.find(([k]) => k === layout)[2];
+  const list = document.getElementById("list"); list.textContent = "";
+  let into = list;
+  if (layout === "table") {
+    into = el("div", "table"); const head = el("div", "head");
+    for (const t of ["Each", "Home", "Beds", "Furnishing", "Free", "Station"]) head.append(el("span", null, t));
+    into.append(head); list.append(into);
+  }
+  for (const r of homes) into.append(draw[layout](r, facts(r)));
+}
+fetch("../../data/listings.json?v=" + Date.now()).then((r) => r.json()).then((all) => {
+  homes = all.filter((r) => r.status === "new" && r.sharers !== "no" && r.rent && !/^[a-z]+ listing \d+$/i.test(r.title || ""))
+    .sort((a, b) => (b.added_at || b.added || "").localeCompare(a.added_at || a.added || "")).slice(0, 16);
+  render();
+}).catch(() => { document.getElementById("list").textContent = "Couldn't load the listings. Reload to try again."; });
+</script>
+</body>
+</html>
