@@ -1,5 +1,16 @@
 [
  {
+  "id": "openrent-3070568",
+  "title": "Gilbey Road",
+  "rent": 3250,
+  "why": "Taken down on OnTheMarket; OpenRent advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-gilbey-road-sw17/3070568",
+   "https://www.zoopla.co.uk/to-rent/details/74478103/"
+  ]
+ },
+ {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -29,6 +40,39 @@
   "since": null,
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74575023/"
+  ]
+ },
+ {
+  "id": "rightmove-93951570",
+  "title": "Garratt Lane, Tooting, SW17",
+  "rent": 4700,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74425759/",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-garratt-lane-london-sw17/285401"
+  ]
+ },
+ {
+  "id": "onthemarket-20594022",
+  "title": "4 bedroom flat to rent - North End Road, London W14",
+  "rent": 4900,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74562326/"
+  ]
+ },
+ {
+  "id": "barnardmarcus-22233505",
+  "title": "Magnolia Road, Chiswick",
+  "rent": 4000,
+  "why": "Taken down on Rightmove; barnardmarcus advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.barnardmarcus.co.uk/properties/22233505/lettings/P3279L3512-9E98977E",
+   "https://www.zoopla.co.uk/to-rent/details/71799297/",
+   "https://www.barnardmarcus.co.uk/properties/22290069/lettings/P3279L3512-9E98977E"
   ]
  },
  {
@@ -86,6 +130,27 @@
   "links": [
    "https://www.chestertons.co.uk/properties/22308829/lettings/JCC260066",
    "https://www.zoopla.co.uk/to-rent/details/74758203/"
+  ]
+ },
+ {
+  "id": "onthemarket-20786240",
+  "title": "Beaumont Road, LONDON",
+  "rent": 4000,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74806873/"
+  ]
+ },
+ {
+  "id": "winkworth-too260623",
+  "title": "John Hunter Avenue London , SW17",
+  "rent": 4400,
+  "why": "Let agreed on OnTheMarket; winkworth advert not checked yet",
+  "since": "2026-12-05",
+  "links": [
+   "https://www.winkworth.co.uk/properties/to-let/john-hunter-avenue-london-sw17/TOO260623",
+   "https://www.zoopla.co.uk/to-rent/details/74834941/"
   ]
  },
  {
