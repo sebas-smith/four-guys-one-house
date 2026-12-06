@@ -63,6 +63,15 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .clear { margin-left: auto; border: 1px solid var(--line); background: var(--card); color: var(--muted); border-radius: 6px; font-size: 13px; line-height: 1; cursor: pointer; padding: 0 9px; align-self: stretch; }
 .clear:hover { color: var(--ink); border-color: var(--ink); }
 .clear[hidden] { display: none; }
+/* Wider screens: slider | chips | clear in fixed columns, so the clear button never drops to a row of its own.
+   The slider takes whatever room the chips leave (and gives it up when their counts grow). */
+@media (min-width: 641px) {
+  .filters { display: grid; grid-template-columns: minmax(170px, 1fr) auto auto; }
+  .filters .rent input { flex: 1; width: auto; min-width: 36px; }
+  .filters .chips { flex-wrap: nowrap; }
+  .filters .chip { white-space: nowrap; }
+}
+@media (min-width: 641px) and (max-width: 800px) { .filters .chips { flex-wrap: wrap; } }
 /* Phones: the slider gets the full width and a thumb big enough for a finger; the chips become a 2 by 2 grid of
    large buttons. */
 @media (max-width: 640px) {
@@ -210,7 +219,7 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .keyrow { display: flex; align-items: center; gap: 6px; white-space: nowrap; }
 .keydot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); box-sizing: border-box; }
 .keydot.good { background: #1d7a43; } .keydot.warn { background: #b06a00; } .keydot.bad { background: #b3261e; }
-.keydot.star { background: none; border: 2px solid var(--sign); }
+.keydot.group { width: 16px; height: 16px; background: var(--ink); color: var(--card); font-size: 10px; font-weight: 700; font-style: normal; line-height: 16px; text-align: center; }
 .maphint { margin: 0; padding: 18px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; }
 /* A home's pin: a dot when zoomed out, its number when zoomed in. Colours as on the cards. --dx/--dy fan out
    homes that share a spot. The ::before is an invisible, finger-sized target around the pin. */
@@ -220,9 +229,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .pin.pill::before { inset: -7px -4px; }
 .pin.good { --tone: #1d7a43; } .pin.warn { --tone: #b06a00; } .pin.bad { --tone: #b3261e; }
 .pin.dot { width: 14px; height: 14px; border-radius: 50%; }
-.pin.dot.star { width: 17px; height: 17px; }
 .pin.pill { border-radius: 999px; padding: 2px 8px; font-size: 12.5px; font-weight: 700; line-height: 16px; font-variant-numeric: tabular-nums; }
-.pin.star { border-color: var(--sign); }
+/* several homes too close to show apart: their count; tap to zoom in */
+.pin.group { min-width: 26px; height: 26px; padding: 0 5px; border-radius: 999px; background: var(--ink); color: var(--card); font-size: 12.5px; font-weight: 700; line-height: 22px; text-align: center; font-variant-numeric: tabular-nums; }
 /* the picked home: bigger, ringed, and the others step back */
 .mapcanvas.picking .pin:not(.on) { opacity: .5; }
 .pin.on { font-size: 14px; padding: 4px 11px; border-color: #fff; box-shadow: 0 0 0 3px var(--ink), 0 3px 10px rgb(0 0 0 / .5); }

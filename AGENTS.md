@@ -138,6 +138,10 @@ Read README.md first: it explains the search, the data and every script and work
   `map.js` `KEYS` (6 Dec; CARTO prints "API key required" without one); `?bg=grey|osm|smooth|transport` (+`&key=`)
   tries others, and Esri grey is the keyless fallback. `designs/map` and
   `designs/b` are the older mock-ups, kept for reference.
+- 6 Dec: map background is CARTO (key above). Seb tried plain pins and went back to price colours; the Standout
+  ring on pins is gone at his request. Pins that would overlap now share one round pin with their count
+  (`groups()` in `map.js`); tapping it zooms in, and from zoom 17 homes on one spot are stacked instead. The filter
+  row is a grid on wide screens so the clear button never drops to its own row (the slider gives up room).
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
