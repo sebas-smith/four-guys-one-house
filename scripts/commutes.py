@@ -6,9 +6,16 @@ Public transport times come from TfL's Journey Planner (door to door, arriving 0
 Wentworth is a drive, timed by the public OSRM router (no traffic, so rush hour takes longer). Saved
 on each home as `commute`: {"lcp": 38, "tritax": 35, "q5": 31, "wentworth": 41} in minutes. Needs the
 home's position (`loc`, from stations.py). Only live homes without times are done unless --all.
+
+Two more ways for the public transport workplaces, from the same planner (its "moderate" rider; a Lime
+e-bike is a little faster, finding and parking one a little slower):
+`commute_cycle`: {"lcp": 38} minutes cycling all the way;
+`commute_lime`: {"lcp": [49, "East Putney", 5, "Tube"]} riding a hire bike to a station and leaving it
+there: total minutes, the station, minutes on the bike, what you take from there.
 """
 import datetime as dt
 import json
+import os
 import sys
 import time
 import urllib.request
@@ -19,9 +26,16 @@ LISTINGS = ROOT / "data" / "listings.json"
 WORKPLACES = ROOT / "data" / "workplaces.json"
 UA = "four-guys-one-house/1.0 (github.com/sebas-smith/four-guys-one-house)"
 CLOSED = {"gone", "no"}
+# TfL allows about 50 requests a minute without a key and 500 with one (free, api-portal.tfl.gov.uk; ours is
+# the repo secret TFL_APP_KEY). Without it everything still works, slowly.
+TFL_KEY = os.environ.get("TFL_APP_KEY", "").strip()
+LIME_RIDE = 20  # a hire-bike ride to a station is at most this many minutes
+TFL_WAIT = 0.5 if TFL_KEY else 1.3  # the journey planner is also limited per address, whatever the key
 
 
 def get(url):
+    if TFL_KEY and "api.tfl.gov.uk" in url:
+        url += "&app_key=" + TFL_KEY
     for attempt in range(4):
         try:
             with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": UA}), timeout=40) as r:
@@ -29,6 +43,9 @@ def get(url):
         except Exception as e:  # noqa: BLE001 - rate limits and busy servers: wait and retry
             if getattr(e, "code", None) in (400, 404):  # TfL: no journey found
                 return {}
+            if getattr(e, "code", None) == 429:  # asked too fast: wait as long as we're told to
+                time.sleep(min(int(e.headers.get("Retry-After") or 60), 300) + 5)
+                continue
             time.sleep(5 * 2 ** attempt)
     return {}
 
@@ -42,8 +59,50 @@ def wednesday():
 def transit(a, b, day):
     d = get(f"https://api.tfl.gov.uk/Journey/JourneyResults/{a[0]},{a[1]}/to/{b[0]},{b[1]}?date={day}&time=0900&timeIs=Arriving")
     times = [j["duration"] for j in d.get("journeys", [])]
-    time.sleep(1.3)  # TfL allows about 50 requests a minute without a key
+    time.sleep(TFL_WAIT)
     return min(times) if times else None
+
+
+RIDES = {"tube": "Tube", "national-rail": "train", "overground": "Overground", "elizabeth-line": "Elizabeth line",
+         "bus": "bus", "dlr": "DLR", "tram": "tram"}
+
+
+def by_bike(journey):
+    """("cycle", minutes) for a ride all the way, ("lime", [minutes, station, ride minutes, "Tube"]) for a
+    ride to a station, or None if there's no bike in it."""
+    legs = journey.get("legs", [])
+    ride = next((l for l in legs if l["mode"]["id"] == "cycle"), None)
+    if not ride:
+        return None
+    after = []
+    for l in legs:
+        name = RIDES.get(l["mode"]["id"])
+        if name and name not in after:
+            after.append(name)
+    if not after:
+        return "cycle", journey["duration"]
+    if ride["duration"] > LIME_RIDE or after == ["bus"]:  # not "to a station": most of the way by bike, or on to a bus
+        return None
+    stop = (ride.get("arrivalPoint") or {}).get("commonName") or "the station"
+    return "lime", [journey["duration"], stop, ride["duration"], " and ".join(after)]
+
+
+def bike(a, b, day):
+    """{"cycle": minutes, "lime": [...]} with the fastest of each kind the planner offers; None if it didn't answer."""
+    url = f"https://api.tfl.gov.uk/Journey/JourneyResults/{a[0]},{a[1]}/to/{b[0]},{b[1]}?date={day}&time=0900&timeIs=Arriving&bikeProficiency=Moderate"
+    d = get(url + "&cyclePreference=LeaveAtStation")
+    time.sleep(TFL_WAIT)
+    if "journeys" not in d:
+        return None
+    found = [w for w in map(by_bike, d["journeys"]) if w]
+    # asked on its own, the ride all the way is often a few minutes quicker than the one offered beside the others
+    found += [w for w in map(by_bike, get(url + "&mode=cycle&cyclePreference=AllTheWay").get("journeys", [])) if w]
+    time.sleep(TFL_WAIT)
+    out = {}
+    for kind in ("cycle", "lime"):
+        ways = sorted((v for k, v in found if k == kind), key=lambda v: v if kind == "cycle" else v[0])
+        out[kind] = ways[0] if ways else None
+    return out
 
 
 def drive(a, b):
@@ -60,17 +119,20 @@ def main(redo, path=LISTINGS):
         for home in listings:
             if home.get("status") in CLOSED or not home.get("loc"):
                 continue
-            have = home.get("commute") or {}
-            todo = [p for p in places if redo or have.get(p["id"]) is None]
-            if not todo:
-                continue
-            for p in todo:
+            have, cycle, lime, changed = home.get("commute") or {}, home.get("commute_cycle") or {}, home.get("commute_lime") or {}, False
+            for p in places:
                 b = (p["lat"], p["lon"])
-                minutes = drive(home["loc"], b) if p["mode"] == "drive" else transit(home["loc"], b, day)
-                if minutes is not None:
-                    have[p["id"]] = minutes
-            if have:
+                if redo or have.get(p["id"]) is None:
+                    minutes = drive(home["loc"], b) if p["mode"] == "drive" else transit(home["loc"], b, day)
+                    if minutes is not None:
+                        have[p["id"]], changed = minutes, True
+                if p["mode"] != "drive" and (redo or p["id"] not in cycle or p["id"] not in lime):
+                    ride = bike(home["loc"], b, day)
+                    if ride:  # a None inside is kept: asked, and the planner offered no such journey
+                        cycle[p["id"]], lime[p["id"]], changed = ride["cycle"], ride["lime"], True
+            if changed:
                 home["commute"] = have
+                home["commute_cycle"], home["commute_lime"] = cycle, lime
                 done += 1
                 if done % 20 == 0:
                     print(f"... {done} homes")

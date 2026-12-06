@@ -69,6 +69,8 @@ jobs:
       - name: Commute times for new homes
         continue-on-error: true
         timeout-minutes: 20
+        env:
+          TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
         run: python scripts/commutes.py
       - name: Check homes a caught-up sweep added or flagged
         continue-on-error: true

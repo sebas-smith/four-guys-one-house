@@ -2842,7 +2842,32 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/0819e6a46/94272069/0819e6a4661b8ad47969e6a552ecf50e_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20545472/1651764307/image-0-480x320.jpg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 38,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    47,
+    "East Putney",
+    2,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "East Putney",
+    2,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "groves-2544",
@@ -4966,7 +4991,32 @@
    "q5": 40,
    "wentworth": 50
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 40,
+   "q5": 33,
+   "tritax": 49
+  },
+  "commute_lime": {
+   "lcp": [
+    52,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    14,
+    "train and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "kfh-12270",
@@ -5636,7 +5686,27 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/19662505/1619907425/image-0-480x320.jpg"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 37,
+   "lcp": 38
+  },
+  "commute_lime": {
+   "q5": [
+    38,
+    "Clapham Junction Station",
+    10,
+    "train and bus"
+   ],
+   "tritax": [
+    46,
+    "Clapham Junction Station",
+    8,
+    "train and Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "openrent-2924031",
@@ -6103,7 +6173,27 @@
    "https://www.rightmove.co.uk/properties/95099775",
    "https://www.onthemarket.com/details/20742044/"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 40,
+   "q5": 36,
+   "lcp": 41
+  },
+  "commute_lime": {
+   "tritax": [
+    52,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    50,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "openrent-3006244",
@@ -6238,7 +6328,22 @@
    "https://media.onthemarket.com/properties/20472941/1649637216/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/5b68e4f7fb1729d8a72db0383b8aba4c53255f20.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 35,
+   "q5": 31,
+   "lcp": 36
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    46,
+    "Earl's Court Station",
+    19,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "openrent-3009117",
@@ -6528,7 +6633,32 @@
    "https://media.onthemarket.com/properties/20205412/1639623224/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/264d04c65/92658141/264d04c65a042667b6fb224fb249ad59_max_296x197.jpeg"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 51,
+   "q5": 40
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Colliers Wood Station",
+    8,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Colliers Wood Station",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Colliers Wood Station",
+    8,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "openrent-3018466",
@@ -6822,7 +6952,27 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f7a2e7fa3/95079150/f7a2e7fa3032fe5758497ecf7ba8b65b_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20406560/1655634568/image-0-480x320.jpg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 33,
+   "q5": 30,
+   "lcp": 34
+  },
+  "commute_lime": {
+   "tritax": [
+    44,
+    "Putney Bridge Station",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Putney Bridge Station",
+    4,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "openrent-3029005",
@@ -7236,7 +7386,27 @@
    "q5": 40,
    "wentworth": 45
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 35,
+   "q5": 27,
+   "lcp": 36
+  },
+  "commute_lime": {
+   "tritax": [
+    46,
+    "Clapham Junction Station",
+    9,
+    "train and Tube"
+   ],
+   "q5": [
+    37,
+    "Clapham Junction Station",
+    9,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "openrent-3054795",
@@ -7649,7 +7819,27 @@
   "down": [
    "https://www.rightmove.co.uk/properties/93968652"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 35,
+   "tritax": 28,
+   "q5": 17
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    6,
+    "Tube"
+   ],
+   "q5": null
+  }
  },
  {
   "id": "openrent-3063443",
@@ -7986,7 +8176,32 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f32d04d0c/96090480/f32d04d0c945c16b6b4240895d103d3b_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20857913/1662098610/image-0-480x320.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 48,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    10,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Clapham Junction Station",
+    16,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-162782246",
@@ -9892,7 +10107,27 @@
    "q5": 35,
    "wentworth": 48
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "q5": 31,
+   "tritax": 43,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "q5": [
+    41,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ],
+   "tritax": [
+    50,
+    "Clapham Junction Station",
+    13,
+    "train and Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-93037332",
@@ -9971,7 +10206,32 @@
    "q5": 47,
    "wentworth": 55
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 38,
+   "q5": 27
+  },
+  "commute_lime": {
+   "lcp": [
+    40,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Stockwell Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-93106824",
@@ -11658,7 +11918,27 @@
    "q5": 51,
    "wentworth": 42
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 34,
+   "tritax": 37,
+   "lcp": 38
+  },
+  "commute_lime": {
+   "q5": [
+    47,
+    "Putney Bridge Station",
+    9,
+    "Tube"
+   ],
+   "tritax": [
+    49,
+    "Putney Bridge Station",
+    9,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-93960771",
@@ -11726,7 +12006,27 @@
   "not_same": [
    "onthemarket-20789672"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 39,
+   "q5": 31,
+   "lcp": 40
+  },
+  "commute_lime": {
+   "tritax": [
+    50,
+    "Clapham Junction Station",
+    13,
+    "train and Tube"
+   ],
+   "q5": [
+    41,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-93981180",
@@ -11988,7 +12288,22 @@
    "https://media.onthemarket.com/properties/20486439/1650007354/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/2175c630e5ce3db96427f8112a037062631f881a.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "q5": 31,
+   "tritax": 35,
+   "lcp": 36
+  },
+  "commute_lime": {
+   "q5": [
+    46,
+    "Earl's Court Station",
+    19,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-93995352",
@@ -12943,7 +13258,32 @@
    "q5": 45,
    "wentworth": 48
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 42,
+   "tritax": 50,
+   "q5": 35
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Clapham Junction Station",
+    19,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-68064873",
@@ -13068,7 +13408,32 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/15776036/1659223518/image-0-480x320.jpg"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 41,
+   "q5": 34,
+   "tritax": 49
+  },
+  "commute_lime": {
+   "lcp": [
+    52,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    17,
+    "train and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-68443899",
@@ -15890,7 +16255,32 @@
    "q5": 47,
    "wentworth": 48
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 51,
+   "q5": 35
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    47,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74238873",
@@ -17014,7 +17404,32 @@
   "not_same": [
    "onthemarket-18198277"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 51,
+   "q5": 35
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Clapham Junction Station",
+    19,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74430828",
@@ -17354,7 +17769,22 @@
   "not_same": [
    "onthemarket-20776881"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 27,
+   "tritax": 25,
+   "lcp": 26
+  },
+  "commute_lime": {
+   "q5": [
+    35,
+    "Earl's Court Station",
+    8,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "openrent-3005963",
@@ -18437,7 +18867,32 @@
    "q5": 49,
    "wentworth": 55
   },
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 41,
+   "q5": 27
+  },
+  "commute_lime": {
+   "lcp": [
+    40,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Stockwell Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-94297608",
@@ -18584,7 +19039,17 @@
   "not_same": [
    "onthemarket-20793864"
   ],
-  "recheck": "Taken down on OnTheMarket; only the sweep can read OpenRent"
+  "recheck": "Taken down on OnTheMarket; only the sweep can read OpenRent",
+  "commute_cycle": {
+   "tritax": 34,
+   "q5": 18,
+   "lcp": 25
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": null,
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20530138",
@@ -19341,7 +19806,27 @@
    "q5": 34,
    "wentworth": 57
   },
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "tritax": 29,
+   "lcp": 38,
+   "q5": 18
+  },
+  "commute_lime": {
+   "tritax": [
+    30,
+    "Stockwell Station",
+    4,
+    "Tube"
+   ],
+   "lcp": [
+    31,
+    "Stockwell Station",
+    4,
+    "Tube and bus"
+   ],
+   "q5": null
+  }
  },
  {
   "id": "rightmove-94432608",
@@ -19576,7 +20061,32 @@
    "q5": 36,
    "wentworth": 56
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 32,
+   "q5": 21
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    34,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "jacksons-20841003",
@@ -20527,7 +21037,27 @@
    "q5": 54,
    "wentworth": 40
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "tritax": 41,
+   "q5": 37,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "tritax": [
+    53,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    51,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-94306125",
@@ -20650,6 +21180,26 @@
    "why": "Taken down on OnTheMarket; Chestertons advert not checked yet",
    "checked": "2026-12-06",
    "unconfirmed": true
+  },
+  "commute_cycle": {
+   "q5": 32,
+   "tritax": 35,
+   "lcp": 36
+  },
+  "commute_lime": {
+   "q5": [
+    43,
+    "East Putney",
+    2,
+    "Tube"
+   ],
+   "tritax": [
+    45,
+    "East Putney",
+    2,
+    "Tube"
+   ],
+   "lcp": null
   }
  },
  {
@@ -21611,7 +22161,27 @@
    "wentworth": 41
   },
   "furnished": "furnished",
-  "photo": "https://imagescdn.openrent.co.uk/listings/714123/o_1dvqtp7u4qlclect1h61j1l8vj.JPG"
+  "photo": "https://imagescdn.openrent.co.uk/listings/714123/o_1dvqtp7u4qlclect1h61j1l8vj.JPG",
+  "commute_cycle": {
+   "tritax": 41,
+   "q5": 37,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "tritax": [
+    53,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    51,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "zoopla-74509791",
@@ -22272,7 +22842,32 @@
    "q5": 45,
    "wentworth": 47
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 53,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "jacksons-21049857",
@@ -22387,7 +22982,32 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20553364/1659347845/image-0-480x320.jpg"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 46,
+   "q5": 40,
+   "tritax": 51
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ],
+   "q5": [
+    46,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Colliers Wood Station",
+    7,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20462346",
@@ -22576,7 +23196,32 @@
    "q5": 44,
    "wentworth": 49
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "tritax": 50,
+   "lcp": 42,
+   "q5": 34
+  },
+  "commute_lime": {
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "q5": [
+    47,
+    "Clapham Junction Station",
+    19,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20462317",
@@ -22810,7 +23455,32 @@
    "q5": 50,
    "wentworth": 48
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 47,
+   "q5": 41,
+   "tritax": 52
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ],
+   "q5": [
+    46,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Colliers Wood Station",
+    7,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20462332",
@@ -23284,7 +23954,32 @@
    "q5": 41,
    "wentworth": 48
   },
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 36
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20040553",
@@ -23379,7 +24074,32 @@
    "q5": 42,
    "wentworth": 48
   },
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20239106",
@@ -23521,7 +24241,32 @@
    "q5": 46,
    "wentworth": 48
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 33,
+   "lcp": 40,
+   "tritax": 52
+  },
+  "commute_lime": {
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    17,
+    "train and bus"
+   ],
+   "lcp": [
+    47,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    10,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "openrent-3040857",
@@ -23577,7 +24322,22 @@
    "rightmove-174678032"
   ],
   "furnished": "unfurnished",
-  "photo": "https://imagescdn.openrent.co.uk/listings/2922898/o_1jvlgp89a6pog6u17g03vdqf73.JPG"
+  "photo": "https://imagescdn.openrent.co.uk/listings/2922898/o_1jvlgp89a6pog6u17g03vdqf73.JPG",
+  "commute_cycle": {
+   "q5": 22,
+   "tritax": 27,
+   "lcp": 26
+  },
+  "commute_lime": {
+   "q5": [
+    32,
+    "Clapham Junction Station",
+    4,
+    "train and bus"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "cound-cound_005301",
@@ -25348,7 +26108,32 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d710b478f/94460625/d710b478fd4fe73a697d63eeb5bdb6f4_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/e055523a2ac76e205b462be7d69c0ff66c2f8552.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 46,
+   "q5": 35,
+   "tritax": 50
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "q5": [
+    47,
+    "Clapham Junction Station",
+    19,
+    "train and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74546235",
@@ -25504,7 +26289,27 @@
    "https://media.onthemarket.com/properties/20858227/1662104252/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/90d582360/96092979/90d582360cb8f150660dcdf98d5d8326_max_296x197.jpeg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 30,
+   "tritax": 38,
+   "lcp": 39
+  },
+  "commute_lime": {
+   "q5": [
+    41,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ],
+   "tritax": [
+    48,
+    "East Putney",
+    5,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "john-d-wood-22229341",
@@ -26019,7 +26824,32 @@
   ],
   "furnished": "furnished",
   "sweep_live": "2026-12-06",
-  "recheck": "Taken down on Rightmove; only the sweep can read Zoopla"
+  "recheck": "Taken down on Rightmove; only the sweep can read Zoopla",
+  "commute_cycle": {
+   "q5": 24,
+   "lcp": 32,
+   "tritax": 40
+  },
+  "commute_lime": {
+   "q5": [
+    36,
+    "Clapham South",
+    4,
+    "Tube and bus"
+   ],
+   "lcp": [
+    42,
+    "Clapham South",
+    4,
+    "Tube and bus"
+   ],
+   "tritax": [
+    38,
+    "Clapham South",
+    4,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94611774",
@@ -26911,6 +27741,16 @@
    "tritax": 57,
    "q5": 50,
    "wentworth": 44
+  },
+  "commute_cycle": {
+   "tritax": 32,
+   "lcp": 33,
+   "q5": 24
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
   }
  },
  {
@@ -26967,7 +27807,27 @@
   "not_same": [
    "rightmove-95917044"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 25,
+   "lcp": 26
+  },
+  "commute_lime": {
+   "q5": [
+    35,
+    "Earl's Court Station",
+    8,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-94314492",
@@ -27128,7 +27988,27 @@
   "not_same": [
    "onthemarket-20776881"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 26,
+   "lcp": 27
+  },
+  "commute_lime": {
+   "q5": [
+    36,
+    "West Kensington",
+    5,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74588671",
@@ -27186,7 +28066,27 @@
    "onthemarket-20846730",
    "zoopla-54944677"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 26,
+   "lcp": 27
+  },
+  "commute_lime": {
+   "q5": [
+    36,
+    "West Kensington",
+    5,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "foxtons-chpk2207750",
@@ -27353,7 +28253,27 @@
    "q5": 40,
    "wentworth": 36
   },
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 23,
+   "q5": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "tritax": null,
+   "q5": [
+    36,
+    "Hammersmith (District and Piccadilly) Station",
+    2,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74314978",
@@ -27420,7 +28340,32 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/23f704436/94804185/23f704436283ca41a905ed2710e49452_max_296x197.jpeg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 26,
+   "q5": 28
+  },
+  "commute_lime": {
+   "lcp": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "tritax": [
+    34,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    37,
+    "Hammersmith (District and Piccadilly) Station",
+    3,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "marsh-parsons-csz161121",
@@ -27513,7 +28458,32 @@
    "q5": 47,
    "wentworth": 37
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 29,
+   "tritax": 28,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    36,
+    "Shepherd's Bush (Central Line)",
+    11,
+    "Tube"
+   ],
+   "tritax": [
+    39,
+    "Barons Court",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    38,
+    "Barons Court",
+    5,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "marsh-parsons-bkl070196",
@@ -27651,6 +28621,31 @@
    "tritax": 44,
    "q5": 44,
    "wentworth": 36
+  },
+  "commute_cycle": {
+   "lcp": 29,
+   "tritax": 28,
+   "q5": 32
+  },
+  "commute_lime": {
+   "lcp": [
+    34,
+    "Shepherd's Bush (Central Line)",
+    9,
+    "Tube"
+   ],
+   "tritax": [
+    37,
+    "Shepherd's Bush (Central Line)",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    36,
+    "West Kensington",
+    5,
+    "Tube"
+   ]
   }
  },
  {
@@ -27774,7 +28769,32 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/490672461/95300265/490672461d8829b1febdd59012a640e6_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/fe58f618b86ed348c35d2cdd36319a8b84aff327.jpg"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 26,
+   "q5": 28
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Shepherd's Bush (Central Line)",
+    8,
+    "Tube"
+   ],
+   "tritax": [
+    36,
+    "Shepherd's Bush (Central Line)",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    36,
+    "Hammersmith (District and Piccadilly) Station",
+    2,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94605714",
@@ -28036,7 +29056,32 @@
   "not_same": [
    "rightmove-95375640"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 41,
+   "q5": 34,
+   "tritax": 49
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "q5": [
+    46,
+    "Clapham Junction Station",
+    18,
+    "train and bus"
+   ],
+   "tritax": [
+    47,
+    "Balham Station",
+    11,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20629394",
@@ -28444,7 +29489,32 @@
    "https://media.onthemarket.com/properties/20860500/1662260897/image-0-480x320.jpg",
    "https://media.onthemarket.com/properties/20873721/1662677481/image-0-480x320.jpg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 36,
+   "q5": 39,
+   "lcp": 46
+  },
+  "commute_lime": {
+   "tritax": [
+    45,
+    "Acton Town",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Turnham Green",
+    5,
+    "Tube"
+   ],
+   "lcp": [
+    44,
+    "Shepherd's Bush (Central Line)",
+    19,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20630963",
@@ -28520,7 +29590,32 @@
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/5180248b9fcf3c9b229ceafd381ac67acab26493.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 42,
+   "q5": 34,
+   "lcp": 43
+  },
+  "commute_lime": {
+   "tritax": [
+    50,
+    "East Putney",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Clapham Junction Station",
+    16,
+    "train and bus"
+   ],
+   "lcp": [
+    54,
+    "East Putney",
+    7,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20631317",
@@ -28714,7 +29809,32 @@
    "q5": 43,
    "wentworth": 37
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 27,
+   "q5": 29,
+   "tritax": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    35,
+    "Hammersmith (H&C and Circle Lines)",
+    5,
+    "Tube and bus"
+   ],
+   "q5": [
+    36,
+    "Barons Court",
+    3,
+    "Tube"
+   ],
+   "tritax": [
+    37,
+    "Barons Court",
+    3,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20594022",
@@ -29005,6 +30125,21 @@
    "why": "Taken down on Rightmove; barnardmarcus advert not checked yet",
    "checked": "2026-12-06",
    "unconfirmed": true
+  },
+  "commute_cycle": {
+   "q5": 43,
+   "lcp": 41,
+   "tritax": 41
+  },
+  "commute_lime": {
+   "q5": [
+    51,
+    "Turnham Green",
+    11,
+    "Tube"
+   ],
+   "lcp": null,
+   "tritax": null
   }
  },
  {
@@ -29241,7 +30376,27 @@
   "not_same": [
    "onthemarket-20495570"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 42,
+   "q5": 44,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "tritax": [
+    52,
+    "Acton Town",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    52,
+    "Turnham Green",
+    12,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "foxtons-ptny6431059",
@@ -29351,7 +30506,32 @@
    "wentworth": 39
   },
   "furnished": "unfurnished",
-  "photo": "https://web-prod-page-assets.foxtons.co.uk/protog/1790407092/15/41/032/chpk2301451/w/480/chpk2301451-1.jpg"
+  "photo": "https://web-prod-page-assets.foxtons.co.uk/protog/1790407092/15/41/032/chpk2301451/w/480/chpk2301451-1.jpg",
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 31,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "tritax": [
+    35,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Notting Hill Gate Station",
+    13,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "foxtons-chpk2315177",
@@ -29545,7 +30725,32 @@
   "not_same": [
    "openrent-3039135"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 45,
+   "q5": 27,
+   "tritax": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Clapham South",
+    3,
+    "Tube and bus"
+   ],
+   "q5": [
+    35,
+    "Clapham South",
+    3,
+    "Tube and bus"
+   ],
+   "tritax": [
+    37,
+    "Clapham South",
+    3,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74625691",
@@ -30399,7 +31604,27 @@
   ],
   "furnished": "furnished",
   "sweep_live": "2026-12-06",
-  "recheck": "Let agreed on Rightmove; only the sweep can read Zoopla"
+  "recheck": "Let agreed on Rightmove; only the sweep can read Zoopla",
+  "commute_cycle": {
+   "tritax": 37,
+   "q5": 32,
+   "lcp": 38
+  },
+  "commute_lime": {
+   "tritax": [
+    46,
+    "East Putney",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Clapham Junction Station",
+    12,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20605689",
@@ -30910,7 +32135,32 @@
    "https://www.rightmove.co.uk/properties/94748538",
    "https://www.onthemarket.com/details/20629408/"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 34,
+   "q5": 44,
+   "tritax": 40
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "East Acton Station",
+    2,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "East Acton Station",
+    2,
+    "Tube"
+   ],
+   "tritax": [
+    36,
+    "East Acton Station",
+    2,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94740525",
@@ -30981,7 +32231,32 @@
    "q5": 52,
    "wentworth": 40
   },
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 31,
+   "q5": 32
+  },
+  "commute_lime": {
+   "lcp": [
+    30,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "tritax": [
+    33,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "High Street Kensington Station",
+    14,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94709247",
@@ -31268,7 +32543,32 @@
   "furnished": "either",
   "not_same": [
    "rightmove-95361237"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 28,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    29,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "tritax": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Notting Hill Gate Station",
+    10,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94585347",
@@ -31325,7 +32625,32 @@
   "not_same": [
    "rightmove-94359414"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 30,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "tritax": [
+    35,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Ravenscourt Park Station",
+    6,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-94359414",
@@ -31499,7 +32824,22 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/6cce7714f/94042167/6cce7714f7930de1e1c77588fe574b71_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/8ebbaba338ee3adb54c69b5d348e3d99ae754a4a.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 19,
+   "tritax": 24,
+   "lcp": 25
+  },
+  "commute_lime": {
+   "q5": [
+    32,
+    "Clapham Junction Station",
+    4,
+    "train and bus"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-93713910",
@@ -31770,7 +33110,17 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a5c8de9d0/95978619/a5c8de9d0fbb371b090e145d3b7276d9_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/51c56bf40b869eafd3ff9d6c4c059121a1a9d1fe.jpg"
   ],
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "tritax": 24,
+   "lcp": 23,
+   "q5": 15
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
+  }
  },
  {
   "id": "rightmove-92270673",
@@ -31933,7 +33283,32 @@
   },
   "not_same": [
    "rightmove-95657874"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 35,
+   "tritax": 35,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    43,
+    "Shepherd's Bush (Central Line)",
+    18,
+    "Tube"
+   ],
+   "tritax": [
+    46,
+    "Shepherd's Bush (Central Line)",
+    18,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Turnham Green",
+    5,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-90558783",
@@ -32037,7 +33412,17 @@
   },
   "not_same": [
    "rightmove-94449267"
-  ]
+  ],
+  "commute_cycle": {
+   "tritax": 23,
+   "q5": 18,
+   "lcp": 25
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": null,
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20665648",
@@ -32095,7 +33480,32 @@
   },
   "photo": "https://media.onthemarket.com/properties/20665648/1655884170/image-0-1024x1024.jpg",
   "checked": "2026-12-06",
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "openrent-3088683",
@@ -32147,7 +33557,32 @@
    "wentworth": 55
   },
   "furnished": "unfurnished",
-  "photo": "https://imagescdn.openrent.co.uk/listings/3088683/o_1k69sg8m36f6q3p1oug1s2afhb10.JPG"
+  "photo": "https://imagescdn.openrent.co.uk/listings/3088683/o_1k69sg8m36f6q3p1oug1s2afhb10.JPG",
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 38,
+   "q5": 27
+  },
+  "commute_lime": {
+   "lcp": [
+    40,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Stockwell Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-47543343",
@@ -32305,7 +33740,27 @@
    "q5": 44,
    "wentworth": 45
   },
-  "photo": "https://jamesanderson.co.uk/property-to-rent/fawe-park-road-putney-sw15/opengraph-image-24nxxm?29df8e059488447a"
+  "photo": "https://jamesanderson.co.uk/property-to-rent/fawe-park-road-putney-sw15/opengraph-image-24nxxm?29df8e059488447a",
+  "commute_cycle": {
+   "tritax": 34,
+   "q5": 29,
+   "lcp": 35
+  },
+  "commute_lime": {
+   "tritax": [
+    45,
+    "Putney Bridge Station",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Putney Bridge Station",
+    5,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "foxtons-chpk2597615",
@@ -32533,7 +33988,27 @@
    "https://lid.zoocdn.com/645/430/4717531e1d1d3b0cdd7611c9556d28c603790454.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/234bf80bb/95049693/234bf80bb91d4eb312db9c4a525e7830_max_296x197.jpeg"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "q5": 29,
+   "tritax": 37,
+   "lcp": 38
+  },
+  "commute_lime": {
+   "q5": [
+    39,
+    "Clapham Junction Station",
+    11,
+    "train and bus"
+   ],
+   "tritax": [
+    47,
+    "Clapham Junction Station",
+    9,
+    "train and Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20681902",
@@ -32586,7 +34061,27 @@
    "wentworth": 42
   },
   "photo": "https://media.onthemarket.com/properties/20681902/1656371125/image-0-1024x1024.jpg",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 28,
+   "q5": 24,
+   "lcp": 29
+  },
+  "commute_lime": {
+   "tritax": [
+    40,
+    "Parsons Green",
+    2,
+    "Tube"
+   ],
+   "q5": [
+    38,
+    "Earl's Court Station",
+    11,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-18863172",
@@ -32704,7 +34199,22 @@
    "wentworth": 42
   },
   "photo": "https://media.onthemarket.com/properties/18863172/1656384495/image-0-1024x1024.jpg",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 33,
+   "tritax": 41,
+   "lcp": 39
+  },
+  "commute_lime": {
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    17,
+    "train and bus"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "foxtons-ptny5244025",
@@ -32784,7 +34294,32 @@
   "not_same": [
    "jorgensen-turner-4269"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 29,
+   "q5": 31
+  },
+  "commute_lime": {
+   "lcp": [
+    28,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "tritax": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    38,
+    "High Street Kensington Station",
+    11,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20683714",
@@ -32857,7 +34392,32 @@
    "https://media.onthemarket.com/properties/20683714/1658629778/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8cf2579ca/95074983/8cf2579ca488a1d26d80dd5b8faae6ce_max_296x197.jpeg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 49,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    47,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    10,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "foxtons-chpk2613628",
@@ -33073,7 +34633,32 @@
    "q5": 45,
    "wentworth": 53
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 36,
+   "tritax": 41,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    43,
+    "Stockwell Station",
+    16,
+    "Tube and bus"
+   ],
+   "tritax": [
+    42,
+    "Stockwell Station",
+    16,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Balham Rail Station",
+    5,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74689037",
@@ -33203,7 +34788,32 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/213dd0310/96090588/213dd031004d2c652f735e5ee6e231df_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20857931/1662100043/image-0-480x320.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 37,
+   "tritax": 45,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Clapham South",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "Balham Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Clapham Junction Station",
+    12,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20698810",
@@ -33660,6 +35270,31 @@
    "tritax": 44,
    "q5": 42,
    "wentworth": 55
+  },
+  "commute_cycle": {
+   "tritax": 36,
+   "lcp": 43,
+   "q5": 25
+  },
+  "commute_lime": {
+   "tritax": [
+    36,
+    "Stockwell Station",
+    10,
+    "Tube"
+   ],
+   "lcp": [
+    37,
+    "Stockwell Station",
+    10,
+    "Tube and bus"
+   ],
+   "q5": [
+    38,
+    "Stockwell Station",
+    10,
+    "Tube and bus"
+   ]
   }
  },
  {
@@ -33779,7 +35414,22 @@
   },
   "photo": "https://media.onthemarket.com/properties/15025111/1657125380/image-0-1024x1024.jpg",
   "checked": "2026-12-06",
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "tritax": 32,
+   "q5": 29,
+   "lcp": 33
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    43,
+    "Earl's Court Station",
+    16,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20710650",
@@ -33909,7 +35559,32 @@
    "q5": 43,
    "wentworth": 51
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 29,
+   "tritax": 44,
+   "lcp": 36
+  },
+  "commute_lime": {
+   "q5": [
+    38,
+    "Balham Station",
+    3,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Balham Station",
+    3,
+    "Tube"
+   ],
+   "lcp": [
+    40,
+    "Balham Station",
+    3,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20721171",
@@ -33962,7 +35637,32 @@
    "wentworth": 33
   },
   "photo": "https://media.onthemarket.com/properties/20721171/1657518771/image-0-1024x1024.jpg",
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "tritax": 29,
+   "q5": 32,
+   "lcp": 29
+  },
+  "commute_lime": {
+   "tritax": [
+    39,
+    "Shepherd's Bush (Central Line)",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Hammersmith (District and Piccadilly) Station",
+    6,
+    "Tube"
+   ],
+   "lcp": [
+    36,
+    "Shepherd's Bush (Central Line)",
+    11,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20719552",
@@ -34621,7 +36321,32 @@
   ],
   "furnished": "unfurnished",
   "sweep_live": "2026-12-06",
-  "recheck": "Taken down on Rightmove; only the sweep can read Zoopla"
+  "recheck": "Taken down on Rightmove; only the sweep can read Zoopla",
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 47,
+   "q5": 32
+  },
+  "commute_lime": {
+   "lcp": [
+    46,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "Balham Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Clapham Junction Station",
+    16,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-59529898",
@@ -34932,7 +36657,32 @@
   "furnished": "unfurnished",
   "not_same": [
    "rightmove-94212078"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 24,
+   "q5": 30,
+   "tritax": 28
+  },
+  "commute_lime": {
+   "lcp": [
+    29,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Notting Hill Gate Station",
+    10,
+    "Tube"
+   ],
+   "tritax": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74745564",
@@ -35020,7 +36770,32 @@
   "not_same": [
    "zoopla-74882073"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 40,
+   "lcp": 44,
+   "tritax": 47
+  },
+  "commute_lime": {
+   "q5": [
+    44,
+    "Turnham Green",
+    5,
+    "Tube"
+   ],
+   "lcp": [
+    39,
+    "Shepherd's Bush (Central Line)",
+    14,
+    "Tube"
+   ],
+   "tritax": [
+    42,
+    "Shepherd's Bush (Central Line)",
+    14,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-95375640",
@@ -35308,6 +37083,31 @@
    "why": "Taken down on Rightmove; Chestertons advert not checked yet",
    "checked": "2026-12-06",
    "unconfirmed": true
+  },
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 32,
+   "q5": 21
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    34,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ]
   }
  },
  {
@@ -35397,7 +37197,32 @@
    "https://www.onthemarket.com/details/20744762/",
    "https://www.zoopla.co.uk/to-rent/details/74753990/"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 53,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74756477",
@@ -35452,7 +37277,32 @@
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/74756479/"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 42,
+   "q5": 35,
+   "tritax": 48
+  },
+  "commute_lime": {
+   "lcp": [
+    46,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "q5": [
+    44,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "Balham Station",
+    9,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rampton-baseley-22307051",
@@ -35635,7 +37485,32 @@
   "photo": "https://media.onthemarket.com/properties/20755125/1658485290/image-0-1024x1024.jpg",
   "photos_seen": [
    "https://media.onthemarket.com/properties/20755125/1658485290/image-0-480x320.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 37,
+   "tritax": 37,
+   "q5": 40
+  },
+  "commute_lime": {
+   "lcp": [
+    45,
+    "Shepherd's Bush (Central Line)",
+    20,
+    "Tube"
+   ],
+   "tritax": [
+    48,
+    "Shepherd's Bush (Central Line)",
+    20,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Turnham Green",
+    7,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20701356",
@@ -35821,7 +37696,22 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/db32c4647/88124880/db32c4647c248519c6e287c57605390b_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/f6e93848653dce1bf40224813e8c06a423d42bf5.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 23,
+   "q5": 26,
+   "lcp": 24
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    33,
+    "Earl's Court Station",
+    6,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-95488119",
@@ -35956,7 +37846,17 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/e8d997613/95536524/e8d997613826816c2ac8d8cede654003_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/d0badef0652ec82b538976f2713917e1b6179c3e.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 24,
+   "lcp": 23,
+   "q5": 15
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
+  }
  },
  {
   "id": "onthemarket-20766281",
@@ -36015,7 +37915,22 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3585612ae/95532252/3585612ae26e58988378c4b62393f214_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/29bd1ab0615c463755a2bc5865d0cec5cb097ffb.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 42,
+   "lcp": 39,
+   "tritax": 39
+  },
+  "commute_lime": {
+   "q5": [
+    48,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ],
+   "lcp": null,
+   "tritax": null
+  }
  },
  {
   "id": "onthemarket-20761370",
@@ -36105,7 +38020,32 @@
    "q5": 52,
    "wentworth": 50
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 49,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    47,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-95497104",
@@ -36216,7 +38156,27 @@
   },
   "checked": "2026-12-06",
   "furnished": "furnished",
-  "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG"
+  "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
+  "commute_cycle": {
+   "tritax": 41,
+   "q5": 37,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "tritax": [
+    53,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    51,
+    "Putney Bridge Station",
+    13,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20767446",
@@ -36342,7 +38302,27 @@
    "wentworth": 32
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 42,
+   "lcp": 39,
+   "tritax": 39
+  },
+  "commute_lime": {
+   "q5": [
+    48,
+    "Chiswick Park",
+    6,
+    "Tube"
+   ],
+   "lcp": null,
+   "tritax": [
+    51,
+    "Turnham Green",
+    9,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20773432",
@@ -36605,7 +38585,27 @@
   "not_same": [
    "onthemarket-12219314"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 39,
+   "q5": 30,
+   "lcp": 40
+  },
+  "commute_lime": {
+   "tritax": [
+    49,
+    "East Putney",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-89648727",
@@ -36792,7 +38792,27 @@
    "wentworth": 38
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 25,
+   "lcp": 26
+  },
+  "commute_lime": {
+   "q5": [
+    36,
+    "Earl's Court Station",
+    9,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74798404",
@@ -36848,7 +38868,32 @@
    "wentworth": 41
   },
   "checked": "2026-12-06",
-  "furnished": "either"
+  "furnished": "either",
+  "commute_cycle": {
+   "lcp": 31,
+   "tritax": 35,
+   "q5": 42
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "East Acton Station",
+    2,
+    "Tube"
+   ],
+   "tritax": [
+    36,
+    "East Acton Station",
+    2,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "East Acton Station",
+    2,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74796157",
@@ -36894,7 +38939,32 @@
    "q5": 50,
    "wentworth": 51
   },
-  "photo": "https://lid.zoocdn.com/u/480/360/96b9ffdd82f1526382f408e36913dcba66ed2d6f.jpg"
+  "photo": "https://lid.zoocdn.com/u/480/360/96b9ffdd82f1526382f408e36913dcba66ed2d6f.jpg",
+  "commute_cycle": {
+   "lcp": 43,
+   "q5": 37,
+   "tritax": 48
+  },
+  "commute_lime": {
+   "lcp": [
+    46,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "q5": [
+    44,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "Balham Station",
+    9,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-95626656",
@@ -36966,7 +39036,27 @@
    "why": "Let agreed on OnTheMarket, still live on Rightmove",
    "checked": "2026-12-06"
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 36,
+   "q5": 33,
+   "lcp": 37
+  },
+  "commute_lime": {
+   "tritax": [
+    48,
+    "Putney Bridge Station",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Putney Bridge Station",
+    8,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20782224",
@@ -37029,7 +39119,22 @@
    "wentworth": 42
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 36,
+   "tritax": 40,
+   "lcp": 41
+  },
+  "commute_lime": {
+   "q5": [
+    50,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-95640420",
@@ -37095,7 +39200,32 @@
    "wentworth": 49
   },
   "checked": "2026-12-06",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 49,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    14,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20785680",
@@ -37158,7 +39288,32 @@
    "wentworth": 46
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 54,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    51,
+    "Colliers Wood Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    50,
+    "Colliers Wood Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    49,
+    "Colliers Wood Station",
+    9,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20786240",
@@ -37332,7 +39487,32 @@
    "wentworth": 31
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 36,
+   "tritax": 36,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    44,
+    "Shepherd's Bush (Central Line)",
+    19,
+    "Tube"
+   ],
+   "tritax": [
+    47,
+    "Shepherd's Bush (Central Line)",
+    19,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Turnham Green",
+    6,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20780779",
@@ -37444,7 +39624,32 @@
    "wentworth": 40
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 30,
+   "tritax": 34,
+   "q5": 41
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "White City Station",
+    5,
+    "Tube"
+   ],
+   "tritax": [
+    35,
+    "White City Station",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "High Street Kensington Station",
+    17,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20789672",
@@ -37514,7 +39719,27 @@
   "down": [
    "https://www.rightmove.co.uk/properties/95670834"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 40,
+   "q5": 32,
+   "lcp": 41
+  },
+  "commute_lime": {
+   "tritax": [
+    52,
+    "East Putney",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Clapham Junction Station",
+    15,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20793864",
@@ -37575,7 +39800,17 @@
   "furnished": "furnished",
   "not_same": [
    "rightmove-94297608"
-  ]
+  ],
+  "commute_cycle": {
+   "tritax": 32,
+   "lcp": 25,
+   "q5": 18
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
+  }
  },
  {
   "id": "onthemarket-20794094",
@@ -37633,7 +39868,32 @@
    "https://lid.zoocdn.com/645/430/38ff7407553b536e86d0b0b9b57129464feac3b5.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b9681ace8/95699082/b9681ace8b0f0c351b36fb365c4ae1db_max_296x197.jpeg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 37,
+   "q5": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Stockwell Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    37,
+    "Stockwell Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    39,
+    "Stockwell Station",
+    11,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-74816875",
@@ -37861,7 +40121,22 @@
    "https://lid.zoocdn.com/645/430/7256af9ca0c006a28cc2d83a8c3489e5c0ab06aa.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/db343f043/95697261/db343f04331dea4a1dc4c559ac529509_max_296x197.jpeg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 42,
+   "q5": 28,
+   "lcp": 39
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    37,
+    "Clapham Junction Station",
+    9,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-95690313",
@@ -37928,7 +40203,32 @@
   "down": [
    "https://www.rightmove.co.uk/properties/95690313"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 37,
+   "q5": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    39,
+    "Stockwell Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    38,
+    "Stockwell Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Stockwell Station",
+    12,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20795803",
@@ -37991,7 +40291,32 @@
    "wentworth": 49
   },
   "checked": "2026-12-06",
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "lcp": 50,
+   "tritax": 55,
+   "q5": 44
+  },
+  "commute_lime": {
+   "lcp": [
+    51,
+    "Colliers Wood Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    50,
+    "Colliers Wood Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Colliers Wood Station",
+    9,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "jorgensen-turner-4030",
@@ -38037,7 +40362,32 @@
    "wentworth": 40
   },
   "furnished": "part",
-  "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/33397370/0/1200.jpg"
+  "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/33397370/0/1200.jpg",
+  "commute_cycle": {
+   "lcp": 32,
+   "tritax": 36,
+   "q5": 32
+  },
+  "commute_lime": {
+   "lcp": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "tritax": [
+    34,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "High Street Kensington Station",
+    15,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-18198277",
@@ -38099,7 +40449,32 @@
    "wentworth": 47
   },
   "checked": "2026-12-06",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 51,
+   "q5": 35
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Clapham Junction Station",
+    20,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "winkworth-too260623",
@@ -38241,7 +40616,32 @@
    "q5": 56,
    "wentworth": 40
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "lcp": 32,
+   "tritax": 36,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "tritax": [
+    34,
+    "Shepherd's Bush (Central Line)",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Notting Hill Gate Station",
+    13,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20809784",
@@ -38382,7 +40782,27 @@
    "wentworth": 53
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 35,
+   "tritax": 28,
+   "q5": 16
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    6,
+    "Tube"
+   ],
+   "q5": null
+  }
  },
  {
   "id": "onthemarket-20818144",
@@ -38440,7 +40860,27 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9d53cbb27/95844474/9d53cbb2767b6539089a54de0b14a9ad_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/fd8669dd9234ce1ef8a06275c96c0491fe0a7a88.jpg"
   ],
-  "furnished": "part"
+  "furnished": "part",
+  "commute_cycle": {
+   "tritax": 26,
+   "q5": 29,
+   "lcp": 28
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    37,
+    "Earl's Court Station",
+    10,
+    "Tube"
+   ],
+   "lcp": [
+    37,
+    "Shepherd's Bush (Central Line)",
+    12,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-95847972",
@@ -38758,7 +41198,22 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/91e14a010/95884185/91e14a0109fed9329c2bf33ca9065e4f_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/c54da089965829e1ebbbda309478b0126aefec34.jpg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "q5": 34,
+   "tritax": 37,
+   "lcp": 38
+  },
+  "commute_lime": {
+   "q5": [
+    47,
+    "Putney Bridge Station",
+    9,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "rightmove-95881362",
@@ -38819,7 +41274,32 @@
    "wentworth": 48
   },
   "checked": "2026-12-06",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 49,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    52,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    17,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20827203",
@@ -38890,7 +41370,32 @@
    "wentworth": 50
   },
   "checked": "2026-12-06",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 46,
+   "q5": 31
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Clapham Junction Station",
+    10,
+    "train and Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Clapham South",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    38,
+    "Clapham Junction Station",
+    10,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-95917044",
@@ -38950,7 +41455,22 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce77899e0/95917044/ce77899e032988c52e3df248f691d6e4_max_296x197.jpeg",
    "https://imagescdn.openrent.co.uk/listings/3127491/o_1k8ek23utfogdcj1sarllp1ntm1.JPG"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 25,
+   "q5": 28,
+   "lcp": 26
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    35,
+    "Earl's Court Station",
+    8,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "jorgensen-turner-4183",
@@ -39010,7 +41530,32 @@
   "sweep_live": "2026-12-06",
   "furnished": "unfurnished",
   "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/34542992/0/1200.jpg",
-  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner"
+  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
+  "commute_cycle": {
+   "lcp": 31,
+   "tritax": 35,
+   "q5": 42
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "White City Station",
+    6,
+    "Tube"
+   ],
+   "tritax": [
+    36,
+    "White City Station",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "White City Station",
+    6,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "jorgensen-turner-4079",
@@ -39055,6 +41600,31 @@
    "tritax": 38,
    "q5": 50,
    "wentworth": 41
+  },
+  "commute_cycle": {
+   "lcp": 26,
+   "tritax": 29,
+   "q5": 32
+  },
+  "commute_lime": {
+   "lcp": [
+    30,
+    "White City Station",
+    3,
+    "Tube"
+   ],
+   "tritax": [
+    33,
+    "White City Station",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "High Street Kensington Station",
+    14,
+    "Tube"
+   ]
   }
  },
  {
@@ -39122,7 +41692,27 @@
    "https://lid.zoocdn.com/645/430/8ca0c63c88b00229771391ccc705dc7e100d0a18.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e11260b2/95910951/9e11260b203b9b87125bdba87e31ac77_max_296x197.jpeg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "tritax": 39,
+   "q5": 30,
+   "lcp": 40
+  },
+  "commute_lime": {
+   "tritax": [
+    49,
+    "East Putney",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    14,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "zoopla-74865556",
@@ -39177,7 +41767,32 @@
    "wentworth": 41
   },
   "checked": "2026-12-06",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 28,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    29,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "tritax": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Notting Hill Gate Station",
+    10,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "zoopla-74865541",
@@ -39352,7 +41967,27 @@
    "wentworth": 56
   },
   "checked": "2026-12-06",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 29,
+   "q5": 16
+  },
+  "commute_lime": {
+   "lcp": [
+    35,
+    "Vauxhall",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    34,
+    "Stockwell Station",
+    8,
+    "Tube"
+   ],
+   "q5": null
+  }
  },
  {
   "id": "onthemarket-20351578",
@@ -39488,7 +42123,32 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/881cabf26/95973462/881cabf26d69028c6501a80287cc4c48_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/3b26c3b6b141563ae2e0ade9a7aa9bd24255fa9a.jpg"
   ],
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 47,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Shepherd's Bush (Central Line)",
+    13,
+    "Tube"
+   ],
+   "tritax": [
+    41,
+    "Shepherd's Bush (Central Line)",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Turnham Green",
+    4,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "rightmove-95980371",
@@ -39543,7 +42203,27 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ea022b2ad/95980371/ea022b2ad8e642ffb4257990bdacc8bd_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/45109555655f56961603376de368bd17dd0710b2.jpg"
   ],
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "tritax": 33,
+   "q5": 29,
+   "lcp": 34
+  },
+  "commute_lime": {
+   "tritax": [
+    44,
+    "Putney Bridge Station",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Putney Bridge Station",
+    4,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20841546",
@@ -39600,7 +42280,32 @@
    "https://media.onthemarket.com/properties/20841546/1661641181/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e40525c5/95979375/9e40525c5c811255f0a4e23af4ac1f14_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/9d5eb025438d4f3c97bdd46acef88dc4d5c28c1d.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 48,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    47,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    10,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    17,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-95970105",
@@ -39721,7 +42426,32 @@
   "sweep_live": "2026-12-06",
   "furnished": "furnished",
   "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/34673327/0/1200.jpg",
-  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner"
+  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 28,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    29,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "tritax": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Hammersmith (District and Piccadilly) Station",
+    6,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-20850151",
@@ -39803,7 +42533,27 @@
   "furnished": "part",
   "down": [
    "https://www.onthemarket.com/details/20850151/"
-  ]
+  ],
+  "commute_cycle": {
+   "tritax": 40,
+   "q5": 32,
+   "lcp": 41
+  },
+  "commute_lime": {
+   "tritax": [
+    51,
+    "East Putney",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    14,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "zoopla-74881177",
@@ -39926,7 +42676,27 @@
    "q5": 44,
    "wentworth": 38
   },
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "q5": 28,
+   "tritax": 25,
+   "lcp": 27
+  },
+  "commute_lime": {
+   "q5": [
+    36,
+    "West Kensington",
+    5,
+    "Tube"
+   ],
+   "tritax": null,
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20857187",
@@ -39983,7 +42753,32 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20857187/1662085855/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d7de8ec71/96085812/d7de8ec71921f49dc2ff8a764fd6993b_max_296x197.jpeg"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 45,
+   "tritax": 53,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    48,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "zoopla-54944677",
@@ -40043,7 +42838,27 @@
    "q5": 47,
    "wentworth": 38
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "lcp": 27,
+   "q5": 28,
+   "tritax": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    36,
+    "Hammersmith (H&C and Circle Lines)",
+    6,
+    "Tube and bus"
+   ],
+   "q5": [
+    36,
+    "Earl's Court Station",
+    9,
+    "Tube"
+   ],
+   "tritax": null
+  }
  },
  {
   "id": "openrent-3132349",
@@ -40092,7 +42907,22 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "q5": 40,
+   "lcp": 44,
+   "tritax": 44
+  },
+  "commute_lime": {
+   "q5": [
+    53,
+    "Putney Bridge Station",
+    17,
+    "Tube"
+   ],
+   "lcp": null,
+   "tritax": null
+  }
  },
  {
   "id": "openrent-3132039",
@@ -40207,7 +43037,32 @@
    "q5": 42,
    "wentworth": 37
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "lcp": 28,
+   "q5": 29,
+   "tritax": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    35,
+    "Hammersmith (H&C and Circle Lines)",
+    5,
+    "Tube and bus"
+   ],
+   "q5": [
+    37,
+    "Barons Court",
+    4,
+    "Tube"
+   ],
+   "tritax": [
+    38,
+    "Barons Court",
+    4,
+    "Tube"
+   ]
+  }
  },
  {
   "id": "onthemarket-18107237",
@@ -40265,7 +43120,32 @@
    "https://media.onthemarket.com/properties/18107237/1662325679/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/274992b32/96124335/274992b32520d0e0f645b235291f1f68_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/de428ef67bcd71658d8f0dfdfcec5ff17452910c.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "tritax": 36,
+   "lcp": 43,
+   "q5": 25
+  },
+  "commute_lime": {
+   "tritax": [
+    36,
+    "Stockwell Station",
+    10,
+    "Tube"
+   ],
+   "lcp": [
+    37,
+    "Stockwell Station",
+    10,
+    "Tube and bus"
+   ],
+   "q5": [
+    35,
+    "Stockwell Station",
+    10,
+    "Tube and bus"
+   ]
+  }
  },
  {
   "id": "rightmove-96126732",
@@ -40322,7 +43202,27 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5b208ef7c/96126732/5b208ef7c76d04453a3939a206c4ea33_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20867293/1662402262/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/3bf0cd69d0bdfb178d7a56e34d490c140c8206b5.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "lcp": 30,
+   "tritax": 35,
+   "q5": 24
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Stockwell Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    37,
+    "Stockwell Station",
+    11,
+    "Tube"
+   ],
+   "q5": null
+  }
  },
  {
   "id": "douglas-gordon-81158",
@@ -40385,7 +43285,22 @@
    "https://media.onthemarket.com/properties/20862884/1662294995/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5309fa2e3/96115803/5309fa2e336ea330caceac79a449892d_max_296x197.jpeg"
   ],
-  "photo": "https://media.onthemarket.com/properties/20862884/1662294995/image-0-480x320.jpg"
+  "photo": "https://media.onthemarket.com/properties/20862884/1662294995/image-0-480x320.jpg",
+  "commute_cycle": {
+   "tritax": 36,
+   "q5": 33,
+   "lcp": 37
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    46,
+    "Putney Bridge Station",
+    8,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20859624",
@@ -40455,7 +43370,17 @@
    "q5": 40,
    "wentworth": 52
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "tritax": 33,
+   "lcp": 26,
+   "q5": 18
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
+  }
  },
  {
   "id": "zoopla-74912460",
@@ -40518,7 +43443,32 @@
    "q5": 44,
    "wentworth": 48
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "lcp": 42,
+   "tritax": 50,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Clapham Junction Station",
+    18,
+    "train and bus"
+   ]
+  }
  },
  {
   "id": "onthemarket-20862885",
@@ -40574,7 +43524,22 @@
    "q5": 49,
    "wentworth": 43
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "tritax": 36,
+   "q5": 33,
+   "lcp": 37
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    46,
+    "Putney Bridge Station",
+    8,
+    "Tube"
+   ],
+   "lcp": null
+  }
  },
  {
   "id": "zoopla-71419260",
@@ -40632,7 +43597,22 @@
    "https://media.rightmove.co.uk/property-photo/c5d4396ad/96147936/c5d4396add41065e40204a46ebb703d2.jpeg",
    "https://media.onthemarket.com/properties/17914833/1662595154/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/0045948cad4a74b4383e92fe650a87fa09fa3305.jpg"
-  ]
+  ],
+  "commute_cycle": {
+   "q5": 21,
+   "tritax": 30,
+   "lcp": 28
+  },
+  "commute_lime": {
+   "q5": [
+    30,
+    "Clapham Junction Station",
+    2,
+    "train and bus"
+   ],
+   "tritax": null,
+   "lcp": null
+  }
  },
  {
   "id": "onthemarket-20872670",
@@ -40701,7 +43681,17 @@
    "q5": 44,
    "wentworth": 48
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "tritax": 24,
+   "lcp": 25,
+   "q5": 18
+  },
+  "commute_lime": {
+   "tritax": null,
+   "lcp": null,
+   "q5": null
+  }
  },
  {
   "id": "onthemarket-20874583",
@@ -40759,6 +43749,21 @@
    "q5": 37,
    "wentworth": 49
   },
-  "checked": "2026-12-06"
+  "checked": "2026-12-06",
+  "commute_cycle": {
+   "tritax": 44,
+   "q5": 30,
+   "lcp": 42
+  },
+  "commute_lime": {
+   "tritax": null,
+   "q5": [
+    40,
+    "Clapham Junction Station",
+    12,
+    "train and bus"
+   ],
+   "lcp": null
+  }
  }
 ]

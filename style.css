@@ -240,6 +240,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .pin.on { font-size: 14px; padding: 4px 11px; border-color: #fff; box-shadow: 0 0 0 3px var(--ink), 0 3px 10px rgb(0 0 0 / .5); }
 .work { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; background: var(--sign); color: var(--sign-ink); font-family: var(--display); font-stretch: 80%;
   font-weight: 800; font-size: 12px; line-height: 16px; padding: 1px 6px; border-radius: 3px; box-shadow: 0 1px 4px rgb(0 0 0 / .4); }
+.work { cursor: pointer; }
+.work::before { content: ""; position: absolute; inset: -8px; }
+.work.on { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--sign), 0 1px 4px rgb(0 0 0 / .4); }
 .maparea { stroke: var(--ink); stroke-opacity: .45; }
 .walkline { stroke: var(--ink); }
 /* stations appear with the numbers, their names once zoomed in enough not to pile up */

@@ -147,6 +147,10 @@ Read README.md first: it explains the search, the data and every script and work
   separate at Seb's request. On the map, a workplace chip brings a second row "Going by": Public transport | Lime
   to station | Cycle (remembered); the picked home's card has all the times per workplace under it. Wentworth is
   still a no-traffic drive (OSRM); rush-hour times need a traffic router with a key (TomTom is free).
+- 6 Dec (night): workplace labels on the map are buttons (tap for the minutes to it, again for rent each). TfL
+  key: repo secret `TFL_APP_KEY` (Seb's, free), used by `commutes.py`. It does not lift the journey planner's
+  per-address limit: more than about two requests at a time gets a 429 for minutes (the script waits as told).
+  A "Lime to station" journey only counts with a ride of 20 minutes or less and a train or Tube after it.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

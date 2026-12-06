@@ -180,6 +180,7 @@
   }
   // "Pins show": one chip for the rent each and one per workplace; one is always on.
   function modes() {
+    for (const e of canvas.querySelectorAll(".work")) e.classList.toggle("on", e.dataset.id === mode);
     chips.textContent = "";
     chips.append(el("span", "pinslab", "Pins show"));
     const all = [["rent", "Rent each", "The rent each"]].concat(workplaces.map((w) => [w.id, w.name, `Minutes to ${w.full}`]));
@@ -265,7 +266,9 @@
     }).catch(() => {});
     getJSON("workplaces").then((d) => {
       workplaces = d;
-      for (const w of d) L.marker([w.lat, w.lon], { icon: L.divIcon({ className: "", html: `<span class="work">${w.name}</span>`, iconSize: [0, 0] }), interactive: false, keyboard: false, zIndexOffset: -100 }).addTo(map);
+      // a workplace's label is also a button: tap it to see the minutes to it (tap again for the rent each)
+      for (const w of d) L.marker([w.lat, w.lon], { icon: L.divIcon({ className: "", html: `<span class="work" data-id="${w.id}">${w.name}</span>`, iconSize: [0, 0] }),
+        keyboard: true, title: `Show the minutes to ${w.name}`, zIndexOffset: -100 }).on("click", () => setMode(mode === w.id ? "rent" : w.id)).addTo(map);
       modes(); legend(); place();
     }).catch(() => {});
   }
