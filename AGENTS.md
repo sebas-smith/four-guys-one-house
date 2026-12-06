@@ -139,9 +139,14 @@ Read README.md first: it explains the search, the data and every script and work
   tries others, and Esri grey is the keyless fallback. `designs/map` and
   `designs/b` are the older mock-ups, kept for reference.
 - 6 Dec: map background is CARTO (key above). Seb tried plain pins and went back to price colours; the Standout
-  ring on pins is gone at his request. Pins that would overlap now share one round pin with their count
-  (`groups()` in `map.js`); tapping it zooms in, and from zoom 17 homes on one spot are stacked instead. The filter
+  ring on pins is gone at his request. Grouping close pins under a count was tried twice the same day and
+  dropped: every home keeps its own pin (homes on one exact spot are fanned out, `stacks()` in `map.js`). The filter
   row is a grid on wide screens so the clear button never drops to its own row (the slider gives up room).
+- 6 Dec: `commutes.py` also saves `commute_cycle` (minutes cycling all the way) and `commute_lime` (hire bike to
+  a station and on: `[minutes, station, minutes on the bike, what you take]`), both from TfL's planner, kept
+  separate at Seb's request. On the map, a workplace chip brings a second row "Going by": Public transport | Lime
+  to station | Cycle (remembered); the picked home's card has all the times per workplace under it. Wentworth is
+  still a no-traffic drive (OSRM); rush-hour times need a traffic router with a key (TomTom is free).
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

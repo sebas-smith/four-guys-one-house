@@ -90,7 +90,8 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
 - `scripts/commutes.py` runs after `stations.py` and times each live home's journey to our workplaces
   (`data/workplaces.json`: LCP on Wigmore Street, Tritax in Soho, Q5 in Westminster by public transport
   from TfL's Journey Planner, arriving 09:00 on a Wednesday; Wentworth Club by car from the public OSRM
-  router, no traffic). `scripts/rail_lines.py` made `data/lines.json` (Tube, Overground, Elizabeth line,
+  router, no traffic). `commute_cycle` (cycling all the way) and `commute_lime` (a hire bike to a
+  station, then on: `[minutes, station, minutes on the bike, what you take]`) are two more ways, also from TfL. `scripts/rail_lines.py` made `data/lines.json` (Tube, Overground, Elizabeth line,
   tram, DLR and National Rail track from OpenStreetMap) for the map; rerun it only if a line opens or the
   area grows.
 
@@ -146,8 +147,7 @@ the photo is on top with the labels on its corner. A rent that has changed shows
 today's; pressing it opens each site's price steps under the card. Adverts that are down aren't listed on the card.
 
 The List | Map switch beside the search box shows the same homes (same tab, filters and search) on a map
-(`map.js`): a pin per home, coloured like the rent each on the cards, with the number once zoomed in; homes too
-close to show apart share a round pin with their count, which zooms in when tapped. The "Pins show"
+(`map.js`): a pin per home, coloured like the rent each on the cards, with the number once zoomed in. The "Pins show"
 chips swap the number for the minutes to one of the four workplaces, and a key in the map's corner says what the
 colours mean. Tapping a pin shows the home's card under the map; in the list, a card's station line opens the map
 on that home. The background is CARTO's (free key in `map.js`); `?bg=grey|osm|smooth|transport` (some with `&key=`) tries another.

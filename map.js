@@ -51,7 +51,6 @@
   const KEYS = { calm: "cb1_5m2w_1_e5902f6fc1a022aca67dfe75" };
   const WEIGHT = { Tube: 3, Overground: 3, Elizabeth: 3, Rail: 1.6, Tram: 2, DLR: 2 };
   const ZOOM_NUMBERS = 12.5;  // from this zoom a pin shows its number (and stations appear); below it, a dot
-  const SPLIT_ZOOM = 17;      // from this zoom homes are never grouped: those on one spot are stacked instead
   const ZOOM_NAMES = 14;      // from this zoom stations are named
   const MINUTES = [40, 55];   // journey time: green up to the first, amber up to the second
   const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -74,45 +73,50 @@
   let map, L, box, canvas, layer, pins = new Map(), homes = [], opt = {}, picked = null, walk, workplaces = [], stations = [], lines = [], cardBox, chips, key;
   let mode = "rent";
   try { mode = localStorage.getItem("fgoh-pins") || "rent"; } catch {}
-
+  // How to get to a workplace that isn't a drive: the three ways commutes.py times.
+  const WAYS = [["transit", "Public transport", "by public transport"], ["lime", "Lime to station", "Lime bike to a station, then on"], ["cycle", "Cycle", "cycling all the way"]];
+  let way = "transit";
+  try { way = localStorage.getItem("fgoh-way") || "transit"; } catch {}
+  if (!WAYS.some(([k]) => k === way)) way = "transit";
+  function minutes(r, id) {
+    const w = workplaces.find((w) => w.id === id);
+    if (!homes.some((r) => r.commute_cycle || r.commute_lime)) return r.commute ? r.commute[id] : null;  // no bike times yet
+    if (w && w.mode !== "drive" && way === "lime") return r.commute_lime && r.commute_lime[id] ? r.commute_lime[id][0] : null;
+    if (w && w.mode !== "drive" && way === "cycle") return r.commute_cycle ? r.commute_cycle[id] : null;
+    return r.commute ? r.commute[id] : null;
+  }
   // What a pin says and its colour, in the current mode.
   function says(r) {
     if (mode === "rent") {
       const e = opt.each(r);
       return e == null ? { text: "?", tone: "none" } : { text: money(e), tone: e <= opt.target ? "good" : e <= opt.max ? "warn" : "bad" };
     }
-    const m = r.commute && r.commute[mode];
+    const m = minutes(r, mode);
     return m == null ? { text: "?", tone: "none" } : { text: m + " min", tone: m <= MINUTES[0] ? "good" : m <= MINUTES[1] ? "warn" : "bad" };
   }
-  // Homes whose pins would sit on top of each other at this zoom share one round pin with their count; tapping
-  // it zooms in until they come apart. Zoomed right in, homes still together (the same spot, such as a
-  // postcode's centre) are stacked upwards instead, so each can be tapped. The picked home always has its own pin.
-  function groups() {
-    const z = map.getZoom(), big = z >= ZOOM_NUMBERS, [w, h] = big ? [56, 24] : [24, 24], out = [];
+  // Pins are never grouped (Seb, 6 Dec: tried counts for close homes, preferred every home on its own). Homes
+  // pinned on exactly the same spot (a postcode's centre) are fanned out by a few pixels, whatever the zoom, so
+  // each can be tapped: `n` is the home's place in its stack (0 for a home on its own).
+  function stacks() {
+    const at = new Map(), n = new Map();
     for (const r of [...homes].sort((a, b) => a.id.localeCompare(b.id))) {
-      const p = map.project(r.loc, z);
-      const g = r.id !== picked && out.find((g) => !g.alone && Math.abs(g.p.x - p.x) < w && Math.abs(g.p.y - p.y) < h);
-      if (g) g.homes.push(r); else out.push({ p, homes: [r], alone: r.id === picked });
+      const k = r.loc.map((x) => x.toFixed(4)).join(), i = at.get(k) || 0;
+      at.set(k, i + 1); n.set(r.id, i);
     }
-    return out;
+    return n;
   }
   function icon(r, n) {
     const s = says(r), on = picked === r.id, big = on || map.getZoom() >= ZOOM_NUMBERS;
+    const dx = big ? 0 : [0, 13, -13, 0, 13, -13][n % 6], dy = big ? -22 * n : [0, -9, -9, -18, -27, -27][n % 6];
     const cls = `pin ${big ? "pill" : "dot"} ${s.tone}${on ? " on" : ""}`;
-    return L.divIcon({ className: "", html: `<span class="${cls}" style="--dy:${-22 * n}px">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
+    return L.divIcon({ className: "", html: `<span class="${cls}" style="--dx:${dx}px;--dy:${dy}px">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
   }
   function place() {
     layer.clearLayers(); pins.clear();
-    const apart = map.getZoom() >= SPLIT_ZOOM;
-    const pin = (r, n) => {
-      const m = L.marker(r.loc, { icon: icon(r, n), keyboard: true, title: r.title, zIndexOffset: picked === r.id ? 2000 : 0 });
+    const n = stacks();
+    for (const r of homes) {
+      const m = L.marker(r.loc, { icon: icon(r, n.get(r.id)), keyboard: true, title: r.title, zIndexOffset: picked === r.id ? 2000 : 0 });
       m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, m);
-    };
-    for (const g of groups()) {
-      if (g.homes.length === 1 || apart) { g.homes.forEach(pin); continue; }
-      const at = L.latLngBounds(g.homes.map((r) => r.loc)), n = g.homes.length;
-      const m = L.marker(at.getCenter(), { icon: L.divIcon({ className: "", html: `<span class="pin group">${n}</span>`, iconSize: [0, 0] }), keyboard: true, title: `${n} homes here: zoom in` });
-      m.on("click", () => map.fitBounds(at.pad(0.3), { maxZoom: Math.max(SPLIT_ZOOM, map.getZoom() + 1) })); m.addTo(layer);
     }
     walkLine();
   }
@@ -129,14 +133,12 @@
       : [["good", `up to ${MINUTES[0]} min to ${work ? work.name : ""}`], ["warn", `up to ${MINUTES[1]}`], ["bad", "longer"]];
     key.textContent = "";
     for (const [tone, text] of rows) { const row = el("span", "keyrow"); row.append(el("i", "keydot " + tone), text); key.append(row); }
-    const many = el("span", "keyrow"); many.append(el("i", "keydot group", "3"), "homes close together"); key.append(many);
-    if (work && work.mode === "drive") key.append(el("span", "keyrow", "by car"));
+    if (work) key.append(el("span", "keyrow", work.mode === "drive" ? "by car, without traffic" : WAYS.find(([k]) => k === way)[2]));
   }
   function hint() {
     if (picked) return;
-    const n = homes.length;
     cardBox.textContent = "";
-    cardBox.append(el("p", "maphint", n ? `${n} ${n === 1 ? "home" : "homes"} on the map. Tap one to see it.` : "No homes match. Try another tab or filter."));
+    if (!homes.length) cardBox.append(el("p", "maphint", "No homes match. Try another tab or filter."));
   }
   // The dotted line from the picked home to its station (redrawn when stations arrive, or the pins are redrawn).
   function walkLine() {
@@ -152,9 +154,25 @@
     if (!picked) { hint(); return; }
     const m = pins.get(picked), r = homes.find((r) => r.id === picked);
     map.panInside(m.getLatLng(), { padding: [70, 60] });
-    cardBox.textContent = ""; cardBox.append(opt.card(r));
+    cardBox.textContent = ""; cardBox.append(opt.card(r), ways(r));
     // on a phone the card is under the fold: bring it up beneath the map, which stays put at the top
     if (phone()) requestAnimationFrame(() => cardBox.scrollIntoView({ block: "nearest", behavior: "smooth" }));
+  }
+  // Under the picked home's card: how long to each workplace, and how.
+  function ways(r) {
+    const list = el("dl", "mapways");
+    for (const w of workplaces) {
+      const usual = r.commute && r.commute[w.id], lime = r.commute_lime && r.commute_lime[w.id], cycle = r.commute_cycle && r.commute_cycle[w.id];
+      const rows = [];
+      if (usual != null) rows.push([usual, w.mode === "drive" ? "by car, without traffic" : "by public transport"]);
+      if (lime) rows.push([lime[0], `Lime bike to ${lime[1]} (${lime[2]} min), then ${lime[3]}`]);
+      if (cycle != null) rows.push([cycle, "cycling all the way"]);
+      if (!rows.length) continue;
+      const how = el("dd");
+      rows.forEach(([n, text], i) => { if (i) how.append(el("br")); how.append(el("b", "", n + " min"), " " + text); });
+      list.append(el("dt", "", w.name), how);
+    }
+    return list;
   }
   function setMode(next) {
     mode = next; try { localStorage.setItem("fgoh-pins", mode); } catch {}
@@ -169,6 +187,16 @@
     for (const [k, label, title] of all) {
       const b = el("button", "chip", label); b.type = "button"; b.title = title; b.setAttribute("aria-pressed", String(now === k));
       b.onclick = () => setMode(k); chips.append(b);
+    }
+    const work = workplaces.find((w) => w.id === now);
+    const timed = homes.some((r) => r.commute_cycle || r.commute_lime);  // no bike times in the data: no choice to offer
+    if (work && work.mode !== "drive" && timed) {
+      chips.append(el("span", "pinsbreak"), el("span", "pinslab", "Going by"));
+      for (const [k, label, title] of WAYS) {
+        const b = el("button", "chip", label); b.type = "button"; b.title = title[0].toUpperCase() + title.slice(1); b.setAttribute("aria-pressed", String(way === k));
+        b.onclick = () => { way = k; try { localStorage.setItem("fgoh-way", k); } catch {} modes(); place(); legend(); };
+        chips.append(b);
+      }
     }
   }
 
@@ -249,7 +277,7 @@
       // build once per place; again only if that place was emptied (after a failed load)
       if (!building || host !== target || (host === box && !target.contains(canvas))) { host = target; building = build(target); }
       try { await building; } catch (e) { building = null; leaflet = null; throw e; }
-      map.invalidateSize(); legend();
+      map.invalidateSize(); modes(); legend();
       // opened from a card in the list: go to that home, close enough to see its street and station
       const to = opt.pick && homes.find((r) => r.id === opt.pick);
       if (to) map.setView(to.loc, Math.max(map.getZoom(), 14.5), { animate: false });
