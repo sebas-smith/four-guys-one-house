@@ -146,7 +146,7 @@ the photo is on top with the labels on its corner. A rent that has changed shows
 today's; pressing it opens each site's price steps under the card. Adverts that are down aren't listed on the card.
 
 The List | Map switch beside the search box shows the same homes (same tab, filters and search) on a map
-(`map.js`): a pin per home, coloured like the rent each on the cards, with the number once zoomed in. The "Pins show"
+(`map.js`): a pin per home in one plain colour (a yellow ring marks a Standout), with the rent each once zoomed in. The "Pins show"
 chips swap the number for the minutes to one of the four workplaces, and a key in the map's corner says what the
 colours mean. Tapping a pin shows the home's card under the map; in the list, a card's station line opens the map
 on that home. The background is CARTO's (free key in `map.js`); `?bg=grey|osm|smooth|transport` (some with `&key=`) tries another.

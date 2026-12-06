@@ -3,7 +3,7 @@
 //
 //   HouseMap.show(box, homes, { card, each, standout, target, max, pick })   draw (or redraw) the homes in `box`
 //     card(home) -> the home's card element; each(home) -> rent each or null; standout(home) -> true/false;
-//     target / max -> the rent-each limits for green and amber; pick -> a home id to open the map on.
+//     target / max -> the rent-each limits (no longer used for colour); pick -> a home id to open the map on.
 //
 // What you see: a calm background, the search area outlined, the Tube and rail lines that run through it,
 // its stations (once zoomed in a little), the workplaces, and one pin per home. Zoomed out a pin is a dot;
@@ -74,11 +74,12 @@
   let mode = "rent";
   try { mode = localStorage.getItem("fgoh-pins") || "rent"; } catch {}
 
-  // What a pin says and its colour, in the current mode.
+  // What a pin says and its colour, in the current mode. Rent pins are all one plain colour (Seb, 6 Dec: not
+  // coloured by price); only the minutes to a workplace are coloured.
   function says(r) {
     if (mode === "rent") {
       const e = opt.each(r);
-      return e == null ? { text: "?", tone: "none" } : { text: money(e), tone: e <= opt.target ? "good" : e <= opt.max ? "warn" : "bad" };
+      return e == null ? { text: "?", tone: "none" } : { text: money(e), tone: "plain" };
     }
     const m = r.commute && r.commute[mode];
     return m == null ? { text: "?", tone: "none" } : { text: m + " min", tone: m <= MINUTES[0] ? "good" : m <= MINUTES[1] ? "warn" : "bad" };
@@ -117,7 +118,7 @@
   function legend() {
     const work = workplaces.find((w) => w.id === mode);
     const rows = mode === "rent"
-      ? [["good", `up to ${money(opt.target)} each`], ["warn", `up to ${money(opt.max)}`], ["bad", "more"]]
+      ? []
       : [["good", `up to ${MINUTES[0]} min to ${work ? work.name : ""}`], ["warn", `up to ${MINUTES[1]}`], ["bad", "longer"]];
     key.textContent = "";
     for (const [tone, text] of rows) { const row = el("span", "keyrow"); row.append(el("i", "keydot " + tone), text); key.append(row); }
