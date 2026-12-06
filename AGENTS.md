@@ -132,8 +132,7 @@ Read README.md first: it explains the search, the data and every script and work
 - 5 Dec (late): the main site has a map view (Seb: simple and easy to use). A List | Map switch beside the search
   box (`#map` in the address opens it); `map.js` (`HouseMap.show`) draws the homes the current tab and filters
   give: a dot per home, the rent each once zoomed in, or minutes to a workplace from the "Pins show" chips (the
-  choice is remembered). Pins are one plain colour with a yellow ring on Standouts (Seb, 6 Dec: not coloured by price); only minutes to a
-  workplace are coloured, and a key in the corner explains them. Tapping a pin puts the normal card under the
+  choice is remembered). A key in the corner explains the colours. Tapping a pin puts the normal card under the
   map (on phones the map stays pinned at the top); a card's station line in the list opens the map on that home.
   Lines and stations are drawn only in and just around the area. Leaflet loads only when the map is first opened. Background: CARTO, with Seb's free key in
   `map.js` `KEYS` (6 Dec; CARTO prints "API key required" without one); `?bg=grey|osm|smooth|transport` (+`&key=`)

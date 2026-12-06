@@ -218,7 +218,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   font-family: var(--body); --tone: var(--muted); border: 2px solid var(--card); background: var(--tone); color: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); transition: opacity .15s; }
 .pin::before { content: ""; position: absolute; inset: -11px; border-radius: 999px; }
 .pin.pill::before { inset: -7px -4px; }
-.pin.plain { --tone: var(--ink); color: var(--card); } .pin.plain.on { border-color: var(--card); }
 .pin.good { --tone: #1d7a43; } .pin.warn { --tone: #b06a00; } .pin.bad { --tone: #b3261e; }
 .pin.dot { width: 14px; height: 14px; border-radius: 50%; }
 .pin.dot.star { width: 17px; height: 17px; }
