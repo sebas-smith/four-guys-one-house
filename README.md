@@ -90,7 +90,8 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
 - `scripts/commutes.py` runs after `stations.py` and times each live home's journey to our workplaces
   (`data/workplaces.json`: LCP on Wigmore Street, Tritax in Soho, Q5 in Westminster by public transport
   from TfL's Journey Planner, arriving 09:00 on a Wednesday; Wentworth Club by car from the public OSRM
-  router, no traffic). `commute_cycle` (cycling all the way) and `commute_lime` (a hire bike to a
+  router, no traffic). `commute_traffic` is the Wentworth drive in the usual
+  traffic (TomTom, arriving 09:00 on a Wednesday; needs the repo secret `TOMTOM_KEY`). `commute_cycle` (cycling all the way) and `commute_lime` (a hire bike to a
   station, then on: `[minutes, station, minutes on the bike, what you take]`) are two more ways, also from TfL. The optional repo secret
   `TFL_APP_KEY` (free from api-portal.tfl.gov.uk) is passed to it by the workflows. `scripts/rail_lines.py` made `data/lines.json` (Tube, Overground, Elizabeth line,
   tram, DLR and National Rail track from OpenStreetMap) for the map; rerun it only if a line opens or the

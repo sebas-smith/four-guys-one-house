@@ -83,6 +83,8 @@
     if (!homes.some((r) => r.commute_cycle || r.commute_lime)) return r.commute ? r.commute[id] : null;  // no bike times yet
     if (w && w.mode !== "drive" && way === "lime") return r.commute_lime && r.commute_lime[id] ? r.commute_lime[id][0] : null;
     if (w && w.mode !== "drive" && way === "cycle") return r.commute_cycle ? r.commute_cycle[id] : null;
+    // a drive: with the usual traffic when we have it
+    if (w && w.mode === "drive" && r.commute_traffic && r.commute_traffic[id] != null) return r.commute_traffic[id];
     return r.commute ? r.commute[id] : null;
   }
   // What a pin says and its colour, in the current mode.
@@ -133,7 +135,7 @@
       : [["good", `up to ${MINUTES[0]} min to ${work ? work.name : ""}`], ["warn", `up to ${MINUTES[1]}`], ["bad", "longer"]];
     key.textContent = "";
     for (const [tone, text] of rows) { const row = el("span", "keyrow"); row.append(el("i", "keydot " + tone), text); key.append(row); }
-    if (work) key.append(el("span", "keyrow", work.mode === "drive" ? "by car, without traffic" : WAYS.find(([k]) => k === way)[2]));
+    if (work) key.append(el("span", "keyrow", work.mode === "drive" ? (homes.some((r) => r.commute_traffic) ? `by car, arriving ${work.arrive || "09:00"}` : "by car, without traffic") : WAYS.find(([k]) => k === way)[2]));
   }
   function hint() {
     if (picked) return;
@@ -163,8 +165,9 @@
     const list = el("dl", "mapways");
     for (const w of workplaces) {
       const usual = r.commute && r.commute[w.id], lime = r.commute_lime && r.commute_lime[w.id], cycle = r.commute_cycle && r.commute_cycle[w.id];
-      const rows = [];
-      if (usual != null) rows.push([usual, w.mode === "drive" ? "by car, without traffic" : "by public transport"]);
+      const rows = [], busy = r.commute_traffic && r.commute_traffic[w.id];
+      if (busy != null) rows.push([busy, `by car in traffic, arriving ${w.arrive || "09:00"} on a weekday`]);
+      if (usual != null) rows.push([usual, w.mode === "drive" ? "by car on clear roads" : "by public transport"]);
       if (lime) rows.push([lime[0], `Lime bike to ${lime[1]} (${lime[2]} min), then ${lime[3]}`]);
       if (cycle != null) rows.push([cycle, "cycling all the way"]);
       if (!rows.length) continue;

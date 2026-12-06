@@ -7,6 +7,10 @@ Wentworth is a drive, timed by the public OSRM router (no traffic, so rush hour 
 on each home as `commute`: {"lcp": 38, "tritax": 35, "q5": 31, "wentworth": 41} in minutes. Needs the
 home's position (`loc`, from stations.py). Only live homes without times are done unless --all.
 
+`commute_traffic`: {"wentworth": 55} is the same drive with the usual traffic for that day and hour
+(arriving 09:00 on a Wednesday, or the workplace's "arrive" time), from TomTom's router. It needs the
+repo secret TOMTOM_KEY (Seb's, free for 2,500 requests a day); without it the step is skipped.
+
 Two more ways for the public transport workplaces, from the same planner (its "moderate" rider; a Lime
 e-bike is a little faster, finding and parking one a little slower):
 `commute_cycle`: {"lcp": 38} minutes cycling all the way;
@@ -29,6 +33,7 @@ CLOSED = {"gone", "no"}
 # TfL allows about 50 requests a minute without a key and 500 with one (free, api-portal.tfl.gov.uk; ours is
 # the repo secret TFL_APP_KEY). Without it everything still works, slowly.
 TFL_KEY = os.environ.get("TFL_APP_KEY", "").strip()
+TOMTOM_KEY = os.environ.get("TOMTOM_KEY", "").strip()
 LIME_RIDE = 20  # a hire-bike ride to a station is at most this many minutes
 TFL_WAIT = 0.5 if TFL_KEY else 1.3  # the journey planner is also limited per address, whatever the key
 
@@ -111,6 +116,17 @@ def drive(a, b):
     return round(d["routes"][0]["duration"] / 60) if d.get("routes") else None
 
 
+def drive_traffic(a, b, day, arrive="09:00"):
+    """Minutes by car arriving at that time on that day, with TomTom's historic traffic; None without a key or an answer."""
+    if not TOMTOM_KEY:
+        return None
+    when = f"{day[:4]}-{day[4:6]}-{day[6:]}T{arrive}:00"
+    d = get(f"https://api.tomtom.com/routing/1/calculateRoute/{a[0]},{a[1]}:{b[0]},{b[1]}/json?key={TOMTOM_KEY}"
+            f"&arriveAt={when}&travelMode=car&traffic=true&routeType=fastest")
+    time.sleep(0.3)
+    return round(d["routes"][0]["summary"]["travelTimeInSeconds"] / 60) if d.get("routes") else None
+
+
 def main(redo, path=LISTINGS):
     listings = json.load(open(path, encoding="utf-8"))
     places = json.load(open(WORKPLACES, encoding="utf-8"))
@@ -120,12 +136,17 @@ def main(redo, path=LISTINGS):
             if home.get("status") in CLOSED or not home.get("loc"):
                 continue
             have, cycle, lime, changed = home.get("commute") or {}, home.get("commute_cycle") or {}, home.get("commute_lime") or {}, False
+            busy = home.get("commute_traffic") or {}
             for p in places:
                 b = (p["lat"], p["lon"])
                 if redo or have.get(p["id"]) is None:
                     minutes = drive(home["loc"], b) if p["mode"] == "drive" else transit(home["loc"], b, day)
                     if minutes is not None:
                         have[p["id"]], changed = minutes, True
+                if p["mode"] == "drive" and TOMTOM_KEY and (redo or busy.get(p["id"]) is None):
+                    minutes = drive_traffic(home["loc"], b, day, p.get("arrive", "09:00"))
+                    if minutes is not None:
+                        busy[p["id"]], changed = minutes, True
                 if p["mode"] != "drive" and (redo or p["id"] not in cycle or p["id"] not in lime):
                     ride = bike(home["loc"], b, day)
                     if ride:  # a None inside is kept: asked, and the planner offered no such journey
@@ -133,6 +154,8 @@ def main(redo, path=LISTINGS):
             if changed:
                 home["commute"] = have
                 home["commute_cycle"], home["commute_lime"] = cycle, lime
+                if busy:
+                    home["commute_traffic"] = busy
                 done += 1
                 if done % 20 == 0:
                     print(f"... {done} homes")

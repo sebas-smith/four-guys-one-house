@@ -151,6 +151,10 @@ Read README.md first: it explains the search, the data and every script and work
   key: repo secret `TFL_APP_KEY` (Seb's, free), used by `commutes.py`. It does not lift the journey planner's
   per-address limit: more than about two requests at a time gets a 429 for minutes (the script waits as told).
   A "Lime to station" journey only counts with a ride of 20 minutes or less and a train or Tube after it.
+- 6 Dec (night): Wentworth also has a drive time in traffic (`commute_traffic`, TomTom's historic traffic,
+  arriving 09:00 on a Wednesday; set `"arrive": "07:30"` on the workplace in `data/workplaces.json` to change it,
+  then `python scripts/commutes.py --all`). Repo secret `TOMTOM_KEY` (Seb's, free). The map's Wentworth pins show
+  the traffic time; the card's list shows both.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
