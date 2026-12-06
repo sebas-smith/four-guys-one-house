@@ -30,9 +30,9 @@
   const NEAR = { s: Math.min(...lats) - 0.010, n: Math.max(...lats) + 0.010, w: Math.min(...lons) - 0.016, e: Math.max(...lons) + 0.016 };
   const near = (lat, lon) => lat >= NEAR.s && lat <= NEAR.n && lon >= NEAR.w && lon <= NEAR.e;
 
-  // Backgrounds. The default needs no key. "?bg=name" in the address tries another; those marked `key` also need
-  // "&key=..." (without it they fall back to the default). CARTO's tiles print "API key required" across the map
-  // without one (checked 5 Dec 2026), which is why they aren't the default.
+  // Backgrounds. The default is CARTO's, with Seb's free key (6 Dec 2026; personal use, 5 million tiles a month;
+  // a map key is public by nature). "?bg=name" in the address tries another; those marked `key` need a key, from
+  // KEYS or "&key=..." in the address; without one they fall back to "grey", which needs none.
   const OSM = '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>';
   const ESRI = (s) => ({ url: `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${s}_Base/MapServer/tile/{z}/{y}/{x}`,
     labels: `https://server.arcgisonline.com/ArcGIS/rest/services/Canvas/${s}_Reference/MapServer/tile/{z}/{y}/{x}`, native: 16, by: `Tiles &copy; Esri, HERE, Garmin, ${OSM}` });
@@ -41,13 +41,14 @@
     by: `&copy; <a href="https://stadiamaps.com/attribution/">Stadia Maps</a> &copy; <a href="https://openmaptiles.org/">OpenMapTiles</a> ${OSM}` });
   const THUNDER = (s) => ({ url: `https://api.thunderforest.com/${s}/{z}/{x}/{y}{r}.png?apikey={key}`, key: true, by: `&copy; <a href="https://www.thunderforest.com/">Thunderforest</a>, ${OSM}` });
   const BACKGROUNDS = {
-    grey: { light: ESRI("World_Light_Gray"), dark: ESRI("World_Dark_Gray") },                    // no key (the default)
+    grey: { light: ESRI("World_Light_Gray"), dark: ESRI("World_Dark_Gray") },                    // no key
     osm: { light: { url: "https://tile.openstreetmap.org/{z}/{x}/{y}.png", by: OSM }, dark: ESRI("World_Dark_Gray") },  // no key, no dark style
     smooth: { light: STADIA("alidade_smooth"), dark: STADIA("alidade_smooth_dark") },           // no key, but the site's address must be registered with Stadia
-    calm: { light: CARTO("light_all"), dark: CARTO("dark_all") },                                // free key
+    calm: { light: CARTO("light_all"), dark: CARTO("dark_all") },                                // free key (the default)
     transport: { light: THUNDER("transport"), dark: THUNDER("transport-dark") },                 // free key; draws rail and stations strongly
   };
-  const DEFAULT_BG = "grey";
+  const DEFAULT_BG = "calm", NO_KEY_BG = "grey";
+  const KEYS = { calm: "cb1_5m2w_1_e5902f6fc1a022aca67dfe75" };
   const WEIGHT = { Tube: 3, Overground: 3, Elizabeth: 3, Rail: 1.6, Tram: 2, DLR: 2 };
   const ZOOM_NUMBERS = 12.5;  // from this zoom a pin shows its number (and stations appear); below it, a dot
   const ZOOM_NAMES = 14;      // from this zoom stations are named
@@ -180,12 +181,12 @@
     L.control.zoom({ position: "bottomright" }).addTo(map);
     map.attributionControl.setPrefix(false);
     for (const [n, z] of [["lines", 350], ["names", 355], ["area", 360], ["stops", 370]]) { map.createPane(n).style.zIndex = z; map.getPane(n).style.pointerEvents = "none"; }
-    const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, apiKey = query.get("key") || "";
+    const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, apiKey = query.get("key") || KEYS[name] || "";
     let tiles = [];
     const paint = () => {
       const shade = dark() ? "dark" : "light";
       let bg = BACKGROUNDS[name][shade];
-      if (bg.key && !apiKey) bg = BACKGROUNDS[DEFAULT_BG][shade];
+      if (bg.key && !apiKey) bg = BACKGROUNDS[NO_KEY_BG][shade];
       tiles.forEach((t) => t.remove());
       const o = { subdomains: bg.sub || "abc", maxZoom: 18, maxNativeZoom: bg.native || 18 };
       tiles = [L.tileLayer(bg.url.replace("{key}", encodeURIComponent(apiKey)), { ...o, attribution: bg.by + "; lines from OpenStreetMap" }).addTo(map)];

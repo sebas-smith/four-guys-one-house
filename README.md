@@ -149,7 +149,7 @@ The List | Map switch beside the search box shows the same homes (same tab, filt
 (`map.js`): a pin per home, coloured like the rent each on the cards, with the number once zoomed in. The "Pins show"
 chips swap the number for the minutes to one of the four workplaces, and a key in the map's corner says what the
 colours mean. Tapping a pin shows the home's card under the map; in the list, a card's station line opens the map
-on that home. `?bg=osm|smooth|calm|transport` (some with `&key=`) tries another background.
+on that home. The background is CARTO's (free key in `map.js`); `?bg=grey|osm|smooth|transport` (some with `&key=`) tries another.
 
 The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").

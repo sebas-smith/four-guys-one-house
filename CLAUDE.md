@@ -134,8 +134,9 @@ Read README.md first: it explains the search, the data and every script and work
   give: a dot per home, the rent each once zoomed in, or minutes to a workplace from the "Pins show" chips (the
   choice is remembered). A key in the corner explains the colours. Tapping a pin puts the normal card under the
   map (on phones the map stays pinned at the top); a card's station line in the list opens the map on that home.
-  Lines and stations are drawn only in and just around the area. Leaflet loads only when the map is first opened. Background: Esri grey canvas, the only clean keyless one (CARTO now prints "API key
-  required" without a key); `?bg=osm|smooth|calm|transport` (+`&key=`) tries others. `designs/map` and
+  Lines and stations are drawn only in and just around the area. Leaflet loads only when the map is first opened. Background: CARTO, with Seb's free key in
+  `map.js` `KEYS` (6 Dec; CARTO prints "API key required" without one); `?bg=grey|osm|smooth|transport` (+`&key=`)
+  tries others, and Esri grey is the keyless fallback. `designs/map` and
   `designs/b` are the older mock-ups, kept for reference.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
