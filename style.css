@@ -246,8 +246,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .maparea { stroke: var(--ink); stroke-opacity: .45; }
 .walkline { stroke: var(--ink); }
 /* stations appear with the numbers, their names once zoomed in enough not to pile up */
-.mapstop { stroke: var(--ink); fill: var(--card); fill-opacity: 1; display: none; }
-.mapcanvas.numbers .mapstop { display: inline; }
 .leaflet-tooltip.stopname { display: none; background: none; border: 0; box-shadow: none; padding: 0; color: var(--ink); font-family: var(--body); font-size: 11.5px; font-weight: 600;
   text-shadow: 0 0 3px var(--card), 0 0 3px var(--card), 0 0 3px var(--card); }
 .leaflet-tooltip.stopname::before { display: none; }
@@ -259,6 +257,10 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   /* The map stays at the top of the screen while the picked home's card sits under it, so the pin and the
      card are in view together. */
   .mapframe { position: sticky; top: 0; z-index: 5; }
+  /* cheaper pins on phones: no shadows or fades to repaint while the map moves */
+  .pin { box-shadow: none; transition: none; }
+  .pin.on { box-shadow: 0 0 0 3px var(--ink); }
+  .work { box-shadow: none; }
   .mapcanvas { height: 44vh; min-height: 260px; }
   .pinslab { flex: 1 1 100%; }
   .pinsbar .chip { flex: 1 1 auto; min-height: 36px; padding: 6px 8px; justify-content: center; text-align: center; }

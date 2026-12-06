@@ -113,14 +113,22 @@
     const cls = `pin ${big ? "pill" : "dot"} ${s.tone}${on ? " on" : ""}`;
     return L.divIcon({ className: "", html: `<span class="${cls}" style="--dx:${dx}px;--dy:${dy}px">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
   }
+  // Pins are made once per list of homes (place); after that only the ones that change get a new face (restyle):
+  // rebuilding every pin on each zoom or tap is what made the map drag on phones.
   function place() {
     layer.clearLayers(); pins.clear();
     const n = stacks();
     for (const r of homes) {
       const m = L.marker(r.loc, { icon: icon(r, n.get(r.id)), keyboard: true, title: r.title, zIndexOffset: picked === r.id ? 2000 : 0 });
-      m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, m);
+      m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, [m, r, n.get(r.id)]);
     }
     walkLine();
+  }
+  function restyle(ids) {
+    for (const id of ids || pins.keys()) {
+      const p = pins.get(id);
+      if (p) { p[0].setIcon(icon(p[1], p[2])); p[0].setZIndexOffset(picked === id ? 2000 : 0); }
+    }
   }
   function draw() {
     if (picked && !homes.some((r) => r.id === picked)) { picked = null; canvas.classList.remove("picking"); }
@@ -146,15 +154,16 @@
   function walkLine() {
     if (walk) { walk.remove(); walk = null; }
     if (!picked || !pins.has(picked)) return;
-    const m = pins.get(picked), r = homes.find((r) => r.id === picked), st = r.station && stations.find((s) => s.name === r.station.name);
+    const [m, r] = pins.get(picked), st = r.station && stations.find((s) => s.name === r.station.name);
     if (st) walk = L.polyline([m.getLatLng(), [st.lat, st.lon]], { className: "walkline", weight: 2.5, dashArray: "2 7", lineCap: "round", interactive: false }).addTo(map);
   }
   function select(id) {
-    picked = id && homes.some((r) => r.id === id) ? id : null;
-    place();
+    const before = picked;
+    picked = id && pins.has(id) ? id : null;
+    restyle([before, picked]); walkLine();
     canvas.classList.toggle("picking", !!picked);  // the other pins step back
     if (!picked) { hint(); return; }
-    const m = pins.get(picked), r = homes.find((r) => r.id === picked);
+    const [m, r] = pins.get(picked);
     map.panInside(m.getLatLng(), { padding: [70, 60] });
     cardBox.textContent = ""; cardBox.append(opt.card(r), ways(r));
     // on a phone the card is under the fold: bring it up beneath the map, which stays put at the top
@@ -179,7 +188,7 @@
   }
   function setMode(next) {
     mode = next; try { localStorage.setItem("fgoh-pins", mode); } catch {}
-    modes(); place(); legend();
+    modes(); restyle(); legend();
   }
   // "Pins show": one chip for the rent each and one per workplace; one is always on.
   function modes() {
@@ -198,7 +207,7 @@
       chips.append(el("span", "pinsbreak"), el("span", "pinslab", "Going by"));
       for (const [k, label, title] of WAYS) {
         const b = el("button", "chip", label); b.type = "button"; b.title = title[0].toUpperCase() + title.slice(1); b.setAttribute("aria-pressed", String(way === k));
-        b.onclick = () => { way = k; try { localStorage.setItem("fgoh-way", k); } catch {} modes(); place(); legend(); };
+        b.onclick = () => { way = k; try { localStorage.setItem("fgoh-way", k); } catch {} modes(); restyle(); legend(); };
         chips.append(b);
       }
     }
@@ -227,7 +236,7 @@
       let bg = BACKGROUNDS[name][shade];
       if (bg.key && !apiKey) bg = BACKGROUNDS[NO_KEY_BG][shade];
       tiles.forEach((t) => t.remove());
-      const o = { subdomains: bg.sub || "abc", maxZoom: 18, maxNativeZoom: bg.native || 18 };
+      const o = { subdomains: bg.sub || "abc", maxZoom: 18, maxNativeZoom: bg.native || 18, updateWhenZooming: !phone(), keepBuffer: phone() ? 1 : 2 };
       tiles = [L.tileLayer(bg.url.replace("{key}", encodeURIComponent(apiKey)), { ...o, attribution: bg.by + "; lines from OpenStreetMap" }).addTo(map)];
       if (bg.labels) tiles.push(L.tileLayer(bg.labels, { ...o, pane: "names" }).addTo(map));  // place names, above the lines
     };
@@ -235,18 +244,29 @@
     L.polygon(AREA, { pane: "area", className: "maparea", fill: false, weight: 2, dashArray: "6 6", interactive: false }).addTo(map);
     layer = L.layerGroup().addTo(map);
     map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
-    const zoomed = () => {
-      const z = map.getZoom();
-      canvas.classList.toggle("numbers", z >= ZOOM_NUMBERS); canvas.classList.toggle("names", z >= ZOOM_NAMES);
-      for (const l of lines) l.setStyle({ opacity: (z >= ZOOM_NUMBERS ? 1 : 0.5) * l.options.full });  // fainter in the first, wide view
+    // Only crossing a threshold changes anything: pins swap dot for number, stations and their names come and go,
+    // the lines fade. Other zooms leave everything as it is.
+    const stops = L.layerGroup(), stopNames = L.layerGroup();
+    let wasBig = null, wasNamed = null;
+    const zoomed = (force) => {
+      const z = map.getZoom(), big = z >= ZOOM_NUMBERS, named = z >= ZOOM_NAMES;
+      if (big !== wasBig || force) {
+        canvas.classList.toggle("numbers", big);
+        for (const l of lines) l.setStyle({ opacity: (big ? 1 : 0.5) * l.options.full });  // fainter in the first, wide view
+        if (big) stops.addTo(map); else stops.remove();
+        if (wasBig !== null && big !== wasBig) restyle();
+      }
+      if (named !== wasNamed) { canvas.classList.toggle("names", named); if (named) stopNames.addTo(map); else stopNames.remove(); }
+      wasBig = big; wasNamed = named;
     };
-    map.on("zoomend", () => { zoomed(); place(); });
+    map.on("zoomend", () => zoomed());
     map.on("click", () => select(null));
     modes(); zoomed();
 
     // The furniture arrives after the pins; none of it is needed for the map to work.
     getJSON("lines").then((d) => {
       const paper = L.canvas({ pane: "lines", padding: 0.3 });
+      const end = (p) => p[0].toFixed(5) + "," + p[1].toFixed(5);
       for (const l of d.lines || []) {
         // only the stretches inside the area and just around it
         const parts = [];
@@ -256,15 +276,33 @@
           if (run.length > 1) parts.push(run);
         }
         if (!parts.length) continue;
+        // the track comes as thousands of short pieces: join those that follow on, so there is far less to draw
+        const from = new Map(), used = new Set(), joined = [];
+        parts.forEach((p, i) => { const k = end(p[0]); from.set(k, (from.get(k) || []).concat(i)); });
+        parts.forEach((p, i) => {
+          if (used.has(i)) return;
+          used.add(i); const run = p.slice();
+          for (;;) {
+            const next = (from.get(end(run[run.length - 1])) || []).find((j) => !used.has(j));
+            if (next == null) break;
+            used.add(next); for (let k = 1; k < parts[next].length; k++) run.push(parts[next][k]);
+          }
+          joined.push(run);
+        });
         const full = l.kind === "Rail" ? 0.6 : 0.85;
-        lines.push(L.polyline(parts, { renderer: paper, color: l.colour, weight: WEIGHT[l.kind] || 2, opacity: full, full, interactive: false }).addTo(map));
+        lines.push(L.polyline(joined, { renderer: paper, color: l.colour, weight: WEIGHT[l.kind] || 2, opacity: full, full, smoothFactor: 2, interactive: false }).addTo(map));
       }
-      zoomed();
+      zoomed(true);
     }).catch(() => {});
     getJSON("stations").then((d) => {
       stations = d;
-      for (const s of d.filter((s) => near(s.lat, s.lon))) L.circleMarker([s.lat, s.lon], { pane: "stops", className: "mapstop", radius: 3.5, weight: 1.5, interactive: false })
-        .bindTooltip(s.name, { pane: "stops", permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(map);
+      // drawn on one canvas, and only added to the map once zoomed in (names later still)
+      const paper = L.canvas({ pane: "stops", padding: 0.3 }), look = getComputedStyle(canvas);
+      const ink = look.getPropertyValue("--ink").trim() || "#888", card = look.getPropertyValue("--card").trim() || "#fff";
+      for (const s of d.filter((s) => near(s.lat, s.lon))) {
+        L.circleMarker([s.lat, s.lon], { renderer: paper, radius: 3.5, weight: 1.5, color: ink, fillColor: card, fillOpacity: 1, interactive: false }).addTo(stops);
+        L.tooltip([s.lat, s.lon], { content: s.name, pane: "stops", permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(stopNames);
+      }
       walkLine();
     }).catch(() => {});
     getJSON("workplaces").then((d) => {
@@ -272,7 +310,7 @@
       // a workplace's label is also a button: tap it to see the minutes to it (tap again for the rent each)
       for (const w of d) L.marker([w.lat, w.lon], { icon: L.divIcon({ className: "", html: `<span class="work" data-id="${w.id}">${w.name}</span>`, iconSize: [0, 0] }),
         keyboard: true, title: `Show the minutes to ${w.name}`, zIndexOffset: -100 }).on("click", () => setMode(mode === w.id ? "rent" : w.id)).addTo(map);
-      modes(); legend(); place();
+      modes(); legend(); restyle();
     }).catch(() => {});
   }
 

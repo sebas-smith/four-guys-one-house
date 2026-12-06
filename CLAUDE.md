@@ -155,6 +155,10 @@ Read README.md first: it explains the search, the data and every script and work
   arriving 09:00 on a Wednesday; set `"arrive": "07:30"` on the workplace in `data/workplaces.json` to change it,
   then `python scripts/commutes.py --all`). Repo secret `TOMTOM_KEY` (Seb's, free). The map's Wentworth pins show
   the traffic time; the card's list shows both.
+- 6 Dec (night): Seb found the map laggy on his phone. `map.js` no longer rebuilds every pin on each zoom and tap
+  (`restyle()` changes only what changed), joins the rail track's thousands of short pieces before drawing, draws
+  stations on a canvas and adds them and their names only once zoomed in, and phones get no pin shadows.
+  Not measured on a real phone. The "?" on some Lime-to-station pins is left as it is (Seb: don't fix).
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
