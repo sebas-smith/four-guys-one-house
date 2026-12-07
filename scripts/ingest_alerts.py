@@ -488,14 +488,22 @@ def main():
     _, data = imap.search(None, "SINCE", since)
 
     added, failures, today = [], [], dt.date.today().isoformat()
-    msgs = []
-    for num in data[0].split():
-        _, msg_data = imap.fetch(num, "(RFC822)")
-        msgs.append(email.message_from_bytes(msg_data[0][1]))
-        msgs[-1].num = num.decode()
-    for msg, key, bare in email_keys(msgs):
+    # Headers first, in one request; a whole email is downloaded only if it hasn't been read yet. (Downloading
+    # the full week every 10 minutes passed Gmail's daily IMAP allowance: by 7 Dec it slowed to a crawl and timed out.)
+    msgs, nums = [], data[0].split()
+    if nums:
+        _, heads = imap.fetch(b",".join(nums).decode(), "(BODY.PEEK[HEADER.FIELDS (MESSAGE-ID SUBJECT)])")
+        for part in heads:
+            if isinstance(part, tuple):
+                msgs.append(email.message_from_bytes(part[1]))
+                msgs[-1].num = part[0].split()[0].decode()
+    print(f"{len(msgs)} emails in the last week", flush=True)
+    for head, key, bare in email_keys(msgs):
         if key in processed or bare in processed:
             continue
+        _, msg_data = imap.fetch(head.num, "(BODY.PEEK[])")
+        msg = email.message_from_bytes(msg_data[0][1])
+        print(f"  reading: {decoded(msg.get('From'))[:60]} | {decoded(msg.get('Subject'))[:80]}", flush=True)
         if read_email(msg, listings, known, added, failures, today):
             processed.append(key)
     imap.logout()
