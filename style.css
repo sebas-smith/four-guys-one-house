@@ -226,18 +226,9 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .keydot { flex: none; width: 10px; height: 10px; border-radius: 50%; background: var(--muted); box-sizing: border-box; }
 .keydot.good { background: #1d7a43; } .keydot.warn { background: #b06a00; } .keydot.bad { background: #b3261e; }
 .maphint { margin: 0; padding: 18px 16px; text-align: center; color: var(--muted); border: 1px dashed var(--line); border-radius: 10px; }
-/* A home's pin: a dot when zoomed out, its number when zoomed in. Colours as on the cards. --dx/--dy fan out
-   homes that share a spot. The ::before is an invisible, finger-sized target around the pin. */
-.pin { position: absolute; transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% + var(--dy, 0px))); display: block; box-sizing: border-box; cursor: pointer; white-space: nowrap;
-  font-family: var(--body); --tone: var(--muted); border: 2px solid var(--card); background: var(--tone); color: #fff; box-shadow: 0 1px 4px rgb(0 0 0 / .4); transition: opacity .15s; }
-.pin::before { content: ""; position: absolute; inset: -11px; border-radius: 999px; }
-.pin.pill::before { inset: -7px -4px; }
-.pin.good { --tone: #1d7a43; } .pin.warn { --tone: #b06a00; } .pin.bad { --tone: #b3261e; }
-.pin.dot { width: 14px; height: 14px; border-radius: 50%; }
-.pin.pill { border-radius: 999px; padding: 2px 8px; font-size: 12.5px; font-weight: 700; line-height: 16px; font-variant-numeric: tabular-nums; }
-/* the picked home: bigger, ringed, and the others step back */
-.mapcanvas.picking .pin:not(.on) { opacity: .5; }
-.pin.on { font-size: 14px; padding: 4px 11px; border-color: #fff; box-shadow: 0 0 0 3px var(--ink), 0 3px 10px rgb(0 0 0 / .5); }
+/* The homes' pins, the stations and their names are painted on this one canvas (map.js paint), which map.js
+   sizes and places. */
+.pinpaper { position: absolute; left: 0; top: 0; pointer-events: none; }
 .work { position: absolute; transform: translate(-50%, -50%); white-space: nowrap; background: var(--sign); color: var(--sign-ink); font-family: var(--display); font-stretch: 80%;
   font-weight: 800; font-size: 12px; line-height: 16px; padding: 1px 6px; border-radius: 3px; box-shadow: 0 1px 4px rgb(0 0 0 / .4); }
 .work { cursor: pointer; }
@@ -245,11 +236,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .work.on { box-shadow: 0 0 0 2px var(--card), 0 0 0 4px var(--sign), 0 1px 4px rgb(0 0 0 / .4); }
 .maparea { stroke: var(--ink); stroke-opacity: .45; }
 .walkline { stroke: var(--ink); }
-/* stations appear with the numbers, their names once zoomed in enough not to pile up */
-.leaflet-tooltip.stopname { display: none; background: none; border: 0; box-shadow: none; padding: 0; color: var(--ink); font-family: var(--body); font-size: 11.5px; font-weight: 600;
-  text-shadow: 0 0 3px var(--card), 0 0 3px var(--card), 0 0 3px var(--card); }
-.leaflet-tooltip.stopname::before { display: none; }
-.mapcanvas.names .leaflet-tooltip.stopname { display: block; }
 .leaflet-container a { color: inherit; }
 .leaflet-control-attribution { background: color-mix(in srgb, var(--card) 80%, transparent) !important; color: var(--muted) !important; font-size: 10px !important; }
 .leaflet-bar a { background: var(--card) !important; color: var(--ink) !important; border-color: var(--line) !important; }
@@ -257,9 +243,6 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   /* The map stays at the top of the screen while the picked home's card sits under it, so the pin and the
      card are in view together. */
   .mapframe { position: sticky; top: 0; z-index: 5; }
-  /* cheaper pins on phones: no shadows or fades to repaint while the map moves */
-  .pin { box-shadow: none; transition: none; }
-  .pin.on { box-shadow: 0 0 0 3px var(--ink); }
   .work { box-shadow: none; }
   .mapcanvas { height: 44vh; min-height: 260px; }
   .pinslab { flex: 1 1 100%; }

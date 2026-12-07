@@ -154,6 +154,12 @@ chips swap the number for the minutes to one of the four workplaces, and a key i
 colours mean. Tapping a pin shows the home's card under the map; in the list, a card's station line opens the map
 on that home. The background is CARTO's (free key in `map.js`); `?bg=grey|osm|smooth|transport` (some with `&key=`) tries another.
 
+Map speed: the pins, stations and station names are painted on one canvas, not made as an element each (which
+froze phones while pinching). `python tests/map_speed.py [Active|All]` drags, pinches and taps the map in a
+phone-sized Chrome with the processor slowed four times and prints how long the frames took; run it before and
+after changing `map.js`. On 7 Dec the time the page was frozen during two pinches went from 0.5 s to 0.2–0.35 s
+on Active (98 homes) and from 5.2 s to 0.6 s on All (653), with no frozen time left while dragging.
+
 The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,

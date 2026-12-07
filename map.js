@@ -12,6 +12,13 @@
 // appears under the map, with a dotted line from the home to its station. Tap the map to close it.
 //
 // Leaflet is only loaded the first time the map is opened, so the list stays fast.
+//
+// Speed (7 Dec, for phones): the pins, the stations and their names are painted on ONE canvas laid over the map
+// (paint), not made as an element each. Leaflet moves every marker element on every frame of a pinch, which
+// froze phones with a few hundred homes; painting them all takes about a millisecond. Each pin face is drawn
+// once and kept (sprite). The canvas is a bit bigger than the map and is dragged along with it, so a drag
+// paints nothing; a zoom paints every frame, which keeps the pins their size. A tap is matched to a pin by its
+// position (hit). Measured with a phone-sized Chrome slowed four times: see README "Map speed".
 (function () {
   "use strict";
   const LEAFLET = "https://unpkg.com/leaflet@1.9.4/dist/leaflet";
@@ -70,7 +77,8 @@
   }
   const getJSON = (name) => fetch(`data/${name}.json`).then((r) => r.ok ? r.json() : Promise.reject(r.status));
 
-  let map, L, box, canvas, layer, pins = new Map(), homes = [], opt = {}, picked = null, walk, workplaces = [], stations = [], lines = [], cardBox, chips, key;
+  let map, L, box, canvas, pins = new Map(), order = [], homes = [], opt = {}, picked = null, walk, workplaces = [], stations = [], lines = [], cardBox, chips, key;
+  let paper, ctx, ratio = 1, look = null, sprites = new Map(), drawn = [], gliding = 0, corner = null, spare = null, paintedZoom = null;
   let mode = "rent";
   try { mode = localStorage.getItem("fgoh-pins") || "rent"; } catch {}
   // How to get to a workplace that isn't a drive: the three ways commutes.py times.
@@ -107,31 +115,150 @@
     }
     return n;
   }
-  function icon(r, n) {
-    const s = says(r), on = picked === r.id, big = on || map.getZoom() >= ZOOM_NUMBERS;
-    const dx = big ? 0 : [0, 13, -13, 0, 13, -13][n % 6], dy = big ? -22 * n : [0, -9, -9, -18, -27, -27][n % 6];
-    const cls = `pin ${big ? "pill" : "dot"} ${s.tone}${on ? " on" : ""}`;
-    return L.divIcon({ className: "", html: `<span class="${cls}" style="--dx:${dx}px;--dy:${dy}px">${big ? s.text : ""}</span>`, iconSize: [0, 0] });
+  // Colours and font, read from the page's styles (again after a light/dark change).
+  const TONE = { good: "#1d7a43", warn: "#b06a00", bad: "#b3261e" };
+  function colours() {
+    if (!look) {
+      const c = getComputedStyle(canvas), v = (n, d) => c.getPropertyValue(n).trim() || d;
+      look = { card: v("--card", "#fff"), ink: v("--ink", "#222"), muted: v("--muted", "#777"), font: c.fontFamily || "sans-serif" };
+    }
+    return look;
   }
-  // Pins are made once per list of homes (place); after that only the ones that change get a new face (restyle):
-  // rebuilding every pin on each zoom or tap is what made the map drag on phones.
+  // A picture drawn once and kept: `draw(g)` paints into a w x h box with `pad` of spare room around it (shadows).
+  function sprite(k, w, h, pad, draw) {
+    let s = sprites.get(k);
+    if (!s) {
+      const img = el("canvas"); img.width = Math.ceil((w + 2 * pad) * ratio); img.height = Math.ceil((h + 2 * pad) * ratio);
+      const g = img.getContext("2d"); g.scale(ratio, ratio); g.translate(pad, pad); draw(g);
+      sprites.set(k, s = { img, w, h, pad });
+    }
+    return s;
+  }
+  const lozenge = (g, x, y, w, h) => { const r = h / 2; g.beginPath(); g.arc(x + r, y + r, r, Math.PI / 2, Math.PI * 1.5); g.arc(x + w - r, y + r, r, -Math.PI / 2, Math.PI / 2); g.closePath(); };
+  // A pin's face: a dot when zoomed out, its number in a pill when zoomed in; the picked home's is bigger and ringed.
+  function face(text, tone, big, on) {
+    const k = (on ? "on|" : big ? "pill|" : "dot|") + tone + "|" + text;
+    if (sprites.has(k)) return sprites.get(k);
+    const c = colours(), font = `700 ${on ? 14 : 12.5}px ${c.font}`;
+    let w = 14;
+    if (big) { ctx.font = font; w = Math.ceil(ctx.measureText(text).width) + (on ? 26 : 20); }
+    const h = big ? (on ? 28 : 24) : 14;
+    return sprite(k, w, h, on ? 16 : 7, (g) => {
+      g.shadowColor = `rgb(0 0 0 / ${on ? 0.5 : 0.4})`; g.shadowBlur = (on ? 10 : 4) * ratio; g.shadowOffsetY = (on ? 3 : 1) * ratio;
+      if (on) { lozenge(g, -3, -3, w + 6, h + 6); g.fillStyle = c.ink; g.fill(); g.shadowColor = "transparent"; }
+      lozenge(g, 0, 0, w, h); g.fillStyle = on ? "#fff" : c.card; g.fill(); g.shadowColor = "transparent";
+      lozenge(g, 2, 2, w - 4, h - 4); g.fillStyle = TONE[tone] || c.muted; g.fill();
+      if (big) { g.font = font; g.fillStyle = "#fff"; g.textAlign = "center"; g.textBaseline = "middle"; g.fillText(text, w / 2, h / 2 + 0.5); }
+    });
+  }
+  function stopDot() {
+    const c = colours();
+    return sprite("stop", 9, 9, 1, (g) => { g.beginPath(); g.arc(4.5, 4.5, 3.5, 0, Math.PI * 2); g.fillStyle = c.card; g.fill(); g.lineWidth = 1.5; g.strokeStyle = c.ink; g.stroke(); });
+  }
+  function stopName(name) {
+    if (sprites.has("name|" + name)) return sprites.get("name|" + name);
+    const c = colours(), font = `600 11.5px ${c.font}`;
+    ctx.font = font;
+    return sprite("name|" + name, Math.ceil(ctx.measureText(name).width), 14, 3, (g) => {
+      g.font = font; g.textBaseline = "middle"; g.lineJoin = "round"; g.lineWidth = 3; g.strokeStyle = c.card; g.strokeText(name, 0, 7.5);
+      g.fillStyle = c.ink; g.fillText(name, 0, 7.5);
+    });
+  }
+  const stamp = (s, x, y) => ctx.drawImage(s.img, Math.round((x - s.pad) * ratio) / ratio, Math.round((y - s.pad) * ratio) / ratio, s.img.width / ratio, s.img.height / ratio);  // on whole screen pixels: sharp
+  // The canvas is the map's size plus a margin (`spare`) all round, and lies in the map's own moving layer:
+  // dragging the map drags it too. Places on it are in the map's "layer" coordinates, less its `corner`.
+  function resize() {
+    const size = map.getSize(), now = Math.min(window.devicePixelRatio || 1, 2);
+    if (now !== ratio) { ratio = now; sprites.clear(); }
+    spare = L.point(Math.round(size.x * 0.3), Math.round(size.y * 0.3));
+    const w = Math.round((size.x + 2 * spare.x) * ratio), h = Math.round((size.y + 2 * spare.y) * ratio);
+    if (paper.width !== w || paper.height !== h) { paper.width = w; paper.height = h; paper.style.width = size.x + 2 * spare.x + "px"; paper.style.height = size.y + 2 * spare.y + "px"; }
+    paint();
+  }
+  // Paint the stations (once zoomed in), their names (closer still) and the pins. `at` says where a place is in
+  // the map's layer: the map's own answer, or a point on the way there while a zoom is gliding (glide).
+  function paint(at) {
+    if (!ctx || !spare) return;
+    at = typeof at === "function" ? at : (ll) => map.latLngToLayerPoint(ll);
+    const size = map.getSize(), z = map.getZoom(), big = z >= ZOOM_NUMBERS, named = z >= ZOOM_NAMES;
+    const W = size.x + 2 * spare.x, H = size.y + 2 * spare.y;
+    corner = map.containerPointToLayerPoint([-spare.x, -spare.y]); paintedZoom = z;
+    L.DomUtil.setPosition(paper, corner);
+    const seen = (p, m) => p.x > corner.x - m && p.y > corner.y - m && p.x < corner.x + W + m && p.y < corner.y + H + m;
+    ctx.setTransform(ratio, 0, 0, ratio, -corner.x * ratio, -corner.y * ratio);
+    ctx.clearRect(corner.x, corner.y, W, H);
+    if (big) for (const s of stations) {
+      if (!s.near) continue;
+      const p = at(s.ll);
+      if (!seen(p, 200)) continue;
+      stamp(stopDot(), p.x - 4.5, p.y - 4.5);
+      if (named) stamp(stopName(s.name), p.x + 9, p.y - 7);
+    }
+    drawn = [];
+    let top = null;
+    for (const pin of order) {
+      const on = picked === pin.r.id, pill = on || big, n = pin.n, p = at(pin.ll);
+      if (!seen(p, 120)) continue;
+      const f = face(pill ? pin.s.text : "", pin.s.tone, pill, on);
+      const x = p.x + (pill ? 0 : [0, 13, -13, 0, 13, -13][n % 6]), y = p.y + (pill ? -22 * n : [0, -9, -9, -18, -27, -27][n % 6]);
+      const d = { pin, x, y, w: f.w, h: f.h, f };
+      if (on) { top = d; continue; }
+      ctx.globalAlpha = picked ? 0.5 : 1;  // with a home picked, the others step back
+      stamp(f, x - f.w / 2, y - f.h / 2); drawn.push(d);
+    }
+    ctx.globalAlpha = 1;
+    if (top) { stamp(top.f, top.x - top.w / 2, top.y - top.h / 2); drawn.push(top); }
+  }
+  // The map moved. A drag only needs a new painting once it has used up most of the margin; a zoom always does.
+  function moved() {
+    if (gliding) return;
+    const now = map.containerPointToLayerPoint([-spare.x, -spare.y]);
+    if (map.getZoom() !== paintedZoom || Math.abs(now.x - corner.x) > spare.x * 0.7 || Math.abs(now.y - corner.y) > spare.y * 0.7) paint();
+  }
+  // Leaflet zooms (double tap, the buttons, the end of a pinch) by stretching the map for a quarter of a second.
+  // The pins keep their size and travel with it: straight from where they are to where they will be, on the same
+  // curve as Leaflet's own (cubic-bezier(0, 0, .25, 1)).
+  function ease(x) {
+    let lo = 0, hi = 1;
+    for (let i = 0; i < 18; i++) { const u = (lo + hi) / 2; if (0.75 * (1 - u) * u * u + u * u * u < x) lo = u; else hi = u; }
+    const u = (lo + hi) / 2; return 3 * (1 - u) * u * u + u * u * u;
+  }
+  function glide(e) {
+    const began = performance.now();
+    cancelAnimationFrame(gliding);
+    const step = () => {
+      const k = ease(Math.min(1, (performance.now() - began) / 250));
+      paint((ll) => { const a = map.latLngToLayerPoint(ll), b = map._latLngToNewLayerPoint(ll, e.zoom, e.center); return L.point(a.x + (b.x - a.x) * k, a.y + (b.y - a.y) * k); });
+      gliding = k < 1 ? requestAnimationFrame(step) : 0;
+    };
+    step();
+  }
+  // The pin under a tap or the pointer (`p` in layer coordinates): the topmost one it is on, else the nearest
+  // within a finger's reach.
+  function hit(p) {
+    let near = null, best = Infinity;
+    for (let i = drawn.length - 1; i >= 0; i--) {
+      const d = drawn[i], dx = Math.abs(p.x - d.x), dy = Math.abs(p.y - d.y), reach = d.h > 14 ? [4, 7] : [11, 11];
+      if (dx <= d.w / 2 && dy <= d.h / 2) return d.pin;
+      if (dx <= d.w / 2 + reach[0] && dy <= d.h / 2 + reach[1] && dx * dx + dy * dy < best) { best = dx * dx + dy * dy; near = d.pin; }
+    }
+    return near;
+  }
+  // The pins for the current list of homes, southernmost painted last (in front), as markers were.
   function place() {
-    layer.clearLayers(); pins.clear();
     const n = stacks();
-    for (const r of homes) {
-      const m = L.marker(r.loc, { icon: icon(r, n.get(r.id)), keyboard: true, title: r.title, zIndexOffset: picked === r.id ? 2000 : 0 });
-      m.on("click", () => select(r.id)); m.addTo(layer); pins.set(r.id, [m, r, n.get(r.id)]);
-    }
-    walkLine();
+    pins.clear();
+    order = homes.map((r) => ({ r, n: n.get(r.id), ll: L.latLng(r.loc), s: says(r) })).sort((a, b) => b.ll.lat - a.ll.lat || a.n - b.n);
+    for (const p of order) pins.set(p.r.id, p);
+    walkLine(); paint();
   }
-  function restyle(ids) {
-    for (const id of ids || pins.keys()) {
-      const p = pins.get(id);
-      if (p) { p[0].setIcon(icon(p[1], p[2])); p[0].setZIndexOffset(picked === id ? 2000 : 0); }
-    }
+  // What the pins say has changed (rent each, or minutes to a workplace).
+  function restyle() {
+    for (const p of order) p.s = says(p.r);
+    paint();
   }
   function draw() {
-    if (picked && !homes.some((r) => r.id === picked)) { picked = null; canvas.classList.remove("picking"); }
+    if (picked && !homes.some((r) => r.id === picked)) picked = null;
     place(); hint();
   }
 
@@ -154,17 +281,15 @@
   function walkLine() {
     if (walk) { walk.remove(); walk = null; }
     if (!picked || !pins.has(picked)) return;
-    const [m, r] = pins.get(picked), st = r.station && stations.find((s) => s.name === r.station.name);
-    if (st) walk = L.polyline([m.getLatLng(), [st.lat, st.lon]], { className: "walkline", weight: 2.5, dashArray: "2 7", lineCap: "round", interactive: false }).addTo(map);
+    const { r, ll } = pins.get(picked), st = r.station && stations.find((s) => s.name === r.station.name);
+    if (st) walk = L.polyline([ll, [st.lat, st.lon]], { className: "walkline", weight: 2.5, dashArray: "2 7", lineCap: "round", interactive: false }).addTo(map);
   }
   function select(id) {
-    const before = picked;
     picked = id && pins.has(id) ? id : null;
-    restyle([before, picked]); walkLine();
-    canvas.classList.toggle("picking", !!picked);  // the other pins step back
+    walkLine(); paint();
     if (!picked) { hint(); return; }
-    const [m, r] = pins.get(picked);
-    map.panInside(m.getLatLng(), { padding: [70, 60] });
+    const { r, ll } = pins.get(picked);
+    map.panInside(ll, { padding: [70, 60] });
     cardBox.textContent = ""; cardBox.append(opt.card(r), ways(r));
     // on a phone the card is under the fold: bring it up beneath the map, which stays put at the top
     if (phone()) requestAnimationFrame(() => cardBox.scrollIntoView({ block: "nearest", behavior: "smooth" }));
@@ -228,7 +353,7 @@
     map = L.map(canvas, { zoomControl: false, attributionControl: true, minZoom: 10, maxZoom: 18, zoomSnap: 0.5 });
     L.control.zoom({ position: "bottomright" }).addTo(map);
     map.attributionControl.setPrefix(false);
-    for (const [n, z] of [["lines", 350], ["names", 355], ["area", 360], ["stops", 370]]) { map.createPane(n).style.zIndex = z; map.getPane(n).style.pointerEvents = "none"; }
+    for (const [n, z] of [["lines", 350], ["names", 355], ["area", 360]]) { map.createPane(n).style.zIndex = z; map.getPane(n).style.pointerEvents = "none"; }
     const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, apiKey = query.get("key") || KEYS[name] || "";
     let tiles = [];
     const paint = () => {
@@ -242,25 +367,31 @@
     };
     paint(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paint);
     L.polygon(AREA, { pane: "area", className: "maparea", fill: false, weight: 2, dashArray: "6 6", interactive: false }).addTo(map);
-    layer = L.layerGroup().addTo(map);
     map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
-    // Only crossing a threshold changes anything: pins swap dot for number, stations and their names come and go,
-    // the lines fade. Other zooms leave everything as it is.
-    const stops = L.layerGroup(), stopNames = L.layerGroup();
-    let wasBig = null, wasNamed = null;
+    // The one canvas for pins, stations and names: in front of everything else on the map.
+    paper = el("canvas", "pinpaper"); ctx = paper.getContext("2d");
+    map.createPane("pins").style.zIndex = 610; map.getPane("pins").style.pointerEvents = "none"; map.getPane("pins").append(paper);
+    look = null; sprites.clear(); ratio = 0; resize();
+    map.on("move", moved);  // every frame of a drag or a pinch
+    map.on("moveend", paint);
+    map.on("zoomanim", glide);
+    map.on("resize", resize);
+    matchMedia("(prefers-color-scheme: dark)").addEventListener("change", () => { look = null; sprites.clear(); paint(); });
+    // the faces are drawn with the page's font: draw them again once it has loaded
+    if (document.fonts && document.fonts.load) Promise.all(["700 14px ", "600 11.5px "].map((f) => document.fonts.load(f + colours().font))).then(() => { sprites.clear(); paint(); }).catch(() => {});
+    // The lines are fainter in the first, wide view.
+    let wasBig = null;
     const zoomed = (force) => {
-      const z = map.getZoom(), big = z >= ZOOM_NUMBERS, named = z >= ZOOM_NAMES;
-      if (big !== wasBig || force) {
-        canvas.classList.toggle("numbers", big);
-        for (const l of lines) l.setStyle({ opacity: (big ? 1 : 0.5) * l.options.full });  // fainter in the first, wide view
-        if (big) stops.addTo(map); else stops.remove();
-        if (wasBig !== null && big !== wasBig) restyle();
-      }
-      if (named !== wasNamed) { canvas.classList.toggle("names", named); if (named) stopNames.addTo(map); else stopNames.remove(); }
-      wasBig = big; wasNamed = named;
+      const big = map.getZoom() >= ZOOM_NUMBERS;
+      if (big !== wasBig || force) for (const l of lines) l.setStyle({ opacity: (big ? 1 : 0.5) * l.options.full });
+      wasBig = big;
     };
-    map.on("zoomend", () => zoomed());
-    map.on("click", () => select(null));
+    map.on("zoomend", () => { cancelAnimationFrame(gliding); gliding = 0; zoomed(); paint(); });
+    map.on("click", (e) => { const p = hit(e.layerPoint); select(p ? p.r.id : null); });
+    if (matchMedia("(hover: hover)").matches) map.on("mousemove", (e) => {
+      const p = gliding ? null : hit(e.layerPoint);
+      canvas.style.cursor = p ? "pointer" : ""; canvas.title = p ? p.r.title || "" : "";
+    });
     modes(); zoomed();
 
     // The furniture arrives after the pins; none of it is needed for the map to work.
@@ -295,15 +426,10 @@
       zoomed(true);
     }).catch(() => {});
     getJSON("stations").then((d) => {
+      // painted with the pins, once zoomed in (names later still): those in the area and just around it
+      for (const s of d) { s.ll = L.latLng(s.lat, s.lon); s.near = near(s.lat, s.lon); }
       stations = d;
-      // drawn on one canvas, and only added to the map once zoomed in (names later still)
-      const paper = L.canvas({ pane: "stops", padding: 0.3 }), look = getComputedStyle(canvas);
-      const ink = look.getPropertyValue("--ink").trim() || "#888", card = look.getPropertyValue("--card").trim() || "#fff";
-      for (const s of d.filter((s) => near(s.lat, s.lon))) {
-        L.circleMarker([s.lat, s.lon], { renderer: paper, radius: 3.5, weight: 1.5, color: ink, fillColor: card, fillOpacity: 1, interactive: false }).addTo(stops);
-        L.tooltip([s.lat, s.lon], { content: s.name, pane: "stops", permanent: true, direction: "right", offset: [6, 0], className: "stopname" }).addTo(stopNames);
-      }
-      walkLine();
+      walkLine(); paint();
     }).catch(() => {});
     getJSON("workplaces").then((d) => {
       workplaces = d;
@@ -327,6 +453,12 @@
       if (to) map.setView(to.loc, Math.max(map.getZoom(), 14.5), { animate: false });
       draw();
       if (to) select(to.id);
+    },
+    // Where each pin is on the page right now, [x, y]: for tests, which can't find a painted pin any other way.
+    pinsOnScreen() {
+      if (!canvas) return [];
+      const b = canvas.getBoundingClientRect(), size = map.getSize();
+      return drawn.map((d) => map.layerPointToContainerPoint([d.x, d.y])).filter((p) => p.x >= 0 && p.y >= 0 && p.x <= size.x && p.y <= size.y).map((p) => [b.left + p.x, b.top + p.y]);
     },
   };
 })();

@@ -159,6 +159,15 @@ Read README.md first: it explains the search, the data and every script and work
   (`restyle()` changes only what changed), joins the rail track's thousands of short pieces before drawing, draws
   stations on a canvas and adds them and their names only once zoomed in, and phones get no pin shadows.
   Not measured on a real phone. The "?" on some Lime-to-station pins is left as it is (Seb: don't fix).
+- 7 Dec: two things. (1) `alerts.yml` had failed since late morning: every 10-minute run downloaded the whole
+  week's emails and Gmail slowed its IMAP to a crawl (36 s on 4 Dec, 5 minutes then timeouts on 7 Dec; the
+  chain also stopped at 19:23). `ingest_alerts.py` now asks for the headers only and downloads an email only if
+  it hasn't been read: 31 s again, backlog read (1 new home). (2) Seb still found the map laggy on his phone.
+  Measured this time (`tests/map_speed.py`: phone-sized Chrome, processor slowed 4x): Leaflet moved every pin
+  and station-name element on each pinch frame. Pins, stations and names are now painted on one canvas
+  (`paint` in `map.js`; faces cached in `sprite`; taps matched by position in `hit`; `glide` moves the pins
+  through Leaflet's zoom animation). Looks the same; pins can no longer be reached with the keyboard (the list
+  can). Numbers in README "Map speed". Still not tried on a real phone.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
