@@ -19122,7 +19122,7 @@
    "https://www.rightmove.co.uk/properties/94297608"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "not_same": [
    "onthemarket-20793864"
   ],
@@ -22234,7 +22234,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -22919,7 +22919,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23279,7 +23279,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23508,7 +23508,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.zoopla.co.uk/to-rent/details/74538315/",
   "links": [
    "https://www.onthemarket.com/details/20575161/",
@@ -23524,7 +23524,9 @@
    "Price cut: £3,800 to £3,750 on the live adverts (6 Nov).",
    "Price cut: £3,750 to £3,590 on the live adverts (13 Nov).",
    "Price cut: £3,590 to £3,550 on the live adverts (20 Nov).",
-   "Taken down on OnTheMarket; OpenRent advert not checked yet (7 Dec)."
+   "Taken down on OnTheMarket; OpenRent advert not checked yet (7 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-07).",
+   "Advert taken down on OnTheMarket (7 Dec)."
   ],
   "station": {
    "name": "Tooting",
@@ -23556,6 +23558,11 @@
     "2026-11-20",
     3550,
     "onthemarket"
+   ],
+   [
+    "2026-12-07",
+    3550,
+    "zoopla"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -23602,11 +23609,9 @@
   "down": [
    "https://www.onthemarket.com/details/20575161/"
   ],
-  "unconfirmed": "2026-12-07",
   "off_market": {
-   "why": "Taken down on OnTheMarket; OpenRent advert not checked yet",
-   "checked": "2026-12-07",
-   "unconfirmed": true
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-07"
   }
  },
  {
@@ -24053,7 +24058,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24176,7 +24181,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24413,18 +24418,19 @@
   "baths": 1,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.openrent.co.uk/property-to-rent/london/5-bed-maisonette-badric-court-sw11/3040857",
   "links": [
    "https://www.openrent.co.uk/property-to-rent/london/5-bed-maisonette-badric-court-sw11/3040857"
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 1 from the advert (31 Oct).",
-   "Price changed from £3,200 to £2,995 (2026-11-22)."
+   "Price changed from £3,200 to £2,995 (2026-11-22).",
+   "ChatGPT sweep says let agreed (2026-12-07)."
   ],
   "station": {
    "name": "Clapham Junction",
@@ -24476,6 +24482,10 @@
   },
   "commute_traffic": {
    "wentworth": 64
+  },
+  "off_market": {
+   "why": "ChatGPT sweep says let agreed",
+   "checked": "2026-12-07"
   }
  },
  {
@@ -26968,7 +26978,7 @@
    "https://www.rightmove.co.uk/properties/94604028"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "commute_cycle": {
    "q5": 24,
    "lcp": 32,
@@ -28772,7 +28782,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -31814,7 +31824,7 @@
    "https://www.onthemarket.com/details/20757113/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "commute_cycle": {
    "tritax": 37,
    "q5": 32,
@@ -33781,7 +33791,7 @@
     "openrent"
    ]
   ],
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "loc": [
    51.44339,
    -0.1345781
@@ -33958,7 +33968,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -35522,7 +35532,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -36609,7 +36619,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -37545,7 +37555,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -37757,7 +37767,9 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20755125/",
   "links": [
-   "https://www.onthemarket.com/details/20755125/"
+   "https://www.onthemarket.com/details/20755125/",
+   "https://www.rightmove.co.uk/properties/96215187",
+   "https://www.zoopla.co.uk/to-rent/details/74939528/"
   ],
   "source": "sweep",
   "added": "2026-11-13",
@@ -37771,6 +37783,11 @@
     "2026-11-13",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-07",
+    4500,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -38486,7 +38503,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -38866,7 +38883,9 @@
    "https://www.rightmove.co.uk/properties/95581752",
    "https://www.zoopla.co.uk/to-rent/details/74791227/",
    "https://www.chestertons.co.uk/properties/22320426/lettings/WLS260290",
-   "https://www.onthemarket.com/details/20775989/"
+   "https://www.onthemarket.com/details/20775989/",
+   "https://www.rightmove.co.uk/properties/96221094",
+   "https://www.zoopla.co.uk/to-rent/details/74941528/"
   ],
   "source": "sweep",
   "added": "2026-11-17",
@@ -38875,7 +38894,8 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,000 to £3,800 on the live adverts (30 Nov).",
-   "Price cut on Onthemarket: £4,000 to £3,800 (2026-12-01)."
+   "Price cut on Onthemarket: £4,000 to £3,800 (2026-12-01).",
+   "Same house as rightmove-96221094: by its photos; merged (07 Dec)."
   ],
   "prices": [
    [
@@ -38897,6 +38917,11 @@
     "2026-12-01",
     3800,
     "onthemarket"
+   ],
+   [
+    "2026-12-07",
+    3800,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -39269,7 +39294,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -39325,7 +39350,7 @@
   "baths": 2,
   "available": "2027-01-20",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95626656",
   "links": [
    "https://www.rightmove.co.uk/properties/95626656",
@@ -39340,7 +39365,9 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket, still live on Rightmove (1 Dec).",
-   "Let agreed on Rightmove; Chestertons advert not checked yet (7 Dec)."
+   "Let agreed on Rightmove; Chestertons advert not checked yet (7 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-07).",
+   "Let agreed on Rightmove (7 Dec)."
   ],
   "prices": [
    [
@@ -39385,9 +39412,8 @@
    "https://www.onthemarket.com/details/5155293/"
   ],
   "off_market": {
-   "why": "Let agreed on Rightmove; Chestertons advert not checked yet",
-   "checked": "2026-12-07",
-   "unconfirmed": true
+   "why": "Let agreed on Rightmove",
+   "checked": "2026-12-07"
   },
   "furnished": "unfurnished",
   "commute_cycle": {
@@ -39412,8 +39438,7 @@
   },
   "commute_traffic": {
    "wentworth": 54
-  },
-  "unconfirmed": "2026-12-07"
+  }
  },
  {
   "id": "onthemarket-20782224",
@@ -39992,7 +40017,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -40736,7 +40761,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -41955,7 +41980,7 @@
   "down": [
    "https://www.onthemarket.com/details/19053402/"
   ],
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "furnished": "unfurnished",
   "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/34542992/0/1200.jpg",
   "commute_cycle": {
@@ -42005,7 +42030,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -42881,7 +42906,7 @@
   "down": [
    "https://www.onthemarket.com/details/19482009/"
   ],
-  "sweep_live": "2026-12-06",
+  "sweep_live": "2026-12-07",
   "furnished": "furnished",
   "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/34673327/0/1200.jpg",
   "commute_cycle": {
@@ -43380,7 +43405,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-06",
+  "checked": "2026-12-07",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -44270,6 +44295,257 @@
   },
   "commute_traffic": {
    "wentworth": 61
+  }
+ },
+ {
+  "id": "zoopla-74936122",
+  "title": "Fieldhouse Road, London SW12, SW12 0HJ",
+  "area": "Balham",
+  "rent": 4440,
+  "beds": 4,
+  "baths": 2,
+  "available": "2027-02-11",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/74936122/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74936122/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-07",
+  "added_at": "2026-12-07T18:12Z",
+  "checked": "2026-12-07",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-07",
+    4440,
+    "zoopla"
+   ]
+  ],
+  "loc": [
+   51.4426477,
+   -0.1384371
+  ],
+  "station": {
+   "name": "Streatham Hill",
+   "kind": "Rail",
+   "walk": 14
+  },
+  "commute": {
+   "lcp": 53,
+   "tritax": 52,
+   "q5": 51,
+   "wentworth": 53
+  },
+  "commute_cycle": {
+   "lcp": 48,
+   "tritax": 40,
+   "q5": 29
+  },
+  "commute_lime": {
+   "lcp": [
+    42,
+    "Stockwell Station",
+    15,
+    "Tube and bus"
+   ],
+   "tritax": [
+    41,
+    "Stockwell Station",
+    15,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Balham Rail Station",
+    4,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 76
+  }
+ },
+ {
+  "id": "onthemarket-20878752",
+  "title": "Lucas Court, London, Greater SW11, SW11 5JF",
+  "area": "Battersea",
+  "rent": 4500,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20878752/",
+  "links": [
+   "https://www.onthemarket.com/details/20878752/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-07",
+  "added_at": "2026-12-07T18:12Z",
+  "checked": "2026-12-07",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-07",
+    4500,
+    "onthemarket"
+   ]
+  ],
+  "photo": "https://media.onthemarket.com/properties/20878752/1662951420/image-0-1024x1024.png",
+  "loc": [
+   51.474454,
+   -0.150357
+  ],
+  "station": {
+   "name": "Queenstown Road",
+   "kind": "Rail",
+   "walk": 5
+  },
+  "commute": {
+   "lcp": 40,
+   "tritax": 40,
+   "q5": 33,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 21,
+   "tritax": 22,
+   "q5": 13
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 63
+  }
+ },
+ {
+  "id": "zoopla-51027591",
+  "title": "St John's Hill, Clapham Junction SW11, SW11 1SX",
+  "area": "Battersea",
+  "rent": 3770,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/51027591/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/51027591/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-07",
+  "added_at": "2026-12-07T18:12Z",
+  "checked": "2026-12-07",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-12-07",
+    3770,
+    "zoopla"
+   ]
+  ],
+  "loc": [
+   51.4632593,
+   -0.1693761
+  ],
+  "station": {
+   "name": "Clapham Junction",
+   "kind": "Rail",
+   "walk": 3
+  },
+  "commute": {
+   "lcp": 42,
+   "tritax": 40,
+   "q5": 32,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 28,
+   "tritax": 35,
+   "q5": 21
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    30,
+    "Clapham Junction Station",
+    2,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 66
+  }
+ },
+ {
+  "id": "zoopla-74936470",
+  "title": "Tintern Close, Putney Hill SW15, SW15 2HF",
+  "area": "Putney",
+  "rent": 4250,
+  "beds": 4,
+  "baths": 3,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/74936470/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74936470/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-07",
+  "added_at": "2026-12-07T18:12Z",
+  "checked": "2026-12-07",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "prices": [
+   [
+    "2026-12-07",
+    4250,
+    "zoopla"
+   ]
+  ],
+  "loc": [
+   51.4563268,
+   -0.2155636
+  ],
+  "station": {
+   "name": "East Putney",
+   "kind": "Tube",
+   "walk": 6
+  },
+  "commute": {
+   "lcp": 57,
+   "tritax": 55,
+   "q5": 47,
+   "wentworth": 43
+  },
+  "commute_cycle": {
+   "lcp": 38,
+   "tritax": 36,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 53
   }
  }
 ]
