@@ -17,7 +17,7 @@
 // (paint), not made as an element each. Leaflet moves every marker element on every frame of a pinch, which
 // froze phones with a few hundred homes; painting them all takes about a millisecond. Each pin face is drawn
 // once and kept (sprite). The canvas is a bit bigger than the map and is dragged along with it, so a drag
-// paints nothing; a zoom paints every frame, which keeps the pins their size. A tap is matched to a pin by its
+// paints nothing (when it ends, a second canvas is painted in the new place and the two change over); a zoom paints every frame, which keeps the pins their size. A tap is matched to a pin by its
 // position (hit). Measured with a phone-sized Chrome slowed four times: see README "Map speed".
 (function () {
   "use strict";
@@ -78,7 +78,7 @@
   const getJSON = (name) => fetch(`data/${name}.json`).then((r) => r.ok ? r.json() : Promise.reject(r.status));
 
   let map, L, box, canvas, pins = new Map(), order = [], homes = [], opt = {}, picked = null, walk, workplaces = [], stations = [], lines = [], cardBox, chips, key;
-  let paper, ctx, ratio = 1, look = null, sprites = new Map(), drawn = [], gliding = 0, corner = null, spare = null, paintedZoom = null;
+  let sheets = [], front = 0, waiting = 0, ctx, ratio = 1, look = null, sprites = new Map(), drawn = [], gliding = 0, corner = null, spare = null, paintedZoom = null;
   let mode = "rent";
   try { mode = localStorage.getItem("fgoh-pins") || "rent"; } catch {}
   // How to get to a workplace that isn't a drive: the three ways commutes.py times.
@@ -172,7 +172,9 @@
     if (now !== ratio) { ratio = now; sprites.clear(); }
     spare = L.point(Math.round(size.x * 0.3), Math.round(size.y * 0.3));
     const w = Math.round((size.x + 2 * spare.x) * ratio), h = Math.round((size.y + 2 * spare.y) * ratio);
-    if (paper.width !== w || paper.height !== h) { paper.width = w; paper.height = h; paper.style.width = size.x + 2 * spare.x + "px"; paper.style.height = size.y + 2 * spare.y + "px"; }
+    for (const sh of sheets) if (sh.el.width !== w || sh.el.height !== h) {
+      sh.el.width = w; sh.el.height = h; sh.el.style.width = size.x + 2 * spare.x + "px"; sh.el.style.height = size.y + 2 * spare.y + "px"; sh.zoom = null;
+    }
     paint();
   }
   // Paint the stations (once zoomed in), their names (closer still) and the pins. `at` says where a place is in
@@ -182,8 +184,19 @@
     at = typeof at === "function" ? at : (ll) => map.latLngToLayerPoint(ll);
     const size = map.getSize(), z = map.getZoom(), big = z >= ZOOM_NUMBERS, named = z >= ZOOM_NAMES;
     const W = size.x + 2 * spare.x, H = size.y + 2 * spare.y;
+    // There are two canvases, one showing. While the map only zooms the showing one stays where it is and is
+    // painted again. After a drag the picture has to move: it is painted on the hidden canvas, in the new place,
+    // and the two change over a frame later (settle). Moving and repainting one canvas at once made the pins
+    // flash on phones at the end of every drag: for a frame it showed the old picture in the new place.
+    settle();
+    let sh = sheets[front];
     corner = map.containerPointToLayerPoint([-spare.x, -spare.y]); paintedZoom = z;
-    L.DomUtil.setPosition(paper, corner);
+    if (!sh.corner || !sh.corner.equals(corner)) {
+      if (sh.zoom !== z) sh.el.style.visibility = "hidden";  // its picture is of another zoom: no use meanwhile
+      sh = sheets[1 - front]; sh.corner = corner; L.DomUtil.setPosition(sh.el, corner);
+      waiting = requestAnimationFrame(settle);
+    }
+    sh.zoom = z; ctx = sh.g;
     const seen = (p, m) => p.x > corner.x - m && p.y > corner.y - m && p.x < corner.x + W + m && p.y < corner.y + H + m;
     ctx.setTransform(ratio, 0, 0, ratio, -corner.x * ratio, -corner.y * ratio);
     ctx.clearRect(corner.x, corner.y, W, H);
@@ -208,6 +221,12 @@
     }
     ctx.globalAlpha = 1;
     if (top) { stamp(top.f, top.x - top.w / 2, top.y - top.h / 2); drawn.push(top); }
+  }
+  // The freshly painted canvas takes over from the one showing.
+  function settle() {
+    if (!waiting) return;
+    cancelAnimationFrame(waiting); waiting = 0;
+    sheets[1 - front].el.style.visibility = "visible"; sheets[front].el.style.visibility = "hidden"; front = 1 - front;
   }
   // The map moved. A drag only needs a new painting once it has used up most of the margin; a zoom always does.
   function moved() {
@@ -369,8 +388,10 @@
     L.polygon(AREA, { pane: "area", className: "maparea", fill: false, weight: 2, dashArray: "6 6", interactive: false }).addTo(map);
     map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
     // The one canvas for pins, stations and names: in front of everything else on the map.
-    paper = el("canvas", "pinpaper"); ctx = paper.getContext("2d");
-    map.createPane("pins").style.zIndex = 610; map.getPane("pins").style.pointerEvents = "none"; map.getPane("pins").append(paper);
+    map.createPane("pins").style.zIndex = 610; map.getPane("pins").style.pointerEvents = "none";
+    cancelAnimationFrame(waiting); waiting = 0; front = 0;
+    sheets = [0, 1].map(() => { const c = el("canvas", "pinpaper"); c.style.visibility = "hidden"; map.getPane("pins").append(c); return { el: c, g: c.getContext("2d"), corner: null, zoom: null }; });
+    ctx = sheets[0].g;
     look = null; sprites.clear(); ratio = 0; resize();
     map.on("move", moved);  // every frame of a drag or a pinch
     map.on("moveend", paint);

@@ -168,6 +168,11 @@ Read README.md first: it explains the search, the data and every script and work
   (`paint` in `map.js`; faces cached in `sprite`; taps matched by position in `hit`; `glide` moves the pins
   through Leaflet's zoom animation). Looks the same; pins can no longer be reached with the keyboard (the list
   can). Numbers in README "Map speed". Still not tried on a real phone.
+- 7 Dec (later): Seb saw the pins flash on his phone at the end of every drag. Not reproducible on the PC; the
+  likely cause was moving and repainting the one canvas in the same instant. `map.js` now has two canvases:
+  after a drag the hidden one is painted in the new place and they change over a frame later (`settle`).
+  Seb also asked whether there is a better way to do maps: yes, MapLibre GL JS (the whole map drawn by the
+  graphics chip). Offered as the next step if the phone is still not smooth; not started.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
