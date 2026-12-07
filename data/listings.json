@@ -37807,7 +37807,8 @@
   },
   "photo": "https://media.onthemarket.com/properties/20755125/1658485290/image-0-1024x1024.jpg",
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20755125/1658485290/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20755125/1658485290/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a733f0596/96215187/a733f0596ae0643dc2e31a12a1634e8b_max_296x197.jpeg"
   ],
   "commute_cycle": {
    "lcp": 37,
@@ -38943,7 +38944,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/property-photo/a94e0e0e5/95581752/a94e0e0e52028791209ffc8e7428d92a.jpeg",
    "https://media.onthemarket.com/properties/20775989/1659222806/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/4950c6f41b9679c5cf7474baa6599ca8901ebc24.jpg"
+   "https://lid.zoocdn.com/645/430/4950c6f41b9679c5cf7474baa6599ca8901ebc24.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce9de9d7a/96221094/ce9de9d7a6ac7e670b9ab1092a16d99f_max_296x197.jpeg"
   ],
   "not_same": [
    "onthemarket-12219314"
@@ -44309,7 +44311,9 @@
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/74936122/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74936122/"
+   "https://www.zoopla.co.uk/to-rent/details/74936122/",
+   "https://www.onthemarket.com/details/20878525/",
+   "https://www.openrent.co.uk/3137806"
   ],
   "source": "sweep",
   "added": "2026-12-07",
@@ -44324,6 +44328,16 @@
     "2026-12-07",
     4440,
     "zoopla"
+   ],
+   [
+    "2026-12-07",
+    4440,
+    "onthemarket"
+   ],
+   [
+    "2026-12-07",
+    4440,
+    "openrent"
    ]
   ],
   "loc": [
@@ -44368,7 +44382,12 @@
   },
   "commute_traffic": {
    "wentworth": 76
-  }
+  },
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20878525/1662947378/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/11592974ea58742e5fdfe3948f9fdebb70f6d182.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20878525/1662947378/image-0-480x320.jpg"
  },
  {
   "id": "onthemarket-20878752",
@@ -44382,7 +44401,9 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20878752/",
   "links": [
-   "https://www.onthemarket.com/details/20878752/"
+   "https://www.onthemarket.com/details/20878752/",
+   "https://www.rightmove.co.uk/properties/96205179",
+   "https://www.zoopla.co.uk/to-rent/details/74935333/"
   ],
   "source": "sweep",
   "added": "2026-12-07",
@@ -44397,6 +44418,16 @@
     "2026-12-07",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-07",
+    4500,
+    "rightmove"
+   ],
+   [
+    "2026-12-07",
+    4500,
+    "zoopla"
    ]
   ],
   "photo": "https://media.onthemarket.com/properties/20878752/1662951420/image-0-1024x1024.png",
@@ -44441,7 +44472,8 @@
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/51027591/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/51027591/"
+   "https://www.zoopla.co.uk/to-rent/details/51027591/",
+   "https://www.rightmove.co.uk/properties/96209916"
   ],
   "source": "sweep",
   "added": "2026-12-07",
@@ -44455,6 +44487,11 @@
     "2026-12-07",
     3770,
     "zoopla"
+   ],
+   [
+    "2026-12-07",
+    3770,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -44489,7 +44526,12 @@
   },
   "commute_traffic": {
    "wentworth": 66
-  }
+  },
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/8de43ee17fad5b30a16374542e2acf6498073358.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fadc32c6c/96209916/fadc32c6c0ef302ab4dd39b44a963d41_max_296x197.jpeg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/8de43ee17fad5b30a16374542e2acf6498073358.jpg"
  },
  {
   "id": "zoopla-74936470",
@@ -44503,7 +44545,8 @@
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/74936470/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74936470/"
+   "https://www.zoopla.co.uk/to-rent/details/74936470/",
+   "https://www.rightmove.co.uk/properties/96200100"
   ],
   "source": "sweep",
   "added": "2026-12-07",
@@ -44517,6 +44560,11 @@
     "2026-12-07",
     4250,
     "zoopla"
+   ],
+   [
+    "2026-12-07",
+    4250,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -44546,6 +44594,77 @@
   },
   "commute_traffic": {
    "wentworth": 53
+  },
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/980b96f41/96200100/980b96f4143f65472a2924478573ecff_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/66267f9480b9dda6939a6970a2a5d7e07af916e8.jpg"
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/980b96f41/96200100/980b96f4143f65472a2924478573ecff_max_296x197.jpeg"
+ },
+ {
+  "id": "rightmove-96200106",
+  "title": "Between the Commons, SW11",
+  "area": "SW11",
+  "rent": 4650,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-11",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96200106",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96200106"
+  ],
+  "source": "alert",
+  "added": "2026-12-07",
+  "added_at": "2026-12-07T13:53Z",
+  "notes": [
+   "From an email on 2026-12-07: fourguys, we've found you 3 properties in SW London house v4"
+  ],
+  "prices": [
+   [
+    "2026-12-07",
+    4650,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f6924d92a/96200106/f6924d92a44d56fc14d5aa04cc07731a_max_296x197.jpeg"
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f6924d92a/96200106/f6924d92a44d56fc14d5aa04cc07731a_max_296x197.jpeg",
+  "furnished": "part",
+  "loc": [
+   51.460807,
+   -0.163436
+  ],
+  "station": {
+   "name": "Clapham Junction",
+   "kind": "Rail",
+   "walk": 10
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 46,
+   "q5": 38,
+   "wentworth": 50
+  },
+  "commute_cycle": {
+   "lcp": 29,
+   "tritax": 36,
+   "q5": 22
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    33,
+    "Clapham Junction Station",
+    5,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 67
   }
  }
 ]
