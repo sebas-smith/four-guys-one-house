@@ -41655,21 +41655,24 @@
   "rent": 4800,
   "beds": 4,
   "baths": 3,
-  "available": "",
+  "available": "2027-01-22",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/95884185",
   "links": [
    "https://www.onthemarket.com/details/20824993/",
    "https://www.rightmove.co.uk/properties/95884185",
-   "https://www.zoopla.co.uk/to-rent/details/74858642/"
+   "https://www.zoopla.co.uk/to-rent/details/74858642/",
+   "https://www.rightmove.co.uk/properties/96274917"
   ],
   "source": "sweep",
   "added": "2026-11-26",
   "added_at": "2026-11-26T18:08Z",
   "checked": "2026-12-08",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "From an email on 2026-12-08: fourguys, we've found you 1 property in SW London house v4",
+   "Same house as rightmove-96274917: by its photos; merged (08 Dec)."
   ],
   "prices": [
    [
@@ -41681,6 +41684,11 @@
     "2026-11-26",
     4800,
     "onthemarket"
+   ],
+   [
+    "2026-12-08",
+    4800,
+    "rightmove"
    ]
   ],
   "loc": [
