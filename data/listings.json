@@ -34409,7 +34409,9 @@
    "https://www.zoopla.co.uk/to-rent/details/74750855/",
    "https://www.onthemarket.com/details/20760282/",
    "https://www.openrent.co.uk/3112998",
-   "https://www.zoopla.co.uk/to-rent/details/74773767/"
+   "https://www.zoopla.co.uk/to-rent/details/74773767/",
+   "https://www.zoopla.co.uk/to-rent/details/74951302/",
+   "https://www.onthemarket.com/details/20891070/"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -34522,6 +34524,10 @@
   "down": [
    "https://www.onthemarket.com/details/18863172/",
    "https://www.rightmove.co.uk/properties/95076369"
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/1cbd29968cf1469821db43c4e900ce2c4d627104.jpg",
+   "https://media.onthemarket.com/properties/20891070/1663258657/image-0-480x320.jpg"
   ]
  },
  {
@@ -37853,7 +37859,8 @@
   "photo": "https://media.onthemarket.com/properties/20755125/1658485290/image-0-1024x1024.jpg",
   "photos_seen": [
    "https://media.onthemarket.com/properties/20755125/1658485290/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a733f0596/96215187/a733f0596ae0643dc2e31a12a1634e8b_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a733f0596/96215187/a733f0596ae0643dc2e31a12a1634e8b_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/ae757fd0fa06a780dfa6f79ae64177a63880c67a.jpg"
   ],
   "commute_cycle": {
    "lcp": 37,
@@ -38999,7 +39006,8 @@
    "https://media.onthemarket.com/properties/20775989/1659222806/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/4950c6f41b9679c5cf7474baa6599ca8901ebc24.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce9de9d7a/96221094/ce9de9d7a6ac7e670b9ab1092a16d99f_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/20882671/1663067263/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20882671/1663067263/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/bee4d943c23729bf48ade8dcdc0d460caf4e260d.jpg"
   ],
   "not_same": [
    "onthemarket-12219314"
@@ -42829,7 +42837,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e40525c5/95979375/9e40525c5c811255f0a4e23af4ac1f14_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/9d5eb025438d4f3c97bdd46acef88dc4d5c28c1d.jpg",
    "https://media.onthemarket.com/properties/20841546/1661779449/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/property-photo/366c8d2f7/95979375/366c8d2f74dc721eee27d29795a68eb0.jpeg"
+   "https://media.rightmove.co.uk/property-photo/366c8d2f7/95979375/366c8d2f74dc721eee27d29795a68eb0.jpeg",
+   "https://lid.zoocdn.com/645/430/73bf539df9f866d446e202b5b398c1a93d5e6566.jpg"
   ],
   "commute_cycle": {
    "lcp": 40,
