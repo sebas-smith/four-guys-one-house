@@ -5411,7 +5411,7 @@
   "id": "openrent-2923219",
   "title": "St. Ann's Park Road",
   "area": "Wandsworth",
-  "rent": 4650,
+  "rent": 4600,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -5466,7 +5466,8 @@
    "Price cut on Onthemarket: £4,500 to £4,395 (2026-11-29).",
    "Price rise: £4,395 to £4,650 on the live adverts (1 Dec).",
    "Price cut on Rightmove: £4,650 to £4,500 (2026-12-05).",
-   "Price rise: £4,500 to £4,650 on the live adverts (7 Dec)."
+   "Price rise: £4,500 to £4,650 on the live adverts (7 Dec).",
+   "Price cut on Rightmove: £4,650 to £4,600 (2026-12-08)."
   ],
   "checked": "2026-12-07",
   "station": {
@@ -5679,6 +5680,11 @@
     "2026-12-07",
     4650,
     "onthemarket"
+   ],
+   [
+    "2026-12-08",
+    4600,
+    "rightmove"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c1884ddc6/94093686/c1884ddc65530d8c9d8eb7ef7dcb0e44_max_476x317.jpeg",
