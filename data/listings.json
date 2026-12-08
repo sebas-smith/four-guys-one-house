@@ -42747,7 +42747,8 @@
   "checked": "2026-12-07",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £4,600 to £4,300 (2026-12-08)."
+   "Price cut on Onthemarket: £4,600 to £4,300 (2026-12-08).",
+   "Price cut on Rightmove: £4,600 to £4,300 (2026-12-08)."
   ],
   "prices": [
    [
@@ -42764,6 +42765,11 @@
     "2026-12-08",
     4300,
     "onthemarket"
+   ],
+   [
+    "2026-12-08",
+    4300,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -42786,7 +42792,8 @@
    "https://media.onthemarket.com/properties/20841546/1661641181/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e40525c5/95979375/9e40525c5c811255f0a4e23af4ac1f14_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/9d5eb025438d4f3c97bdd46acef88dc4d5c28c1d.jpg",
-   "https://media.onthemarket.com/properties/20841546/1661779449/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20841546/1661779449/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/366c8d2f7/95979375/366c8d2f74dc721eee27d29795a68eb0.jpeg"
   ],
   "commute_cycle": {
    "lcp": 40,
