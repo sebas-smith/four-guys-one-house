@@ -38886,7 +38886,8 @@
    "https://www.chestertons.co.uk/properties/22320426/lettings/WLS260290",
    "https://www.onthemarket.com/details/20775989/",
    "https://www.rightmove.co.uk/properties/96221094",
-   "https://www.zoopla.co.uk/to-rent/details/74941528/"
+   "https://www.zoopla.co.uk/to-rent/details/74941528/",
+   "https://www.onthemarket.com/details/20882671/"
   ],
   "source": "sweep",
   "added": "2026-11-17",
@@ -38896,7 +38897,9 @@
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,000 to £3,800 on the live adverts (30 Nov).",
    "Price cut on Onthemarket: £4,000 to £3,800 (2026-12-01).",
-   "Same house as rightmove-96221094: by its photos; merged (07 Dec)."
+   "Same house as rightmove-96221094: by its photos; merged (07 Dec).",
+   "From an email on 2026-12-08: New properties in London (drawn area)",
+   "Same house as onthemarket-20882671: by its photos; merged (08 Dec)."
   ],
   "prices": [
    [
@@ -38923,6 +38926,11 @@
     "2026-12-07",
     3800,
     "rightmove"
+   ],
+   [
+    "2026-12-08",
+    3800,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -44546,7 +44554,8 @@
   "url": "https://www.zoopla.co.uk/to-rent/details/74936470/",
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74936470/",
-   "https://www.rightmove.co.uk/properties/96200100"
+   "https://www.rightmove.co.uk/properties/96200100",
+   "https://www.onthemarket.com/details/20882670/"
   ],
   "source": "sweep",
   "added": "2026-12-07",
@@ -44565,6 +44574,11 @@
     "2026-12-07",
     4250,
     "rightmove"
+   ],
+   [
+    "2026-12-08",
+    4250,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -44597,7 +44611,8 @@
   },
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/980b96f41/96200100/980b96f4143f65472a2924478573ecff_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/66267f9480b9dda6939a6970a2a5d7e07af916e8.jpg"
+   "https://lid.zoocdn.com/645/430/66267f9480b9dda6939a6970a2a5d7e07af916e8.jpg",
+   "https://media.onthemarket.com/properties/20882670/1663067237/image-0-480x320.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/980b96f41/96200100/980b96f4143f65472a2924478573ecff_max_296x197.jpeg"
  },

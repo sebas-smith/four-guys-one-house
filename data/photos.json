@@ -2951,6 +2951,12 @@
 ],
 "read": "2026-12-02"
 },
+"img:https://lid.zoocdn.com/645/430/4950c6f41b9679c5cf7474baa6599ca8901ebc24.jpg": {
+"hashes": [
+"3023c989ddad3368"
+],
+"read": "2026-12-08"
+},
 "img:https://lid.zoocdn.com/645/430/52749cea86f236875b89c5d504f9f7cd94988cfc.jpg": {
 "hashes": [
 "0306d2b93535353e"
@@ -2974,6 +2980,18 @@
 "cfa7369e9c2e260e"
 ],
 "read": "2026-11-17"
+},
+"img:https://media.onthemarket.com/properties/20775989/1659222806/image-0-480x320.jpg": {
+"hashes": [
+"3223cd89ddad3368"
+],
+"read": "2026-12-08"
+},
+"img:https://media.onthemarket.com/properties/20882671/1663067263/image-0-480x320.jpg": {
+"hashes": [
+"3223cd89ddad3368"
+],
+"read": "2026-12-08"
 },
 "img:https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/364b0481c/95330988/364b0481c83ca69e4b222e7da975808b_max_296x197.jpeg": {
 "hashes": [
@@ -3005,10 +3023,22 @@
 ],
 "read": "2026-12-02"
 },
+"img:https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce9de9d7a/96221094/ce9de9d7a6ac7e670b9ab1092a16d99f_max_296x197.jpeg": {
+"hashes": [
+"3223c989ddad3368"
+],
+"read": "2026-12-08"
+},
 "img:https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ceb064a71/93489711/ceb064a717117913b9f80be39993557d_max_296x197.jpeg": {
 "hashes": [
 "cfa7369e9c2e260e"
 ],
 "read": "2026-11-17"
+},
+"img:https://media.rightmove.co.uk/property-photo/a94e0e0e5/95581752/a94e0e0e52028791209ffc8e7428d92a.jpeg": {
+"hashes": [
+"3023c989ddad3368"
+],
+"read": "2026-12-08"
 }
 }
