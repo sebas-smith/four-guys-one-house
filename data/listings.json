@@ -44618,7 +44618,7 @@
  },
  {
   "id": "rightmove-96200106",
-  "title": "Between the Commons, SW11",
+  "title": "Battersea Rise, London, SW11",
   "area": "SW11",
   "rent": 4650,
   "beds": 4,
@@ -44628,19 +44628,27 @@
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/96200106",
   "links": [
-   "https://www.rightmove.co.uk/properties/96200106"
+   "https://www.rightmove.co.uk/properties/96200106",
+   "https://www.onthemarket.com/details/17560959/"
   ],
   "source": "alert",
   "added": "2026-12-07",
   "added_at": "2026-12-07T13:53Z",
   "notes": [
-   "From an email on 2026-12-07: fourguys, we've found you 3 properties in SW London house v4"
+   "From an email on 2026-12-07: fourguys, we've found you 3 properties in SW London house v4",
+   "From an email on 2026-12-08: New properties in London (drawn area)",
+   "Same house as onthemarket-17560959: by its photos; merged (08 Dec)."
   ],
   "prices": [
    [
     "2026-12-07",
     4650,
     "rightmove"
+   ],
+   [
+    "2026-12-08",
+    4650,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
