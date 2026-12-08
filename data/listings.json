@@ -13360,7 +13360,10 @@
   },
   "commute_traffic": {
    "wentworth": 68
-  }
+  },
+  "not_same": [
+   "onthemarket-20841546"
+  ]
  },
  {
   "id": "zoopla-68064873",
@@ -42726,7 +42729,7 @@
   "id": "onthemarket-20841546",
   "title": "Fishponds Road, London SW17, SW17 7LJ",
   "area": "Tooting",
-  "rent": 4600,
+  "rent": 4300,
   "beds": 4,
   "baths": 2,
   "available": "",
@@ -42743,7 +42746,8 @@
   "added_at": "2026-11-30T18:06Z",
   "checked": "2026-12-07",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,600 to £4,300 (2026-12-08)."
   ],
   "prices": [
    [
@@ -42754,6 +42758,11 @@
    [
     "2026-11-30",
     4600,
+    "onthemarket"
+   ],
+   [
+    "2026-12-08",
+    4300,
     "onthemarket"
    ]
   ],
@@ -42776,7 +42785,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20841546/1661641181/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9e40525c5/95979375/9e40525c5c811255f0a4e23af4ac1f14_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/9d5eb025438d4f3c97bdd46acef88dc4d5c28c1d.jpg"
+   "https://lid.zoocdn.com/645/430/9d5eb025438d4f3c97bdd46acef88dc4d5c28c1d.jpg",
+   "https://media.onthemarket.com/properties/20841546/1661779449/image-0-480x320.jpg"
   ],
   "commute_cycle": {
    "lcp": 40,
@@ -42805,7 +42815,10 @@
   },
   "commute_traffic": {
    "wentworth": 68
-  }
+  },
+  "not_same": [
+   "zoopla-68020927"
+  ]
  },
  {
   "id": "rightmove-95970105",
