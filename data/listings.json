@@ -45028,5 +45028,33 @@
   "commute_traffic": {
    "wentworth": 49
   }
+ },
+ {
+  "id": "openrent-3140200",
+  "title": "Jewell House, SW12",
+  "area": "SW12",
+  "rent": 3900,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.openrent.co.uk/3140200",
+  "links": [
+   "https://www.openrent.co.uk/3140200"
+  ],
+  "source": "alert",
+  "added": "2026-12-09",
+  "added_at": "2026-12-09T17:21Z",
+  "notes": [
+   "From an email on 2026-12-09: New properties found for your search: Wandsworth, London"
+  ],
+  "prices": [
+   [
+    "2026-12-09",
+    3900,
+    "openrent"
+   ]
+  ]
  }
 ]
