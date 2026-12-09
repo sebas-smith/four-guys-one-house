@@ -34657,7 +34657,8 @@
    "https://www.goodfellows.co.uk/property/house-to-rent-hillbrook-road-wandsworth-sw17-id-gmi190388",
    "https://www.onthemarket.com/details/20897442/",
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2553990/hillbrook-road/",
-   "https://www.zoopla.co.uk/to-rent/details/74958794/"
+   "https://www.zoopla.co.uk/to-rent/details/74958794/",
+   "https://www.rightmove.co.uk/properties/96300480"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -34669,7 +34670,9 @@
    "From an email on 2026-12-09: New properties in London (drawn area)",
    "Same house as onthemarket-20897442: by its photos; merged (09 Dec).",
    "From an email on 2026-12-09: New listings: 5 new properties to rent in Putney",
-   "Same house as zoopla-74958794: by its photos; merged (09 Dec)."
+   "Same house as zoopla-74958794: by its photos; merged (09 Dec).",
+   "From an email on 2026-12-09: fourguys, we've found you 4 properties in SW London house v4",
+   "Same house as rightmove-96300480: by its photos; merged (09 Dec)."
   ],
   "prices": [
    [
@@ -34706,6 +34709,11 @@
     "2026-12-09",
     3600,
     "zoopla"
+   ],
+   [
+    "2026-12-09",
+    3600,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -35100,7 +35108,8 @@
   "added_at": "2026-11-05T15:07Z",
   "notes": [
    "From an email on 2026-11-05: New properties in London (drawn area)",
-   "Price cut on Onthemarket: £5,000 to £4,500 (2026-12-09)."
+   "Price cut on Onthemarket: £5,000 to £4,500 (2026-12-09).",
+   "Price cut on Rightmove: £5,000 to £4,500 (2026-12-09)."
   ],
   "prices": [
    [
@@ -35117,6 +35126,11 @@
     "2026-12-09",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    4500,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -35140,7 +35154,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/213dd0310/96090588/213dd031004d2c652f735e5ee6e231df_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20857931/1662100043/image-0-480x320.jpg",
-   "https://media.onthemarket.com/properties/17971169/1663508406/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/17971169/1663508406/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9a1ae9d39/95160150/9a1ae9d393cccf56337df3b7a915687e_max_296x197.jpeg"
   ],
   "commute_cycle": {
    "lcp": 37,
@@ -44091,7 +44106,8 @@
   "notes": [
    "From an email on 2026-12-03: New listing: 1 new property to rent in Putney",
    "Price cut on Onthemarket: £5,000 to £4,750 (2026-12-09).",
-   "Price cut on Zoopla: £5,000 to £4,750 (2026-12-09)."
+   "Price cut on Zoopla: £5,000 to £4,750 (2026-12-09).",
+   "Price cut on Rightmove: £5,000 to £4,750 (2026-12-09)."
   ],
   "prices": [
    [
@@ -44118,6 +44134,11 @@
     "2026-12-09",
     4750,
     "zoopla"
+   ],
+   [
+    "2026-12-09",
+    4750,
+    "rightmove"
    ]
   ],
   "photos_seen": [
