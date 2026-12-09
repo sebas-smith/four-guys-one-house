@@ -37821,14 +37821,17 @@
   "links": [
    "https://www.onthemarket.com/details/20755125/",
    "https://www.rightmove.co.uk/properties/96215187",
-   "https://www.zoopla.co.uk/to-rent/details/74939528/"
+   "https://www.zoopla.co.uk/to-rent/details/74939528/",
+   "https://www.onthemarket.com/details/20894546/"
   ],
   "source": "sweep",
   "added": "2026-11-13",
   "added_at": "2026-11-13T18:10Z",
   "checked": "2026-12-08",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "From an email on 2026-12-09: New properties in London (drawn area)",
+   "Same house as onthemarket-20894546: same street, beds and rent (another agent's or a relisted advert); merged (09 Dec)."
   ],
   "prices": [
    [
@@ -37840,6 +37843,11 @@
     "2026-12-07",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-09",
+    4500,
+    "onthemarket"
    ]
   ],
   "loc": [

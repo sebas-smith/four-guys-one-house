@@ -366,6 +366,19 @@
 ],
 "read": "2026-12-05"
 },
+"https://www.onthemarket.com/details/20755125/": {
+"hashes": [
+"4832714894842644",
+"0e2c6776f3b21686",
+"c0c1d24a18fcd313",
+"01c33931f1e3e161",
+"71e3a3bc9ce66270",
+"ccc8309673e82c6d",
+"4ce0316364f8f131",
+"cb434624840c2161"
+],
+"read": "2026-12-09"
+},
 "https://www.onthemarket.com/details/20760282/": {
 "hashes": [
 "646d992362032bb9",
@@ -478,6 +491,23 @@
 "080c0d1d9c952565"
 ],
 "read": "2026-12-05"
+},
+"https://www.onthemarket.com/details/20894546/": {
+"hashes": [
+"717b9a1b993c7e7f",
+"bfdae3a7ebe7cecf",
+"0de767929b881613",
+"8ebe6ee6dc968f0d",
+"8fc35353b373e363",
+"4971313333426361",
+"fef2fae6b4c6f0f8",
+"183834b4919178b0",
+"1c79b959b9b9b9ec",
+"e573737353337dcb",
+"b8f3256d6c2e2733",
+"80113f2d664b7167"
+],
+"read": "2026-12-09"
 },
 "https://www.openrent.co.uk/3093543": {
 "hashes": [
@@ -2451,6 +2481,19 @@
 "dcd9abae2c0b5b79"
 ],
 "read": "2026-12-08"
+},
+"https://www.rightmove.co.uk/properties/96215187": {
+"hashes": [
+"48b2714894842644",
+"0e2c6777f3b21686",
+"c0c1d24a18fcd313",
+"01c73931f1e3e161",
+"71e3a3bc8ce66270",
+"ccc8309673e82c6d",
+"cce0316364f8f131",
+"cb434624840c2161"
+],
+"read": "2026-12-09"
 },
 "https://www.rightmove.co.uk/properties/96221094": {
 "hashes": [
