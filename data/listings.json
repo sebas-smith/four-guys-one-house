@@ -44862,5 +44862,81 @@
   "commute_traffic": {
    "wentworth": 42
   }
+ },
+ {
+  "id": "onthemarket-13247659",
+  "title": "St Stephens Avenue, London, W12",
+  "area": "W12",
+  "rent": 3925,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-03",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/13247659/",
+  "links": [
+   "https://www.onthemarket.com/details/13247659/"
+  ],
+  "source": "alert",
+  "added": "2026-12-09",
+  "added_at": "2026-12-09T09:13Z",
+  "notes": [
+   "From an email on 2026-12-09: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-09",
+    3925,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.504957,
+   -0.231701
+  ],
+  "station": {
+   "name": "Shepherd's Bush Market",
+   "kind": "Tube",
+   "walk": 6
+  },
+  "commute": {
+   "lcp": 36,
+   "tritax": 42,
+   "q5": 53,
+   "wentworth": 40
+  },
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 29,
+   "q5": 31
+  },
+  "commute_lime": {
+   "lcp": [
+    30,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "tritax": [
+    33,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Notting Hill Gate Station",
+    11,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 49
+  }
  }
 ]
