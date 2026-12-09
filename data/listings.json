@@ -34655,7 +34655,8 @@
    "https://www.rightmove.co.uk/properties/95074983",
    "https://www.zoopla.co.uk/to-rent/details/74672155/",
    "https://www.goodfellows.co.uk/property/house-to-rent-hillbrook-road-wandsworth-sw17-id-gmi190388",
-   "https://www.onthemarket.com/details/20897442/"
+   "https://www.onthemarket.com/details/20897442/",
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2553990/hillbrook-road/"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -34692,6 +34693,11 @@
     "2026-12-09",
     3600,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    3600,
+    "marshandparsons"
    ]
   ],
   "loc": [
