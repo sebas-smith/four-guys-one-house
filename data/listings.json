@@ -44033,7 +44033,7 @@
   "id": "zoopla-74912460",
   "title": "Letchworth Street, Tooting SW17",
   "area": "Tooting",
-  "rent": 5000,
+  "rent": 4750,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -44049,7 +44049,8 @@
   "added": "2026-12-03",
   "added_at": "2026-12-03T10:47Z",
   "notes": [
-   "From an email on 2026-12-03: New listing: 1 new property to rent in Putney"
+   "From an email on 2026-12-03: New listing: 1 new property to rent in Putney",
+   "Price cut on Onthemarket: £5,000 to £4,750 (2026-12-09)."
   ],
   "prices": [
    [
@@ -44066,6 +44067,11 @@
     "2026-12-03",
     5000,
     "rightmove"
+   ],
+   [
+    "2026-12-09",
+    4750,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
