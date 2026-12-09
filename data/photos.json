@@ -131,6 +131,12 @@
 ],
 "read": "2026-11-20"
 },
+"https://www.goodfellows.co.uk/property/house-to-rent-hillbrook-road-wandsworth-sw17-id-gmi190388": {
+"hashes": [
+"82e3e9bcdcccc3d3"
+],
+"read": "2026-12-09"
+},
 "https://www.goodfellows.co.uk/property/mid-terraced-house-to-rent-sandbourne-avenue-merton-park-sw19-id-gmo200486": {
 "hashes": [
 "1c058b1bbacb0e0e"
@@ -315,6 +321,23 @@
 "2b6f262e6cfa6564"
 ],
 "read": "2026-12-05"
+},
+"https://www.onthemarket.com/details/20683714/": {
+"hashes": [
+"e2ebf8bcdcdcc3d3",
+"9333141471616121",
+"0c343d5d5e5f9f1f",
+"69391999511b1b99",
+"3796ceccc4ac1813",
+"6778595d9b1d3edd",
+"61a5e163e3c38223",
+"33353d3d233470f0",
+"4fa387879b9b272d",
+"0c18595c69a99c37",
+"7070242f6565616c",
+"ce91111108249907"
+],
+"read": "2026-12-09"
 },
 "https://www.onthemarket.com/details/20690713/": {
 "hashes": [
@@ -506,6 +529,17 @@
 "e573737353337dcb",
 "b8f3256d6c2e2733",
 "80113f2d664b7167"
+],
+"read": "2026-12-09"
+},
+"https://www.onthemarket.com/details/20897442/": {
+"hashes": [
+"1c745d5c5e5f9fcf",
+"03c42c0dd4d11100",
+"67fc595c9b1d3edd",
+"61a5e973e3c38263",
+"67a7878b8b1b272d",
+"cc93136008e49903"
 ],
 "read": "2026-12-09"
 },
