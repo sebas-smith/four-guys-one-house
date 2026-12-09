@@ -37814,7 +37814,7 @@
   "rent": 4500,
   "beds": 4,
   "baths": 2,
-  "available": "",
+  "available": "Now",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20755125/",
@@ -37822,7 +37822,8 @@
    "https://www.onthemarket.com/details/20755125/",
    "https://www.rightmove.co.uk/properties/96215187",
    "https://www.zoopla.co.uk/to-rent/details/74939528/",
-   "https://www.onthemarket.com/details/20894546/"
+   "https://www.onthemarket.com/details/20894546/",
+   "https://www.rightmove.co.uk/properties/96285324"
   ],
   "source": "sweep",
   "added": "2026-11-13",
@@ -37831,7 +37832,9 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-12-09: New properties in London (drawn area)",
-   "Same house as onthemarket-20894546: same street, beds and rent (another agent's or a relisted advert); merged (09 Dec)."
+   "Same house as onthemarket-20894546: same street, beds and rent (another agent's or a relisted advert); merged (09 Dec).",
+   "From an email on 2026-12-09: fourguys, we've found you 2 properties in SW London house v4",
+   "Same house as rightmove-96285324: by its photos; merged (09 Dec)."
   ],
   "prices": [
    [
@@ -37848,6 +37851,11 @@
     "2026-12-09",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    4500,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -44883,7 +44891,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/13247659/",
   "links": [
-   "https://www.onthemarket.com/details/13247659/"
+   "https://www.onthemarket.com/details/13247659/",
+   "https://www.rightmove.co.uk/properties/135211862"
   ],
   "source": "alert",
   "added": "2026-12-09",
@@ -44896,10 +44905,16 @@
     "2026-12-09",
     3925,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    3925,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b0c8c989f/135211862/b0c8c989fbee56aabf55b8defe61b1eb_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg",
   "furnished": "furnished",
