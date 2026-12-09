@@ -34656,7 +34656,8 @@
    "https://www.zoopla.co.uk/to-rent/details/74672155/",
    "https://www.goodfellows.co.uk/property/house-to-rent-hillbrook-road-wandsworth-sw17-id-gmi190388",
    "https://www.onthemarket.com/details/20897442/",
-   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2553990/hillbrook-road/"
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2553990/hillbrook-road/",
+   "https://www.zoopla.co.uk/to-rent/details/74958794/"
   ],
   "source": "sweep",
   "added": "2026-11-03",
@@ -34666,7 +34667,9 @@
    "Found by ChatGPT sweep (live).",
    "Price cut: £3,700 to £3,600 on the live adverts (25 Nov).",
    "From an email on 2026-12-09: New properties in London (drawn area)",
-   "Same house as onthemarket-20897442: by its photos; merged (09 Dec)."
+   "Same house as onthemarket-20897442: by its photos; merged (09 Dec).",
+   "From an email on 2026-12-09: New listings: 5 new properties to rent in Putney",
+   "Same house as zoopla-74958794: by its photos; merged (09 Dec)."
   ],
   "prices": [
    [
@@ -34698,6 +34701,11 @@
     "2026-12-09",
     3600,
     "marshandparsons"
+   ],
+   [
+    "2026-12-09",
+    3600,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -35959,7 +35967,9 @@
   "links": [
    "https://www.onthemarket.com/details/20721171/",
    "https://www.rightmove.co.uk/properties/95290695",
-   "https://www.barnardmarcus.co.uk/properties/22298455/lettings/P0494F2106-32429723"
+   "https://www.barnardmarcus.co.uk/properties/22298455/lettings/P0494F2106-32429723",
+   "https://www.zoopla.co.uk/to-rent/details/74959608/",
+   "https://www.onthemarket.com/details/20898093/"
   ],
   "source": "sweep",
   "added": "2026-11-09",
@@ -35978,6 +35988,11 @@
     "2026-11-09",
     3900,
     "rightmove"
+   ],
+   [
+    "2026-12-09",
+    3900,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -36027,6 +36042,10 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/95290695"
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/8d3bd8a7d8a2832520dc0c35a2e38385d38a264b.jpg",
+   "https://media.onthemarket.com/properties/20898093/1663503050/image-0-480x320.jpg"
   ]
  },
  {
@@ -41694,7 +41713,8 @@
    "https://www.rightmove.co.uk/properties/95884185",
    "https://www.zoopla.co.uk/to-rent/details/74858642/",
    "https://www.rightmove.co.uk/properties/96274917",
-   "https://www.onthemarket.com/details/20893553/"
+   "https://www.onthemarket.com/details/20893553/",
+   "https://www.zoopla.co.uk/to-rent/details/74953080/"
   ],
   "source": "sweep",
   "added": "2026-11-26",
@@ -41705,7 +41725,9 @@
    "From an email on 2026-12-08: fourguys, we've found you 1 property in SW London house v4",
    "Same house as rightmove-96274917: by its photos; merged (08 Dec).",
    "From an email on 2026-12-09: New properties in London (drawn area)",
-   "Same house as onthemarket-20893553: by its photos; merged (09 Dec)."
+   "Same house as onthemarket-20893553: by its photos; merged (09 Dec).",
+   "From an email on 2026-12-09: New listings: 5 new properties to rent in Putney",
+   "Same house as zoopla-74953080: by its photos; merged (09 Dec)."
   ],
   "prices": [
    [
@@ -41727,6 +41749,11 @@
     "2026-12-09",
     4800,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    4800,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -44056,7 +44083,8 @@
   "added_at": "2026-12-03T10:47Z",
   "notes": [
    "From an email on 2026-12-03: New listing: 1 new property to rent in Putney",
-   "Price cut on Onthemarket: £5,000 to £4,750 (2026-12-09)."
+   "Price cut on Onthemarket: £5,000 to £4,750 (2026-12-09).",
+   "Price cut on Zoopla: £5,000 to £4,750 (2026-12-09)."
   ],
   "prices": [
    [
@@ -44078,6 +44106,11 @@
     "2026-12-09",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-09",
+    4750,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -44912,7 +44945,8 @@
   "url": "https://www.onthemarket.com/details/13247659/",
   "links": [
    "https://www.onthemarket.com/details/13247659/",
-   "https://www.rightmove.co.uk/properties/135211862"
+   "https://www.rightmove.co.uk/properties/135211862",
+   "https://www.zoopla.co.uk/to-rent/details/64701145/"
   ],
   "source": "alert",
   "added": "2026-12-09",
@@ -44930,11 +44964,17 @@
     "2026-12-09",
     3925,
     "rightmove"
+   ],
+   [
+    "2026-12-09",
+    3925,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b0c8c989f/135211862/b0c8c989fbee56aabf55b8defe61b1eb_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/b0c8c989f/135211862/b0c8c989fbee56aabf55b8defe61b1eb_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/762ea2fe1586d08c39dc04f176b2e0a3081416cb.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/13247659/1662579313/image-0-480x320.jpg",
   "furnished": "furnished",
