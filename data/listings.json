@@ -43413,7 +43413,8 @@
   "checked": "2026-12-09",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £4,300 to £4,150 (2026-12-10)."
+   "Price cut on Onthemarket: £4,300 to £4,150 (2026-12-10).",
+   "Price cut on Rightmove: £4,300 to £4,150 (2026-12-10)."
   ],
   "prices": [
    [
@@ -43430,6 +43431,11 @@
     "2026-12-10",
     4150,
     "onthemarket"
+   ],
+   [
+    "2026-12-10",
+    4150,
+    "rightmove"
    ]
   ],
   "loc": [
