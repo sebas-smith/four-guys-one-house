@@ -43395,7 +43395,7 @@
   "id": "onthemarket-20857187",
   "title": "Himley Road, London, SW17, SW17 9AR",
   "area": "Tooting",
-  "rent": 4300,
+  "rent": 4150,
   "beds": 5,
   "baths": 2,
   "available": "",
@@ -43412,7 +43412,8 @@
   "added_at": "2026-12-02T18:15Z",
   "checked": "2026-12-09",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,300 to £4,150 (2026-12-10)."
   ],
   "prices": [
    [
@@ -43423,6 +43424,11 @@
    [
     "2026-12-02",
     4300,
+    "onthemarket"
+   ],
+   [
+    "2026-12-10",
+    4150,
     "onthemarket"
    ]
   ],
