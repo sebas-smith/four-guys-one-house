@@ -45428,5 +45428,72 @@
   "commute_traffic": {
    "wentworth": 48
   }
+ },
+ {
+  "id": "marshandparsons-FLL070005",
+  "title": "New Kings Road, SW6",
+  "area": "SW6",
+  "rent": 4800,
+  "beds": 4,
+  "baths": 3,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/"
+  ],
+  "source": "agent",
+  "added": "2026-12-11",
+  "added_at": "2026-12-11T12:06Z",
+  "notes": [
+   "From the Marsh & Parsons website on 2026-12-11."
+  ],
+  "prices": [
+   [
+    "2026-12-11",
+    4800,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/d86f4eea82d23c959b01b433c5d7bd48",
+  "loc": [
+   51.4720622,
+   -0.20382
+  ],
+  "station": {
+   "name": "Parsons Green",
+   "kind": "Tube",
+   "walk": 6
+  },
+  "commute": {
+   "lcp": 47,
+   "tritax": 46,
+   "q5": 42,
+   "wentworth": 42
+  },
+  "commute_cycle": {
+   "lcp": 29,
+   "tritax": 28,
+   "q5": 24
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": [
+    40,
+    "Parsons Green",
+    2,
+    "Tube"
+   ],
+   "q5": [
+    38,
+    "Earl's Court Station",
+    11,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 50
+  }
  }
 ]
