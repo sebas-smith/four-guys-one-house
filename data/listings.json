@@ -12048,7 +12048,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/93960771",
   "links": [
    "https://www.rightmove.co.uk/properties/93960771",
@@ -12067,9 +12067,11 @@
    "ChatGPT sweep says let agreed (2026-11-18).",
    "Let agreed on Rightmove (18 Nov).",
    "Advert live on Rightmove (24 Nov).",
-   "Let agreed on Rightmove; Zoopla advert not checked yet (10 Dec)."
+   "Let agreed on Rightmove; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-11).",
+   "Let agreed on Rightmove (11 Dec)."
   ],
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -12134,11 +12136,9 @@
    "https://www.rightmove.co.uk/properties/93960771",
    "https://www.onthemarket.com/details/19817340/"
   ],
-  "unconfirmed": "2026-12-10",
   "off_market": {
-   "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
+   "why": "Let agreed on Rightmove",
+   "checked": "2026-12-11"
   }
  },
  {
@@ -19062,7 +19062,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,550 to £4,450 (2026-10-22).",
@@ -19184,7 +19184,7 @@
    "https://www.rightmove.co.uk/properties/94297608"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-10",
+  "sweep_live": "2026-12-11",
   "not_same": [
    "onthemarket-20793864"
   ],
@@ -22295,7 +22295,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -22981,7 +22981,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23341,7 +23341,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24121,7 +24121,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24244,7 +24244,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -26252,7 +26252,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-19",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,600 to £3,500 (2026-11-03).",
@@ -26969,7 +26969,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (5 Nov).",
@@ -27051,7 +27051,7 @@
    "https://www.rightmove.co.uk/properties/94604028"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-10",
+  "sweep_live": "2026-12-11",
   "commute_cycle": {
    "q5": 24,
    "lcp": 32,
@@ -28002,7 +28002,7 @@
   "rent": 4750,
   "beds": 5,
   "baths": 2,
-  "available": "Now",
+  "available": "2026-12-10",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/94028034",
@@ -28014,7 +28014,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28856,7 +28856,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -29471,7 +29471,7 @@
   "rent": 3800,
   "beds": 4,
   "baths": 2,
-  "available": "Now",
+  "available": "2026-12-14",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2535277/ivy-crescent/",
@@ -29578,7 +29578,8 @@
    "Let agreed on OnTheMarket, still live on Rightmove (30 Nov).",
    "Advert live on Rightmove (4 Dec).",
    "Let agreed on OnTheMarket, still live on Rightmove (8 Dec).",
-   "Let agreed on OnTheMarket; Zoopla advert not checked yet (10 Dec)."
+   "Let agreed on OnTheMarket; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says live: still available (2026-12-11)."
   ],
   "prices": [
    [
@@ -29682,7 +29683,7 @@
    "kind": "Tube",
    "walk": 5
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "added_at": "2026-10-26T22:45Z",
   "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/6c5fa2bac5c6e94b3278bd1df09f9642",
   "loc": [
@@ -29796,12 +29797,7 @@
   "commute_traffic": {
    "wentworth": 40
   },
-  "off_market": {
-   "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
-  },
-  "unconfirmed": "2026-12-10"
+  "sweep_live": "2026-12-11"
  },
  {
   "id": "onthemarket-20630963",
@@ -30769,7 +30765,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Price changed from £3,500 to £3,299 (2026-11-02).",
@@ -31886,7 +31882,7 @@
    "kind": "Tube",
    "walk": 7
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "added_at": "2026-10-30T17:12Z",
   "photo": "https://media.onthemarket.com/properties/20659623/1655672364/image-0-1024x1024.jpg",
   "loc": [
@@ -31911,7 +31907,7 @@
    "https://www.onthemarket.com/details/20757113/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-10",
+  "sweep_live": "2026-12-11",
   "commute_cycle": {
    "tritax": 37,
    "q5": 32,
@@ -33886,7 +33882,7 @@
     "openrent"
    ]
   ],
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "loc": [
    51.44339,
    -0.1345781
@@ -34063,7 +34059,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -34374,7 +34370,7 @@
   "baths": 1,
   "available": "Now",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95064798",
   "links": [
    "https://www.onthemarket.com/details/20681902/",
@@ -34384,10 +34380,12 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Taken down on OnTheMarket; Zoopla advert not checked yet (10 Dec)."
+   "Taken down on OnTheMarket; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says removed (2026-12-11).",
+   "Advert taken down on OnTheMarket (11 Dec)."
   ],
   "prices": [
    [
@@ -34445,11 +34443,9 @@
    "https://www.onthemarket.com/details/20681902/",
    "https://www.rightmove.co.uk/properties/95064798"
   ],
-  "unconfirmed": "2026-12-10",
   "off_market": {
-   "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-11"
   }
  },
  {
@@ -34607,7 +34603,7 @@
   "baths": 4,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/17746071/",
   "links": [
    "https://www.foxtons.co.uk/properties-to-rent/w12/ptny5244025",
@@ -34619,7 +34615,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Foxtons (6 Nov).",
@@ -34630,7 +34626,9 @@
    "Advert live on Foxtons (13 Nov).",
    "Advert taken down on Foxtons (27 Nov).",
    "Advert live on Foxtons (28 Nov).",
-   "Taken down on Foxtons; Zoopla advert not checked yet (10 Dec)."
+   "Taken down on Foxtons; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says removed (2026-12-11).",
+   "Advert taken down on Foxtons (11 Dec)."
   ],
   "prices": [
    [
@@ -34709,11 +34707,9 @@
   "commute_traffic": {
    "wentworth": 47
   },
-  "unconfirmed": "2026-12-10",
   "off_market": {
-   "why": "Taken down on Foxtons; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
+   "why": "Advert taken down on Foxtons",
+   "checked": "2026-12-11"
   }
  },
  {
@@ -35703,7 +35699,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -36733,7 +36729,7 @@
   "source": "sweep",
   "added": "2026-11-10",
   "added_at": "2026-11-10T18:06Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Rightmove; Zoopla advert not checked yet (16 Nov).",
@@ -36805,7 +36801,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-09",
+  "sweep_live": "2026-12-11",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -36958,7 +36954,7 @@
    "wentworth": 55
   },
   "photo": "https://media.onthemarket.com/properties/20728741/1657700723/image-0-1024x1024.jpg",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/924951aa24f2884d54244b4da2b546d73e79cb0f.jpg",
    "https://media.onthemarket.com/properties/20728741/1657700723/image-0-480x320.jpg",
@@ -37747,7 +37743,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -38727,7 +38723,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -39310,7 +39306,8 @@
    "https://www.rightmove.co.uk/properties/95596944",
    "https://www.zoopla.co.uk/to-rent/details/74794569/",
    "https://www.rightmove.co.uk/properties/96329754",
-   "https://www.onthemarket.com/details/20910920/"
+   "https://www.onthemarket.com/details/20910920/",
+   "https://www.zoopla.co.uk/to-rent/details/74969723/"
   ],
   "source": "alert",
   "added": "2026-11-18",
@@ -39408,7 +39405,7 @@
    "q5": 47,
    "wentworth": 38
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "furnished": "unfurnished",
   "commute_cycle": {
    "q5": 28,
@@ -39545,7 +39542,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -40268,7 +40265,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41012,7 +41009,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -42238,7 +42235,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (27 Nov).",
@@ -42275,7 +42272,7 @@
   "down": [
    "https://www.onthemarket.com/details/19053402/"
   ],
-  "sweep_live": "2026-12-10",
+  "sweep_live": "2026-12-11",
   "furnished": "unfurnished",
   "photo": "https://tpjcdn.co.uk/wp-jorgensen-turner.iomart.thepropertyjungle.com/resize/34542992/0/1200.jpg",
   "commute_cycle": {
@@ -42325,7 +42322,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -43176,7 +43173,7 @@
   "baths": 2,
   "available": "2026-07-18",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/19482009/",
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/",
@@ -43185,11 +43182,13 @@
   "source": "sweep",
   "added": "2026-12-01",
   "added_at": "2026-12-01T18:11Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (1 Dec).",
-   "ChatGPT sweep says live: still available (2026-12-02)."
+   "ChatGPT sweep says live: still available (2026-12-02).",
+   "ChatGPT sweep says let agreed (2026-12-11).",
+   "Advert taken down on OnTheMarket (11 Dec)."
   ],
   "prices": [
    [
@@ -43250,7 +43249,10 @@
   "commute_traffic": {
    "wentworth": 51
   },
-  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner"
+  "off_market": {
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-11"
+  }
  },
  {
   "id": "onthemarket-20850151",
@@ -43737,7 +43739,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -43806,10 +43808,10 @@
   "area": "W6",
   "rent": 4900,
   "beds": 4,
-  "baths": null,
+  "baths": 3,
   "available": "2027-01-25",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/20858870/",
   "links": [
    "https://www.onthemarket.com/details/20858870/",
@@ -43822,7 +43824,9 @@
   "added_at": "2026-12-02T19:48Z",
   "notes": [
    "From an email on 2026-12-02: New properties in London (drawn area)",
-   "Taken down on OnTheMarket; Zoopla advert not checked yet (10 Dec)."
+   "Taken down on OnTheMarket; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-11).",
+   "Advert taken down on OnTheMarket (11 Dec)."
   ],
   "prices": [
    [
@@ -43871,7 +43875,7 @@
    "q5": 42,
    "wentworth": 37
   },
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "commute_cycle": {
    "lcp": 28,
    "q5": 29,
@@ -43904,11 +43908,9 @@
    "https://www.onthemarket.com/details/20858870/",
    "https://www.rightmove.co.uk/properties/96096336"
   ],
-  "unconfirmed": "2026-12-10",
   "off_market": {
-   "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-11"
   }
  },
  {
@@ -44860,10 +44862,11 @@
   "source": "sweep",
   "added": "2026-12-07",
   "added_at": "2026-12-07T18:12Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (10 Dec)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (10 Dec).",
+   "ChatGPT sweep says live: still available (2026-12-11)."
   ],
   "prices": [
    [
@@ -44918,12 +44921,7 @@
   "down": [
    "https://www.rightmove.co.uk/properties/96209916"
   ],
-  "unconfirmed": "2026-12-10",
-  "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-10",
-   "unconfirmed": true
-  }
+  "sweep_live": "2026-12-11"
  },
  {
   "id": "zoopla-74936470",
@@ -45094,7 +45092,7 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-10",
+  "checked": "2026-12-11",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -45269,7 +45267,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-10"
+  "checked": "2026-12-11"
  },
  {
   "id": "rightmove-94917012",
@@ -45456,14 +45454,15 @@
   "beds": 4,
   "baths": 3,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/",
   "links": [
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/",
    "https://www.onthemarket.com/details/20917647/",
    "https://www.rightmove.co.uk/properties/96366192",
-   "https://www.onthemarket.com/details/20923686/"
+   "https://www.onthemarket.com/details/20923686/",
+   "https://www.zoopla.co.uk/to-rent/details/74979128/"
   ],
   "source": "agent",
   "added": "2026-12-11",
@@ -45532,6 +45531,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20917647/1664296810/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/918068ca6/96366192/918068ca6cdb19dedde95a8248528a2f_max_296x197.jpeg"
-  ]
+  ],
+  "furnished": "furnished",
+  "checked": "2026-12-11"
  }
 ]

@@ -1,17 +1,5 @@
 [
  {
-  "id": "rightmove-93960771",
-  "title": "Brathway Road",
-  "rent": 3800,
-  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/73573147/",
-   "https://www.johndwood.co.uk/properties/22191327/lettings/SOL230069",
-   "https://www.johndwood.co.uk/properties/22331832/lettings/SOL230069"
-  ]
- },
- {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -33,42 +21,6 @@
   ]
  },
  {
-  "id": "marshandparsons-VBR2535277",
-  "title": "Ivy Crescent, London, W4, W4 5NG",
-  "rent": 3800,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74444727/",
-   "https://www.chestertons.co.uk/properties/22196186/lettings/CLL260192",
-   "https://www.zoopla.co.uk/to-rent/details/74622262/",
-   "https://www.zoopla.co.uk/to-rent/details/74641192/",
-   "https://www.zoopla.co.uk/to-rent/details/74657468/",
-   "https://www.zoopla.co.uk/to-rent/details/74612934/",
-   "https://www.zoopla.co.uk/to-rent/details/74704040/",
-   "https://www.zoopla.co.uk/to-rent/details/74712797/",
-   "https://www.zoopla.co.uk/to-rent/details/74718708/",
-   "https://www.zoopla.co.uk/to-rent/details/74731955/",
-   "https://www.zoopla.co.uk/to-rent/details/74742178/",
-   "https://www.zoopla.co.uk/to-rent/details/74765516/",
-   "https://www.zoopla.co.uk/to-rent/details/74770199/",
-   "https://www.zoopla.co.uk/to-rent/details/74778445/",
-   "https://www.zoopla.co.uk/to-rent/details/74787641/",
-   "https://www.zoopla.co.uk/to-rent/details/74808048/",
-   "https://www.zoopla.co.uk/to-rent/details/74822957/",
-   "https://www.zoopla.co.uk/to-rent/details/74827565/",
-   "https://www.zoopla.co.uk/to-rent/details/74837967/",
-   "https://www.zoopla.co.uk/to-rent/details/74846163/",
-   "https://www.zoopla.co.uk/to-rent/details/74858597/",
-   "https://www.zoopla.co.uk/to-rent/details/74880783/",
-   "https://www.zoopla.co.uk/to-rent/details/74895249/",
-   "https://www.zoopla.co.uk/to-rent/details/74902866/",
-   "https://www.zoopla.co.uk/to-rent/details/74912225/",
-   "https://www.zoopla.co.uk/to-rent/details/74928554/",
-   "https://www.zoopla.co.uk/to-rent/details/74932758/"
-  ]
- },
- {
   "id": "onthemarket-20659623",
   "title": "Schubert Road, London, SW15",
   "rent": 4850,
@@ -79,26 +31,6 @@
    "https://www.openrent.co.uk/3093543",
    "https://www.zoopla.co.uk/to-rent/details/74766424/",
    "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
-  ]
- },
- {
-  "id": "onthemarket-20681902",
-  "title": "New Kings Road, London, SW6, SW6 4SE",
-  "rent": 4250,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74670260/"
-  ]
- },
- {
-  "id": "foxtons-ptny5244025",
-  "title": "Pennard Road , Shepherd's Bush , W12, W12 8DW",
-  "rent": 4000,
-  "why": "Taken down on Foxtons; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74891795/"
   ]
  },
  {
@@ -119,37 +51,6 @@
   "since": null,
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
-  ]
- },
- {
-  "id": "jorgensen-turner-4269",
-  "title": "11 Lime Grove, London, W12 8EE",
-  "rent": 4200,
-  "why": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
-  "since": null,
-  "links": [
-   "https://jorgensenturner.com/properties/letting/uncategorized/london/lime-grove-shepherds-bush-w12/"
-  ]
- },
- {
-  "id": "onthemarket-20858870",
-  "title": "Claxton Grove, London, W6",
-  "rent": 4900,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74909978/",
-   "https://www.openrent.co.uk/806186"
-  ]
- },
- {
-  "id": "zoopla-51027591",
-  "title": "St John's Hill, Clapham Junction SW11, SW11 1SX",
-  "rent": 3770,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-10",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/51027591/"
   ]
  }
 ]
