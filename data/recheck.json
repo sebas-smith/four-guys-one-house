@@ -21,6 +21,42 @@
   ]
  },
  {
+  "id": "marshandparsons-VBR2535277",
+  "title": "Ivy Crescent, London, W4, W4 5NG",
+  "rent": 3800,
+  "why": "Let agreed on OnTheMarket; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74444727/",
+   "https://www.chestertons.co.uk/properties/22196186/lettings/CLL260192",
+   "https://www.zoopla.co.uk/to-rent/details/74622262/",
+   "https://www.zoopla.co.uk/to-rent/details/74641192/",
+   "https://www.zoopla.co.uk/to-rent/details/74657468/",
+   "https://www.zoopla.co.uk/to-rent/details/74612934/",
+   "https://www.zoopla.co.uk/to-rent/details/74704040/",
+   "https://www.zoopla.co.uk/to-rent/details/74712797/",
+   "https://www.zoopla.co.uk/to-rent/details/74718708/",
+   "https://www.zoopla.co.uk/to-rent/details/74731955/",
+   "https://www.zoopla.co.uk/to-rent/details/74742178/",
+   "https://www.zoopla.co.uk/to-rent/details/74765516/",
+   "https://www.zoopla.co.uk/to-rent/details/74770199/",
+   "https://www.zoopla.co.uk/to-rent/details/74778445/",
+   "https://www.zoopla.co.uk/to-rent/details/74787641/",
+   "https://www.zoopla.co.uk/to-rent/details/74808048/",
+   "https://www.zoopla.co.uk/to-rent/details/74822957/",
+   "https://www.zoopla.co.uk/to-rent/details/74827565/",
+   "https://www.zoopla.co.uk/to-rent/details/74837967/",
+   "https://www.zoopla.co.uk/to-rent/details/74846163/",
+   "https://www.zoopla.co.uk/to-rent/details/74858597/",
+   "https://www.zoopla.co.uk/to-rent/details/74880783/",
+   "https://www.zoopla.co.uk/to-rent/details/74895249/",
+   "https://www.zoopla.co.uk/to-rent/details/74902866/",
+   "https://www.zoopla.co.uk/to-rent/details/74912225/",
+   "https://www.zoopla.co.uk/to-rent/details/74928554/",
+   "https://www.zoopla.co.uk/to-rent/details/74932758/"
+  ]
+ },
+ {
   "id": "onthemarket-20659623",
   "title": "Schubert Road, London, SW15",
   "rent": 4850,
@@ -44,6 +80,16 @@
   ]
  },
  {
+  "id": "onthemarket-20802643",
+  "title": "Dunraven Road, London W12",
+  "rent": 5000,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-11",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74829757/"
+  ]
+ },
+ {
   "id": "jorgensen-turner-4183",
   "title": "12 Milfoil Street, London, W12 0RY",
   "rent": 3600,
@@ -51,6 +97,16 @@
   "since": null,
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
+  ]
+ },
+ {
+  "id": "zoopla-51027591",
+  "title": "St John's Hill, Clapham Junction SW11, SW11 1SX",
+  "rent": 3770,
+  "why": "Taken down on Rightmove; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/51027591/"
   ]
  }
 ]
