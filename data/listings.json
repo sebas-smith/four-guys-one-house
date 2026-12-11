@@ -37101,7 +37101,7 @@
   "id": "rightmove-95361237",
   "title": "Tunis Road, Shepherds Bush, W12",
   "area": "Shepherds Bush",
-  "rent": 4495,
+  "rent": 4345,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -37116,12 +37116,18 @@
   "added": "2026-11-11",
   "added_at": "2026-11-11T13:41Z",
   "notes": [
-   "From an email on 2026-11-11: fourguys, we've found you 4 properties in SW London house v3"
+   "From an email on 2026-11-11: fourguys, we've found you 4 properties in SW London house v3",
+   "Price cut on Rightmove: £4,495 to £4,345 (2026-12-11)."
   ],
   "prices": [
    [
     "2026-11-11",
     4495,
+    "rightmove"
+   ],
+   [
+    "2026-12-11",
+    4345,
     "rightmove"
    ]
   ],
