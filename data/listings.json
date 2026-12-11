@@ -38361,7 +38361,8 @@
   "checked": "2026-12-10",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £3,500 to £3,350 (2026-12-11)."
+   "Price cut on Onthemarket: £3,500 to £3,350 (2026-12-11).",
+   "Price cut on Rightmove: £3,500 to £3,350 (2026-12-11)."
   ],
   "prices": [
    [
@@ -38378,6 +38379,11 @@
     "2026-12-11",
     3350,
     "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    3350,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -41510,7 +41516,8 @@
   "checked": "2026-12-10",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11)."
+   "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11).",
+   "Price cut on Rightmove: £4,850 to £4,750 (2026-12-11)."
   ],
   "prices": [
    [
@@ -41527,6 +41534,11 @@
     "2026-12-11",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    4750,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -45380,7 +45392,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20911524/",
   "links": [
-   "https://www.onthemarket.com/details/20911524/"
+   "https://www.onthemarket.com/details/20911524/",
+   "https://www.rightmove.co.uk/properties/96354366"
   ],
   "source": "alert",
   "added": "2026-12-11",
@@ -45393,10 +45406,16 @@
     "2026-12-11",
     4507,
     "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    4507,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/32a1ac927/96354366/32a1ac92788b09dc1575587ffc9f4149_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg",
   "furnished": "unfurnished",
@@ -45442,7 +45461,8 @@
   "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/",
   "links": [
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/",
-   "https://www.onthemarket.com/details/20917647/"
+   "https://www.onthemarket.com/details/20917647/",
+   "https://www.rightmove.co.uk/properties/96366192"
   ],
   "source": "agent",
   "added": "2026-12-11",
@@ -45460,6 +45480,11 @@
     "2026-12-11",
     4800,
     "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    4800,
+    "rightmove"
    ]
   ],
   "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/d86f4eea82d23c959b01b433c5d7bd48",
@@ -45502,7 +45527,8 @@
    "wentworth": 50
   },
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20917647/1664296810/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20917647/1664296810/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/918068ca6/96366192/918068ca6cdb19dedde95a8248528a2f_max_296x197.jpeg"
   ]
  }
 ]
