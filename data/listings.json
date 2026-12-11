@@ -41492,7 +41492,7 @@
   "id": "onthemarket-20818144",
   "title": "Silverton Road, Hammersmith, London, W6, W6 9NY",
   "area": "Hammersmith",
-  "rent": 4850,
+  "rent": 4750,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -41509,7 +41509,8 @@
   "added_at": "2026-11-25T18:06Z",
   "checked": "2026-12-10",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11)."
   ],
   "prices": [
    [
@@ -41520,6 +41521,11 @@
    [
     "2026-11-25",
     4850,
+    "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    4750,
     "onthemarket"
    ]
   ],
