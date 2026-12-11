@@ -38342,7 +38342,7 @@
   "id": "onthemarket-20767295",
   "title": "Lodsworth House, Dagnall Street, Battersea, SW11 5DS",
   "area": "Battersea",
-  "rent": 3500,
+  "rent": 3350,
   "beds": 4,
   "baths": 1,
   "available": "Now",
@@ -38360,7 +38360,8 @@
   "added_at": "2026-11-16T18:10Z",
   "checked": "2026-12-10",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £3,500 to £3,350 (2026-12-11)."
   ],
   "prices": [
    [
@@ -38371,6 +38372,11 @@
    [
     "2026-11-16",
     3500,
+    "onthemarket"
+   ],
+   [
+    "2026-12-11",
+    3350,
     "onthemarket"
    ]
   ],
@@ -41214,7 +41220,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20806854/1660273942/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/property-photo/2c43e8385/95779014/2c43e83854db0b3c32c457ea945ae073.jpeg",
-   "https://lid.zoocdn.com/645/430/8a6a39bcbaa44e92c8590446fe709184cd9302a3.jpg"
+   "https://lid.zoocdn.com/645/430/8a6a39bcbaa44e92c8590446fe709184cd9302a3.jpg",
+   "https://media.onthemarket.com/properties/20806854/1662099993/image-0-480x320.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20806854/1660273942/image-0-480x320.jpg",
   "furnished": "furnished",
