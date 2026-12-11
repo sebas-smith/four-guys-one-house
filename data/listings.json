@@ -45354,5 +45354,66 @@
    "walk": 13
   },
   "ruled_out": "south of Earlsfield"
+ },
+ {
+  "id": "onthemarket-20911524",
+  "title": "Lots Road, London, SW10",
+  "area": "SW10",
+  "rent": 4507,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20911524/",
+  "links": [
+   "https://www.onthemarket.com/details/20911524/"
+  ],
+  "source": "alert",
+  "added": "2026-12-11",
+  "added_at": "2026-12-11T08:57Z",
+  "notes": [
+   "From an email on 2026-12-11: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-11",
+    4507,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.478688,
+   -0.180979
+  ],
+  "station": {
+   "name": "Imperial Wharf",
+   "kind": "Rail",
+   "walk": 7
+  },
+  "commute": {
+   "lcp": 50,
+   "tritax": 47,
+   "q5": 45,
+   "wentworth": 42
+  },
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 21,
+   "q5": 17
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 48
+  }
  }
 ]
