@@ -41955,7 +41955,7 @@
   "id": "rightmove-95881362",
   "title": "Deeside Road, Wandsworth, London",
   "area": "Wandsworth",
-  "rent": 3300,
+  "rent": 3200,
   "beds": 4,
   "baths": null,
   "available": "Now",
@@ -41971,7 +41971,8 @@
   "notes": [
    "From an email on 2026-11-26: fourguys, we've found you 4 properties in SW London house v4",
    "Price cut on Rightmove: £3,300 to £3,200 (2026-11-26).",
-   "Price rise: £3,200 to £3,300 on the live adverts (2 Dec)."
+   "Price rise: £3,200 to £3,300 on the live adverts (2 Dec).",
+   "Price cut on Rightmove: £3,300 to £3,200 (2026-12-11)."
   ],
   "prices": [
    [
@@ -41987,6 +41988,11 @@
    [
     "2026-12-02",
     3300,
+    "rightmove"
+   ],
+   [
+    "2026-12-11",
+    3200,
     "rightmove"
    ]
   ],
