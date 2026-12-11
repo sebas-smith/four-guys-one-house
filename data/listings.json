@@ -41239,7 +41239,35 @@
    "https://media.onthemarket.com/properties/20806854/1662099993/image-0-480x320.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20806854/1660273942/image-0-480x320.jpg",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 49,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    47,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Clapham Junction Station",
+    18,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
  },
  {
   "id": "onthemarket-20802643",
