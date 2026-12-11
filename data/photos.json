@@ -173,6 +173,12 @@
 ],
 "read": "2026-11-11"
 },
+"https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL070005/new-kings-road/": {
+"hashes": [
+"40650445652ddd0e"
+],
+"read": "2026-12-11"
+},
 "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR1425958/ryfold-road/": {
 "hashes": [
 "83824d068e8d2d2c"
@@ -633,6 +639,28 @@
 "cc93136008e49903"
 ],
 "read": "2026-12-09"
+},
+"https://www.onthemarket.com/details/20917647/": {
+"hashes": [
+"40650445652ddd0e",
+"bf73534c7ccc0b65",
+"3f4b336746723a3d",
+"68e8d9d959c018fe",
+"35a149b9997d0547",
+"141b13130c0c072d"
+],
+"read": "2026-12-11"
+},
+"https://www.onthemarket.com/details/20923686/": {
+"hashes": [
+"40650445652ddd0e",
+"bf73534c7ccc0b65",
+"3f4b336746723a3d",
+"68e8d9d959c018fe",
+"35a149b9997d0547",
+"141b13130c0c072d"
+],
+"read": "2026-12-11"
 },
 "https://www.openrent.co.uk/3093543": {
 "hashes": [
