@@ -45538,5 +45538,37 @@
    "https://www.onthemarket.com/details/20917647/",
    "https://www.rightmove.co.uk/properties/96366192"
   ]
+ },
+ {
+  "id": "openrent-3143186",
+  "title": "Dunstan Road, SW11",
+  "area": "SW11",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.openrent.co.uk/3143186",
+  "links": [
+   "https://www.openrent.co.uk/3143186"
+  ],
+  "source": "alert",
+  "added": "2026-12-12",
+  "added_at": "2026-12-12T16:28Z",
+  "notes": [
+   "From an email on 2026-12-12: New properties found for your search: Wandsworth, London"
+  ],
+  "prices": [
+   [
+    "2026-12-12",
+    4000,
+    "openrent"
+   ]
+  ],
+  "photos_seen": [
+   "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
+  ],
+  "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
  }
 ]
