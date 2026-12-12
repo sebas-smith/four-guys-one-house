@@ -13464,7 +13464,7 @@
   "id": "zoopla-68271860",
   "title": "Deeside Road",
   "area": "Tooting / Earlsfield fringe",
-  "rent": 3400,
+  "rent": 3200,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -13473,7 +13473,8 @@
   "url": "https://www.zoopla.co.uk/to-rent/details/68271860/",
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/68271860/",
-   "https://www.onthemarket.com/details/15776036/"
+   "https://www.onthemarket.com/details/15776036/",
+   "https://www.rightmove.co.uk/properties/95881362"
   ],
   "source": "import",
   "added": "2026-09-24",
@@ -13481,7 +13482,13 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-09-25.",
    "Price changed from £4,500 to £3,700 (2026-10-18).",
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £3,700 to £3,400 (2026-11-18)."
+   "Price cut on Onthemarket: £3,700 to £3,400 (2026-11-18).",
+   "Price cut on Onthemarket: £3,400 to £3,200 (2026-12-12).",
+   "From an email on 2026-11-26: fourguys, we've found you 4 properties in SW London house v4",
+   "Price cut on Rightmove: £3,300 to £3,200 (2026-11-26).",
+   "Price rise: £3,200 to £3,300 on the live adverts (2 Dec).",
+   "Price cut on Rightmove: £3,300 to £3,200 (2026-12-11).",
+   "Same house as rightmove-95881362: same street, beds and rent (another agent's or a relisted advert); merged (12 Dec)."
   ],
   "checked": "2026-12-11",
   "station": {
@@ -13514,6 +13521,31 @@
     "2026-11-26",
     3400,
     "zoopla"
+   ],
+   [
+    "2026-11-26",
+    3300,
+    "rightmove"
+   ],
+   [
+    "2026-11-26",
+    3200,
+    "rightmove"
+   ],
+   [
+    "2026-12-02",
+    3300,
+    "rightmove"
+   ],
+   [
+    "2026-12-11",
+    3200,
+    "rightmove"
+   ],
+   [
+    "2026-12-12",
+    3200,
+    "onthemarket"
    ]
   ],
   "photo": "https://lid.zoocdn.com/u/480/360/af6c6cf23e8b8ffb0102c1cc47fb887ffb51cd0c.jpg",
@@ -41992,101 +42024,6 @@
   },
   "commute_traffic": {
    "wentworth": 57
-  }
- },
- {
-  "id": "rightmove-95881362",
-  "title": "Deeside Road, Wandsworth, London",
-  "area": "Wandsworth",
-  "rent": 3200,
-  "beds": 4,
-  "baths": null,
-  "available": "Now",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.rightmove.co.uk/properties/95881362",
-  "links": [
-   "https://www.rightmove.co.uk/properties/95881362"
-  ],
-  "source": "alert",
-  "added": "2026-11-26",
-  "added_at": "2026-11-26T17:41Z",
-  "notes": [
-   "From an email on 2026-11-26: fourguys, we've found you 4 properties in SW London house v4",
-   "Price cut on Rightmove: £3,300 to £3,200 (2026-11-26).",
-   "Price rise: £3,200 to £3,300 on the live adverts (2 Dec).",
-   "Price cut on Rightmove: £3,300 to £3,200 (2026-12-11)."
-  ],
-  "prices": [
-   [
-    "2026-11-26",
-    3300,
-    "rightmove"
-   ],
-   [
-    "2026-11-26",
-    3200,
-    "rightmove"
-   ],
-   [
-    "2026-12-02",
-    3300,
-    "rightmove"
-   ],
-   [
-    "2026-12-11",
-    3200,
-    "rightmove"
-   ]
-  ],
-  "photos_seen": [
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/890c281af/95881362/890c281af3d5501e98997bb8ae5bc530_max_296x197.jpeg"
-  ],
-  "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/890c281af/95881362/890c281af3d5501e98997bb8ae5bc530_max_296x197.jpeg",
-  "loc": [
-   51.435675,
-   -0.179781
-  ],
-  "station": {
-   "name": "Earlsfield",
-   "kind": "Rail",
-   "walk": 15
-  },
-  "commute": {
-   "lcp": 55,
-   "tritax": 53,
-   "q5": 49,
-   "wentworth": 48
-  },
-  "checked": "2026-12-11",
-  "furnished": "furnished",
-  "commute_cycle": {
-   "lcp": 41,
-   "tritax": 49,
-   "q5": 34
-  },
-  "commute_lime": {
-   "lcp": [
-    52,
-    "Balham Station",
-    12,
-    "Tube and bus"
-   ],
-   "tritax": [
-    48,
-    "Balham Station",
-    12,
-    "Tube"
-   ],
-   "q5": [
-    45,
-    "Clapham Junction Station",
-    17,
-    "train and bus"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 65
   }
  },
  {
