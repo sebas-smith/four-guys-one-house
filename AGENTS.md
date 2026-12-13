@@ -179,6 +179,17 @@ Read README.md first: it explains the search, the data and every script and work
   two-canvas change was aimed at the wrong thing but is harmless). Renamed to `background`. `tests/map_flash.py`
   watches every frame of drags and zooms (desktop and phone sizes) and fails if the background reloads or the pin
   canvas is missing or empty: 10 of 10 failed before, 0 after. MapLibre was not needed.
+- 13 Dec (later): two requests from Seb. (1) The map is wider than the page's column on screens of 800px and
+  up (`.mapframe` in `style.css`: up to 1500px, 24px from each edge, 72vh tall); chips and card stay in the column.
+  (2) "Cover all of Tooting": the drawn area (`search_area.py` POINTS, `map.js` AREA) now follows Wandsworth
+  borough's edge round Tooting (from OpenStreetMap's boundary): Summerstown and St George's west to the Wandle,
+  Furzedown in the east. Colliers Wood and Mitcham (CR4) stay out; `south_out` now uses the shape itself.
+  SW16 postcodes are still excluded by `excluded()`, so Furzedown's SW16 streets do not come in (ask Seb).
+  New alerts: Rightmove "SW London house v5" (v4 removed), Zoopla "Putney" 33699984 (33584152 deleted).
+  OnTheMarket: Chrome was signed out, so its alert is still the 11 Nov shape until Seb signs in; then open the
+  OnTheMarket link from `python scripts/search_area.py`, Create alert, and delete the old one. A Rightmove
+  search of the new area (127 adverts) against the list: 8 adverts linked to homes already listed, Pevensey
+  Road (was ruled out as south) and Cobbold Road brought back as relists, no home missing altogether.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
