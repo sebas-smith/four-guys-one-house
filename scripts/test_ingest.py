@@ -327,6 +327,8 @@ def main():
     for where, out in [((51.4424, -0.1876), False), ((51.4339, -0.1816), False), ((51.4275, -0.1680), False),
                        ((51.4200, -0.1680), False), ((51.4431, -0.1525), False), ((51.4454, -0.2066), False),
                        ((51.4214, -0.2064), True), ((51.4343, -0.1991), True), ((51.4180, -0.1780), True),
+                       ((51.4268, -0.1790), False), ((51.4290, -0.1835), False), ((51.4250, -0.1420), False),  # all of Tooting: St George's, Summerstown, Furzedown
+                       ((51.4254, -0.1887), True),  # Haydons Road
                        ((51.4092, -0.2302), True)]:
         assert south_out(where) == out, where
         assert out or inside(*where), where

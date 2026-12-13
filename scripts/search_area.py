@@ -10,6 +10,8 @@ from urllib.parse import quote, urlencode
 # East Acton, Shepherd's Bush, Hammersmith, Fulham, Battersea (to the river), Clapham, Balham,
 # Earls Court and West Brompton (to Warwick Road), Tooting, Earlsfield, Southfields, Roehampton.
 # Stops short of Brentford (TW8), Acton (W3), Brixton, Gloucester Road and Wimbledon.
+# Tooting is all of it (Seb, 13 Dec): out to Wandsworth borough's edge, so Furzedown in the east and
+# Summerstown and St George's (to the Wandle) in the west are in. Colliers Wood, south-west of that, is not.
 POINTS = [
     (51.4660, -0.2280), (51.4850, -0.2300), (51.4870, -0.2450), (51.4790, -0.2560),
     (51.4820, -0.2700), (51.4850, -0.2800), (51.4885, -0.2865), (51.4950, -0.2800),
@@ -18,8 +20,9 @@ POINTS = [
     (51.4965, -0.1920), (51.4935, -0.1840), (51.4850, -0.1820), (51.4800, -0.1780), (51.4815, -0.1680),
     (51.4830, -0.1550), (51.4840, -0.1430), (51.4760, -0.1370),
     (51.4700, -0.1300), (51.4630, -0.1250), (51.4520, -0.1300),
-    (51.4450, -0.1350), (51.4350, -0.1400), (51.4200, -0.1500),
-    (51.4150, -0.1650), (51.4160, -0.1750), (51.4310, -0.1750), (51.4320, -0.1930),
+    (51.4450, -0.1350), (51.4350, -0.1360), (51.4300, -0.1345), (51.4205, -0.1365), (51.4165, -0.1440),
+    (51.4150, -0.1650), (51.4160, -0.1750), (51.4225, -0.1750), (51.4240, -0.1830), (51.4265, -0.1850),
+    (51.4315, -0.1850), (51.4320, -0.1930),
     (51.4400, -0.1930), (51.4400, -0.2150),
     (51.4430, -0.2500), (51.4550, -0.2550), (51.4650, -0.2450),
 ]
@@ -30,11 +33,11 @@ POINTS = [
 def south_out(loc):
     """True for a position south of Earlsfield that isn't Tooting or Balham.
 
-    Out: south of Tooting station (51.415); west of Tooting (-0.175: Colliers Wood, Haydons Road, South
-    Wimbledon) below Earlsfield's southern streets (51.431, Squarey Street and Deeside Road stay); and
-    Wimbledon Park and south Southfields (west of -0.193, below 51.440)."""
+    Out: south of Tooting station (51.415); and, below 51.440, anything west of Tooting's eastern side that
+    is outside the drawn area (Colliers Wood, Haydons Road, South Wimbledon, Wimbledon Park, south
+    Southfields). Earlsfield's southern streets (Squarey Street, Deeside Road) are inside the area and stay."""
     lat, lng = loc
-    return lat < 51.4150 or (lat < 51.4310 and lng < -0.1750) or (lat < 51.4400 and lng < -0.1930)
+    return lat < 51.4150 or (lat < 51.4400 and lng < -0.1500 and not inside(lat, lng))
 
 
 def encode(points):

@@ -12161,7 +12161,7 @@
   "baths": 4,
   "available": "2026-10-31",
   "sharers": "ok",
-  "status": "no",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/93981180",
   "links": [
    "https://www.rightmove.co.uk/properties/93981180",
@@ -12176,11 +12176,11 @@
    "Price changed from £4,300 to £4,200 (2026-10-18).",
    "Price changed from £4,200 to £4,100 (2026-10-20).",
    "Price cut on Rightmove: £4,100 to £4,000 (2026-10-28).",
-   "Ruled out: south of Earlsfield, outside the search area.",
    "Price cut: £4,000 to £3,900 on the live adverts (23 Nov).",
    "ChatGPT sweep says let agreed (2026-12-01).",
    "Let agreed on Rightmove (1 Dec).",
-   "Let agreed on OnTheMarket (8 Dec)."
+   "Let agreed on OnTheMarket (8 Dec).",
+   "Back inside the search area: all of Tooting is in (13 Dec). Already let."
   ],
   "checked": "2026-12-12",
   "station": {
@@ -12241,7 +12241,6 @@
    "q5": 50,
    "wentworth": 48
   },
-  "ruled_out": "south of Earlsfield",
   "down": [
    "https://www.rightmove.co.uk/properties/93981180",
    "https://www.onthemarket.com/details/20485328/"
@@ -13798,7 +13797,7 @@
   "baths": 1,
   "available": "19 October 2026",
   "sharers": "unknown",
-  "status": "no",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/92360187",
   "links": [
    "https://www.rightmove.co.uk/properties/92360187",
@@ -13812,10 +13811,10 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-10-10.",
    "Found by ChatGPT sweep (live).",
    "Price cut: £3,500 to £3,400 on the live adverts (4 Nov).",
-   "Ruled out: south of Earlsfield, outside the search area.",
    "Let agreed on OnTheMarket, still live on Rightmove (12 Nov).",
    "Let agreed on Rightmove (13 Nov).",
-   "Advert taken down on Rightmove (28 Nov)."
+   "Advert taken down on Rightmove (28 Nov).",
+   "Back inside the search area: all of Tooting is in (13 Dec). Already let."
   ],
   "checked": "2026-12-12",
   "station": {
@@ -13856,7 +13855,6 @@
    "q5": 50,
    "wentworth": 48
   },
-  "ruled_out": "south of Earlsfield",
   "down": [
    "https://www.rightmove.co.uk/properties/92360187",
    "https://www.onthemarket.com/details/17421428/",

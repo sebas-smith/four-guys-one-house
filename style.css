@@ -217,6 +217,11 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .mapways dd b { color: var(--ink); font-variant-numeric: tabular-nums; }
 .mapframe { position: relative; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--chip); }
 .mapcanvas { height: clamp(340px, 62vh, 620px); background: var(--chip); font-family: var(--body); z-index: 0; }
+/* Wider than the page's column on a big screen (Seb, 13 Dec): the map runs nearly edge to edge, the chips and the card stay in the column. */
+@media (min-width: 800px) {
+  .mapframe { --mapw: min(1500px, 100vw - 48px); width: var(--mapw); margin-inline: calc((100% - var(--mapw)) / 2); }
+  .mapcanvas { height: clamp(420px, 72vh, 860px); }
+}
 .mapbtn { position: absolute; z-index: 2; top: 10px; right: 10px; border: 1px solid var(--line); background: var(--card); border-radius: 6px; padding: 6px 10px; font-size: 13px; font-weight: 600;
   cursor: pointer; box-shadow: 0 1px 6px rgb(0 0 0 / .18); }
 /* the key: what the pin colours mean */
