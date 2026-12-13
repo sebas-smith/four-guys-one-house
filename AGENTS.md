@@ -173,6 +173,12 @@ Read README.md first: it explains the search, the data and every script and work
   after a drag the hidden one is painted in the new place and they change over a frame later (`settle`).
   Seb also asked whether there is a better way to do maps: yes, MapLibre GL JS (the whole map drawn by the
   graphics chip). Offered as the next step if the phone is still not smooth; not started.
+- 13 Dec: the map still flashed after every move, on phone and PC. Cause found: inside `build()` in `map.js` a
+  function that loads the background tiles was also named `paint`, hiding the pin painter, so every `moveend` and
+  `zoomend` threw the whole background away and loaded it again (the pins were never the problem; the 7 Dec
+  two-canvas change was aimed at the wrong thing but is harmless). Renamed to `background`. `tests/map_flash.py`
+  watches every frame of drags and zooms (desktop and phone sizes) and fails if the background reloads or the pin
+  canvas is missing or empty: 10 of 10 failed before, 0 after. MapLibre was not needed.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

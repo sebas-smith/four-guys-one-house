@@ -375,7 +375,7 @@
     for (const [n, z] of [["lines", 350], ["names", 355], ["area", 360]]) { map.createPane(n).style.zIndex = z; map.getPane(n).style.pointerEvents = "none"; }
     const name = BACKGROUNDS[query.get("bg")] ? query.get("bg") : DEFAULT_BG, apiKey = query.get("key") || KEYS[name] || "";
     let tiles = [];
-    const paint = () => {
+    const background = () => {
       const shade = dark() ? "dark" : "light";
       let bg = BACKGROUNDS[name][shade];
       if (bg.key && !apiKey) bg = BACKGROUNDS[NO_KEY_BG][shade];
@@ -384,7 +384,7 @@
       tiles = [L.tileLayer(bg.url.replace("{key}", encodeURIComponent(apiKey)), { ...o, attribution: bg.by + "; lines from OpenStreetMap" }).addTo(map)];
       if (bg.labels) tiles.push(L.tileLayer(bg.labels, { ...o, pane: "names" }).addTo(map));  // place names, above the lines
     };
-    paint(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", paint);
+    background(); matchMedia("(prefers-color-scheme: dark)").addEventListener("change", background);
     L.polygon(AREA, { pane: "area", className: "maparea", fill: false, weight: 2, dashArray: "6 6", interactive: false }).addTo(map);
     map.fitBounds(L.latLngBounds(AREA), { padding: [10, 10] });
     // The one canvas for pins, stations and names: in front of everything else on the map.
