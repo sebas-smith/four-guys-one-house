@@ -34858,7 +34858,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20683714/1658629778/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8cf2579ca/95074983/8cf2579ca488a1d26d80dd5b8faae6ce_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/20897442/1663490943/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20897442/1663490943/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/dc965958082fe4b9ee58d93868a26eb16499bb61.jpg"
   ],
   "furnished": "furnished",
   "commute_cycle": {
@@ -45418,7 +45419,8 @@
   "url": "https://www.onthemarket.com/details/20911524/",
   "links": [
    "https://www.onthemarket.com/details/20911524/",
-   "https://www.rightmove.co.uk/properties/96354366"
+   "https://www.rightmove.co.uk/properties/96354366",
+   "https://www.zoopla.co.uk/to-rent/details/74974976/"
   ],
   "source": "alert",
   "added": "2026-12-11",
@@ -45436,11 +45438,17 @@
     "2026-12-11",
     4507,
     "rightmove"
+   ],
+   [
+    "2026-12-13",
+    4507,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/32a1ac927/96354366/32a1ac92788b09dc1575587ffc9f4149_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/32a1ac927/96354366/32a1ac92788b09dc1575587ffc9f4149_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/2789b9f976ddd6523660fb7a46514b3aeef48c98.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20911524/1664126960/image-0-480x320.jpg",
   "furnished": "unfurnished",
@@ -45559,7 +45567,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20917647/1664296810/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/918068ca6/96366192/918068ca6cdb19dedde95a8248528a2f_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/20923686/1664525031/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20923686/1664525031/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/7aa51ebff2837d687a016121bc08b5d3713a9120.jpg"
   ],
   "furnished": "furnished",
   "checked": "2026-12-12",
