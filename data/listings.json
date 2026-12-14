@@ -45104,7 +45104,7 @@
   "id": "rightmove-96200106",
   "title": "Battersea Rise, London, SW11",
   "area": "SW11",
-  "rent": 4650,
+  "rent": 4500,
   "beds": 4,
   "baths": null,
   "available": "2027-02-11",
@@ -45121,7 +45121,8 @@
   "notes": [
    "From an email on 2026-12-07: fourguys, we've found you 3 properties in SW London house v4",
    "From an email on 2026-12-08: New properties in London (drawn area)",
-   "Same house as onthemarket-17560959: by its photos; merged (08 Dec)."
+   "Same house as onthemarket-17560959: by its photos; merged (08 Dec).",
+   "Price cut on Rightmove: £4,650 to £4,500 (2026-12-14)."
   ],
   "prices": [
    [
@@ -45133,11 +45134,17 @@
     "2026-12-08",
     4650,
     "onthemarket"
+   ],
+   [
+    "2026-12-14",
+    4500,
+    "rightmove"
    ]
   ],
   "photos_seen": [
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f6924d92a/96200106/f6924d92a44d56fc14d5aa04cc07731a_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/17560959/1663072336/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/17560959/1663072336/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/ccf8a7d53/96200106/ccf8a7d53b932720bbfee42da48c8f97.jpeg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f6924d92a/96200106/f6924d92a44d56fc14d5aa04cc07731a_max_296x197.jpeg",
   "furnished": "part",
