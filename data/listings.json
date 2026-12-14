@@ -35338,7 +35338,9 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/213dd0310/96090588/213dd031004d2c652f735e5ee6e231df_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20857931/1662100043/image-0-480x320.jpg",
    "https://media.onthemarket.com/properties/17971169/1663508406/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9a1ae9d39/95160150/9a1ae9d393cccf56337df3b7a915687e_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9a1ae9d39/95160150/9a1ae9d393cccf56337df3b7a915687e_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/18a17a4578941abc82325f005d9f8b70f9d0f48a.jpg",
+   "https://lid.zoocdn.com/645/430/7dfc01be2278c34c725e301112122456bedbe078.jpg"
   ],
   "commute_cycle": {
    "lcp": 37,
@@ -42091,7 +42093,8 @@
    "https://media.onthemarket.com/properties/20824993/1660991981/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/91e14a010/95884185/91e14a0109fed9329c2bf33ca9065e4f_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/c54da089965829e1ebbbda309478b0126aefec34.jpg",
-   "https://media.onthemarket.com/properties/20893553/1663321609/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20893553/1663321609/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/a745f4f39db0fbb7bcc112f9c5b8753168316ec8.jpg"
   ],
   "furnished": "unfurnished",
   "commute_cycle": {
@@ -45835,5 +45838,84 @@
    "wentworth": 68
   },
   "checked": "2026-12-13"
+ },
+ {
+  "id": "onthemarket-20952249",
+  "title": "Wimbledon Park Side, Southfields, London, SW19",
+  "area": "Southfields",
+  "rent": 3250,
+  "beds": 4,
+  "baths": null,
+  "available": "2026-12-19",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20952249/",
+  "links": [
+   "https://www.onthemarket.com/details/20952249/",
+   "https://www.zoopla.co.uk/to-rent/details/74987663/"
+  ],
+  "source": "alert",
+  "added": "2026-12-14",
+  "added_at": "2026-12-14T13:18Z",
+  "notes": [
+   "From an email on 2026-12-14: New properties in London (drawn area)",
+   "From an email on 2026-12-14: New listings: 17 new properties to rent in Putney",
+   "Same house as zoopla-74987663: by its photos; merged (14 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-14",
+    3250,
+    "onthemarket"
+   ],
+   [
+    "2026-12-14",
+    3250,
+    "zoopla"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg",
+  "furnished": "part",
+  "loc": [
+   51.443781,
+   -0.222149
+  ],
+  "station": {
+   "name": "Southfields",
+   "kind": "Tube",
+   "walk": 18
+  },
+  "commute": {
+   "lcp": 66,
+   "tritax": 62,
+   "q5": 60,
+   "wentworth": 42
+  },
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 40,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": [
+    52,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    50,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 52
+  }
  }
 ]

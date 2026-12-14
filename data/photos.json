@@ -694,6 +694,20 @@
 ],
 "read": "2026-12-11"
 },
+"https://www.onthemarket.com/details/20952249/": {
+"hashes": [
+"214f8ea92d262322",
+"0f4f6a2166061158",
+"e4e0686ce1706fab",
+"612b993d2d7ccf1f",
+"252d190c3c3c2e58",
+"6131b9c9c9cb9919",
+"4307cc282a4b5426",
+"e56d2a2db8ddd956",
+"0f4727a6bc99cf4f"
+],
+"read": "2026-12-14"
+},
 "https://www.openrent.co.uk/3093543": {
 "hashes": [
 "4f076d2d0d979e3f",
@@ -3377,6 +3391,12 @@
 ],
 "read": "2026-12-02"
 },
+"img:https://lid.zoocdn.com/645/430/7039314b39207a90a378e8079aaa359de11a73c2.jpg": {
+"hashes": [
+"234f8ea90d26232a"
+],
+"read": "2026-12-14"
+},
 "img:https://lid.zoocdn.com/645/430/a1389b556db0a049d042f40a4c6cd9944d5010d7.jpg": {
 "hashes": [
 "3535eb8d8cb2b1f8"
@@ -3478,6 +3498,12 @@
 "0d05d3d9c9c9d90f"
 ],
 "read": "2026-12-11"
+},
+"img:https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg": {
+"hashes": [
+"014b8ea92d26232a"
+],
+"read": "2026-12-14"
 },
 "img:https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3643fedaf/96179289/3643fedaf7940b7e2dc4e0bb47bff933_max_296x197.jpeg": {
 "hashes": [
