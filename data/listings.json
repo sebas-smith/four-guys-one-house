@@ -38928,7 +38928,7 @@
   "id": "onthemarket-18735490",
   "title": "Riverview Grove, Chiswick, W4",
   "area": "Chiswick",
-  "rent": 4500,
+  "rent": 4300,
   "beds": 4,
   "baths": 2,
   "available": "2027-01-04",
@@ -38944,7 +38944,8 @@
   "added": "2026-11-17",
   "added_at": "2026-11-17T10:05Z",
   "notes": [
-   "From an email on 2026-11-17: New properties in London (drawn area)"
+   "From an email on 2026-11-17: New properties in London (drawn area)",
+   "Price cut on Onthemarket: £4,500 to £4,300 (2026-12-14)."
   ],
   "prices": [
    [
@@ -38956,6 +38957,11 @@
     "2026-11-17",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-14",
+    4300,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
