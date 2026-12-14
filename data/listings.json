@@ -38947,7 +38947,8 @@
   "added_at": "2026-11-17T10:05Z",
   "notes": [
    "From an email on 2026-11-17: New properties in London (drawn area)",
-   "Price cut on Onthemarket: £4,500 to £4,300 (2026-12-14)."
+   "Price cut on Onthemarket: £4,500 to £4,300 (2026-12-14).",
+   "Price cut on Rightmove: £4,500 to £4,300 (2026-12-14)."
   ],
   "prices": [
    [
@@ -38964,6 +38965,11 @@
     "2026-12-14",
     4300,
     "onthemarket"
+   ],
+   [
+    "2026-12-14",
+    4300,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -45852,7 +45858,8 @@
   "url": "https://www.onthemarket.com/details/20952249/",
   "links": [
    "https://www.onthemarket.com/details/20952249/",
-   "https://www.zoopla.co.uk/to-rent/details/74987663/"
+   "https://www.zoopla.co.uk/to-rent/details/74987663/",
+   "https://www.rightmove.co.uk/properties/96440739"
   ],
   "source": "alert",
   "added": "2026-12-14",
@@ -45860,7 +45867,9 @@
   "notes": [
    "From an email on 2026-12-14: New properties in London (drawn area)",
    "From an email on 2026-12-14: New listings: 17 new properties to rent in Putney",
-   "Same house as zoopla-74987663: by its photos; merged (14 Dec)."
+   "Same house as zoopla-74987663: by its photos; merged (14 Dec).",
+   "From an email on 2026-12-14: fourguys, we've found you 2 properties in SW London house v5",
+   "Same house as rightmove-96440739: by its photos; merged (14 Dec)."
   ],
   "prices": [
    [
@@ -45872,6 +45881,11 @@
     "2026-12-14",
     3250,
     "zoopla"
+   ],
+   [
+    "2026-12-14",
+    3250,
+    "rightmove"
    ]
   ],
   "photos_seen": [
