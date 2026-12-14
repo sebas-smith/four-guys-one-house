@@ -45931,5 +45931,44 @@
   "commute_traffic": {
    "wentworth": 52
   }
+ },
+ {
+  "id": "openrent-3144932",
+  "title": "Mossville Gardens, SM4",
+  "area": "SM4",
+  "rent": 3000,
+  "beds": 5,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "no",
+  "url": "https://www.openrent.co.uk/3144932",
+  "links": [
+   "https://www.openrent.co.uk/3144932"
+  ],
+  "source": "alert",
+  "added": "2026-12-14",
+  "added_at": "2026-12-14T16:46Z",
+  "notes": [
+   "From an email on 2026-12-14: New properties found for your search: Wimbledon, London",
+   "Ruled out: south of Earlsfield, outside the search area."
+  ],
+  "prices": [
+   [
+    "2026-12-14",
+    3000,
+    "openrent"
+   ]
+  ],
+  "loc": [
+   51.4016321,
+   -0.2080484
+  ],
+  "station": {
+   "name": "South Merton",
+   "kind": "Rail",
+   "walk": 4
+  },
+  "ruled_out": "south of Earlsfield"
  }
 ]
