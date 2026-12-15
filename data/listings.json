@@ -20191,7 +20191,8 @@
   "links": [
    "https://www.hamptons.co.uk/properties/21903523/lettings/P321304",
    "https://www.onthemarket.com/details/19589191/",
-   "https://www.onthemarket.com/details/20958918/"
+   "https://www.onthemarket.com/details/20958918/",
+   "https://www.rightmove.co.uk/properties/96480729"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -20214,6 +20215,11 @@
     "2026-10-18",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-15",
+    4750,
+    "rightmove"
    ]
   ],
   "off_market": {
@@ -20229,7 +20235,8 @@
    "https://www.onthemarket.com/details/19589191/"
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20958918/1665941948/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20958918/1665941948/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/c82a97576/96480729/c82a97576e0d117e28d57b1d8f4d8384.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/20958918/1665941948/image-0-480x320.jpg"
  },
