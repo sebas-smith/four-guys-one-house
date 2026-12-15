@@ -46159,5 +46159,81 @@
   "commute_traffic": {
    "wentworth": 48
   }
+ },
+ {
+  "id": "rightmove-96498432",
+  "title": "Russell Close, Chiswick, W4",
+  "area": "Chiswick",
+  "rent": 4950,
+  "beds": 4,
+  "baths": null,
+  "available": "Now",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96498432",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96498432"
+  ],
+  "source": "alert",
+  "added": "2026-12-15",
+  "added_at": "2026-12-15T17:43Z",
+  "notes": [
+   "From an email on 2026-12-15: fourguys, we've found you 1 property in SW London house v5"
+  ],
+  "prices": [
+   [
+    "2026-12-15",
+    4950,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.rightmove.co.uk/property-photo/b2b4eec20/96498432/b2b4eec208b9f8d5428edb280a589562.jpeg"
+  ],
+  "photo": "https://media.rightmove.co.uk/property-photo/b2b4eec20/96498432/b2b4eec208b9f8d5428edb280a589562.jpeg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.484191,
+   -0.251012
+  ],
+  "station": {
+   "name": "Chiswick",
+   "kind": "Rail",
+   "walk": 20
+  },
+  "commute": {
+   "lcp": 58,
+   "tritax": 62,
+   "q5": 61,
+   "wentworth": 34
+  },
+  "commute_cycle": {
+   "lcp": 34,
+   "tritax": 34,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    42,
+    "Shepherd's Bush (Central Line)",
+    17,
+    "Tube"
+   ],
+   "tritax": [
+    45,
+    "Shepherd's Bush (Central Line)",
+    17,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Stamford Brook",
+    6,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 43
+  }
  }
 ]
