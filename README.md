@@ -126,7 +126,7 @@ with headers, account links and tracking query strings removed).
    saved search each: 4+ beds, £3,000 to £5,000 pcm, to rent, "instant" email alerts.
    `python scripts/search_area.py` prints the Rightmove, Zoopla and OnTheMarket links for the drawn
    area (saved as "SW London house v6" on Rightmove, "London (Drawn area)" on OnTheMarket and "Putney"
-   on Zoopla (the newest of the two there), which names drawn searches after the `q` place; redrawn 11 Nov to add
+   on Zoopla (alert 33708847), which names drawn searches after the `q` place; redrawn 11 Nov to add
    Earls Court and drop everything south of Earlsfield bar Tooting and Balham, and 13 Dec to take in all
    of Tooting, out to Wandsworth borough's edge, and 15 Dec for the SW12 streets off King's Avenue, east of Clapham South). `stations.py` rules out
    any home placed south of that line (`search_area.south_out`), whichever alert or sweep found it. Save Zoopla's alert
