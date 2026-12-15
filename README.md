@@ -161,7 +161,7 @@ phone-sized Chrome with the processor slowed four times and prints how long the 
 after changing `map.js`. On 7 Dec the time the page was frozen during two pinches went from 0.5 s to 0.2–0.35 s
 on Active (98 homes) and from 5.2 s to 0.6 s on All (653), with no frozen time left while dragging.
 
-The site is read-only. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
+The site doesn't change the listings data. The scripts set `status`: `new` (live, no tag), `no` (ruled out: out of area or
 no sharers; shows "Ruled out", hidden from Active) and `gone` (let or taken down; "Gone / let").
 A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it (rent cut into range,
 say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no"` are hidden from
@@ -175,6 +175,33 @@ the choices are remembered in the browser. The tab isn't: every visit opens on A
 Standouts leave out homes with an `off_market` warning (an advert let agreed while another site is live).
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
+
+## Wishlist and issues
+
+Each card has a heart and a thumbs-down on its photo. The heart puts the home on the Wishlist tab with your
+name, for all four of us (most wanted first; the rent and furnishing filters don't apply there). The thumbs-down
+asks what the issue is (one tap on a usual reason, or type one) and shows it under the card with your name;
+someone else can press Agree. One issue leaves the home where it is. Once two of us have an issue (`OUT` in
+`app.js`) it leaves Active, Standouts and their map, and is marked "Ruled out" under All (and on the Wishlist if
+someone wants it); taking an issue back returns it. The first press asks "Who are you?" once per device (kept
+in the browser; "Not you?" at the foot of the page changes it).
+
+The picks are not in this repo. They live in a Firebase Realtime Database, project `four-guys-one-house`
+(Belgium), owned by the bot Google account: https://console.firebase.google.com/project/four-guys-one-house/database
+The page reads and writes it directly with no sign-in (`DB` in `app.js`), and hears other people's changes
+within a second. Anyone who has the site's address could write to it: accepted, it only holds names and picks.
+
+```
+/v1/picks/<home id>/want/<name>    time the home was wished for (ms)
+/v1/picks/<home id>/issue/<name>   what the issue is (up to 200 characters)
+/v1/people/<name>                  true: names offered by "Who are you?"
+```
+
+The database's rules allow exactly those writes and nothing else. A pick saved under a home that was later
+merged into another follows its advert to the surviving home (`index()` in `app.js`). To read everything:
+`curl https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1.json`. The scripts don't
+read the picks. `python tests/wishlist.py` runs the whole flow in phone- and desktop-sized Chrome against a fake
+database.
 
 ## Listing fields
 

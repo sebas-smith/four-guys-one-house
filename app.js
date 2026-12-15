@@ -1,4 +1,4 @@
-// Read-only site: only closed homes get a status tag ("no" is set by the scripts: out of area, no sharers).
+// The listings are read-only here: only closed homes get a status tag ("no" is set by the scripts: out of area, no sharers).
 const STATUS = { no: "Ruled out", gone: "Gone / let" };
 const CLOSED = ["no", "gone"];
 const TARGET_PP = 1000, MAX_PP = 1200, PEOPLE = 4, PAGE = 60;
@@ -6,7 +6,7 @@ const TARGET_PP = 1000, MAX_PP = 1200, PEOPLE = 4, PAGE = 60;
 // Baths don't count (Seb's choice, 10 Nov): alert emails rarely give them. Also: checked in the last few
 // days, no advert let or taken down, not flagged unverified, not a placeholder row.
 const STANDOUT = { rent: 4100, beds: 4, walk: 10, checked: 3 };
-const standout = (r) => !CLOSED.includes(r.status) && !r.off_market && r.rent && r.rent <= STANDOUT.rent && r.beds >= STANDOUT.beds &&
+const standout = (r) => !CLOSED.includes(r.status) && !out(r) && !r.off_market && r.rent && r.rent <= STANDOUT.rent && r.beds >= STANDOUT.beds &&
   r.station && r.station.walk <= STANDOUT.walk && r.sharers !== "no" &&
   daysAgo(r.checked) <= STANDOUT.checked && !(r.notes || []).some((t) => /unverified/i.test(t)) &&
   !placeholder(r) && !/^unverified geography$/i.test(r.title || "");
@@ -41,7 +41,7 @@ const furnishKinds = (r) => r.furnished === "either" ? ["furnished", "unfurnishe
 const picked = { rent: null, furnish: ["furnished", "part", "unknown"] };
 const rentOk = (r) => !picked.rent || (r.rent && r.rent <= picked.rent);
 const furnishOk = (r) => !picked.furnish.length || furnishKinds(r).some((k) => picked.furnish.includes(k));
-const TABS = [["standouts", "Standouts"], ["active", "Active"], ["gone", "Gone"], ["all", "All"]];
+const TABS = [["standouts", "Standouts"], ["active", "Active"], ["wishlist", "Wishlist"], ["gone", "Gone"], ["all", "All"]];
 try {
   sort = localStorage.getItem("fgoh-sort") || sort;
   Object.assign(picked, JSON.parse(localStorage.getItem("fgoh-picked2") || "{}"));
@@ -104,10 +104,231 @@ function deadSites(r) {
 }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
+// ---- Wishlist and issues, shared by the four of us ----
+// Kept in a Firebase Realtime Database (the bot Google account's project "four-guys-one-house"), read and written
+// straight from the page with no sign-in: anyone with the site's address can change it, which Seb accepted (15 Dec).
+//   /v1/picks/<home id>/want/<name>   the time <name> put the home on the wishlist
+//   /v1/picks/<home id>/issue/<name>  what <name> doesn't like about it
+//   /v1/people/<name>                 true: the names offered by "Who are you?"
+// A home two of us have an issue with (OUT) leaves Active, Standouts and the map; it stays under All, and on the
+// wishlist if someone wants it, marked "Ruled out". Taking an issue back brings it back.
+const DB = "https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1";
+const OUT = 2;
+const REASONS = ["Too expensive", "Far from a station", "Bad commute", "Too small", "No living room", "Too few bathrooms", "Don't like the area", "Looks rough"];
+let shared = {};    // the database's /v1, kept up to date by listen()
+let me = null;      // this device's name, asked the first time a heart or thumb is pressed
+try { me = localStorage.getItem("fgoh-me") || null; } catch {}
+let asking = null, draft = "";  // the home whose "What's the issue?" form is open, and what has been typed in it
+// home id -> { want: {name: time}, issue: {name: text}, from: [the pick ids it came from] }. A pick whose home
+// was merged into another (its id is gone) follows the advert: "rightmove-123456" goes to the home with that link.
+let byHome = new Map(), alias = null;
+const NONE = { want: {}, issue: {}, from: [] };
+const has = (o, k) => !!o && k != null && Object.prototype.hasOwnProperty.call(o, k);  // not `in`: a name could be "constructor"
+function index() {
+  if (!alias && rows.length) {
+    alias = new Map();
+    for (const r of rows) for (const u of r.links || []) for (const n of u.match(/\d{5,}/g) || []) alias.set(`${siteKey(u)}-${n}`, r.id);
+    for (const r of rows) alias.set(r.id, r.id);
+  }
+  byHome = new Map();
+  for (const [pid, p] of Object.entries(shared.picks || {})) {
+    const n = /\d{5,}/.exec(pid), id = alias && (alias.get(pid) || (n && alias.get(`${pid.split("-")[0]}-${n[0]}`)));
+    if (!id || !p) continue;
+    const h = byHome.get(id) || { want: {}, issue: {}, from: [] };
+    Object.assign(h.want, p.want); Object.assign(h.issue, p.issue); h.from.push(pid); byHome.set(id, h);
+  }
+}
+const said = (r) => byHome.get(r.id) || NONE;
+const wants = (r) => Object.entries(said(r).want).sort((a, b) => a[1] - b[1]).map(([n]) => n);  // names, first to want it first
+const issues = (r) => Object.entries(said(r).issue).sort((a, b) => a[0].localeCompare(b[0]));    // [name, what]
+const out = (r) => issues(r).length >= OUT;
+// What a card shows of all this: when it hasn't changed, the card is left alone.
+const sig = (r) => JSON.stringify([said(r).want, said(r).issue, me, asking === r.id]);
+
+// One value in the local copy: "/picks/x/want/Seb" -> shared.picks.x.want.Seb (null takes it out).
+function setPath(path, value) {
+  const keys = path.split("/").filter(Boolean), last = keys.pop();
+  if (!last) { shared = value || {}; return; }
+  let at = shared;
+  for (const k of keys) at = at[k] && typeof at[k] === "object" ? at[k] : (at[k] = {});
+  if (value == null) delete at[last]; else at[last] = value;
+}
+// Change it here at once, then in the database; if that fails, say so and go back to what the database has.
+// Writes to one place go one after another, so a quick on-off-on ends the way it was tapped.
+const queue = new Map();
+function send(path, value) {
+  setPath(path, value); changed();
+  const go = () => fetch(DB + path.split("/").map(encodeURIComponent).join("/") + ".json", value == null ? { method: "DELETE" } : { method: "PUT", body: JSON.stringify(value) })
+    .then((r) => { if (!r.ok) throw new Error(r.status); })
+    .catch(() => { toast("Couldn't save that. Check your connection and try again."); reload(); });
+  queue.set(path, (queue.get(path) || Promise.resolve()).then(go));
+}
+function reload() {
+  fetch(DB + ".json", { cache: "no-store" }).then((r) => r.json()).then((d) => { shared = d || {}; changed(); }).catch(() => {});
+}
+// The database sends everything once, then each change as it happens (also other people's, within a second).
+function listen() {
+  if (!window.EventSource) { reload(); return; }
+  const es = new EventSource(DB + ".json");
+  const on = (patch) => (e) => {
+    const { path, data } = JSON.parse(e.data);
+    if (patch) for (const [k, v] of Object.entries(data || {})) setPath(`${path}/${k}`, v); else setPath(path, data);
+    changed();
+  };
+  es.addEventListener("put", on(false)); es.addEventListener("patch", on(true));
+  // closed for good, or the database said no: stop, and start again in a while
+  const again = () => { es.close(); setTimeout(listen, 60000); };
+  es.addEventListener("cancel", again); es.addEventListener("auth_revoked", again);
+  es.onerror = () => { if (es.readyState === 2) again(); };
+}
+// Picks changed. If the same homes are listed in the same order, only the cards that show something new are
+// swapped (so photos don't blink and the page doesn't move); otherwise the list is drawn again. Either way the
+// keyboard stays where it was: on the same button of the same card, or in the issue box with what was typed.
+let focusNext = null;  // [home id, data-act]: where to put the keyboard after the coming redraw
+function tabCounts() {
+  const keep = filter;
+  [...$("tabs").querySelectorAll(".tab")].forEach((b, i) => { filter = TABS[i][0]; b.querySelector(".n").textContent = rows.filter((r) => matches(r)).length; });
+  filter = keep;
+}
+function changed() {
+  index();
+  if (!rows.length) return;
+  const at = document.activeElement, home = at && at.closest && at.closest(".row"), act = at && at.dataset && at.dataset.act;
+  const keep = focusNext || (home && act ? [home.dataset.id, act] : null), caret = act === "whytext" ? [at.selectionStart, at.selectionEnd] : null;
+  const tab = at && at.classList.contains("tab") ? [...$("tabs").children].indexOf(at) : -1;
+  focusNext = null;
+  const back = () => {
+    if (tab >= 0 && !at.isConnected && $("tabs").children[tab]) $("tabs").children[tab].focus();
+    const b = keep && [...document.querySelectorAll(".row")].filter((x) => x.dataset.id === keep[0]).map((x) => x.querySelector(`[data-act="${keep[1]}"]`)).find(Boolean);
+    if (!b || b === document.activeElement) return;
+    b.focus({ preventScroll: true });
+    if (caret && keep[1] === "whytext") b.setSelectionRange(caret[0], caret[1]);
+  };
+  if (view === "map" && canMap()) { render(); setTimeout(back, 0); return; }  // the map draws its card a moment later
+  const all = visible(), items = all.slice(0, shown), have = [...$("list").querySelectorAll(".row")];
+  if (!items.length || have.length !== items.length || items.some((r, i) => have[i].dataset.id !== r.id)) render();
+  else {
+    tabCounts(); renderFilters();
+    items.forEach((r, i) => { if (have[i].dataset.sig !== sig(r)) have[i].replaceWith(card(r)); });
+    const more = $("list").querySelector(".more"); if (more) more.textContent = `Show more (${all.length - shown} left)`;
+  }
+  back();
+}
+function toast(text) {
+  const t = el("div", "toast", text); t.setAttribute("role", "status");
+  document.body.append(t); setTimeout(() => t.remove(), 5000);
+}
+
+// Who is pressing: asked once per device, then remembered. Names already in use are offered as buttons.
+// A name is a key in the database: none of the characters it forbids, 20 at most, and not a word JavaScript
+// objects already own ("constructor").
+const cleanName = (s) => { const n = s.replace(/[.$#\[\]\/\u0000-\u001f]/g, "").replace(/\s+/g, " ").trim().slice(0, 20).trim(); return n in {} ? "" : n; };
+function everyone() {
+  const names = new Set(Object.keys(shared.people || {}));
+  for (const p of Object.values(shared.picks || {})) for (const n of [...Object.keys(p.want || {}), ...Object.keys(p.issue || {})]) names.add(n);
+  return [...names].filter((n) => cleanName(n) === n).sort((a, b) => a.localeCompare(b));
+}
+function askWho(then) {
+  const d = el("dialog", "who"), names = everyone();
+  const pick = (name) => {
+    me = name; try { localStorage.setItem("fgoh-me", me); } catch {}
+    d.close(); whoami();
+    if (!has(shared.people, me)) send(`/people/${me}`, true); else changed();
+    if (then) then();
+  };
+  d.append(el("h2", null, "Who are you?"), el("p", null, "So the others can see whose pick it is. Asked once on this phone or computer."));
+  if (names.length) {
+    const list = el("div", "names");
+    for (const n of names) { const b = el("button", "chip", n); b.type = "button"; b.onclick = () => pick(n); list.append(b); }
+    d.append(list);
+  }
+  const form = el("form", "newname"), box = el("input"), go = el("button", "go", "That's me");
+  box.placeholder = names.length ? "Not listed? Your first name" : "Your first name"; box.maxLength = 20; box.setAttribute("aria-label", "Your first name"); box.autocomplete = "given-name";
+  form.onsubmit = (e) => { e.preventDefault(); const n = cleanName(box.value); if (!n) { box.focus(); return; } pick(names.find((x) => x.toLowerCase() === n.toLowerCase()) || n); };
+  form.append(box, go);
+  const no = el("button", "mini", "Cancel"); no.type = "button"; no.onclick = () => d.close();
+  d.append(form, no);
+  d.addEventListener("close", () => d.remove());
+  document.body.append(d); d.showModal();
+}
+const withMe = (then) => { if (me) then(); else askWho(then); };
+// Under the page's foot: whose picks this device saves, and a way to change it.
+function whoami() {
+  let p = $("whoami");
+  if (!p) { p = el("p", "foot"); p.id = "whoami"; $("foot").after(p); }
+  p.textContent = "";
+  if (!me) return;
+  const b = el("button", "mini", "Not you?"); b.type = "button"; b.onclick = () => askWho();
+  p.append(`On this device, wishlist picks and issues are saved as ${me}. `, b);
+}
+
+// A pick is written under the home's own id; one left under a merged home's old id is cleared with it.
+function setPick(r, kind, value) {
+  for (const pid of said(r).from) if (pid !== r.id && has((shared.picks[pid] || {})[kind], me)) send(`/picks/${pid}/${kind}/${me}`, null);
+  send(`/picks/${r.id}/${kind}/${me}`, value);
+}
+const ACT = {
+  want: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
+  issue: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>',
+};
+// The two buttons on a card's photo: a heart (wishlist) and a thumbs-down (an issue). Each is on when it is mine.
+function actions(r) {
+  const box = el("div", "acts");
+  const button = (kind, label, press) => {
+    const on = has(said(r)[kind], me), b = el("button", "act " + kind); b.type = "button"; b.dataset.act = kind;
+    b.innerHTML = ACT[kind]; b.setAttribute("aria-pressed", String(on)); b.title = label(on); b.setAttribute("aria-label", `${label(on)}: ${r.title}`);
+    b.onclick = () => withMe(() => { focusNext = [r.id, kind]; press(has(said(r)[kind], me)); }); box.append(b);
+    return b;
+  };
+  button("want", (on) => on ? "Take off the wishlist" : "Add to the wishlist", (on) => setPick(r, "want", on ? null : Date.now()));
+  const thumb = button("issue", (on) => on ? "Take back my issue" : "I have an issue with this one", (on) => {
+    if (on) { setPick(r, "issue", null); return; }
+    asking = asking === r.id ? null : r.id; draft = "";  // opens (or closes) the form under the card
+    if (asking) focusNext = [r.id, "reason"];
+    changed();
+  });
+  if (!has(said(r).issue, me)) thumb.setAttribute("aria-expanded", String(asking === r.id));
+  return box;
+}
+// Under a card that someone has picked: who wants it, and who has what issue with it. Nothing otherwise.
+function saying(r) {
+  const w = wants(r), iss = issues(r);
+  if (!w.length && !iss.length) return null;
+  const box = el("div", "say"), mine = iss.some(([n]) => n === me);
+  const line = (kind, ...kids) => { const p = el("p", "sayline " + kind); p.innerHTML = ACT[kind]; const t = el("span"); t.append(...kids); p.append(t); box.append(p); return t; };
+  const mini = (text, press) => { const b = el("button", "mini", text); b.type = "button"; b.onclick = press; return b; };
+  if (w.length) line("want", "Wanted by ", el("b", null, w.join(", ")));
+  for (const [name, what] of iss) {
+    const t = line("issue", el("b", null, name), `: ${what} `);
+    if (name === me) t.append(mini("Take back", () => { focusNext = [r.id, "issue"]; setPick(r, "issue", null); }));
+    else if (!mine) t.append(mini("Agree", () => withMe(() => { if (!has(said(r).issue, me)) { focusNext = [r.id, "issue"]; setPick(r, "issue", what); } })));
+  }
+  if (iss.length) box.append(el("p", "saynote", out(r) ? `Off Active and Standouts: ${iss.length} of us have an issue with it.`
+    : `Comes off Active if ${OUT - iss.length === 1 ? "one more of us has" : (OUT - iss.length) + " more of us have"} an issue.`));
+  return box;
+}
+// "What's the issue?": one tap on a usual reason saves it; anything else can be typed.
+function whyForm(r) {
+  const form = el("form", "why"), chips = el("div", "chips"), box = el("input", "whytext"), text = el("div", "whyrow");
+  const save = (t) => { t = t.replace(/\s+/g, " ").trim().slice(0, 120); if (!t) { box.focus(); return; } asking = null; draft = ""; focusNext = [r.id, "issue"]; setPick(r, "issue", t); };
+  for (const reason of REASONS) { const b = el("button", "chip", reason); b.type = "button"; b.onclick = () => save(reason); chips.append(b); }
+  chips.firstChild.dataset.act = "reason";  // the keyboard lands here when the form opens
+  box.placeholder = "Something else"; box.maxLength = 120; box.value = draft; box.setAttribute("aria-label", "Something else"); box.dataset.act = "whytext";
+  box.oninput = () => { draft = box.value; };
+  const ok = el("button", "go", "Save"), no = el("button", "mini", "Cancel"); no.type = "button";
+  no.onclick = () => { asking = null; draft = ""; focusNext = [r.id, "issue"]; changed(); };
+  form.onsubmit = (e) => { e.preventDefault(); save(box.value); };
+  text.append(box, ok, no);
+  form.append(el("strong", null, "What's the issue?"), chips, text);
+  return form;
+}
+
 function matches(r, anyFurnish) {
   if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
+  // The wishlist is everything any of us wants, whatever the rent and furnishing filters say (they are hidden there).
+  if (filter === "wishlist") return wants(r).length > 0;
   if (!rentOk(r) || !(anyFurnish || furnishOk(r))) return false;
-  const open = !CLOSED.includes(r.status) && r.sharers !== "no";
+  const open = !CLOSED.includes(r.status) && r.sharers !== "no" && !out(r);
   if (filter === "active") return open;
   if (filter === "standouts") return standout(r);
   if (filter === "all") return true;
@@ -119,7 +340,9 @@ function visible() {
     newest: (a, b) => (b.added_at || b.added || "").localeCompare(a.added_at || a.added || ""),
     cheapest: (a, b) => (a.rent || 9e9) - (b.rent || 9e9),
   }[sort];
-  return rows.filter((r) => matches(r)).sort(by);
+  const list = rows.filter((r) => matches(r)).sort(by);
+  // Wishlist: the homes most of us want come first.
+  return filter === "wishlist" ? list.sort((a, b) => wants(b).length - wants(a).length) : list;
 }
 
 function renderTabs() {
@@ -147,6 +370,7 @@ function renderTabs() {
 let rentBox, rentSays;
 function renderFilters() {
   const bar = $("filters");
+  bar.hidden = filter === "wishlist";
   if (!rentBox) {
     const wrap = el("label", "rent"); rentSays = el("span", "says");
     rentBox = el("input"); rentBox.type = "range"; rentBox.min = RENT.min; rentBox.max = RENT.max; rentBox.step = RENT.step;
@@ -240,7 +464,8 @@ function shortAddress(t) {
 }
 
 function card(r) {
-  const row = el("article", "row" + (CLOSED.includes(r.status) ? " dim" : ""));
+  const row = el("article", "row" + (CLOSED.includes(r.status) ? " dim" : out(r) ? " out" : ""));
+  row.dataset.id = r.id; row.dataset.sig = sig(r);
   const link = (u, cls, text) => { const a = el("a", cls, text); a.href = u; a.target = "_blank"; a.rel = "noopener"; return a; };
 
   // Open a live advert at the current price: Rightmove or OnTheMarket first (they say when a home is let).
@@ -321,6 +546,7 @@ function card(r) {
   const tags = el("div", "tags");
   if (placeholder(r)) tags.append(el("span", "tag pending", "Details pending"));
   if (STATUS[r.status]) tags.append(el("span", "tag status", STATUS[r.status]));
+  else if (out(r)) tags.append(el("span", "tag status", "Ruled out"));
   if (r.off_market) {  // "Taken down on OnTheMarket; Zoopla advert not checked yet" -> the first part, the rest in its tooltip
     const t = el("span", "tag warn", r.off_market.why.split(/[;,]/)[0]);
     t.title = `${r.off_market.why} (${day(r.off_market.checked)})`; tags.append(t);
@@ -354,8 +580,11 @@ function card(r) {
 
   const body = el("div", "body");
   body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, tags), foot);
-  row.append(shot, body);
+  row.append(shot, body, actions(r));
   if (notes) row.append(notes);
+  const say = saying(r), why = asking === r.id && whyForm(r);
+  if (say) row.append(say);
+  if (why) row.append(why);
   return row;
 }
 
@@ -392,7 +621,9 @@ function render() {
     return;
   }
   if (!items.length) {
-    const e = el("div", "empty"); e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
+    const e = el("div", "empty");
+    if (filter === "wishlist" && !query) e.append(el("strong", null, "Nothing on the wishlist yet"), "Tap the heart on a home's photo to add it.");
+    else e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
     list.append(e); return;
   }
   items.slice(0, shown).forEach((r) => list.append(card(r)));
@@ -409,10 +640,12 @@ fetch("data/listings.json", { cache: "no-cache" })
   .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
   .then((data) => {
     rows = data;
+    index(); whoami();
     const latest = rows.reduce((m, r) => (r.added > m ? r.added : m), "");
     $("foot").textContent = `${rows.length} homes tracked. Latest addition ${latest}. Rent is the advertised monthly total; per person is split four ways. Always check the listing itself.`;
     render();
   })
+  .then(() => { try { listen(); } catch {} })
   .catch(() => {
     $("list").innerHTML = '<div class="empty"><strong>Couldn\'t load the listings</strong>Reload the page to try again.</div>';
   });

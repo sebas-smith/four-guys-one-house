@@ -190,6 +190,15 @@ Read README.md first: it explains the search, the data and every script and work
   OnTheMarket link from `python scripts/search_area.py`, Create alert, and delete the old one. A Rightmove
   search of the new area (127 adverts) against the list: 8 adverts linked to homes already listed, Pevensey
   Road (was ruled out as south) and Cobbold Road brought back as relists, no home missing altogether.
+- 15 Dec: Seb asked for a wishlist and a way to get rid of homes people have issues with (reversing the
+  read-only choice of 27 Oct). He chose: one shared list with names, an issue only flags a home until a second
+  person has one too (then it leaves Active and Standouts, `OUT` in `app.js`), and storage in a Firebase Realtime
+  Database under the bot Google account (project `four-guys-one-house`, Belgium, no sign-in, open to anyone
+  with the address: "doesn't have to be crazy secure"). All in `app.js` (heart and thumbs-down on the photo, a
+  strip under picked cards, Wishlist tab, "Who are you?" once per device); see README "Wishlist and issues".
+  The rules are edited in the Firebase console (Realtime Database > Rules), signed in as the bot in Chrome
+  (`console.firebase.google.com/u/1/`). `tests/wishlist.py` checks it all against a fake database: run it after
+  touching the cards.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
@@ -208,7 +217,7 @@ the same day). Check it in the browser before saying it's done.
 
 Done 27 Oct: placeholder homes filled in from their adverts (two were duplicates, now merged);
 emailed price changes for adverts already on the list now update the home (`new_price` in
-`ingest_alerts.py`). Seb chose a read-only site: no status buttons, and the To review /
+`ingest_alerts.py`). Seb chose a read-only site (until the wishlist of 15 Dec): no status buttons, and the To review /
 Shortlist / Viewing labels and tabs were removed.
 
 ## Gotchas

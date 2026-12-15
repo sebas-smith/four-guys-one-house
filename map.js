@@ -474,6 +474,8 @@
       if (to) map.setView(to.loc, Math.max(map.getZoom(), 14.5), { animate: false });
       draw();
       if (to) select(to.id);
+      // drawn again with a home already open (a wishlist pick or an issue changed): show its card as it is now
+      else if (picked && pins.has(picked)) { const r = pins.get(picked).r; cardBox.textContent = ""; cardBox.append(opt.card(r), ways(r)); }
     },
     // Where each pin is on the page right now, [x, y]: for tests, which can't find a painted pin any other way.
     pinsOnScreen() {
