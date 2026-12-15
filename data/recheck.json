@@ -1,15 +1,5 @@
 [
  {
-  "id": "zoopla-68020927",
-  "title": "Hereward Road",
-  "rent": 4000,
-  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-14",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/68020927/"
-  ]
- },
- {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -90,28 +80,6 @@
   ]
  },
  {
-  "id": "onthemarket-20744762",
-  "title": "Mellison Road, London, SW17, SW17 9AT",
-  "rent": 5000,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-14",
-  "links": [
-   "https://www.openrent.co.uk/3108937",
-   "https://www.zoopla.co.uk/to-rent/details/74798239/"
-  ]
- },
- {
-  "id": "onthemarket-20766281",
-  "title": "Dover House Road London SW15, SW15 5AT",
-  "rent": 4950,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-14",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74780345/",
-   "https://www.hamptons.co.uk/properties/22317142/lettings/P332057"
-  ]
- },
- {
   "id": "jorgensen-turner-4183",
   "title": "12 Milfoil Street, London, W12 0RY",
   "rent": 3600,
@@ -119,26 +87,6 @@
   "since": null,
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
-  ]
- },
- {
-  "id": "onthemarket-20857187",
-  "title": "Himley Road, London, SW17, SW17 9AR",
-  "rent": 4150,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-14",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74905433/"
-  ]
- },
- {
-  "id": "onthemarket-18107237",
-  "title": "Elms Crescent, London, SW4, SW4 8QE",
-  "rent": 5000,
-  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-  "since": "2026-12-14",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/71695002/"
   ]
  }
 ]

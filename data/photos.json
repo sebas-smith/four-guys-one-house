@@ -287,6 +287,14 @@
 ],
 "read": "2026-12-08"
 },
+"https://www.onthemarket.com/details/18641821/": {
+"hashes": [
+"24c0d6a4b4ae6ece",
+"a3833b63123832b2",
+"c32337a6d4c9c91c"
+],
+"read": "2026-12-15"
+},
 "https://www.onthemarket.com/details/18863172/": {
 "hashes": [
 "c6ccd13337528c4d",
@@ -3452,6 +3460,12 @@
 "cfa7369e9c2e260e"
 ],
 "read": "2026-11-17"
+},
+"img:https://media.onthemarket.com/properties/18641821/1666144849/image-0-480x320.jpg": {
+"hashes": [
+"24c0d6a4b4ae6ece"
+],
+"read": "2026-12-15"
 },
 "img:https://media.onthemarket.com/properties/20683714/1658629778/image-0-480x320.jpg": {
 "hashes": [
