@@ -11,6 +11,7 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   Clapham (SW4), Battersea (to the river, with Battersea Park and the Power Station), Fulham,
   Hammersmith, Shepherd's Bush (all of W12, with East Acton and Old Oak), Chiswick (all of W4, with
   Bedford Park and Strand-on-the-Green).
+- The SW12 streets off King's Avenue (Copthorne Avenue, Lexton Gardens), even when the advert says Streatham Hill (15 Dec).
 - Roehampton too. Edges inside the drawn area (West Kensington/Barons Court W14) are fine, and so are
   Stockwell (SW9) and Pimlico (SW1V) homes the OpenRent radius picks up (agreed 3 Nov).
 - Excluded: Isleworth, Osterley, New Malden, Hounslow, Twickenham, Whitton, Brixton, Streatham
@@ -124,10 +125,10 @@ with headers, account links and tracking query strings removed).
 3. Create accounts on Rightmove, Zoopla, OnTheMarket and OpenRent with the bot address. Make one
    saved search each: 4+ beds, £3,000 to £5,000 pcm, to rent, "instant" email alerts.
    `python scripts/search_area.py` prints the Rightmove, Zoopla and OnTheMarket links for the drawn
-   area (saved as "SW London house v5" on Rightmove, "London (Drawn area)" on OnTheMarket and "Putney"
-   on Zoopla (alert 33699984), which names drawn searches after the `q` place; redrawn 11 Nov to add
+   area (saved as "SW London house v6" on Rightmove, "London (Drawn area)" on OnTheMarket and "Putney"
+   on Zoopla (the newest of the two there), which names drawn searches after the `q` place; redrawn 11 Nov to add
    Earls Court and drop everything south of Earlsfield bar Tooting and Balham, and 13 Dec to take in all
-   of Tooting, out to Wandsworth borough's edge; OnTheMarket's alert still has the 11 Nov shape). `stations.py` rules out
+   of Tooting, out to Wandsworth borough's edge, and 15 Dec for the SW12 streets off King's Avenue, east of Clapham South; OnTheMarket's alert still has the 11 Nov shape). `stations.py` rules out
    any home placed south of that line (`search_area.south_out`), whichever alert or sweep found it. Save Zoopla's alert
    from its list view: the map view says "0 results" for the shape though the search works. OpenRent can't draw and only
    emails daily: it has three alerts, 5 km round Wandsworth, 3 km round Wimbledon and 3 km round

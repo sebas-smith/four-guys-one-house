@@ -12,6 +12,7 @@ from urllib.parse import quote, urlencode
 # Stops short of Brentford (TW8), Acton (W3), Brixton, Gloucester Road and Wimbledon.
 # Tooting is all of it (Seb, 13 Dec): out to Wandsworth borough's edge, so Furzedown in the east and
 # Summerstown and St George's (to the Wandle) in the west are in. Colliers Wood, south-west of that, is not.
+# East of Clapham South it takes in the SW12 streets off King's Avenue (Copthorne Avenue, Lexton Gardens; Seb, 15 Dec).
 POINTS = [
     (51.4660, -0.2280), (51.4850, -0.2300), (51.4870, -0.2450), (51.4790, -0.2560),
     (51.4820, -0.2700), (51.4850, -0.2800), (51.4885, -0.2865), (51.4950, -0.2800),
@@ -20,7 +21,7 @@ POINTS = [
     (51.4965, -0.1920), (51.4935, -0.1840), (51.4850, -0.1820), (51.4800, -0.1780), (51.4815, -0.1680),
     (51.4830, -0.1550), (51.4840, -0.1430), (51.4760, -0.1370),
     (51.4700, -0.1300), (51.4630, -0.1250), (51.4520, -0.1300),
-    (51.4450, -0.1350), (51.4350, -0.1360), (51.4300, -0.1345), (51.4205, -0.1365), (51.4175, -0.1440),
+    (51.4435, -0.1300), (51.4430, -0.1345), (51.4350, -0.1360), (51.4300, -0.1345), (51.4205, -0.1365), (51.4175, -0.1440),
     (51.4200, -0.1500), (51.4150, -0.1650), (51.4160, -0.1750), (51.4225, -0.1750), (51.4240, -0.1830), (51.4265, -0.1850),
     (51.4315, -0.1850), (51.4320, -0.1930),
     (51.4400, -0.1930), (51.4400, -0.2150),

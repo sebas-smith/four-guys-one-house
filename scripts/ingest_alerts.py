@@ -73,7 +73,10 @@ EXCLUDED_AREAS = re.compile(r"isleworth|osterley|new malden|hounslow|twickenham|
 def excluded(text, *urls):
     """True when an excluded area or postcode is in the text or in a link's path ("...-mitcham-lane-sw16/3037368")."""
     paths = " ".join(re.sub(r"^https?://[^/]+|[?#].*$", "", u or "") for u in urls)
-    return bool(EXCLUDED_AREAS.search(f"{text or ''} {paths}"))
+    where = f"{text or ''} {paths}"
+    if re.search(r"\bSW12\b", where, re.I):  # agents call the SW12 streets off King's Avenue "Streatham Hill"; they're in the area
+        where = re.sub(r"streatham([\s-]+hill)?", "", where, flags=re.I)
+    return bool(EXCLUDED_AREAS.search(where))
 
 
 def decoded(value):

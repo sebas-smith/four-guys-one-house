@@ -333,6 +333,8 @@ def main():
         assert south_out(where) == out, where
         assert out or inside(*where), where
     assert inside(51.4920, -0.1934) and not inside(51.4945, -0.1829)  # Earls Court in, Gloucester Road out
+    assert inside(51.4459, -0.1341) and inside(51.4445, -0.1320)  # Copthorne Avenue and Lexton Gardens, SW12
+    assert not ia.excluded("Lexton Gardens, Streatham Hill, London SW12") and ia.excluded("Streatham Hill, London SW2")
     homes = [{"status": "new", "loc": [51.4214, -0.2064]}, {"status": "shortlist", "loc": [51.4214, -0.2064]},
              {"status": "new", "loc": [51.4275, -0.1680]}]
     assert rule_out_south(homes) == 1 and homes[0]["status"] == "no" and homes[1]["status"] == "shortlist"

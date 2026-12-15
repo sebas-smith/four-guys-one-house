@@ -201,6 +201,13 @@ Read README.md first: it explains the search, the data and every script and work
   Database > Rules), signed in as the bot in Chrome (`console.firebase.google.com/u/1/`); the editor closes
   brackets by itself, so type the rules on one line and delete what is left after the cursor.
   `tests/wishlist.py` checks it all against a fake database: run it after touching the cards.
+- 15 Dec (later): area grown a little east of Clapham South at Seb's request, to take in the SW12 streets off King's
+  Avenue (Copthorne Avenue, Parkthorne Road, Lexton Gardens, Thornton Gardens): `search_area.py` POINTS, `map.js` AREA.
+  `excluded()` no longer drops "Streatham Hill" when the advert says SW12. New alerts: Rightmove "SW London house v6",
+  a second Zoopla "Putney"; the old ones (v5, 33699984) still run and only double up. ChatGPT scope sentence updated.
+  OnTheMarket's alert is still the 11 Nov shape until Seb signs in. `zoopla-74575023` was listed as Alderbrook Road: now
+  Copthorne Avenue, with its second Rightmove advert 95110635 linked. It is the advert found on 15 Dec to use another
+  house's photos and floorplan (Wanstead Road, Bromley).
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
