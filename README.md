@@ -176,31 +176,38 @@ Standouts leave out homes with an `off_market` warning (an advert let agreed whi
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
 
-## Wishlist and issues
+## Hearts, thumbs-down and Remove
 
-Each card has a heart and a thumbs-down on its photo. The heart puts the home on the Wishlist tab with your
-name, for all four of us (most wanted first; the rent and furnishing filters don't apply there). The thumbs-down
-asks what the issue is (one tap on a usual reason, or type one) and shows it under the card with your name;
-someone else can press Agree. One issue leaves the home where it is. Once two of us have an issue (`OUT` in
-`app.js`) it leaves Active, Standouts and their map, and is marked "Ruled out" under All (and on the Wishlist if
-someone wants it); taking an issue back returns it. The first press asks "Who are you?" once per device (kept
-in the browser; "Not you?" at the foot of the page changes it).
+Each card has a heart and a thumbs-down on its photo, each with how many of us pressed it; the first names are
+on the card too (with the labels on a wide screen, along the photo's bottom edge on a phone). Every card stays
+the same height. One vote a person a home: pressing the other one switches it, pressing yours again takes it
+back. A press opens a panel under that card (one at a time; the line of names opens it too) with everyone's vote
+and comment, a box for your own comment (optional; a thumbs-down also offers the usual reasons as one-tap
+chips) and "Remove from the list".
 
-The picks are not in this repo. They live in a Firebase Realtime Database, project `four-guys-one-house`
+Votes never hide a home. The Wishlist tab is every home with a heart, most hearts first (the rent and furnishing
+filters don't apply there). "Remove from the list" asks "Remove ... for everyone?" first; a removed home leaves
+Active, Standouts, the Wishlist and the map and shows only under All, marked "Removed by Tom" with a "Put back"
+button. Votes and comments are kept through both. The first press asks "Who are you?" once per device (kept in
+the browser; "Not you?" at the foot of the page changes it).
+
+None of this is in the repo. It lives in a Firebase Realtime Database, project `four-guys-one-house`
 (Belgium), owned by the bot Google account: https://console.firebase.google.com/project/four-guys-one-house/database
 The page reads and writes it directly with no sign-in (`DB` in `app.js`), and hears other people's changes
-within a second. Anyone who has the site's address could write to it: accepted, it only holds names and picks.
+within a second. Anyone who has the site's address could write to it: Seb chose to leave it open (15 Dec), it
+only holds names, votes and comments.
 
 ```
-/v1/picks/<home id>/want/<name>    time the home was wished for (ms)
-/v1/picks/<home id>/issue/<name>   what the issue is (up to 200 characters)
-/v1/people/<name>                  true: names offered by "Who are you?"
+/v1/picks/<home id>/vote/<name>   { "up": true (heart) or false, "text": comment or "", "at": ms }
+/v1/picks/<home id>/removed       { "by": name, "at": ms }
+/v1/people/<name>                 true: names offered by "Who are you?"
 ```
 
-The database's rules allow exactly those writes and nothing else. A pick saved under a home that was later
-merged into another follows its advert to the surviving home (`index()` in `app.js`). To read everything:
+The database's rules (Realtime Database > Rules in the console) allow exactly those writes and nothing else. A
+vote saved under a home that was later merged into another follows its advert to the surviving home (`index()`
+in `app.js`). To read everything:
 `curl https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1.json`. The scripts don't
-read the picks. `python tests/wishlist.py` runs the whole flow in phone- and desktop-sized Chrome against a fake
+read it. `python tests/wishlist.py` runs the whole flow in phone- and desktop-sized Chrome against a fake
 database.
 
 ## Listing fields

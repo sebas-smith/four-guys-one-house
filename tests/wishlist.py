@@ -1,4 +1,4 @@
-"""The wishlist and issues on the site, start to finish, in a phone-sized and a desktop-sized Chrome. The shared
+"""Hearts, thumbs-down, comments and Remove on the site, start to finish, in a phone-sized and a desktop-sized Chrome. The shared
 database is faked here (nothing is written to the real one): the page's requests to it are answered from `db`.
 
     pip install playwright && playwright install chromium
@@ -57,70 +57,102 @@ async def run(p, width, height, phone):
         assert ok, f"{name}: {what}"
         print(f"ok  {name}: {what}")
 
-    active, plain = await count("Active"), await page.evaluate("document.querySelector('.row').offsetHeight")
+    active = await count("Active")
+    same = "new Set([...document.querySelectorAll('.row')].filter((r) => !r.querySelector('.why')).map((r) => r.offsetHeight)).size === 1"
+    clear = """[...document.querySelectorAll('.row')].every((r) => {
+        const a = r.querySelector('.acts').getBoundingClientRect(), t = [...r.querySelectorAll('.tag')].map((x) => x.getBoundingClientRect());
+        return t.every((x) => x.left >= a.right || x.top >= a.bottom); })"""
     check("no wishlist yet", await count("Wishlist") == 0)
-    check("every card is the same height", await page.evaluate("new Set([...document.querySelectorAll('.row')].map((r) => r.offsetHeight)).size === 1"))
-    if phone:
-        check("labels on the photo stay clear of the heart and thumb", await page.evaluate("""[...document.querySelectorAll('.row')].every((r) => {
-            const a = r.querySelector('.acts').getBoundingClientRect(), t = [...r.querySelectorAll('.tag')].map((x) => x.getBoundingClientRect());
-            return t.every((x) => x.left >= a.right || x.top >= a.bottom); })"""))
+    check("every card is the same height", await page.evaluate(same))
     check("page is not wider than the screen", await page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
     check("tabs fit their boxes", await page.evaluate("[...document.querySelectorAll('.tab')].every((t) => t.scrollWidth <= t.clientWidth + 1)"))
     ids = await page.evaluate("[...document.querySelectorAll('.row')].slice(0, 3).map((r) => r.dataset.id)")
+    row = lambda i: page.locator(f".row[data-id='{ids[i]}']")
+    who = ".votes.onpic" if phone else ".votes.inline"
 
-    # the heart asks who you are once, then saves
-    await page.locator(".row").nth(0).locator(".act.want").click()
+    # the heart asks who you are once, saves, and opens the panel for a comment
+    await row(0).locator(".act.up").click()
     await page.locator("dialog.who input").fill("Seb")
     await page.locator("dialog.who .go").click()
-    await page.wait_for_selector(".row .sayline.want")
-    check("heart saved under the name", ("PUT", f"/picks/{ids[0]}/want/Seb") in [(m, q) for m, q, _ in sent] and db["people"] == {"Seb": True})
-    check("card says who wants it", "Wanted by Seb" in await page.locator(".row").nth(0).locator(".say").inner_text())
+    await row(0).locator(".why .whytext").wait_for()
+    v = db["picks"][ids[0]]["vote"]["Seb"]
+    check("heart saved under the name", v["up"] is True and v["text"] == "" and db["people"] == {"Seb": True})
+    check("card shows the count and the name", await row(0).locator(".act.up .n").inner_text() == "1" and "Seb" in await row(0).locator(who).inner_text())
     check("wishlist tab counts it", await count("Wishlist") == 1)
     check("name remembered", await page.evaluate("localStorage.getItem('fgoh-me')") == "Seb")
+    await row(0).locator(".whytext").fill("Great garden")
+    await row(0).locator(".why .go").click()
+    await page.wait_for_function("(id) => [...document.querySelectorAll('.sayline')].some((p) => p.textContent.includes('Great garden'))", arg=ids[0])
+    check("comment saved with the heart", db["picks"][ids[0]]["vote"]["Seb"] == {"up": True, "text": "Great garden", "at": v["at"]})
 
-    # the thumb opens the reasons; one tap saves; one issue keeps the home listed
-    await page.locator(".row").nth(1).locator(".act.issue").click()
-    if SHOTS:
-        await page.locator(".row").nth(1).screenshot(path=str(SHOTS / f"form-{width}.png"))
+    # thumbs-down on another home: a reason is one tap; nothing is hidden by it
+    await row(1).locator(".act.down").click()
+    await row(1).locator(".why .chips").wait_for()
+    check("only one panel open at a time", await page.locator(".why").count() == 1)
     check("reasons come before the text box", await page.evaluate("document.querySelector('.why .chips').getBoundingClientRect().top < document.querySelector('.whytext').getBoundingClientRect().top"))
-    await page.locator(".row").nth(1).locator(".why .chip", has_text="Too small").click()
-    await page.wait_for_selector(".row .sayline.issue")
-    check("issue saved", db["picks"][ids[1]]["issue"] == {"Seb": "Too small"})
-    check("one issue keeps it on Active", await count("Active") == active)
     if SHOTS:
-        await page.screenshot(path=str(SHOTS / f"wishlist-{width}.png"))
+        await row(1).screenshot(path=str(SHOTS / f"panel-{width}.png"))
+    await row(1).locator(".why .chip", has_text="Too small").click()
+    await page.wait_for_function("[...document.querySelectorAll('.sayline')].some((p) => p.textContent.includes('Too small'))")
+    check("thumbs-down saved with its reason", db["picks"][ids[1]]["vote"]["Seb"]["up"] is False and db["picks"][ids[1]]["vote"]["Seb"]["text"] == "Too small")
+    await row(1).locator(".shut").click()
 
-    # a typed reason on another home
-    await page.locator(".row").nth(2).locator(".act.issue").click()
-    await page.locator(".row").nth(2).locator(".whytext").fill("Next to a railway line")
-    await page.locator(".row").nth(2).locator(".why .go").click()
-    check("typed issue saved", db["picks"][ids[2]]["issue"] == {"Seb": "Next to a railway line"})
-
-    # someone else agrees (arrives from the database): the home leaves Active and is marked under All
-    put(db, f"/picks/{ids[1]}/issue/Tom", "Too small")
+    # the others vote too (arrives from the database): three thumbs-down still hide nothing
+    for n, (who_, up, text) in enumerate([("Tom", False, "Kitchen is tiny"), ("Alexander", False, ""), ("Jo", True, "I like it")]):
+        put(db, f"/picks/{ids[1]}/vote/{who_}", {"up": up, "text": text, "at": 2000000000000 + n})
+    put(db, f"/picks/{ids[0]}/vote/Tom", {"up": True, "text": "", "at": 2000000000000})
     await page.evaluate("reload()")
+    await page.wait_for_function("(id) => { const n = document.querySelector(`.row[data-id='${id}'] .act.down .n`); return n && n.textContent === '3'; }", arg=ids[1])
+    check("thumbs-down never hide a home", await count("Active") == active and await row(1).count() == 1)
+    check("a home with a heart is on the wishlist", await count("Wishlist") == 2)
+    check("cards are still all the same height", await page.evaluate(same))
+    check("page is still not wider than the screen", await page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
+    if phone:
+        check("labels on the photo stay clear of the heart and thumb", await page.evaluate(clear))
+    if SHOTS:
+        await page.evaluate("scrollTo(0, document.querySelector('.row').offsetTop - 8)")
+        await page.screenshot(path=str(SHOTS / f"cards-{width}.png"))
+
+    # the line of names opens the comments
+    await row(1).locator(who).click()
+    said = await row(1).locator(".why .say").inner_text()
+    check("panel lists everyone and their comments", all(x in said for x in ("Seb: Too small", "Tom: Kitchen is tiny", "Alexander", "Jo: I like it")))
+
+    # switching my vote, and taking it back
+    await row(1).locator(".act.up").click()
+    await page.wait_for_function("(id) => document.querySelector(`.row[data-id='${id}'] .act.up`).getAttribute('aria-pressed') === 'true'", arg=ids[1])
+    check("pressing the heart switches my vote", db["picks"][ids[1]]["vote"]["Seb"]["up"] is True and await row(1).locator(".act.down .n").inner_text() == "2")
+    await row(1).locator(".act.up").click()
+    await page.wait_for_function("(id) => document.querySelector(`.row[data-id='${id}'] .act.up`).getAttribute('aria-pressed') === 'false'", arg=ids[1])
+    check("pressing it again takes it back", "Seb" not in db["picks"][ids[1]]["vote"])
+
+    # Remove asks first; Cancel changes nothing; Remove takes it off Active and the Wishlist but keeps the votes
+    await row(1).locator(who).click()
+    await row(1).locator(".why .mini.danger").click()
+    await page.locator("dialog.who .go.plain").click()
+    check("Cancel removes nothing", "removed" not in db["picks"][ids[1]] and await count("Active") == active)
+    await row(1).locator(".why .mini.danger").click()
+    if SHOTS:
+        await page.screenshot(path=str(SHOTS / f"remove-{width}.png"))
+    await page.locator("dialog.who .go.danger").click()
     await page.wait_for_function("(n) => +[...document.querySelectorAll('.tab')].find((b) => b.firstChild.textContent === 'Active').querySelector('.n').textContent === n", arg=active - 1)
-    check("two issues take it off Active", ids[1] not in await page.evaluate("[...document.querySelectorAll('.row')].map((r) => r.dataset.id)"))
+    check("removed home leaves Active and the Wishlist", db["picks"][ids[1]]["removed"]["by"] == "Seb" and await row(1).count() == 0 and await count("Wishlist") == 1)
     await page.locator(".tab", has_text="All").click()
     await page.locator("#search").fill(await page.evaluate("(id) => rows.find((r) => r.id === id).title", ids[1]))
-    card = page.locator(f".row[data-id='{ids[1]}']")
-    check("still under All, marked Ruled out", "RULED OUT" in (await card.locator(".tags").inner_text()).upper())
+    check("under All, marked Removed by Seb", "REMOVED BY SEB" in (await row(1).locator(".tags").inner_text()).upper())
     if SHOTS:
-        await card.screenshot(path=str(SHOTS / f"out-{width}.png"))
+        await row(1).screenshot(path=str(SHOTS / f"removed-{width}.png"))
     if phone:
-        check("Take back is big enough to tap", await card.locator(".mini").first.evaluate("(b) => { const r = b.getBoundingClientRect(), a = getComputedStyle(b, '::after'); return r.height - parseFloat(a.top) - parseFloat(a.bottom) >= 32; }"))
-    await card.locator(".mini", has_text="Take back").click()
+        check("Put back is big enough to tap", await row(1).locator(".tag.back").evaluate("(b) => { const r = b.getBoundingClientRect(), a = getComputedStyle(b, '::after'); return r.height - parseFloat(a.top) - parseFloat(a.bottom) >= 32; }"))
+    await row(1).locator(".tag.back").click()
     await page.locator("#search").fill("")
-    check("taking an issue back returns it to Active", await count("Active") == active)
+    check("Put back returns it, votes and comments kept", "removed" not in db["picks"][ids[1]] and await count("Active") == active and db["picks"][ids[1]]["vote"]["Tom"]["text"] == "Kitchen is tiny")
 
-    # the wishlist tab, and un-wishing
+    # the wishlist tab: most hearts first, filters hidden
     await page.locator(".tab", has_text="Wishlist").click()
-    check("wishlist shows the home, filters hidden", await page.evaluate("[...document.querySelectorAll('.row')].map((r) => r.dataset.id)") == [ids[0]] and await page.locator("#filters").is_hidden())
+    check("wishlist: most hearts first, filters hidden", await page.evaluate("[...document.querySelectorAll('.row')].map((r) => r.dataset.id)") == [ids[0], ids[1]] and await page.locator("#filters").is_hidden())
     if SHOTS:
         await page.screenshot(path=str(SHOTS / f"wishlist-tab-{width}.png"))
-    await page.locator(".row .act.want").click()
-    await page.wait_for_selector(".empty")
-    check("un-wishing empties it", "want" not in db["picks"].get(ids[0], {}) and await count("Wishlist") == 0)
 
     # the map shows the picked home's card with the same buttons
     await page.locator(".tab", has_text="Active").click()
@@ -128,11 +160,10 @@ async def run(p, width, height, phone):
     await page.wait_for_function("window.HouseMap.pinsOnScreen().length > 0", timeout=30000)
     x, y = (await page.evaluate("window.HouseMap.pinsOnScreen()"))[0]
     await page.mouse.click(x, y)
-    await page.wait_for_selector(".mapcard .row .act.want")
-    await page.locator(".mapcard .row .act.want").click()
-    await page.wait_for_selector(".mapcard .row .sayline.want")
-    check("heart works on the map's card", True)
-    check("unpicked cards kept their height", plain == await page.evaluate("(h) => { const r = [...document.querySelectorAll('.row')].find((r) => !r.querySelector('.say')); return r ? r.offsetHeight : h; }", plain))
+    await page.wait_for_selector(".mapcard .row .act.up")
+    await page.locator(".mapcard .row .act.down").click()
+    await page.wait_for_selector(".mapcard .row .why .chips")
+    check("thumbs-down works on the map's card", True)
     check("no script errors", not errors)
     await b.close()
 

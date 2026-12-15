@@ -190,15 +190,17 @@ Read README.md first: it explains the search, the data and every script and work
   OnTheMarket link from `python scripts/search_area.py`, Create alert, and delete the old one. A Rightmove
   search of the new area (127 adverts) against the list: 8 adverts linked to homes already listed, Pevensey
   Road (was ruled out as south) and Cobbold Road brought back as relists, no home missing altogether.
-- 15 Dec: Seb asked for a wishlist and a way to get rid of homes people have issues with (reversing the
-  read-only choice of 27 Oct). He chose: one shared list with names, an issue only flags a home until a second
-  person has one too (then it leaves Active and Standouts, `OUT` in `app.js`), and storage in a Firebase Realtime
-  Database under the bot Google account (project `four-guys-one-house`, Belgium, no sign-in, open to anyone
-  with the address: "doesn't have to be crazy secure"). All in `app.js` (heart and thumbs-down on the photo, a
-  strip under picked cards, Wishlist tab, "Who are you?" once per device); see README "Wishlist and issues".
-  The rules are edited in the Firebase console (Realtime Database > Rules), signed in as the bot in Chrome
-  (`console.firebase.google.com/u/1/`). `tests/wishlist.py` checks it all against a fake database: run it after
-  touching the cards.
+- 15 Dec: Seb asked for a wishlist and a way to deal with homes people have issues with (reversing the
+  read-only choice of 27 Oct). After trying a first version the same day he chose: a heart or a thumbs-down
+  each (one vote a person a home) with an optional comment; votes never hide a home; a separate "Remove from the
+  list" that asks first, after which the home shows only under All with "Put back" (votes and comments kept);
+  counts on the buttons and first names on the card; every card the same height (details open in a panel on a
+  press). Storage: a Firebase Realtime Database under the bot Google account (project `four-guys-one-house`,
+  Belgium, no sign-in). Seb was offered a secret link to close it to outsiders and said leave it open. All in
+  `app.js`; see README "Hearts, thumbs-down and Remove". The rules are edited in the Firebase console (Realtime
+  Database > Rules), signed in as the bot in Chrome (`console.firebase.google.com/u/1/`); the editor closes
+  brackets by itself, so type the rules on one line and delete what is left after the cursor.
+  `tests/wishlist.py` checks it all against a fake database: run it after touching the cards.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
