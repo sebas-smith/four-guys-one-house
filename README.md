@@ -128,7 +128,7 @@ with headers, account links and tracking query strings removed).
    area (saved as "SW London house v6" on Rightmove, "London (Drawn area)" on OnTheMarket and "Putney"
    on Zoopla (the newest of the two there), which names drawn searches after the `q` place; redrawn 11 Nov to add
    Earls Court and drop everything south of Earlsfield bar Tooting and Balham, and 13 Dec to take in all
-   of Tooting, out to Wandsworth borough's edge, and 15 Dec for the SW12 streets off King's Avenue, east of Clapham South; OnTheMarket's alert still has the 11 Nov shape). `stations.py` rules out
+   of Tooting, out to Wandsworth borough's edge, and 15 Dec for the SW12 streets off King's Avenue, east of Clapham South). `stations.py` rules out
    any home placed south of that line (`search_area.south_out`), whichever alert or sweep found it. Save Zoopla's alert
    from its list view: the map view says "0 results" for the shape though the search works. OpenRent can't draw and only
    emails daily: it has three alerts, 5 km round Wandsworth, 3 km round Wimbledon and 3 km round
