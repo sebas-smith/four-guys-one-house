@@ -46076,5 +46076,81 @@
    "walk": 4
   },
   "ruled_out": "south of Earlsfield"
+ },
+ {
+  "id": "onthemarket-18641821",
+  "title": "London W12",
+  "area": "W12",
+  "rent": 3850,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-04",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/18641821/",
+  "links": [
+   "https://www.onthemarket.com/details/18641821/"
+  ],
+  "source": "alert",
+  "added": "2026-12-15",
+  "added_at": "2026-12-15T17:00Z",
+  "notes": [
+   "From an email on 2026-12-15: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-15",
+    3850,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/18641821/1666144849/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/18641821/1666144849/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.5036796,
+   -0.2251642
+  ],
+  "station": {
+   "name": "Goldhawk Road",
+   "kind": "Tube",
+   "walk": 4
+  },
+  "commute": {
+   "lcp": 32,
+   "tritax": 36,
+   "q5": 45,
+   "wentworth": 40
+  },
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 28,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    30,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "tritax": [
+    33,
+    "Shepherd's Bush (Central Line)",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "High Street Kensington Station",
+    14,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 48
+  }
  }
 ]
