@@ -45876,7 +45876,8 @@
   "url": "https://www.rightmove.co.uk/properties/96418173",
   "links": [
    "https://www.rightmove.co.uk/properties/96418173",
-   "https://www.onthemarket.com/details/20959014/"
+   "https://www.onthemarket.com/details/20959014/",
+   "https://www.openrent.co.uk/3146731"
   ],
   "source": "alert",
   "added": "2026-12-12",
@@ -45894,11 +45895,17 @@
     "2026-12-15",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-15",
+    4500,
+    "openrent"
    ]
   ],
   "photos_seen": [
    "https://media.rightmove.co.uk/property-photo/629dff698/96418173/629dff69835917b81348e68fb52e0d45.jpeg",
-   "https://media.onthemarket.com/properties/20959014/1665943776/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20959014/1665943776/image-0-480x320.jpg",
+   "https://imagescdn.openrent.co.uk/listings/3146731/o_1k9sqhakupve5j86abl8l4030.JPG"
   ],
   "photo": "https://media.rightmove.co.uk/property-photo/629dff698/96418173/629dff69835917b81348e68fb52e0d45.jpeg",
   "furnished": "furnished",
