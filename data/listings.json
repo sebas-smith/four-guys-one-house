@@ -20210,7 +20210,8 @@
    "https://www.hamptons.co.uk/properties/21903523/lettings/P321304",
    "https://www.onthemarket.com/details/19589191/",
    "https://www.onthemarket.com/details/20958918/",
-   "https://www.rightmove.co.uk/properties/96480729"
+   "https://www.rightmove.co.uk/properties/96480729",
+   "https://www.zoopla.co.uk/to-rent/details/74992737/"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -20239,6 +20240,11 @@
     "2026-12-15",
     4750,
     "rightmove"
+   ],
+   [
+    "2026-12-16",
+    4750,
+    "zoopla"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -20251,7 +20257,8 @@
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/20958918/1665941948/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/property-photo/c82a97576/96480729/c82a97576e0d117e28d57b1d8f4d8384.jpeg"
+   "https://media.rightmove.co.uk/property-photo/c82a97576/96480729/c82a97576e0d117e28d57b1d8f4d8384.jpeg",
+   "https://lid.zoocdn.com/645/430/5199afc0f224201fbf1ade6363d2231f94e1ab15.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20958918/1665941948/image-0-480x320.jpg",
   "furnished": "unfurnished"
@@ -41779,7 +41786,8 @@
    "https://www.onthemarket.com/details/20818144/",
    "https://www.rightmove.co.uk/properties/95844474",
    "https://www.zoopla.co.uk/to-rent/details/74849579/",
-   "https://www.onthemarket.com/details/20967516/"
+   "https://www.onthemarket.com/details/20967516/",
+   "https://www.zoopla.co.uk/to-rent/details/75000427/"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -41790,7 +41798,9 @@
    "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11).",
    "Price cut on Rightmove: £4,850 to £4,750 (2026-12-11).",
    "From an email on 2026-12-16: New properties in London (drawn area)",
-   "Same house as onthemarket-20967516: same street, beds and rent (another agent's or a relisted advert); merged (16 Dec)."
+   "Same house as onthemarket-20967516: same street, beds and rent (another agent's or a relisted advert); merged (16 Dec).",
+   "From an email on 2026-12-16: New listings: 21 new properties to rent in Putney",
+   "Same house as zoopla-75000427: by its photos; merged (16 Dec)."
   ],
   "prices": [
    [
@@ -41817,6 +41827,11 @@
     "2026-12-16",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-16",
+    4750,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -45939,7 +45954,8 @@
   "links": [
    "https://www.rightmove.co.uk/properties/96418173",
    "https://www.onthemarket.com/details/20959014/",
-   "https://www.openrent.co.uk/3146731"
+   "https://www.openrent.co.uk/3146731",
+   "https://www.zoopla.co.uk/to-rent/details/74992886/"
   ],
   "source": "alert",
   "added": "2026-12-12",
@@ -45962,12 +45978,18 @@
     "2026-12-15",
     4500,
     "openrent"
+   ],
+   [
+    "2026-12-16",
+    4500,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.rightmove.co.uk/property-photo/629dff698/96418173/629dff69835917b81348e68fb52e0d45.jpeg",
    "https://media.onthemarket.com/properties/20959014/1665943776/image-0-480x320.jpg",
-   "https://imagescdn.openrent.co.uk/listings/3146731/o_1k9sqhakupve5j86abl8l4030.JPG"
+   "https://imagescdn.openrent.co.uk/listings/3146731/o_1k9sqhakupve5j86abl8l4030.JPG",
+   "https://lid.zoocdn.com/645/430/fc1d7ab1db3576bb92b42388640857349903026d.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/property-photo/629dff698/96418173/629dff69835917b81348e68fb52e0d45.jpeg",
   "furnished": "either",
@@ -46063,7 +46085,8 @@
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/7039314b39207a90a378e8079aaa359de11a73c2.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg",
   "furnished": "part",
@@ -46148,29 +46171,37 @@
  },
  {
   "id": "onthemarket-18641821",
-  "title": "London W12",
+  "title": "Pennard Road, London W12, W12 8DS",
   "area": "W12",
   "rent": 3850,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "2027-01-04",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/18641821/",
   "links": [
-   "https://www.onthemarket.com/details/18641821/"
+   "https://www.onthemarket.com/details/18641821/",
+   "https://www.zoopla.co.uk/to-rent/details/72339592/"
   ],
   "source": "alert",
   "added": "2026-12-15",
   "added_at": "2026-12-15T17:00Z",
   "notes": [
-   "From an email on 2026-12-15: New properties in London (drawn area)"
+   "From an email on 2026-12-15: New properties in London (drawn area)",
+   "Found by ChatGPT sweep (live).",
+   "Same house as zoopla-72339592: by its photos; merged (16 Dec)."
   ],
   "prices": [
    [
     "2026-12-15",
     3850,
     "onthemarket"
+   ],
+   [
+    "2026-12-15",
+    3850,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -46258,7 +46289,8 @@
    ]
   ],
   "photos_seen": [
-   "https://media.rightmove.co.uk/property-photo/b2b4eec20/96498432/b2b4eec208b9f8d5428edb280a589562.jpeg"
+   "https://media.rightmove.co.uk/property-photo/b2b4eec20/96498432/b2b4eec208b9f8d5428edb280a589562.jpeg",
+   "https://lid.zoocdn.com/645/430/08f59ce10a7dd08d5111bbd2cb11fd59b2717719.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/property-photo/b2b4eec20/96498432/b2b4eec208b9f8d5428edb280a589562.jpeg",
   "furnished": "unfurnished",
@@ -46308,76 +46340,73 @@
   "checked": "2026-12-16"
  },
  {
-  "id": "zoopla-72339592",
-  "title": "Pennard Road, London W12, W12 8DS",
-  "area": "Shepherd's Bush",
-  "rent": 3850,
+  "id": "zoopla-74444730",
+  "title": "Waldeck Road, Strand On The Green W4",
+  "area": "W4",
+  "rent": 4000,
   "beds": 4,
-  "baths": 2,
-  "available": "2027-01-04",
-  "sharers": "ok",
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
   "status": "new",
-  "url": "https://www.zoopla.co.uk/to-rent/details/72339592/",
+  "url": "https://www.zoopla.co.uk/to-rent/details/74444730/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/72339592/"
+   "https://www.zoopla.co.uk/to-rent/details/74444730/"
   ],
-  "source": "sweep",
-  "added": "2026-12-15",
-  "added_at": "2026-12-15T18:05Z",
-  "checked": "2026-12-15",
+  "source": "alert",
+  "added": "2026-12-16",
+  "added_at": "2026-12-16T14:09Z",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "From an email on 2026-12-16: Price reduced: 6 properties to rent in Putney"
   ],
-  "furnished": "furnished",
   "prices": [
    [
-    "2026-12-15",
-    3850,
+    "2026-12-16",
+    4000,
     "zoopla"
    ]
   ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg",
   "loc": [
-   51.5028529,
-   -0.2249635
+   51.4881843,
+   -0.2830464
   ],
   "station": {
-   "name": "Goldhawk Road",
-   "kind": "Tube",
-   "walk": 3
+   "name": "Kew Bridge",
+   "kind": "Rail",
+   "walk": 7
   },
   "commute": {
-   "lcp": 31,
-   "tritax": 35,
-   "q5": 45,
-   "wentworth": 39
+   "lcp": 60,
+   "tritax": 58,
+   "q5": 55,
+   "wentworth": 31
   },
   "commute_cycle": {
-   "lcp": 23,
-   "tritax": 27,
-   "q5": 29
+   "lcp": 42,
+   "tritax": 42,
+   "q5": 44
   },
   "commute_lime": {
-   "lcp": [
-    28,
-    "Shepherd's Bush (Central Line)",
-    3,
-    "Tube"
-   ],
+   "lcp": null,
    "tritax": [
-    31,
-    "Shepherd's Bush (Central Line)",
-    3,
+    52,
+    "Acton Town",
+    11,
     "Tube"
    ],
    "q5": [
-    38,
-    "High Street Kensington Station",
-    11,
+    52,
+    "Turnham Green",
+    12,
     "Tube"
    ]
   },
   "commute_traffic": {
-   "wentworth": 47
+   "wentworth": 38
   }
  }
 ]
