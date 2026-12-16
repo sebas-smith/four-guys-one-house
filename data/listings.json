@@ -7448,7 +7448,8 @@
   "notes": [
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-10-04.",
    "From an email on 2026-11-10: fourguys, we've found you 4 properties in SW London house v3",
-   "Same house as rightmove-95305434 by its photos; merged (10 Nov)."
+   "Same house as rightmove-95305434 by its photos; merged (10 Nov).",
+   "Price cut on Rightmove: £4,298 to £3,900 (2026-12-16)."
   ],
   "checked": "2026-12-16",
   "station": {
@@ -7470,6 +7471,11 @@
    [
     "2026-12-04",
     4298,
+    "rightmove"
+   ],
+   [
+    "2026-12-16",
+    3900,
     "rightmove"
    ]
   ],
@@ -7507,7 +7513,10 @@
   },
   "commute_traffic": {
    "wentworth": 58
-  }
+  },
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/7c36b4fca/95305434/7c36b4fca2bc62b08d06c9b57954b09c_max_296x197.jpeg"
+  ]
  },
  {
   "id": "openrent-3054795",
@@ -17934,7 +17943,7 @@
   "id": "openrent-2991842",
   "title": "Lampeter Square",
   "area": "Hammersmith",
-  "rent": 3500,
+  "rent": 3350,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -17957,7 +17966,8 @@
    "Price changed from £3,600 to £3,500 (2026-10-25).",
    "Live on OnTheMarket and Zoopla; no reason recorded for ruling it out (31 Oct).",
    "Taken down on OnTheMarket; OpenRent advert not checked yet (14 Nov).",
-   "ChatGPT sweep says live: still available (2026-11-15)."
+   "ChatGPT sweep says live: still available (2026-11-15).",
+   "Price cut on Rightmove: £3,500 to £3,350 (2026-12-16)."
   ],
   "station": {
    "name": "Barons Court",
@@ -17989,6 +17999,11 @@
     "2026-11-15",
     3500,
     "rightmove"
+   ],
+   [
+    "2026-12-16",
+    3350,
+    "rightmove"
    ]
   ],
   "checked": "2026-12-16",
@@ -18010,7 +18025,8 @@
    "https://media.onthemarket.com/properties/20759595/1658758424/image-0-480x320.jpg",
    "https://imagescdn.openrent.co.uk/listings/3110909/o_1k7ctbnimmm71kaag6g1rka1teoa.JPG",
    "https://media.rightmove.co.uk/property-photo/9aefa2a0a/95488416/9aefa2a0a7b8cfc2b2e820b907972e72.jpeg",
-   "https://media.onthemarket.com/properties/20759595/1659386706/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20759595/1659386706/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9aefa2a0a/95488416/9aefa2a0a7b8cfc2b2e820b907972e72_max_296x197.jpeg"
   ],
   "not_same": [
    "onthemarket-20776881",
@@ -41153,7 +41169,7 @@
   "id": "onthemarket-20795803",
   "title": "Crusoe Road, Mitcham CR4",
   "area": "CR4",
-  "rent": 3200,
+  "rent": 3040,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -41169,7 +41185,9 @@
   "added": "2026-11-20",
   "added_at": "2026-11-20T17:07Z",
   "notes": [
-   "From an email on 2026-11-20: New properties in London (drawn area)"
+   "From an email on 2026-11-20: New properties in London (drawn area)",
+   "Price cut on Onthemarket: £3,200 to £3,040 (2026-12-16).",
+   "Price cut on Rightmove: £3,200 to £3,040 (2026-12-16)."
   ],
   "prices": [
    [
@@ -41185,6 +41203,16 @@
    [
     "2026-11-20",
     3200,
+    "rightmove"
+   ],
+   [
+    "2026-12-16",
+    3040,
+    "onthemarket"
+   ],
+   [
+    "2026-12-16",
+    3040,
     "rightmove"
    ]
   ],
@@ -41787,7 +41815,8 @@
    "https://www.rightmove.co.uk/properties/95844474",
    "https://www.zoopla.co.uk/to-rent/details/74849579/",
    "https://www.onthemarket.com/details/20967516/",
-   "https://www.zoopla.co.uk/to-rent/details/75000427/"
+   "https://www.zoopla.co.uk/to-rent/details/75000427/",
+   "https://www.rightmove.co.uk/properties/96514602"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -41800,7 +41829,9 @@
    "From an email on 2026-12-16: New properties in London (drawn area)",
    "Same house as onthemarket-20967516: same street, beds and rent (another agent's or a relisted advert); merged (16 Dec).",
    "From an email on 2026-12-16: New listings: 21 new properties to rent in Putney",
-   "Same house as zoopla-75000427: by its photos; merged (16 Dec)."
+   "Same house as zoopla-75000427: by its photos; merged (16 Dec).",
+   "From an email on 2026-12-16: fourguys, we've found you 6 properties in SW London house v6",
+   "Same house as rightmove-96514602: by its photos; merged (16 Dec)."
   ],
   "prices": [
    [
@@ -41832,6 +41863,11 @@
     "2026-12-16",
     4750,
     "zoopla"
+   ],
+   [
+    "2026-12-16",
+    4750,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -46351,7 +46387,8 @@
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/74444730/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74444730/"
+   "https://www.zoopla.co.uk/to-rent/details/74444730/",
+   "https://www.rightmove.co.uk/properties/96512622"
   ],
   "source": "alert",
   "added": "2026-12-16",
@@ -46364,10 +46401,16 @@
     "2026-12-16",
     4000,
     "zoopla"
+   ],
+   [
+    "2026-12-16",
+    4000,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg"
+   "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/7d4880f45/96512622/7d4880f4575265b5b5106bc284ca220a_max_296x197.jpeg"
   ],
   "photo": "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg",
   "loc": [
