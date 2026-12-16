@@ -17967,7 +17967,8 @@
    "Live on OnTheMarket and Zoopla; no reason recorded for ruling it out (31 Oct).",
    "Taken down on OnTheMarket; OpenRent advert not checked yet (14 Nov).",
    "ChatGPT sweep says live: still available (2026-11-15).",
-   "Price cut on Rightmove: £3,500 to £3,350 (2026-12-16)."
+   "Price cut on Rightmove: £3,500 to £3,350 (2026-12-16).",
+   "Price cut on Onthemarket: £3,500 to £3,350 (2026-12-16)."
   ],
   "station": {
    "name": "Barons Court",
@@ -18004,6 +18005,11 @@
     "2026-12-16",
     3350,
     "rightmove"
+   ],
+   [
+    "2026-12-16",
+    3350,
+    "onthemarket"
    ]
   ],
   "checked": "2026-12-16",
@@ -46450,6 +46456,77 @@
   },
   "commute_traffic": {
    "wentworth": 38
+  }
+ },
+ {
+  "id": "onthemarket-20971417",
+  "title": "Geraldine Road, London, SW18",
+  "area": "SW18",
+  "rent": 4675,
+  "beds": 4,
+  "baths": null,
+  "available": "2026-12-27",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20971417/",
+  "links": [
+   "https://www.onthemarket.com/details/20971417/"
+  ],
+  "source": "alert",
+  "added": "2026-12-16",
+  "added_at": "2026-12-16T15:48Z",
+  "notes": [
+   "From an email on 2026-12-16: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-16",
+    4675,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20971417/1666419944/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20971417/1666419944/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.455741,
+   -0.184065
+  ],
+  "station": {
+   "name": "Wandsworth Town",
+   "kind": "Rail",
+   "walk": 11
+  },
+  "commute": {
+   "lcp": 50,
+   "tritax": 49,
+   "q5": 39,
+   "wentworth": 47
+  },
+  "commute_cycle": {
+   "lcp": 37,
+   "tritax": 35,
+   "q5": 28
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": [
+    46,
+    "Clapham Junction Station",
+    9,
+    "train and Tube"
+   ],
+   "q5": [
+    34,
+    "Clapham Junction Station",
+    9,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 62
   }
  }
 ]
