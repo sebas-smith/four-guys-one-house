@@ -41778,7 +41778,8 @@
   "links": [
    "https://www.onthemarket.com/details/20818144/",
    "https://www.rightmove.co.uk/properties/95844474",
-   "https://www.zoopla.co.uk/to-rent/details/74849579/"
+   "https://www.zoopla.co.uk/to-rent/details/74849579/",
+   "https://www.onthemarket.com/details/20967516/"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -41787,7 +41788,9 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11).",
-   "Price cut on Rightmove: £4,850 to £4,750 (2026-12-11)."
+   "Price cut on Rightmove: £4,850 to £4,750 (2026-12-11).",
+   "From an email on 2026-12-16: New properties in London (drawn area)",
+   "Same house as onthemarket-20967516: same street, beds and rent (another agent's or a relisted advert); merged (16 Dec)."
   ],
   "prices": [
    [
@@ -41809,6 +41812,11 @@
     "2026-12-11",
     4750,
     "rightmove"
+   ],
+   [
+    "2026-12-16",
+    4750,
+    "onthemarket"
    ]
   ],
   "loc": [
