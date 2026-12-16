@@ -82,16 +82,6 @@
   ]
  },
  {
-  "id": "rightmove-94042167",
-  "title": "Yelverton Road, Battersea",
-  "rent": 3050,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-16",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74447349/"
-  ]
- },
- {
   "id": "rightmove-95327973",
   "title": "Tooting Bec, London, SW17, SW17 7NE",
   "rent": 4750,
@@ -99,37 +89,6 @@
   "since": null,
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74735584/"
-  ]
- },
- {
-  "id": "rightmove-95640420",
-  "title": "Garratt Lane, SW18",
-  "rent": 4500,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-16",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74805814/"
-  ]
- },
- {
-  "id": "jorgensen-turner-4183",
-  "title": "12 Milfoil Street, London, W12 0RY",
-  "rent": 3600,
-  "why": "Taken down on OnTheMarket; only the sweep can read jorgensenturner",
-  "since": null,
-  "links": [
-   "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
-  ]
- },
- {
-  "id": "onthemarket-18107237",
-  "title": "Elms Crescent, London, SW4, SW4 8QE",
-  "rent": 5000,
-  "why": "Let agreed on OnTheMarket; only the sweep can read Zoopla",
-  "since": null,
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/71695002/",
-   "https://www.stirlingackroyd.com/property-to-rent/london/elms-crescent-london-sw4-8qe/"
   ]
  }
 ]

@@ -13487,7 +13487,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-15",
+  "sweep_live": "2026-12-16",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -14778,7 +14778,7 @@
    "Marked gone: advert shows let agreed (2026-10-18).",
    "Let agreed on Zoopla (25 Oct)."
   ],
-  "checked": "2026-11-24",
+  "checked": "2026-12-16",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -19069,7 +19069,7 @@
   "beds": 5,
   "baths": 2,
   "available": "Now",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/73897773/",
   "links": [
@@ -19309,7 +19309,7 @@
    "https://www.rightmove.co.uk/properties/94297608"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-15",
+  "sweep_live": "2026-12-16",
   "not_same": [
    "onthemarket-20793864"
   ],
@@ -22444,7 +22444,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23130,7 +23130,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23490,7 +23490,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24252,7 +24252,8 @@
   ],
   "down": [
    "https://www.onthemarket.com/details/20033441/"
-  ]
+  ],
+  "furnished": "part"
  },
  {
   "id": "zoopla-34024705",
@@ -24270,7 +24271,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24393,7 +24394,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28159,7 +28160,7 @@
   "rent": 4750,
   "beds": 5,
   "baths": 2,
-  "available": "Now",
+  "available": "2026-12-10",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/94028034",
@@ -29019,7 +29020,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -29960,7 +29961,7 @@
   "commute_traffic": {
    "wentworth": 40
   },
-  "sweep_live": "2026-12-15",
+  "sweep_live": "2026-12-16",
   "recheck": "Let agreed on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -32086,7 +32087,7 @@
    "https://www.onthemarket.com/details/20757113/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-15",
+  "sweep_live": "2026-12-16",
   "commute_cycle": {
    "tritax": 37,
    "q5": 32,
@@ -33271,8 +33272,8 @@
   "beds": 4,
   "baths": 2,
   "available": "",
-  "sharers": "unknown",
-  "status": "new",
+  "sharers": "ok",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/94042167",
   "links": [
    "https://www.rightmove.co.uk/properties/94042167",
@@ -33284,7 +33285,9 @@
   "notes": [
    "Added 2026-10-31 from a search of the whole area: on Rightmove since 2026-10-07.",
    "Price cut: £3,450 to £3,050 on the live adverts (18 Nov).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (16 Dec)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (16 Dec).",
+   "ChatGPT sweep says removed (2026-12-16).",
+   "Advert taken down on Rightmove (16 Dec)."
   ],
   "prices": [
    [
@@ -33349,11 +33352,9 @@
   "down": [
    "https://www.rightmove.co.uk/properties/94042167"
   ],
-  "unconfirmed": "2026-12-16",
   "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-16",
-   "unconfirmed": true
+   "why": "Advert taken down on Rightmove",
+   "checked": "2026-12-16"
   }
  },
  {
@@ -34284,7 +34285,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -35929,7 +35930,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37031,7 +37032,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-15",
+  "sweep_live": "2026-12-16",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -37982,7 +37983,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -38973,7 +38974,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -39819,7 +39820,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -40055,7 +40056,7 @@
   "baths": null,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95640420",
   "links": [
    "https://www.rightmove.co.uk/properties/95640420",
@@ -40067,7 +40068,9 @@
   "added_at": "2026-11-19T10:51Z",
   "notes": [
    "From an email on 2026-11-19: fourguys, we've found you 1 property in SW London house v4",
-   "Taken down on Rightmove; Zoopla advert not checked yet (16 Dec)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (16 Dec).",
+   "ChatGPT sweep says removed (2026-12-16).",
+   "Advert taken down on Rightmove (16 Dec)."
   ],
   "prices": [
    [
@@ -40144,11 +40147,9 @@
    "https://www.rightmove.co.uk/properties/95640420",
    "https://www.onthemarket.com/details/20790392/"
   ],
-  "unconfirmed": "2026-12-16",
   "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-16",
-   "unconfirmed": true
+   "why": "Advert taken down on Rightmove",
+   "checked": "2026-12-16"
   }
  },
  {
@@ -40553,7 +40554,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41309,7 +41310,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -42494,7 +42495,7 @@
   "baths": 2,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/19053402/",
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/",
@@ -42513,7 +42514,9 @@
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (30 Nov).",
    "ChatGPT sweep says live: still available (2026-11-30).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (1 Dec).",
-   "ChatGPT sweep says live: still available (2026-12-02)."
+   "ChatGPT sweep says live: still available (2026-12-02).",
+   "ChatGPT sweep says let agreed (2026-12-16).",
+   "Advert taken down on OnTheMarket (16 Dec)."
   ],
   "prices": [
    [
@@ -42571,7 +42574,10 @@
   "commute_traffic": {
    "wentworth": 51
   },
-  "recheck": "Taken down on OnTheMarket; only the sweep can read jorgensenturner"
+  "off_market": {
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-16"
+  }
  },
  {
   "id": "jorgensen-turner-4079",
@@ -43389,7 +43395,8 @@
   "links": [
    "https://www.rightmove.co.uk/properties/95970105",
    "https://www.onthemarket.com/details/20840033/",
-   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-tooting-london-16793/"
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-tooting-london-16793/",
+   "https://www.rightmove.co.uk/properties/96533340"
   ],
   "source": "sweep",
   "added": "2026-11-30",
@@ -44062,7 +44069,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -44245,7 +44252,7 @@
   "baths": 2,
   "available": "2027-01-15",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/96124335",
   "links": [
    "https://www.onthemarket.com/details/18107237/",
@@ -44260,7 +44267,9 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (14 Dec).",
-   "ChatGPT sweep says live: still available (2026-12-15)."
+   "ChatGPT sweep says live: still available (2026-12-15).",
+   "ChatGPT sweep says let agreed (2026-12-16).",
+   "Let agreed on OnTheMarket (16 Dec)."
   ],
   "furnished": "part",
   "prices": [
@@ -44329,7 +44338,10 @@
    "https://www.rightmove.co.uk/properties/96124335"
   ],
   "sweep_live": "2026-12-15",
-  "recheck": "Let agreed on OnTheMarket; only the sweep can read Zoopla"
+  "off_market": {
+   "why": "Let agreed on OnTheMarket",
+   "checked": "2026-12-16"
+  }
  },
  {
   "id": "rightmove-96126732",
@@ -45454,7 +45466,7 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -45629,7 +45641,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "loc": [
    51.44799,
    -0.140688
@@ -45995,7 +46007,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -46510,14 +46522,15 @@
   "area": "SW18",
   "rent": 4675,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "2026-12-27",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20971417/",
   "links": [
    "https://www.onthemarket.com/details/20971417/",
-   "https://www.openrent.co.uk/3128411"
+   "https://www.openrent.co.uk/3128411",
+   "https://www.zoopla.co.uk/to-rent/details/75005237/"
   ],
   "source": "alert",
   "added": "2026-12-16",
@@ -46535,6 +46548,11 @@
     "2026-12-16",
     4675,
     "openrent"
+   ],
+   [
+    "2026-12-16",
+    4675,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -46581,5 +46599,78 @@
    "wentworth": 62
   },
   "checked": "2026-12-16"
+ },
+ {
+  "id": "zoopla-75005656",
+  "title": "Undine Street, London SW17, SW17 8PP",
+  "area": "Tooting",
+  "rent": 3500,
+  "beds": 4,
+  "baths": 1,
+  "available": "2027-01-05",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/75005656/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/75005656/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-16",
+  "added_at": "2026-12-16T18:14Z",
+  "checked": "2026-12-16",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-16",
+    3500,
+    "zoopla"
+   ]
+  ],
+  "loc": [
+   51.4271576,
+   -0.1646761
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 4
+  },
+  "commute": {
+   "lcp": 45,
+   "tritax": 43,
+   "q5": 41,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 36
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
  }
 ]
