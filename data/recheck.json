@@ -1,5 +1,15 @@
 [
  {
+  "id": "zoopla-68020927",
+  "title": "Hereward Road",
+  "rent": 4000,
+  "why": "Taken down on OnTheMarket; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/68020927/"
+  ]
+ },
+ {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -47,6 +57,18 @@
   ]
  },
  {
+  "id": "onthemarket-20397950",
+  "title": "Waldeck Road, London W4, W4 3NP",
+  "rent": 4250,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-16",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74292374/",
+   "https://www.zoopla.co.uk/to-rent/details/74317858/",
+   "https://www.chestertons.co.uk/properties/22323051/lettings/CLL260182"
+  ]
+ },
+ {
   "id": "onthemarket-20659623",
   "title": "Schubert Road, London, SW15",
   "rent": 4850,
@@ -57,6 +79,16 @@
    "https://www.openrent.co.uk/3093543",
    "https://www.zoopla.co.uk/to-rent/details/74766424/",
    "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
+  ]
+ },
+ {
+  "id": "rightmove-94042167",
+  "title": "Yelverton Road, Battersea",
+  "rent": 3050,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-16",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74447349/"
   ]
  },
  {
@@ -77,6 +109,17 @@
   "since": null,
   "links": [
    "https://jorgensenturner.com/properties/letting/uncategorized/london/milfoil-street-shepherds-bush-w12/"
+  ]
+ },
+ {
+  "id": "onthemarket-18107237",
+  "title": "Elms Crescent, London, SW4, SW4 8QE",
+  "rent": 5000,
+  "why": "Let agreed on OnTheMarket; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/71695002/",
+   "https://www.stirlingackroyd.com/property-to-rent/london/elms-crescent-london-sw4-8qe/"
   ]
  }
 ]
