@@ -5741,6 +5741,11 @@
     "2026-12-16",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-16",
+    4500,
+    "onthemarket"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c1884ddc6/94093686/c1884ddc65530d8c9d8eb7ef7dcb0e44_max_476x317.jpeg",
@@ -11800,7 +11805,8 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-10-04.",
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area.",
-   "Let agreed on Rightmove (30 Nov)."
+   "Let agreed on Rightmove (30 Nov).",
+   "Advert taken down on Rightmove (16 Dec)."
   ],
   "checked": "2026-12-16",
   "station": {
@@ -11842,7 +11848,7 @@
    "https://www.onthemarket.com/details/20446928/"
   ],
   "off_market": {
-   "why": "Let agreed on Rightmove",
+   "why": "Advert taken down on Rightmove",
    "checked": "2026-12-16"
   }
  },
@@ -12091,7 +12097,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "gone",
+  "status": "new",
   "url": "https://www.rightmove.co.uk/properties/93960771",
   "links": [
    "https://www.rightmove.co.uk/properties/93960771",
@@ -12112,7 +12118,8 @@
    "Advert live on Rightmove (24 Nov).",
    "Let agreed on Rightmove; Zoopla advert not checked yet (10 Dec).",
    "ChatGPT sweep says let agreed (2026-12-11).",
-   "Let agreed on Rightmove (11 Dec)."
+   "Let agreed on Rightmove (11 Dec).",
+   "Advert live on Rightmove (16 Dec)."
   ],
   "checked": "2026-12-16",
   "station": {
@@ -12174,14 +12181,6 @@
   },
   "commute_traffic": {
    "wentworth": 55
-  },
-  "down": [
-   "https://www.rightmove.co.uk/properties/93960771",
-   "https://www.onthemarket.com/details/19817340/"
-  ],
-  "off_market": {
-   "why": "Let agreed on Rightmove",
-   "checked": "2026-12-16"
   }
  },
  {
@@ -26965,7 +26964,8 @@
   "down": [
    "https://www.onthemarket.com/details/20595126/",
    "https://www.rightmove.co.uk/properties/94548558",
-   "https://www.zoopla.co.uk/to-rent/details/74563450/"
+   "https://www.zoopla.co.uk/to-rent/details/74563450/",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-house-to-rent-in-grand-drive-london-sw20-11260/"
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
@@ -31677,7 +31677,8 @@
    "Found by ChatGPT sweep (live).",
    "On OnTheMarket since at least 27 Oct at £3,450; reduced to £3,250 on 29 Oct.",
    "Price cut: £3,250 to £3,050 on the live adverts (16 Nov).",
-   "Let agreed on Rightmove (2 Dec)."
+   "Let agreed on Rightmove (2 Dec).",
+   "Let agreed on OnTheMarket (16 Dec)."
   ],
   "prices": [
    [
@@ -31733,7 +31734,7 @@
    "https://www.onthemarket.com/details/19773630/"
   ],
   "off_market": {
-   "why": "Let agreed on Rightmove",
+   "why": "Let agreed on OnTheMarket",
    "checked": "2026-12-16"
   }
  },
@@ -31927,7 +31928,8 @@
   "added": "2026-10-30",
   "notes": [
    "From an email on 2026-10-30: New properties in London (drawn area)",
-   "Let agreed on OnTheMarket (31 Oct)."
+   "Let agreed on OnTheMarket (31 Oct).",
+   "Advert taken down on OnTheMarket (16 Dec)."
   ],
   "prices": [
    [
@@ -31952,7 +31954,7 @@
    "walk": 1
   },
   "off_market": {
-   "why": "Let agreed on OnTheMarket",
+   "why": "Advert taken down on OnTheMarket",
    "checked": "2026-12-16"
   },
   "checked": "2026-12-16",
@@ -32656,7 +32658,7 @@
   "rent": 4250,
   "beds": 4,
   "baths": 2,
-  "available": "2026-12-18",
+  "available": "2027-01-07",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/94740525",
@@ -33061,7 +33063,11 @@
   },
   "commute_traffic": {
    "wentworth": 50
-  }
+  },
+  "down": [
+   "https://www.onthemarket.com/details/20812331/",
+   "https://www.rightmove.co.uk/properties/95810694"
+  ]
  },
  {
   "id": "rightmove-94585347",
@@ -33659,7 +33665,11 @@
   },
   "commute_traffic": {
    "wentworth": 64
-  }
+  },
+  "down": [
+   "https://www.onthemarket.com/details/20710688/",
+   "https://www.rightmove.co.uk/properties/95978619"
+  ]
  },
  {
   "id": "rightmove-92270673",
@@ -40056,7 +40066,8 @@
   "added": "2026-11-19",
   "added_at": "2026-11-19T10:51Z",
   "notes": [
-   "From an email on 2026-11-19: fourguys, we've found you 1 property in SW London house v4"
+   "From an email on 2026-11-19: fourguys, we've found you 1 property in SW London house v4",
+   "Taken down on Rightmove; Zoopla advert not checked yet (16 Dec)."
   ],
   "prices": [
    [
@@ -40130,8 +40141,15 @@
    "wentworth": 63
   },
   "down": [
-   "https://www.rightmove.co.uk/properties/95640420"
-  ]
+   "https://www.rightmove.co.uk/properties/95640420",
+   "https://www.onthemarket.com/details/20790392/"
+  ],
+  "unconfirmed": "2026-12-16",
+  "off_market": {
+   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+   "checked": "2026-12-16",
+   "unconfirmed": true
+  }
  },
  {
   "id": "onthemarket-20785680",
@@ -43366,7 +43384,7 @@
   "baths": 2,
   "available": "2026-12-12",
   "sharers": "ok",
-  "status": "gone",
+  "status": "new",
   "url": "https://www.rightmove.co.uk/properties/95970105",
   "links": [
    "https://www.rightmove.co.uk/properties/95970105",
@@ -43379,7 +43397,8 @@
   "checked": "2026-12-16",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Advert taken down on Rightmove (1 Dec)."
+   "Advert taken down on Rightmove (1 Dec).",
+   "Advert live on OnTheMarket (16 Dec)."
   ],
   "prices": [
    [
@@ -43415,12 +43434,8 @@
   ],
   "down": [
    "https://www.rightmove.co.uk/properties/95970105",
-   "https://www.onthemarket.com/details/20840033/"
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-tooting-london-16793/"
   ],
-  "off_market": {
-   "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-16"
-  },
   "furnished": "furnished"
  },
  {
@@ -44736,7 +44751,7 @@
   "rent": 3500,
   "beds": 4,
   "baths": 3,
-  "available": "Now",
+  "available": "2026-12-20",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/96147936",
@@ -46388,7 +46403,7 @@
   "rent": 4000,
   "beds": 4,
   "baths": null,
-  "available": "",
+  "available": "2026-12-28",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/74444730/",
@@ -46456,7 +46471,9 @@
   },
   "commute_traffic": {
    "wentworth": 38
-  }
+  },
+  "furnished": "unfurnished",
+  "checked": "2026-12-16"
  },
  {
   "id": "onthemarket-20971417",
@@ -46527,6 +46544,7 @@
   },
   "commute_traffic": {
    "wentworth": 62
-  }
+  },
+  "checked": "2026-12-16"
  }
 ]
