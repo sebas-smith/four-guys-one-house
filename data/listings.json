@@ -46516,7 +46516,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20971417/",
   "links": [
-   "https://www.onthemarket.com/details/20971417/"
+   "https://www.onthemarket.com/details/20971417/",
+   "https://www.openrent.co.uk/3128411"
   ],
   "source": "alert",
   "added": "2026-12-16",
@@ -46529,6 +46530,11 @@
     "2026-12-16",
     4675,
     "onthemarket"
+   ],
+   [
+    "2026-12-16",
+    4675,
+    "openrent"
    ]
   ],
   "photos_seen": [
