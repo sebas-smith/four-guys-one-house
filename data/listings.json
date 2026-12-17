@@ -19083,7 +19083,8 @@
    "https://www.openrent.co.uk/3097907",
    "https://www.openrent.co.uk/3103524",
    "https://www.openrent.co.uk/3127601",
-   "https://www.onthemarket.com/details/20973661/"
+   "https://www.onthemarket.com/details/20973661/",
+   "https://www.rightmove.co.uk/properties/96543711"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -19097,7 +19098,9 @@
    "From an email on 2026-11-27: New properties found for your search: Wandsworth, London",
    "Same house as openrent-3127601: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec).",
    "From an email on 2026-12-17: New properties in London (drawn area)",
-   "Same house as onthemarket-20973661: same street, beds and rent (another agent's or a relisted advert); merged (17 Dec)."
+   "Same house as onthemarket-20973661: same street, beds and rent (another agent's or a relisted advert); merged (17 Dec).",
+   "From an email on 2026-12-17: fourguys, we've found you 3 properties in SW London house v6",
+   "Same house as rightmove-96543711: by its photos; merged (17 Dec)."
   ],
   "station": {
    "name": "Streatham Hill",
@@ -19134,6 +19137,11 @@
     "2026-12-17",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-17",
+    4500,
+    "rightmove"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -42045,7 +42053,9 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/20495570/",
   "links": [
-   "https://www.onthemarket.com/details/20495570/"
+   "https://www.onthemarket.com/details/20495570/",
+   "https://www.zoopla.co.uk/to-rent/details/74444730/",
+   "https://www.rightmove.co.uk/properties/96512622"
   ],
   "source": "alert",
   "added": "2026-11-26",
@@ -42054,13 +42064,25 @@
    "From an email on 2026-11-26: New properties in London (drawn area)",
    "Advert taken down on OnTheMarket (27 Nov).",
    "Advert live on OnTheMarket (17 Dec).",
-   "Price cut: £4,250 to £4,000 on the live adverts (17 Dec)."
+   "Price cut: £4,250 to £4,000 on the live adverts (17 Dec).",
+   "From an email on 2026-12-16: Price reduced: 6 properties to rent in Putney",
+   "Same house as zoopla-74444730: by its photos; merged (17 Dec)."
   ],
   "prices": [
    [
     "2026-11-26",
     4250,
     "onthemarket"
+   ],
+   [
+    "2026-12-16",
+    4000,
+    "zoopla"
+   ],
+   [
+    "2026-12-16",
+    4000,
+    "rightmove"
    ],
    [
     "2026-12-17",
@@ -42092,7 +42114,30 @@
    "wentworth": 31
   },
   "checked": "2026-12-17",
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "commute_cycle": {
+   "lcp": 42,
+   "tritax": 42,
+   "q5": 44
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": [
+    52,
+    "Acton Town",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    52,
+    "Turnham Green",
+    12,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 38
+  }
  },
  {
   "id": "onthemarket-20824133",
@@ -46469,85 +46514,6 @@
   "checked": "2026-12-17"
  },
  {
-  "id": "zoopla-74444730",
-  "title": "Waldeck Road, Strand On The Green W4",
-  "area": "W4",
-  "rent": 4000,
-  "beds": 4,
-  "baths": null,
-  "available": "2026-12-28",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.zoopla.co.uk/to-rent/details/74444730/",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74444730/",
-   "https://www.rightmove.co.uk/properties/96512622"
-  ],
-  "source": "alert",
-  "added": "2026-12-16",
-  "added_at": "2026-12-16T14:09Z",
-  "notes": [
-   "From an email on 2026-12-16: Price reduced: 6 properties to rent in Putney"
-  ],
-  "prices": [
-   [
-    "2026-12-16",
-    4000,
-    "zoopla"
-   ],
-   [
-    "2026-12-16",
-    4000,
-    "rightmove"
-   ]
-  ],
-  "photos_seen": [
-   "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/7d4880f45/96512622/7d4880f4575265b5b5106bc284ca220a_max_296x197.jpeg"
-  ],
-  "photo": "https://lid.zoocdn.com/645/430/dac3b35d90f3bbe2cefee9c5e6ca61db7b0fb8be.jpg",
-  "loc": [
-   51.4881843,
-   -0.2830464
-  ],
-  "station": {
-   "name": "Kew Bridge",
-   "kind": "Rail",
-   "walk": 7
-  },
-  "commute": {
-   "lcp": 60,
-   "tritax": 58,
-   "q5": 55,
-   "wentworth": 31
-  },
-  "commute_cycle": {
-   "lcp": 42,
-   "tritax": 42,
-   "q5": 44
-  },
-  "commute_lime": {
-   "lcp": null,
-   "tritax": [
-    52,
-    "Acton Town",
-    11,
-    "Tube"
-   ],
-   "q5": [
-    52,
-    "Turnham Green",
-    12,
-    "Tube"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 38
-  },
-  "furnished": "unfurnished",
-  "checked": "2026-12-17"
- },
- {
   "id": "onthemarket-20971417",
   "title": "Geraldine Road, London, SW18",
   "area": "SW18",
@@ -46717,7 +46683,8 @@
   "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BSL070185/grandison-road/",
   "links": [
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BSL070185/grandison-road/",
-   "https://www.onthemarket.com/details/20630306/"
+   "https://www.onthemarket.com/details/20630306/",
+   "https://www.rightmove.co.uk/properties/94755489"
   ],
   "source": "agent",
   "added": "2026-12-17",
@@ -46735,6 +46702,11 @@
     "2026-12-17",
     5000,
     "onthemarket"
+   ],
+   [
+    "2026-12-17",
+    5000,
+    "rightmove"
    ]
   ],
   "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/cce1e726b1f818954f67932c504ec911",
@@ -46782,7 +46754,8 @@
    "wentworth": 68
   },
   "photos_seen": [
-   "https://media.onthemarket.com/properties/20630306/1654725338/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20630306/1654725338/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8aac2e184/94755489/8aac2e1849e277975fa3112676d54b32_max_296x197.jpeg"
   ],
   "furnished": "unfurnished",
   "checked": "2026-12-17"
