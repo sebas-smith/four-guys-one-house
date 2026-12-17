@@ -41867,7 +41867,8 @@
    "https://www.zoopla.co.uk/to-rent/details/74849579/",
    "https://www.onthemarket.com/details/20967516/",
    "https://www.zoopla.co.uk/to-rent/details/75000427/",
-   "https://www.rightmove.co.uk/properties/96514602"
+   "https://www.rightmove.co.uk/properties/96514602",
+   "https://www.onthemarket.com/details/20978940/"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -41940,7 +41941,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20818144/1660669249/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9d53cbb27/95844474/9d53cbb2767b6539089a54de0b14a9ad_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/fd8669dd9234ce1ef8a06275c96c0491fe0a7a88.jpg"
+   "https://lid.zoocdn.com/645/430/fd8669dd9234ce1ef8a06275c96c0491fe0a7a88.jpg",
+   "https://media.onthemarket.com/properties/20978940/1666741065/image-0-480x320.jpg"
   ],
   "furnished": "part",
   "commute_cycle": {
