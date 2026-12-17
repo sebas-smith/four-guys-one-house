@@ -46611,7 +46611,8 @@
   "status": "new",
   "url": "https://www.zoopla.co.uk/to-rent/details/75005656/",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/75005656/"
+   "https://www.zoopla.co.uk/to-rent/details/75005656/",
+   "https://www.openrent.co.uk/3148264"
   ],
   "source": "sweep",
   "added": "2026-12-16",
@@ -46626,6 +46627,11 @@
     "2026-12-16",
     3500,
     "zoopla"
+   ],
+   [
+    "2026-12-17",
+    3500,
+    "openrent"
    ]
   ],
   "loc": [
@@ -46670,7 +46676,11 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "photos_seen": [
+   "https://imagescdn.openrent.co.uk/listings/3148264/o_1k9vv8aph1ltj1k851g9m1ftn3lq4.JPG"
+  ],
+  "photo": "https://imagescdn.openrent.co.uk/listings/3148264/o_1k9vv8aph1ltj1k851g9m1ftn3lq4.JPG"
  },
  {
   "id": "marshandparsons-BSL070185",
