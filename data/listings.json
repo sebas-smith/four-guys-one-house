@@ -46682,5 +46682,77 @@
   "commute_traffic": {
    "wentworth": 69
   }
+ },
+ {
+  "id": "marshandparsons-BSL070185",
+  "title": "Grandison Road, SW11",
+  "area": "SW11",
+  "rent": 5000,
+  "beds": 5,
+  "baths": 3,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BSL070185/grandison-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BSL070185/grandison-road/"
+  ],
+  "source": "agent",
+  "added": "2026-12-17",
+  "added_at": "2026-12-17T09:04Z",
+  "notes": [
+   "From the Marsh & Parsons website on 2026-12-17."
+  ],
+  "prices": [
+   [
+    "2026-12-17",
+    5000,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/cce1e726b1f818954f67932c504ec911",
+  "loc": [
+   51.4579359,
+   -0.1605508
+  ],
+  "station": {
+   "name": "Clapham Junction",
+   "kind": "Rail",
+   "walk": 16
+  },
+  "commute": {
+   "lcp": 51,
+   "tritax": 49,
+   "q5": 43,
+   "wentworth": 51
+  },
+  "commute_cycle": {
+   "lcp": 32,
+   "tritax": 40,
+   "q5": 25
+  },
+  "commute_lime": {
+   "lcp": [
+    42,
+    "Clapham South",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    40,
+    "Clapham South",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    31,
+    "Clapham Junction Station",
+    6,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 68
+  }
  }
 ]
