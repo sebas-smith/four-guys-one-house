@@ -46906,5 +46906,157 @@
   "commute_traffic": {
    "wentworth": 54
   }
+ },
+ {
+  "id": "rightmove-96573093",
+  "title": "Longmead Road, Tooting Broadway",
+  "area": "Tooting",
+  "rent": 5000,
+  "beds": 5,
+  "baths": null,
+  "available": "2027-02-08",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96573093",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96573093"
+  ],
+  "source": "alert",
+  "added": "2026-12-17",
+  "added_at": "2026-12-17T22:03Z",
+  "notes": [
+   "From an email on 2026-12-17: fourguys, we've found you 2 properties in SW London house v6"
+  ],
+  "prices": [
+   [
+    "2026-12-17",
+    5000,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce59ae73a/96573093/ce59ae73a08ba8892c25dba6dac6372c_max_296x197.jpeg"
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ce59ae73a/96573093/ce59ae73a08ba8892c25dba6dac6372c_max_296x197.jpeg",
+  "furnished": "furnished",
+  "loc": [
+   51.428204,
+   -0.165502
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 3
+  },
+  "commute": {
+   "lcp": 46,
+   "tritax": 44,
+   "q5": 42,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 51,
+   "q5": 36
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Clapham Junction Station",
+    20,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
+ },
+ {
+  "id": "rightmove-96572478",
+  "title": "Mitcham Road, Tooting",
+  "area": "Tooting",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-20",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96572478",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96572478"
+  ],
+  "source": "alert",
+  "added": "2026-12-17",
+  "added_at": "2026-12-17T22:03Z",
+  "notes": [
+   "From an email on 2026-12-17: fourguys, we've found you 2 properties in SW London house v6"
+  ],
+  "prices": [
+   [
+    "2026-12-17",
+    4000,
+    "rightmove"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/2e7010944/96572478/2e70109443cb7d4701a0e4dc14aae25d_max_296x197.jpeg"
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/2e7010944/96572478/2e70109443cb7d4701a0e4dc14aae25d_max_296x197.jpeg",
+  "furnished": "furnished",
+  "loc": [
+   51.422733,
+   -0.160716
+  ],
+  "station": {
+   "name": "Tooting",
+   "kind": "Rail",
+   "walk": 5
+  },
+  "commute": {
+   "lcp": 47,
+   "tritax": 46,
+   "q5": 46,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 51,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    51,
+    "Colliers Wood Station",
+    8,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Colliers Wood Station",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Colliers Wood Station",
+    8,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 68
+  }
  }
 ]
