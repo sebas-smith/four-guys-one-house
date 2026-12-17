@@ -19080,7 +19080,8 @@
    "https://www.openrent.co.uk/property-to-rent/london/5-bed-detached-house-lexton-gardens-sw12/3086268",
    "https://www.openrent.co.uk/3097907",
    "https://www.openrent.co.uk/3103524",
-   "https://www.openrent.co.uk/3127601"
+   "https://www.openrent.co.uk/3127601",
+   "https://www.onthemarket.com/details/20973661/"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -19092,7 +19093,9 @@
    "From an email on 2026-11-08: New properties found for your search: Wandsworth, London",
    "Same house as openrent-3103524 by its photos; merged (10 Nov).",
    "From an email on 2026-11-27: New properties found for your search: Wandsworth, London",
-   "Same house as openrent-3127601: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec)."
+   "Same house as openrent-3127601: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec).",
+   "From an email on 2026-12-17: New properties in London (drawn area)",
+   "Same house as onthemarket-20973661: same street, beds and rent (another agent's or a relisted advert); merged (17 Dec)."
   ],
   "station": {
    "name": "Streatham Hill",
@@ -19124,6 +19127,11 @@
     "2026-11-27",
     4500,
     "openrent"
+   ],
+   [
+    "2026-12-17",
+    4500,
+    "onthemarket"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
