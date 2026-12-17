@@ -13489,7 +13489,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-16",
+  "sweep_live": "2026-12-17",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19084,7 +19084,9 @@
    "https://www.openrent.co.uk/3103524",
    "https://www.openrent.co.uk/3127601",
    "https://www.onthemarket.com/details/20973661/",
-   "https://www.rightmove.co.uk/properties/96543711"
+   "https://www.rightmove.co.uk/properties/96543711",
+   "https://www.zoopla.co.uk/to-rent/details/75007231/",
+   "https://www.foxtons.co.uk/properties-to-rent/sw12/chpk0203337"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -19327,7 +19329,7 @@
    "https://www.rightmove.co.uk/properties/94297608"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-16",
+  "sweep_live": "2026-12-17",
   "not_same": [
    "onthemarket-20793864"
   ],
@@ -22462,7 +22464,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23148,7 +23150,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23508,7 +23510,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24289,7 +24291,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24412,7 +24414,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28179,7 +28181,7 @@
   "rent": 4750,
   "beds": 5,
   "baths": 2,
-  "available": "Now",
+  "available": "2026-12-10",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/94028034",
@@ -29039,7 +29041,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -29983,7 +29985,7 @@
   "commute_traffic": {
    "wentworth": 40
   },
-  "sweep_live": "2026-12-16",
+  "sweep_live": "2026-12-17",
   "recheck": "Let agreed on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -32109,7 +32111,7 @@
    "https://www.onthemarket.com/details/20757113/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-16",
+  "sweep_live": "2026-12-17",
   "commute_cycle": {
    "tritax": 37,
    "q5": 32,
@@ -34307,7 +34309,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -35956,7 +35958,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37058,7 +37060,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-16",
+  "sweep_live": "2026-12-17",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -37749,11 +37751,12 @@
    "q5": 49,
    "wentworth": 55
   },
-  "checked": "2026-11-22",
+  "checked": "2026-12-17",
   "off_market": {
    "why": "ChatGPT sweep says let agreed",
    "checked": "2026-11-22"
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-95423547",
@@ -38009,7 +38012,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -39000,7 +39003,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -39846,7 +39849,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -40580,7 +40583,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41336,7 +41339,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -41868,7 +41871,9 @@
    "https://www.onthemarket.com/details/20967516/",
    "https://www.zoopla.co.uk/to-rent/details/75000427/",
    "https://www.rightmove.co.uk/properties/96514602",
-   "https://www.onthemarket.com/details/20978940/"
+   "https://www.onthemarket.com/details/20978940/",
+   "https://www.zoopla.co.uk/to-rent/details/75011025/",
+   "https://www.rightmove.co.uk/properties/96560085"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -43467,7 +43472,8 @@
    "https://www.rightmove.co.uk/properties/95970105",
    "https://www.onthemarket.com/details/20840033/",
    "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-tooting-london-16793/",
-   "https://www.rightmove.co.uk/properties/96533340"
+   "https://www.rightmove.co.uk/properties/96533340",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-london-sw17-16793/"
   ],
   "source": "sweep",
   "added": "2026-11-30",
@@ -44147,7 +44153,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -45544,7 +45550,7 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -45719,7 +45725,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "loc": [
    51.44799,
    -0.140688
@@ -46085,7 +46091,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -46617,7 +46623,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-16",
+  "checked": "2026-12-17",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -46771,5 +46777,134 @@
   ],
   "furnished": "unfurnished",
   "checked": "2026-12-17"
+ },
+ {
+  "id": "rightmove-96568428",
+  "title": "Harold Wilson House Clem Attlee Court, Lillie Road, Fulham, SW6 7SN",
+  "area": "Fulham",
+  "rent": 4100,
+  "beds": 4,
+  "baths": 2,
+  "available": "2027-07-01",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96568428",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96568428",
+   "https://www.zoopla.co.uk/to-rent/details/75012596/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-17",
+  "added_at": "2026-12-17T18:07Z",
+  "checked": "2026-12-17",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-17",
+    4100,
+    "rightmove"
+   ]
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/b311149c5/96568428/b311149c58112bdd5960671238c1d956_max_476x317.jpeg",
+  "loc": [
+   51.483285,
+   -0.202787
+  ],
+  "station": {
+   "name": "Fulham Broadway",
+   "kind": "Tube",
+   "walk": 10
+  },
+  "commute": {
+   "lcp": 44,
+   "tritax": 40,
+   "q5": 38,
+   "wentworth": 40
+  },
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 23,
+   "q5": 26
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    33,
+    "Earl's Court Station",
+    6,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 46
+  }
+ },
+ {
+  "id": "rightmove-96547899",
+  "title": "101 Woking Close, Roehampton, SW15 5LB",
+  "area": "Roehampton",
+  "rent": 3300,
+  "beds": 4,
+  "baths": 1,
+  "available": "2027-02-21",
+  "sharers": "ok",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96547899",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96547899"
+  ],
+  "source": "sweep",
+  "added": "2026-12-17",
+  "added_at": "2026-12-17T18:07Z",
+  "checked": "2026-12-17",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "part",
+  "prices": [
+   [
+    "2026-12-17",
+    3300,
+    "rightmove"
+   ]
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/f4cf82be9/96547899/f4cf82be9056007977fdd62d57b4ef50_max_476x317.png",
+  "loc": [
+   51.46424,
+   -0.247389
+  ],
+  "station": {
+   "name": "Barnes",
+   "kind": "Rail",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 58,
+   "tritax": 57,
+   "q5": 47,
+   "wentworth": 42
+  },
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 40,
+   "q5": 43
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    52,
+    "Hammersmith (District and Piccadilly) Station",
+    18,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 54
+  }
  }
 ]
