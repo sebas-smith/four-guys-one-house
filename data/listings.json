@@ -19356,7 +19356,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-17",
+  "sweep_live": "2026-12-18",
   "not_same": [
    "onthemarket-20793864"
   ],
@@ -22493,7 +22493,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23179,7 +23179,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23539,7 +23539,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24321,7 +24321,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24444,7 +24444,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28225,7 +28225,7 @@
   "rent": 4750,
   "beds": 5,
   "baths": 2,
-  "available": "Now",
+  "available": "2026-12-10",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/94028034",
@@ -29085,7 +29085,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -30030,7 +30030,7 @@
   "commute_traffic": {
    "wentworth": 40
   },
-  "sweep_live": "2026-12-17",
+  "sweep_live": "2026-12-18",
   "recheck": "Let agreed on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -32159,7 +32159,7 @@
    "https://www.onthemarket.com/details/20757113/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-17",
+  "sweep_live": "2026-12-18",
   "commute_cycle": {
    "tritax": 37,
    "q5": 32,
@@ -34358,7 +34358,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -35470,7 +35470,7 @@
   "baths": 3,
   "available": "2027-01-05",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/17971169/",
   "links": [
    "https://www.onthemarket.com/details/17971169/",
@@ -35487,7 +35487,9 @@
    "From an email on 2026-11-05: New properties in London (drawn area)",
    "Price cut on Onthemarket: £5,000 to £4,500 (2026-12-09).",
    "Price cut on Rightmove: £5,000 to £4,500 (2026-12-09).",
-   "Let agreed on OnTheMarket; Zoopla advert not checked yet (18 Dec)."
+   "Let agreed on OnTheMarket; Zoopla advert not checked yet (18 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-18).",
+   "Let agreed on OnTheMarket (18 Dec)."
   ],
   "prices": [
    [
@@ -35571,11 +35573,9 @@
    "https://www.onthemarket.com/details/20857931/",
    "https://www.rightmove.co.uk/properties/96090588"
   ],
-  "unconfirmed": "2026-12-18",
   "off_market": {
-   "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-18",
-   "unconfirmed": true
+   "why": "Let agreed on OnTheMarket",
+   "checked": "2026-12-18"
   }
  },
  {
@@ -36017,7 +36017,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37130,7 +37130,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-17",
+  "sweep_live": "2026-12-18",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -38082,7 +38082,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
@@ -39073,7 +39073,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -39920,7 +39920,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -40655,7 +40655,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41411,7 +41411,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -41946,7 +41946,8 @@
    "https://www.rightmove.co.uk/properties/96514602",
    "https://www.onthemarket.com/details/20978940/",
    "https://www.zoopla.co.uk/to-rent/details/75011025/",
-   "https://www.rightmove.co.uk/properties/96560085"
+   "https://www.rightmove.co.uk/properties/96560085",
+   "https://www.carterjonas.co.uk/house/to-rent/london/prl260296"
   ],
   "source": "sweep",
   "added": "2026-11-25",
@@ -44226,7 +44227,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -45623,7 +45624,7 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -45798,7 +45799,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "loc": [
    51.44799,
    -0.140688
@@ -46164,7 +46165,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -46696,7 +46697,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-17",
+  "checked": "2026-12-18",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -47148,13 +47149,15 @@
   "area": "SW17",
   "rent": 3800,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20987137/",
   "links": [
-   "https://www.onthemarket.com/details/20987137/"
+   "https://www.onthemarket.com/details/20987137/",
+   "https://www.rightmove.co.uk/properties/96591753",
+   "https://www.zoopla.co.uk/to-rent/details/75017414/"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47167,6 +47170,11 @@
     "2026-12-18",
     3800,
     "onthemarket"
+   ],
+   [
+    "2026-12-18",
+    3800,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -47219,7 +47227,8 @@
   },
   "commute_traffic": {
    "wentworth": 67
-  }
+  },
+  "checked": "2026-12-18"
  },
  {
   "id": "onthemarket-20987551",
@@ -47227,13 +47236,16 @@
   "area": "Tooting",
   "rent": 4200,
   "beds": 5,
-  "baths": null,
+  "baths": 3,
   "available": "",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20987551/",
   "links": [
-   "https://www.onthemarket.com/details/20987551/"
+   "https://www.onthemarket.com/details/20987551/",
+   "https://www.rightmove.co.uk/properties/96594078",
+   "https://www.zoopla.co.uk/to-rent/details/75017796/",
+   "https://www.foxtons.co.uk/properties-to-rent/sw17/chpk0388572"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47246,6 +47258,11 @@
     "2026-12-18",
     4200,
     "onthemarket"
+   ],
+   [
+    "2026-12-18",
+    4200,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -47295,6 +47312,7 @@
   },
   "commute_traffic": {
    "wentworth": 67
-  }
+  },
+  "checked": "2026-12-18"
  }
 ]
