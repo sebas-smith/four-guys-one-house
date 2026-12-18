@@ -1,12 +1,13 @@
 [
  {
-  "id": "zoopla-68020927",
-  "title": "Hereward Road",
-  "rent": 4000,
-  "why": "Taken down on OnTheMarket; only the sweep can read Zoopla",
-  "since": null,
+  "id": "jacksons-22191308",
+  "title": "Tranmere Road",
+  "rent": 4500,
+  "why": "Taken down on Rightmove; Jacksons advert not checked yet",
+  "since": "2026-12-18",
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/68020927/"
+   "https://www.jacksonsestateagents.com/properties/22191308/lettings",
+   "https://www.zoopla.co.uk/to-rent/details/74427945/"
   ]
  },
  {
@@ -16,8 +17,7 @@
   "why": "Taken down on OnTheMarket; only the sweep can read OpenRent",
   "since": null,
   "links": [
-   "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305",
-   "https://www.zoopla.co.uk/to-rent/details/74507408/"
+   "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305"
   ]
  },
  {
@@ -30,7 +30,6 @@
    "https://www.zoopla.co.uk/to-rent/details/74444727/",
    "https://www.chestertons.co.uk/properties/22196186/lettings/CLL260192",
    "https://www.zoopla.co.uk/to-rent/details/74622262/",
-   "https://www.zoopla.co.uk/to-rent/details/74641192/",
    "https://www.zoopla.co.uk/to-rent/details/74657468/",
    "https://www.zoopla.co.uk/to-rent/details/74612934/",
    "https://www.zoopla.co.uk/to-rent/details/74704040/",
@@ -77,8 +76,18 @@
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74643750/",
    "https://www.openrent.co.uk/3093543",
-   "https://www.zoopla.co.uk/to-rent/details/74766424/",
    "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
+  ]
+ },
+ {
+  "id": "onthemarket-17971169",
+  "title": "Frewin Road, London SW18",
+  "rent": 4500,
+  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-18",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/71504093/",
+   "https://www.zoopla.co.uk/to-rent/details/74906237/"
   ]
  },
  {
