@@ -26408,7 +26408,7 @@
   "id": "zoopla-71454331",
   "title": "Graveney Road, Tooting, London SW17",
   "area": "Tooting",
-  "rent": 3100,
+  "rent": 2975,
   "beds": 4,
   "baths": 1,
   "available": "2026-11-27",
@@ -26430,7 +26430,8 @@
    "Price cut on Rightmove: £3,600 to £3,500 (2026-11-03).",
    "Price cut on Onthemarket: £3,500 to £3,350 (2026-11-08).",
    "Price cut on Rightmove: £3,500 to £3,350 (2026-11-08).",
-   "Price cut: £3,350 to £3,100 on the live adverts (17 Nov)."
+   "Price cut: £3,350 to £3,100 on the live adverts (17 Nov).",
+   "Price cut on Onthemarket: £3,100 to £2,975 (2026-12-18)."
   ],
   "prices": [
    [
@@ -26472,6 +26473,11 @@
     "2026-11-17",
     3100,
     "rightmove"
+   ],
+   [
+    "2026-12-18",
+    2975,
+    "onthemarket"
    ]
   ],
   "station": {
@@ -26498,7 +26504,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/17937659/1655355127/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d710b478f/94460625/d710b478fd4fe73a697d63eeb5bdb6f4_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/e055523a2ac76e205b462be7d69c0ff66c2f8552.jpg"
+   "https://lid.zoocdn.com/645/430/e055523a2ac76e205b462be7d69c0ff66c2f8552.jpg",
+   "https://media.onthemarket.com/properties/17937659/1667042097/image-0-480x320.jpg"
   ],
   "furnished": "furnished",
   "commute_cycle": {
