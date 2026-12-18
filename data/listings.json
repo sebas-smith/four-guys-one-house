@@ -47212,5 +47212,81 @@
   "commute_traffic": {
    "wentworth": 67
   }
+ },
+ {
+  "id": "onthemarket-20987551",
+  "title": "Valnay Street, Tooting, London, SW17",
+  "area": "Tooting",
+  "rent": 4200,
+  "beds": 5,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20987551/",
+  "links": [
+   "https://www.onthemarket.com/details/20987551/"
+  ],
+  "source": "alert",
+  "added": "2026-12-18",
+  "added_at": "2026-12-18T15:12Z",
+  "notes": [
+   "From an email on 2026-12-18: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-18",
+    4200,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20987551/1667155361/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20987551/1667155361/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "loc": [
+   51.426897,
+   -0.164148
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 5
+  },
+  "commute": {
+   "lcp": 46,
+   "tritax": 44,
+   "q5": 42,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    12,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Balham Station",
+    12,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 67
+  }
  }
 ]

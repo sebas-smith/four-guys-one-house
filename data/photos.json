@@ -414,6 +414,23 @@
 ],
 "read": "2026-12-05"
 },
+"https://www.onthemarket.com/details/20665648/": {
+"hashes": [
+"c1782fb939d8d45b",
+"0e8e8e8e8e8c8c0e",
+"8083c7e7c7f9f9f8",
+"86b93918188487b1",
+"170f9f9fdfaf0d1f",
+"67dadacada3c3ed2",
+"39b1d3db874ee4f8",
+"0c333333271c1383",
+"ffcfdcdbdbcf8ea3",
+"080424321e0b0bc0",
+"0200c0c1060e4d13",
+"be6f3f3f2f872429"
+],
+"read": "2026-12-18"
+},
 "https://www.onthemarket.com/details/20683714/": {
 "hashes": [
 "e2ebf8bcdcdcc3d3",
@@ -818,6 +835,23 @@
 "3d1b170763c94b63",
 "1fc357535a6c4d03",
 "1f5c622262646361"
+],
+"read": "2026-12-18"
+},
+"https://www.onthemarket.com/details/20987551/": {
+"hashes": [
+"4bf7fc22189a28a1",
+"36a6363232e2d29e",
+"009a121a9a62de1a",
+"e6d2502d6f093dec",
+"b6979b9685f1cc84",
+"b6b6040414306c06",
+"c3a7e3e333e1c703",
+"6dada2dadc127ad8",
+"2f7b252d2567e3f8",
+"f8f8786ce4e06874",
+"d8a66adb1838603b",
+"239b9638f4860e1e"
 ],
 "read": "2026-12-18"
 },
@@ -1997,6 +2031,23 @@
 "6461614cdc9b03c3"
 ],
 "read": "2026-11-10"
+},
+"https://www.rightmove.co.uk/properties/95105559": {
+"hashes": [
+"81d02eb979ccd753",
+"0e8e8e8e8e8c8c0e",
+"8083c7c7c7f9f9f8",
+"87b93918188487b1",
+"170f9f9fdfaf0d1f",
+"67dadacada3c3ed0",
+"31b1d3db874ee4f8",
+"0c333333071c13c3",
+"ffcfdcdbdbcf8ea3",
+"080424361e0b03c0",
+"0200c0c0060e4d23",
+"beef3f2f2f872429"
+],
+"read": "2026-12-18"
 },
 "https://www.rightmove.co.uk/properties/95116407": {
 "hashes": [
