@@ -17680,7 +17680,8 @@
    "wentworth": 48
   },
   "not_same": [
-   "onthemarket-18198277"
+   "onthemarket-18198277",
+   "onthemarket-20987137"
   ],
   "furnished": "part",
   "commute_cycle": {
@@ -41518,6 +41519,7 @@
    "walk": 2
   },
   "not_same": [
+   "onthemarket-20987137",
    "zoopla-74411323"
   ],
   "commute": {
@@ -47131,5 +47133,84 @@
    "wentworth": 68
   },
   "checked": "2026-12-18"
+ },
+ {
+  "id": "onthemarket-20987137",
+  "title": "Selkirk Road, London SW17",
+  "area": "SW17",
+  "rent": 3800,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20987137/",
+  "links": [
+   "https://www.onthemarket.com/details/20987137/"
+  ],
+  "source": "alert",
+  "added": "2026-12-18",
+  "added_at": "2026-12-18T14:24Z",
+  "notes": [
+   "From an email on 2026-12-18: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-18",
+    3800,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20987137/1667137465/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20987137/1667137465/image-0-480x320.jpg",
+  "loc": [
+   51.42949,
+   -0.167031
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 3
+  },
+  "not_same": [
+   "onthemarket-18198277",
+   "zoopla-74411323"
+  ],
+  "commute": {
+   "lcp": 45,
+   "tritax": 43,
+   "q5": 41,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 42,
+   "tritax": 50,
+   "q5": 35
+  },
+  "commute_lime": {
+   "lcp": [
+    51,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Clapham Junction Station",
+    19,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 67
+  }
  }
 ]
