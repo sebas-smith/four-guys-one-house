@@ -46864,14 +46864,17 @@
   "url": "https://www.rightmove.co.uk/properties/96568428",
   "links": [
    "https://www.rightmove.co.uk/properties/96568428",
-   "https://www.zoopla.co.uk/to-rent/details/75012596/"
+   "https://www.zoopla.co.uk/to-rent/details/75012596/",
+   "https://www.openrent.co.uk/3149308"
   ],
   "source": "sweep",
   "added": "2026-12-17",
   "added_at": "2026-12-17T18:07Z",
   "checked": "2026-12-18",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "From an email on 2026-12-18: New properties found for your search: Wandsworth, London",
+   "Same house as openrent-3149308: by its photos; merged (18 Dec)."
   ],
   "furnished": "furnished",
   "prices": [
@@ -46879,6 +46882,11 @@
     "2026-12-17",
     4100,
     "rightmove"
+   ],
+   [
+    "2026-12-18",
+    4100,
+    "openrent"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/b311149c5/96568428/b311149c58112bdd5960671238c1d956_max_476x317.jpeg",
