@@ -47601,7 +47601,31 @@
    "kind": "Rail",
    "walk": 6
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "commute": {
+   "lcp": 54,
+   "tritax": 53,
+   "q5": 43,
+   "wentworth": 42
+  },
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 39,
+   "q5": 42
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    48,
+    "Putney Bridge Station",
+    12,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 54
+  }
  },
  {
   "id": "rightmove-96506412",
@@ -47641,6 +47665,35 @@
    "kind": "Tube",
    "walk": 18
   },
-  "checked": "2026-12-19"
+  "checked": "2026-12-19",
+  "commute": {
+   "lcp": 50,
+   "tritax": 54,
+   "q5": 52,
+   "wentworth": 38
+  },
+  "commute_cycle": {
+   "lcp": 28,
+   "tritax": 27,
+   "q5": 30
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Shepherd's Bush (Central Line)",
+    13,
+    "Tube"
+   ],
+   "tritax": null,
+   "q5": [
+    38,
+    "Earl's Court Station",
+    11,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 46
+  }
  }
 ]
