@@ -225,6 +225,22 @@ Read README.md first: it explains the search, the data and every script and work
   still on Rightmove.
 - GPT-6.3 Astra (Seb's ChatGPT Plus) reviews code changes before they go live: `codex exec -m gpt-6.3-astra`,
   see the global CLAUDE.md. Its first review of the agent readers found seven real faults.
+- 19 Dec (night): Seb asked how intuitive the hearts and comments are and for options in an artifact; he said
+  "remember this for another time", so nothing is built: pick it up from here. The options are on a private
+  design canvas: https://claude.ai/artifact/SkBhFFggXXarHTiG6PsiDW ("Hearts and comments: options": today's card
+  with four numbered problems, then A, B, C as phone mock-ups; the generator is not kept, redraw from the canvas).
+  Found on the live site and in the database: 12 votes on 11 homes in four days (Seb 5 hearts and 1 thumbs-down,
+  Jamie 6 hearts), 5 comments, all Seb's, 0 removals, and the other two housemates have not voted. Problems:
+  (1) two small unlabelled icons on the photo (30px on a PC, 38px on a phone) that vote on the first press;
+  (2) a comment is hidden behind the small line of names; (3) nobody can comment or reply without voting first,
+  so Seb's "Maybe busy main road?" can't be answered; (4) the red "Remove from the list" is the loudest thing in
+  the panel; also nothing tells anyone when a hearted home is let (Oxford Road and Arcadian Place went on 19 Dec),
+  and 5 of Jamie's 6 hearts have had no response from Seb. Options: A (recommended first, smallest) labelled
+  Like / Not for me buttons under the facts, a "who likes it, N comments" line, comment or reply without voting,
+  Remove inside a three-dot menu, at the cost of one more line per card; B four circles per home (liked, not for
+  me, not voted yet), the wishlist grouped by how many agree, and a banner "Jamie likes 5 homes you haven't
+  voted on"; C a "Since you last looked" list (who liked what, liked homes now let) and a real thread per home.
+  Seb has not chosen. A comment-only entry needs a new shape in the database (today a comment lives on a vote).
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
