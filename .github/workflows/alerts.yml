@@ -53,7 +53,7 @@ jobs:
         continue-on-error: true
         run: |
           date > .agents-read
-          python scripts/agent_feeds.py
+          python scripts/agent_feeds.py --ids-out "$RUNNER_TEMP/added.txt"
       - name: Nearest stations for new homes
         continue-on-error: true
         run: python scripts/stations.py
@@ -73,7 +73,7 @@ jobs:
           TFL_APP_KEY: ${{ secrets.TFL_APP_KEY }}
           TOMTOM_KEY: ${{ secrets.TOMTOM_KEY }}
         run: python scripts/commutes.py
-      - name: Check homes a caught-up sweep added or flagged
+      - name: Check homes a caught-up sweep added or flagged, or an agent now says are taken
         continue-on-error: true
         run: python scripts/check_live.py --ids "$(paste -sd, "$RUNNER_TEMP/added.txt" 2>/dev/null)"
       - name: Commit new listings

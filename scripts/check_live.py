@@ -6,7 +6,9 @@ Reads the pages directly (Rightmove, OnTheMarket, Zoopla, OpenRent, Foxtons, Mar
 API, since its let adverts stay up unlabelled; other sites only
 when they return 404/410). A home is off the market if an advert says let agreed or under offer,
 or has been taken down, and no other advert is live. Let agreed on one site but live on another
-gets a warning but stays on the list. Homes a person has moved on
+gets a warning but stays on the list, unless the let one is the agent's own website: that settles
+it (Winkworth, KFH, Dexters, Savills, Douglas & Gordon and James Anderson are judged from
+data/agent_status.json, which agent_feeds.py writes from each agent's whole list). Homes a person has moved on
 (shortlist, viewing, applied) keep their status and get a note; new ones are marked gone. A home
 the checker marked gone comes back if an advert is live again. Sites that block us are skipped.
 Homes the ChatGPT sweep says are let (sweep_gone) are checked the same way; if none of their
@@ -33,7 +35,24 @@ LISTINGS = ROOT / "data" / "listings.json"
 PERSON_SET = {"shortlist", "viewing", "applied", "no"}
 NAMES = {"rightmove": "Rightmove", "onthemarket": "OnTheMarket", "zoopla": "Zoopla", "openrent": "OpenRent", "foxtons": "Foxtons",
          "jacksonsestateagents": "Jacksons", "hamptons": "Hamptons", "savills": "Savills", "chestertons": "Chestertons",
-         "dexters": "Dexters", "kfh": "KFH"}
+         "dexters": "Dexters", "kfh": "KFH", "winkworth": "Winkworth", "douglasandgordon": "Douglas & Gordon",
+         "jamesanderson": "James Anderson", "marshandparsons": "Marsh & Parsons"}
+PORTALS = {"rightmove", "onthemarket", "zoopla", "openrent"}
+# Agents whose whole lettings list agent_feeds.py reads: what each says about its own adverts is in AGENT_STATUS.
+AGENT_STATUS = ROOT / "data" / "agent_status.json"
+FEED_SITES = {"winkworth", "kfh", "dexters", "savills", "douglasandgordon", "jamesanderson"}
+FEED_DAYS = 3  # an agent's list not read for this long says nothing about its adverts
+# Agents behind a browser check that no script gets past: an entry for one of their adverts is written by hand
+# (or by Claude reading the site in Chrome) and counts for HAND_DAYS from its date.
+HAND_SITES = {"chestertons", "hamptons", "jacksonsestateagents"}
+HAND_DAYS = 30
+TAKEN_DAYS = 30  # "taken" stands this long from the day it was first seen, even after the advert leaves the agent's list
+ADVERT_ID = {  # site -> the part of an advert's address that stays the same however the link is written
+    "winkworth": r"/([A-Za-z]{2,4}\d{5,7})/?$", "kfh": r"-(\d+)/?$", "dexters": r"/(\d+)/?$",
+    "savills": r"/property-detail/(\w+)", "douglasandgordon": r"/property-details/(\d+)", "jamesanderson": r"/property-to-rent/([\w-]+)",
+    "foxtons": r"/(\w+)/?$", "chestertons": r"/properties/(\d+)/", "hamptons": r"/properties/(\d+)/",
+    "jacksonsestateagents": r"/properties/(\d+)/",
+}
 
 
 def site_of(url):
@@ -43,6 +62,43 @@ def site_of(url):
 
 def name(url):
     return NAMES.get(site_of(url), site_of(url))
+
+
+def advert_key(url):
+    """'kfh:16793' for an agent advert agent_feeds.py can read, else None."""
+    site = site_of(url)
+    m = site in ADVERT_ID and re.search(ADVERT_ID[site], re.sub(r"[?#].*$", "", url))
+    return f"{site}:{m.group(1).lower()}" if m else None
+
+
+_said = {}
+
+
+def agent_said(url, today=None):
+    """'live' or 'let' as the agent's own lettings list had this advert when agent_feeds.py last read it, or None:
+    not on the list (out of our rents, or gone from the site) or the list hasn't been read lately (a taken advert
+    still counts as taken for TAKEN_DAYS from when it was first seen so). For HAND_SITES,
+    what was last written down for the advert, while that is under HAND_DAYS old."""
+    if not _said and AGENT_STATUS.exists():
+        _said.update(json.load(open(AGENT_STATUS, encoding="utf-8")))
+    today = today or datetime.date.today().isoformat()
+    entry = _said.get(advert_key(url) or "")
+    if not entry:
+        return None
+
+    def within(since, days):
+        return bool(since) and (datetime.date.fromisoformat(today) - datetime.date.fromisoformat(since)).days <= days
+    if site_of(url) in HAND_SITES:
+        fresh = within(entry[2], HAND_DAYS)
+    else:  # read lately; or taken not long ago (so a failed read or a dropped advert doesn't bring the home back)
+        fresh = within(_said.get("_read", {}).get(site_of(url)), FEED_DAYS) or (entry[0] == "taken" and within(entry[2], TAKEN_DAYS))
+    return {"live": "live", "taken": "let"}.get(entry[0]) if fresh else None
+
+
+def agent_words(url):
+    """The agent's own word for a taken advert, as a note starts: 'Under offer', 'Let agreed', 'Let'."""
+    entry = _said.get(advert_key(url) or "")
+    return entry[1].strip().capitalize() if entry and entry[0] == "taken" and entry[1].strip() else "Let agreed"
 
 
 def blocked(html):
@@ -57,6 +113,10 @@ def verdict(url, code, final, html):
     site = site_of(url)
     if code in (404, 410):
         return "removed"
+    if site in FEED_SITES:  # the advert page isn't read: the agent's own list says (agent_feeds.py)
+        return agent_said(url)
+    if site in HAND_SITES and agent_said(url):
+        return agent_said(url)
     if code != 200 or blocked(html):
         return None
     path = re.sub(r"^https?://[^/]+|[?#].*$", "", final)
@@ -400,6 +460,11 @@ def main():
         warn = [u for u in let if site_of(u) not in live_sites]
         was = home["status"]
         unknown = [u for u, v in results.items() if v is None]
+        # The agent's own website says let or under offer: that settles it, whatever a portal still shows
+        # (portals lag by days). Not when that agent has another advert live: then it's an old one of a relist.
+        own = [u for u in warn if site_of(u) not in PORTALS]
+        if own:
+            let, live, unknown = own + [u for u in let if u not in own], [], []
         if live or not (let or removed):
             home.pop("unconfirmed", None)
         home.pop("recheck", None)
@@ -422,7 +487,7 @@ def main():
             home["off_market"] = {"why": why, "checked": today, "unconfirmed": True}
         elif (let or removed) and not live:
             u = (let or removed)[0]
-            why = f"{'Let agreed' if let else 'Advert taken down'} on {name(u)}"
+            why = f"{(agent_words(u) if own else 'Let agreed') if let else 'Advert taken down'} on {name(u)}"
             if home.get("off_market", {}).get("why") != why:
                 home["off_market"] = {"why": why, "checked": today}
                 add_note(home, f"{why} ({day}).")

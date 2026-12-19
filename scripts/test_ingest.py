@@ -1,4 +1,5 @@
 """Offline checks for the email parser. Run: python scripts/test_ingest.py"""
+import datetime
 import email
 import sys
 from pathlib import Path
@@ -463,6 +464,130 @@ def test_check_live():
     assert c["status"] == "new" and c["off_market"]["why"] == "Let agreed on Rightmove, still live on OnTheMarket", c
     assert out["gone"]["status"] == "gone" and out["gone"]["off_market"]["why"] == "Advert taken down on Rightmove"
     test_photo_dupes()
+    test_agent_feeds()
+
+
+def test_agent_feeds():
+    """agent_feeds.feed on a fake list, then check_live.main: an agent's own word that a home is taken settles it."""
+    import contextlib
+    import io
+    import json
+    import tempfile
+    import agent_feeds as af
+    import check_live as cl
+    rm = "https://www.rightmove.co.uk/properties/{}"
+    wk = "https://www.winkworth.co.uk/properties/to-let/{}-london-sw17/{}"
+    putney, tooting = [51.4610, -0.2160], [51.4270, -0.1680]  # both inside the drawn area
+    assert af.inside(*putney) and af.inside(*tooting)
+    homes = [
+        {"id": "twin", "title": "Noyna Road, Tooting, SW17", "rent": 4300, "beds": 4, "baths": 2, "status": "new", "loc": tooting, "links": [rm.format(1)]},
+        {"id": "relist", "title": "Glasford Street, SW17", "rent": 4350, "beds": 4, "status": "new", "loc": tooting,
+         "links": [rm.format(2), wk.format("glasford-street", "TOO250001")]},
+        {"id": "long-road", "title": "Garratt Lane, SW18", "rent": 4000, "beds": 4, "baths": 2, "status": "new", "loc": putney, "links": [rm.format(3)]},
+        {"id": "match", "title": "Valnay Street, Tooting, SW17", "rent": 4200, "beds": 5, "baths": 3, "status": "new", "loc": tooting, "links": [rm.format(4)]},
+    ]
+
+    def row(ref, title, rent, state, at=tooting, beds=4, baths=2, site="winkworth"):
+        return {"site": site, "id": ref, "url": wk.format(title.split(",")[0].lower().replace(" ", "-"), ref), "title": title, "rent": rent, "beds": beds,
+                "baths": baths, "lat": at[0], "lng": at[1], "state": state, "label": "Let Agreed" if state == "taken" else "Available", "photo": None}
+    rows = [
+        row("TOO260608", "Noyna Road, London, SW17", 4300, "taken"),            # the listed home's own agent says let
+        row("TOO250001", "Glasford Street, London, SW17", 4350, "taken"),       # an old advert of a relist...
+        row("TOO260700", "Glasford Street, London, SW17", 4350, "live"),        # ...that the same agent has live again
+        row("TOO260701", "Garratt Lane, London, SW17", 4000, "live"),           # same road name, 4 km away: another home
+        row("TOO260702", "Valnay Street, London, SW17", 4200, "live", beds=5, baths=3),  # the same home: linked
+        row("TOO260703", "Mellison Road, London, SW17", 3900, "taken"),         # taken and never listed: nothing to do
+        row("TOO260704", "Franciscan Road, London, SW17", 3900, "live"),        # live and never listed: a new home
+        row("TOO260705", "Sir Alexander Road, London, W3", 3300, "live"),       # an excluded postcode
+        row("TOO260706", "Far Road, London, SE9", 3900, "live", at=[51.45, 0.05]),  # outside the area
+        row("TOO260707", "Dear Road, London, SW17", 5600, "live"),              # over our rent
+    ]
+    status, added, taken = {"_read": {"winkworth": "2026-12-19"}}, [], []
+    af.feed(homes, rows, status, "2026-12-19", added, taken)
+    by = {h["id"]: h for h in homes}
+    assert len(homes) == 6 and {"winkworth-too260701", "winkworth-too260704"} <= set(by), [h["id"] for h in homes]
+    assert by["twin"]["links"][-1].endswith("TOO260608") and taken == ["twin"], (by["twin"], taken)
+    assert by["relist"]["links"][-1].endswith("TOO260700") and len(by["long-road"]["links"]) == 1
+    assert by["match"]["links"][-1].endswith("TOO260702") and by["winkworth-too260704"]["loc"] == tooting
+    assert status["winkworth:too260608"] == ["taken", "Let Agreed", "2026-12-19"] and status["winkworth:too260700"][0] == "live", status
+    assert status["winkworth:too260703"] == ["taken", "Let Agreed", "2026-12-19"] and len(added) == 5, (status, added)  # remembered
+    # ...so a home listed later on that street isn't taken off by this old let
+    later = homes + [{"id": "later", "title": "Mellison Road, SW17", "rent": 3900, "beds": 4, "status": "new", "loc": tooting, "added": "2026-12-25", "links": [rm.format(9)]}]
+    af.feed(later, rows, status, "2026-12-26", [], [])
+    assert later[-1]["links"] == [rm.format(9)], later[-1]
+    again, taken2 = [], []
+    af.feed(homes, rows, status, "2026-12-20", again, taken2)  # a second run changes nothing
+    assert not again and not taken2 and len(homes) == 6 and status["winkworth:too260608"][2] == "2026-12-19", (again, taken2)
+    # a taken advert with other baths, or one two listed homes fit, is nobody's twin; an agent's unknown label is not "taken"
+    assert af.taken_twin(homes, row("X1", "Noyna Road, London, SW17", 4300, "taken")) is by["twin"]
+    assert af.taken_twin(homes, row("X1", "Noyna Road, London, SW17", 4300, "taken", baths=4)) is None
+    assert af.taken_twin(homes, row("X1", "Noyna Road, London, SW17", 4300, "taken", baths=3)) is by["twin"]  # one out: a WC counted or not
+    side = {"id": "side", "title": "Wimbledon Park Side, Southfields, London, SW19", "rent": 3250, "beds": 4, "status": "new", "loc": [51.443781, -0.222149]}
+    assert not af.street(side["title"])
+    assert af.pin_twin([side], row("X2", side["title"], 3250, "live", at=[51.4439, -0.22251])) is side          # 28 m away, no street to compare
+    assert af.pin_twin([side], row("X2", side["title"], 3250, "live", at=[51.4450, -0.22251])) is None           # 135 m away
+    assert af.pin_twin([dict(side, title="Noyna Road, SW17")], row("X2", "Other Road, SW19", 3250, "live", at=[51.4439, -0.22251])) is None
+    assert af.taken_twin(homes + [dict(by["twin"], id="twin2")], row("X1", "Noyna Road, London, SW17", 4300, "taken")) is None
+    for words, want in (("Under Offer", "taken"), ("Let Agreed", "taken"), ("Let", "taken"), ("To Let", "live"), ("Available", "live"),
+                        ("New Instruction", "live"), ("Coming soon", "unknown"), ("", "unknown"), (None, "unknown")):
+        assert af.state(words) == want, (words, af.state(words))
+    assert af.state("", "live") == "live"
+    bare = [{"id": "bare", "title": "Bare Road, SW17", "rent": 4000, "beds": 4, "status": "new", "url": wk.format("bare-road", "TOO260800")}]
+    af.feed(bare, [row("TOO260800", "Bare Road, London, SW17", 4000, "live")], {}, "2026-12-19", [], [])  # no links: no crash
+    assert bare[0]["links"] == [bare[0]["url"]]
+
+    pad = "x" * 6000
+    live = (200, pad + "content='4 bedroom house for rent in A Road, SW17 for £4,300 pcm'")
+    with tempfile.TemporaryDirectory() as d:
+        f = Path(d) / "l.json"
+        json.dump(homes, open(f, "w", encoding="utf-8"))
+        real = cl.fetch, cl.time.sleep, sys.argv, dict(cl._said)
+        cl.fetch = lambda u: (live[0], u, live[1]) if "rightmove" in u else (200, u, pad)
+        cl.time.sleep = lambda s: None
+        sys.argv = ["check_live.py", "--file", str(f)]
+        cl._said.clear()
+        cl._said.update(status, _read={"winkworth": datetime.date.today().isoformat()})
+        try:
+            with contextlib.redirect_stdout(io.StringIO()):
+                cl.main()
+            out = {h["id"]: h for h in json.load(open(f, encoding="utf-8"))}
+            assert out["twin"]["status"] == "gone" and out["twin"]["off_market"]["why"] == "Let agreed on Winkworth", out["twin"]
+            assert out["relist"]["status"] == "new" and "off_market" not in out["relist"], out["relist"]  # its agent has it live again
+            assert out["match"]["status"] == "new" and out["winkworth-too260704"]["status"] == "new"
+            # the agent's list not read for days and "taken" first seen long ago: it says nothing, the portals stand
+            cl._said["_read"] = {"winkworth": "2026-01-01"}
+            cl._said["winkworth:too260608"] = ["taken", "Let Agreed", "2026-01-01"]
+            json.dump(homes, open(f, "w", encoding="utf-8"))
+            with contextlib.redirect_stdout(io.StringIO()):
+                cl.main()
+            out = {h["id"]: h for h in json.load(open(f, encoding="utf-8"))}
+            assert out["twin"]["status"] == "new" and "off_market" not in out["twin"], out["twin"]
+        finally:
+            cl.fetch, cl.time.sleep, sys.argv = real[:3]
+            cl._said.clear()
+            cl._said.update(real[3])
+    assert cl.advert_key("https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-london-sw17-16793/?x=1") == "kfh:16793"
+    assert cl.advert_key("https://search.savills.com/property-detail/GBPUREPUL250006L") == "savills:gbpurepul250006l"
+    assert cl.advert_key("https://www.rightmove.co.uk/properties/1") is None
+    # agents no script can read: a dated entry written by hand counts for HAND_DAYS
+    ch = "https://www.chestertons.co.uk/properties/22346923/lettings/AFL120006"
+    real = dict(cl._said)
+    cl._said.clear()
+    cl._said.update({"chestertons:22346923": ["taken", "Under offer", "2026-12-19"]})
+    try:
+        assert cl.agent_said(ch, "2026-12-25") == "let" and cl.agent_said(ch, "2027-02-01") is None
+        cl._said["chestertons:22346923"][2] = datetime.date.today().isoformat()
+        assert cl.verdict(ch, 403, ch, "") == "let"
+        # a feed agent: taken stands for TAKEN_DAYS even when its list can't be read; live needs a fresh read
+        w = wk.format("noyna-road", "TOO260608")
+        cl._said.update({"_read": {"winkworth": "2026-12-01"}, "winkworth:too260608": ["taken", "Let Agreed", "2026-12-01"],
+                         "winkworth:too260700": ["live", "Available", "2026-12-01"]})
+        assert cl.agent_said(w, "2026-12-20") == "let" and cl.agent_said(w, "2027-01-05") is None
+        assert cl.agent_said(wk.format("glasford-street", "TOO260700"), "2026-12-03") == "live"
+        assert cl.agent_said(wk.format("glasford-street", "TOO260700"), "2026-12-20") is None
+    finally:
+        cl._said.clear()
+        cl._said.update(real)
 
 
 def test_photo_dupes():

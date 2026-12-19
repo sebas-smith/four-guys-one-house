@@ -209,6 +209,22 @@ Read README.md first: it explains the search, the data and every script and work
   alert was made new too (Seb signed in). `zoopla-74575023` was listed as Alderbrook Road: now
   Copthorne Avenue, with its second Rightmove advert 95110635 linked. It is the advert found on 15 Dec to use another
   house's photos and floorplan (Wanstead Road, Bromley).
+- 19 Dec: Seb asked whether homes on agents' own websites are being missed. Measured: about 45 agents' sites
+  read and compared with the list; of about 50 fitting homes live on them, one was missing (Roehampton Lane,
+  James Anderson, on no portal). The bigger fault was the other way: five homes shown live that their agent
+  had as let or under offer. So `agent_feeds.py` now reads seven more agents' whole lists (Winkworth, Foxtons,
+  KFH, Dexters, Savills, Douglas & Gordon, James Anderson), and an agent's own word that a home is taken takes
+  it off the list (see README; `data/agent_status.json`, `own` in `check_live.py`). Chestertons, Hamptons,
+  John D Wood and Jacksons can't be read by script: Chestertons, Hamptons and John D Wood load in Seb's Chrome
+  (Chestertons: `/api/properties?params=...` from a page on the site), and what is read there is written into
+  `data/agent_status.json` by hand; it counts for 30 days, so reread them when asked. Jacksons blocks Chrome too
+  (its platform's own address, `jacksonsestateagents.homeflow.co.uk`, skips the check: not used, it is getting
+  round their bot protection). Crabtree Lane SW6 was on Rightmove but never emailed: listed 15 Dec, the day the
+  alert was replaced; added by hand. Not decided: Crusoe Road, Mitcham CR4 is on the list (its pin is inside the
+  drawn shape; `excluded()` has no CR4); Kersfield Road £5,000 is gone from Douglas & Gordon's own site but
+  still on Rightmove.
+- GPT-6.3 Astra (Seb's ChatGPT Plus) reviews code changes before they go live: `codex exec -m gpt-6.3-astra`,
+  see the global CLAUDE.md. Its first review of the agent readers found seven real faults.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

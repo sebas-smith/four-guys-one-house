@@ -2827,6 +2827,11 @@
     "2026-12-03",
     3500,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    3500,
+    "foxtons"
    ]
   ],
   "photo": "https://web-prod-page-assets.foxtons.co.uk/protog/1791910266/98/07/500/ptny0057089/edited_ptny0057089-20.jpg",
@@ -6969,7 +6974,7 @@
   "baths": 3,
   "available": "Now",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/93525720",
   "links": [
    "https://www.openrent.co.uk/property-to-rent/london/4-bed-semi-detached-house-wadham-road-sw15/3028882",
@@ -6996,7 +7001,8 @@
    "Merged in onthemarket-16589505: the same house (3 Nov audit).",
    "Same house as onthemarket-20406560 by its photos; merged (10 Nov).",
    "Price rise: £4,000 to £4,250 on the live adverts (28 Nov).",
-   "Price cut: £4,250 to £4,000 on the live adverts (30 Nov)."
+   "Price cut: £4,250 to £4,000 on the live adverts (30 Nov).",
+   "Under offer on Savills (19 Dec)."
   ],
   "checked": "2026-12-19",
   "station": {
@@ -7064,9 +7070,11 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93525720",
+   "https://search.savills.com/property-detail/gbpurepul250006l",
    "https://www.rightmove.co.uk/properties/94936611",
    "https://www.onthemarket.com/details/16589505/",
-   "https://www.rightmove.co.uk/properties/95079150"
+   "https://www.rightmove.co.uk/properties/95079150",
+   "https://www.zoopla.co.uk/to-rent/details/69487045/"
   ],
   "not_same": [
    "rightmove-95980371"
@@ -7099,6 +7107,10 @@
   },
   "commute_traffic": {
    "wentworth": 57
+  },
+  "off_market": {
+   "why": "Under offer on Savills",
+   "checked": "2026-12-19"
   }
  },
  {
@@ -8212,7 +8224,8 @@
    "https://www.onthemarket.com/details/20857913/",
    "https://www.rightmove.co.uk/properties/96090480",
    "https://www.zoopla.co.uk/to-rent/details/74906206/",
-   "https://www.rightmove.co.uk/properties/96271023"
+   "https://www.rightmove.co.uk/properties/96271023",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-beechcroft-road-london-sw17/289050"
   ],
   "source": "import",
   "added": "2026-09-25",
@@ -8294,6 +8307,11 @@
     "2026-12-03",
     3750,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    3750,
+    "dexters"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/b025a63d7/150435635/b025a63d74b58e23403f1013dc0e4b32_max_476x317.jpeg",
@@ -12484,6 +12502,11 @@
     "2026-12-05",
     3500,
     "onthemarket"
+   ],
+   [
+    "2026-12-19",
+    3500,
+    "dexters"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/9b642919a/93989001/9b642919a41197b8088510fb6c5b95fc_max_476x317.jpeg",
@@ -19183,6 +19206,11 @@
     "2026-12-17",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    4500,
+    "foxtons"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -25302,6 +25330,11 @@
     "2026-11-30",
     4700,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    4700,
+    "winkworth"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -26531,6 +26564,11 @@
     "2026-12-18",
     2975,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    2975,
+    "kfh"
    ]
   ],
   "station": {
@@ -27750,6 +27788,11 @@
     "2026-11-10",
     3800,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    3800,
+    "kfh"
    ]
   ],
   "station": {
@@ -28185,7 +28228,8 @@
   "links": [
    "https://www.rightmove.co.uk/properties/94552758",
    "https://www.zoopla.co.uk/to-rent/details/74564295/",
-   "https://www.onthemarket.com/details/20595706/"
+   "https://www.onthemarket.com/details/20595706/",
+   "https://www.dexters.co.uk/property-for-rent/flat-to-rent-in-carnwath-road-london-sw6/286433"
   ],
   "source": "sweep",
   "added": "2026-10-25",
@@ -28203,6 +28247,11 @@
     "2026-11-03",
     3600,
     "onthemarket"
+   ],
+   [
+    "2026-12-19",
+    3600,
+    "dexters"
    ]
   ],
   "station": {
@@ -29168,7 +29217,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.zoopla.co.uk/to-rent/details/74549194/",
   "links": [
    "https://www.onthemarket.com/details/20581507/",
@@ -29197,7 +29246,8 @@
    "Same house as zoopla-74729160 by its photos; merged (10 Nov).",
    "Price cut on Rightmove: £4,500 to £4,250 (2026-11-17).",
    "Price cut on Onthemarket: £4,500 to £4,250 (2026-11-18).",
-   "Price cut on Zoopla: £4,500 to £4,250 (2026-11-18)."
+   "Price cut on Zoopla: £4,500 to £4,250 (2026-11-18).",
+   "Under offer on Chestertons (19 Dec)."
   ],
   "prices": [
    [
@@ -29310,8 +29360,13 @@
    "wentworth": 40
   },
   "down": [
+   "https://www.chestertons.co.uk/properties/22296679/lettings/WFL260517",
    "https://www.onthemarket.com/details/20725149/"
-  ]
+  ],
+  "off_market": {
+   "why": "Under offer on Chestertons",
+   "checked": "2026-12-19"
+  }
  },
  {
   "id": "rightmove-94605714",
@@ -29721,9 +29776,9 @@
   "rent": 3800,
   "beds": 4,
   "baths": 2,
-  "available": "2026-12-10",
+  "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2535277/ivy-crescent/",
   "links": [
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2535277/ivy-crescent/",
@@ -29829,7 +29884,8 @@
    "Advert live on Rightmove (4 Dec).",
    "Let agreed on OnTheMarket, still live on Rightmove (8 Dec).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (10 Dec).",
-   "ChatGPT sweep says live: still available (2026-12-11)."
+   "ChatGPT sweep says live: still available (2026-12-11).",
+   "Under offer on Chestertons (19 Dec)."
   ],
   "prices": [
    [
@@ -29949,6 +30005,9 @@
   "down": [
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2535277/ivy-crescent/",
    "https://www.onthemarket.com/details/20495575/",
+   "https://www.zoopla.co.uk/to-rent/details/74444727/",
+   "https://www.chestertons.co.uk/properties/22196186/lettings/CLL260192",
+   "https://www.zoopla.co.uk/to-rent/details/74622262/",
    "https://www.zoopla.co.uk/to-rent/details/74632192/",
    "https://www.zoopla.co.uk/to-rent/details/74641192/",
    "https://www.onthemarket.com/details/20657714/",
@@ -29958,35 +30017,57 @@
    "https://www.zoopla.co.uk/to-rent/details/74650057/",
    "https://www.onthemarket.com/details/20664597/",
    "https://www.onthemarket.com/details/20670072/",
+   "https://www.zoopla.co.uk/to-rent/details/74612934/",
    "https://www.onthemarket.com/details/20697380/",
+   "https://www.zoopla.co.uk/to-rent/details/74704040/",
    "https://www.onthemarket.com/details/20706195/",
+   "https://www.zoopla.co.uk/to-rent/details/74712797/",
    "https://www.onthemarket.com/details/20712644/",
+   "https://www.zoopla.co.uk/to-rent/details/74718708/",
    "https://www.onthemarket.com/details/20717109/",
    "https://www.onthemarket.com/details/20727969/",
+   "https://www.zoopla.co.uk/to-rent/details/74731955/",
    "https://www.onthemarket.com/details/20735815/",
+   "https://www.zoopla.co.uk/to-rent/details/74742178/",
    "https://www.onthemarket.com/details/20587263/",
+   "https://www.zoopla.co.uk/to-rent/details/74765516/",
    "https://www.onthemarket.com/details/20754588/",
+   "https://www.zoopla.co.uk/to-rent/details/74770199/",
    "https://www.onthemarket.com/details/20757638/",
+   "https://www.zoopla.co.uk/to-rent/details/74778445/",
    "https://www.onthemarket.com/details/20764664/",
+   "https://www.zoopla.co.uk/to-rent/details/74787641/",
    "https://www.onthemarket.com/details/20771994/",
    "https://www.onthemarket.com/details/20778994/",
    "https://www.zoopla.co.uk/to-rent/details/74798518/",
    "https://www.onthemarket.com/details/20784487/",
+   "https://www.zoopla.co.uk/to-rent/details/74808048/",
    "https://www.zoopla.co.uk/to-rent/details/74815760/",
    "https://www.onthemarket.com/details/20792795/",
    "https://www.onthemarket.com/details/20797925/",
+   "https://www.zoopla.co.uk/to-rent/details/74822957/",
+   "https://www.zoopla.co.uk/to-rent/details/74827565/",
    "https://www.onthemarket.com/details/20801006/",
    "https://www.onthemarket.com/details/20809050/",
+   "https://www.zoopla.co.uk/to-rent/details/74837967/",
    "https://www.onthemarket.com/details/20815315/",
    "https://www.onthemarket.com/details/20815310/",
+   "https://www.zoopla.co.uk/to-rent/details/74846163/",
    "https://www.onthemarket.com/details/20824983/",
    "https://www.onthemarket.com/details/20829113/",
    "https://www.onthemarket.com/details/20835441/",
+   "https://www.zoopla.co.uk/to-rent/details/74858597/",
+   "https://www.zoopla.co.uk/to-rent/details/74880783/",
    "https://www.onthemarket.com/details/20839843/",
+   "https://www.zoopla.co.uk/to-rent/details/74895249/",
    "https://www.onthemarket.com/details/20846909/",
+   "https://www.zoopla.co.uk/to-rent/details/74902866/",
    "https://www.onthemarket.com/details/20854943/",
    "https://www.onthemarket.com/details/20860500/",
+   "https://www.zoopla.co.uk/to-rent/details/74912225/",
+   "https://www.zoopla.co.uk/to-rent/details/74928554/",
    "https://www.onthemarket.com/details/20873721/",
+   "https://www.zoopla.co.uk/to-rent/details/74932758/",
    "https://www.onthemarket.com/details/20877189/"
   ],
   "photos_seen": [
@@ -30049,7 +30130,10 @@
    "wentworth": 40
   },
   "sweep_live": "2026-12-19",
-  "recheck": "Let agreed on OnTheMarket; only the sweep can read Zoopla"
+  "off_market": {
+   "why": "Under offer on Chestertons",
+   "checked": "2026-12-19"
+  }
  },
  {
   "id": "onthemarket-20630963",
@@ -30060,14 +30144,15 @@
   "baths": 3,
   "available": "Now",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/20630963/",
   "links": [
    "https://www.onthemarket.com/details/20630963/",
    "https://www.rightmove.co.uk/properties/94757757",
    "https://www.zoopla.co.uk/to-rent/details/74796806/",
    "https://www.onthemarket.com/details/20778647/",
-   "https://www.rightmove.co.uk/properties/95608572"
+   "https://www.rightmove.co.uk/properties/95608572",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-property-to-rent-in-arcadian-place-southfields-london-sw18-103622/"
   ],
   "source": "alert",
   "added": "2026-10-26",
@@ -30076,7 +30161,8 @@
    "Details read from the advert (27 Oct).",
    "From an email on 2026-10-27: fourguys, we've found you 2 properties in SW London house v2",
    "From an email on 2026-11-18: New properties in London (drawn area)",
-   "Same house as onthemarket-20778647: by its photos; merged (05 Dec)."
+   "Same house as onthemarket-20778647: by its photos; merged (05 Dec).",
+   "Let agreed on KFH (19 Dec)."
   ],
   "prices": [
    [
@@ -30156,8 +30242,13 @@
   },
   "down": [
    "https://www.onthemarket.com/details/20778647/",
-   "https://www.rightmove.co.uk/properties/95608572"
-  ]
+   "https://www.rightmove.co.uk/properties/95608572",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-property-to-rent-in-arcadian-place-southfields-london-sw18-103622/"
+  ],
+  "off_market": {
+   "why": "Let agreed on KFH",
+   "checked": "2026-12-19"
+  }
  },
  {
   "id": "onthemarket-20631317",
@@ -30843,7 +30934,7 @@
   "id": "onthemarket-20397950",
   "title": "Waldeck Road, London W4, W4 3NP",
   "area": "Chiswick",
-  "rent": 4250,
+  "rent": 4000,
   "beds": 4,
   "baths": 1,
   "available": "Now",
@@ -30871,7 +30962,10 @@
    "Same house as onthemarket-20376299 by its photos; merged (16 Nov).",
    "From an email on 2026-11-17: Price reduced: 3 properties to rent in Putney",
    "Same house as zoopla-74317858 by its photos; merged (17 Nov).",
-   "Taken down on OnTheMarket; Zoopla advert not checked yet (16 Dec)."
+   "Taken down on OnTheMarket; Zoopla advert not checked yet (16 Dec).",
+   "Prices differ across sites: £4,250 vs £4,000. Showing the lower; see price history.",
+   "Taken down on OnTheMarket; Chestertons advert not checked yet (19 Dec).",
+   "Advert live on Chestertons (19 Dec)."
   ],
   "prices": [
    [
@@ -30898,6 +30992,11 @@
     "2026-11-17",
     4250,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    4000,
+    "chestertons"
    ]
   ],
   "station": {
@@ -30955,14 +31054,10 @@
    "https://www.onthemarket.com/details/20397950/",
    "https://www.rightmove.co.uk/properties/93371175",
    "https://www.rightmove.co.uk/properties/93489711",
-   "https://www.onthemarket.com/details/20376299/"
-  ],
-  "unconfirmed": "2026-12-16",
-  "off_market": {
-   "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-19",
-   "unconfirmed": true
-  }
+   "https://www.onthemarket.com/details/20376299/",
+   "https://www.zoopla.co.uk/to-rent/details/74292374/",
+   "https://www.zoopla.co.uk/to-rent/details/74317858/"
+  ]
  },
  {
   "id": "foxtons-ptny6431059",
@@ -32657,7 +32752,8 @@
    "https://www.onthemarket.com/details/20629408/",
    "https://www.rightmove.co.uk/properties/94838484",
    "https://www.rightmove.co.uk/properties/94834755",
-   "https://www.rightmove.co.uk/properties/94726467"
+   "https://www.rightmove.co.uk/properties/94726467",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-house-to-rent-in-norbroke-street-london-w12-81610/"
   ],
   "source": "backfill",
   "added": "2026-10-31",
@@ -32701,6 +32797,11 @@
     "2026-11-04",
     3500,
     "onthemarket"
+   ],
+   [
+    "2026-12-19",
+    3500,
+    "kfh"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/f694d07d0/94741353/f694d07d09a0785f02fd010d43872fff_max_476x317.jpeg",
@@ -34384,7 +34485,7 @@
   "baths": 2,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://jamesanderson.co.uk/property-to-rent/fawe-park-road-putney-sw15",
   "links": [
    "https://jamesanderson.co.uk/property-to-rent/fawe-park-road-putney-sw15"
@@ -34394,7 +34495,8 @@
   "added_at": "2026-11-02T18:09Z",
   "checked": "2026-12-19",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Let on James Anderson (19 Dec)."
   ],
   "prices": [
    [
@@ -34442,7 +34544,14 @@
   "commute_traffic": {
    "wentworth": 58
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "down": [
+   "https://jamesanderson.co.uk/property-to-rent/fawe-park-road-putney-sw15"
+  ],
+  "off_market": {
+   "why": "Let on James Anderson",
+   "checked": "2026-12-19"
+  }
  },
  {
   "id": "foxtons-chpk2597615",
@@ -34472,6 +34581,11 @@
    [
     "2026-11-02",
     3900,
+    "foxtons"
+   ],
+   [
+    "2026-12-19",
+    3600,
     "foxtons"
    ]
   ],
@@ -36141,6 +36255,11 @@
     "2026-11-06",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-19",
+    4500,
+    "foxtons"
    ]
   ],
   "loc": [
@@ -37300,6 +37419,11 @@
     "2026-12-03",
     3750,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    3750,
+    "dexters"
    ]
   ],
   "loc": [
@@ -39311,7 +39435,8 @@
   "links": [
    "https://www.onthemarket.com/details/20773432/",
    "https://www.rightmove.co.uk/properties/95576745",
-   "https://www.zoopla.co.uk/to-rent/details/74789485/"
+   "https://www.zoopla.co.uk/to-rent/details/74789485/",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-atkins-road-london-sw12/288165"
   ],
   "source": "sweep",
   "added": "2026-11-17",
@@ -39342,6 +39467,11 @@
     "2026-11-30",
     4000,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    4000,
+    "dexters"
    ]
   ],
   "loc": [
@@ -40522,6 +40652,11 @@
     "2026-11-20",
     4500,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    4750,
+    "foxtons"
    ]
   ],
   "photos_seen": [
@@ -41340,7 +41475,8 @@
   "links": [
    "https://www.onthemarket.com/details/20795803/",
    "https://www.zoopla.co.uk/to-rent/details/74819371/",
-   "https://www.rightmove.co.uk/properties/95708160"
+   "https://www.rightmove.co.uk/properties/95708160",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-crusoe-road-mitcham-cr4/288411"
   ],
   "source": "alert",
   "added": "2026-11-20",
@@ -41375,6 +41511,11 @@
     "2026-12-16",
     3040,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    3040,
+    "dexters"
    ]
   ],
   "photos_seen": [
@@ -42410,7 +42551,8 @@
    "https://www.zoopla.co.uk/to-rent/details/74858642/",
    "https://www.rightmove.co.uk/properties/96274917",
    "https://www.onthemarket.com/details/20893553/",
-   "https://www.zoopla.co.uk/to-rent/details/74953080/"
+   "https://www.zoopla.co.uk/to-rent/details/74953080/",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-colinette-road-london-sw15/288711"
   ],
   "source": "sweep",
   "added": "2026-11-26",
@@ -42450,6 +42592,11 @@
     "2026-12-09",
     4800,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    4800,
+    "dexters"
    ]
   ],
   "loc": [
@@ -43404,9 +43551,9 @@
   "rent": 4000,
   "beds": 4,
   "baths": 1,
-  "available": "",
+  "available": "2029-04-20",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95980371",
   "links": [
    "https://www.rightmove.co.uk/properties/95980371",
@@ -43418,7 +43565,8 @@
   "added_at": "2026-11-30T18:06Z",
   "checked": "2026-12-19",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Under offer on Chestertons (19 Dec)."
   ],
   "prices": [
    [
@@ -43473,6 +43621,13 @@
   },
   "commute_traffic": {
    "wentworth": 58
+  },
+  "down": [
+   "https://www.chestertons.co.uk/properties/22346923/lettings/AFL120006"
+  ],
+  "off_market": {
+   "why": "Under offer on Chestertons",
+   "checked": "2026-12-19"
   }
  },
  {
@@ -43615,6 +43770,11 @@
     "2026-11-30",
     4350,
     "onthemarket"
+   ],
+   [
+    "2026-12-19",
+    4350,
+    "kfh"
    ]
   ],
   "loc": [
@@ -44677,6 +44837,11 @@
     "2026-12-03",
     3500,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    3500,
+    "douglasandgordon"
    ]
   ],
   "loc": [
@@ -45752,7 +45917,8 @@
   "links": [
    "https://www.onthemarket.com/details/13247659/",
    "https://www.rightmove.co.uk/properties/135211862",
-   "https://www.zoopla.co.uk/to-rent/details/64701145/"
+   "https://www.zoopla.co.uk/to-rent/details/64701145/",
+   "https://www.winkworth.co.uk/properties/to-let/st-stephens-avenue-london-w12/SHE230324"
   ],
   "source": "alert",
   "added": "2026-12-09",
@@ -45775,6 +45941,11 @@
     "2026-12-09",
     3925,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    3925,
+    "winkworth"
    ]
   ],
   "photos_seen": [
@@ -46034,7 +46205,8 @@
   "links": [
    "https://www.onthemarket.com/details/20911524/",
    "https://www.rightmove.co.uk/properties/96354366",
-   "https://www.zoopla.co.uk/to-rent/details/74974976/"
+   "https://www.zoopla.co.uk/to-rent/details/74974976/",
+   "https://www.foxtons.co.uk/properties-to-rent/sw10/chpk5488919"
   ],
   "source": "alert",
   "added": "2026-12-11",
@@ -46057,6 +46229,11 @@
     "2026-12-13",
     4507,
     "zoopla"
+   ],
+   [
+    "2026-12-19",
+    4507,
+    "foxtons"
    ]
   ],
   "photos_seen": [
@@ -46369,7 +46546,8 @@
   "links": [
    "https://www.onthemarket.com/details/20952249/",
    "https://www.zoopla.co.uk/to-rent/details/74987663/",
-   "https://www.rightmove.co.uk/properties/96440739"
+   "https://www.rightmove.co.uk/properties/96440739",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-property-to-rent-in-wimbledon-park-side-southfields-london-sw19-103853/"
   ],
   "source": "alert",
   "added": "2026-12-14",
@@ -46396,6 +46574,11 @@
     "2026-12-14",
     3250,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    3250,
+    "kfh"
    ]
   ],
   "photos_seen": [
@@ -47322,6 +47505,11 @@
     "2026-12-18",
     4200,
     "rightmove"
+   ],
+   [
+    "2026-12-19",
+    4200,
+    "foxtons"
    ]
   ],
   "photos_seen": [
@@ -47373,6 +47561,85 @@
   },
   "commute_traffic": {
    "wentworth": 67
+  },
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "jamesanderson-roehampton-lane-putney-sw15-7",
+  "title": "Roehampton Lane, Putney, SW15",
+  "area": "Putney",
+  "rent": 4995,
+  "beds": 5,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://jamesanderson.co.uk/property-to-rent/roehampton-lane-putney-sw15-7",
+  "links": [
+   "https://jamesanderson.co.uk/property-to-rent/roehampton-lane-putney-sw15-7"
+  ],
+  "source": "agent",
+  "added": "2026-12-19",
+  "added_at": "2026-12-19T23:02Z",
+  "notes": [
+   "From the James Anderson website on 2026-12-19."
+  ],
+  "loc": [
+   51.464076,
+   -0.243545
+  ],
+  "photo": "https://jamesanderson.estate-track.co.uk/wp-content/uploads/2026/11/432960-CwLLcRewu0yEQ48WgTS0Bg.jpg",
+  "prices": [
+   [
+    "2026-12-19",
+    4995,
+    "jamesanderson"
+   ]
+  ],
+  "station": {
+   "name": "Barnes",
+   "kind": "Rail",
+   "walk": 6
+  },
+  "checked": "2026-12-19"
+ },
+ {
+  "id": "rightmove-96506412",
+  "title": "Crabtree Lane, Fulham, SW6",
+  "area": "Fulham",
+  "rent": 3700,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-29",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96506412",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96506412"
+  ],
+  "source": "search",
+  "added": "2026-12-19",
+  "added_at": "2026-12-19T23:02Z",
+  "notes": [
+   "From a Rightmove search of the area on 2026-12-19: listed 15 Dec, the day the Rightmove alert was replaced, so no email came."
+  ],
+  "prices": [
+   [
+    "2026-12-19",
+    3700,
+    "rightmove"
+   ]
+  ],
+  "furnished": "furnished",
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/e61c00cd8/96506412/e61c00cd8775b5fb3e18dca0501ec895_max_476x317.jpeg",
+  "loc": [
+   51.48157,
+   -0.222216
+  ],
+  "station": {
+   "name": "Barons Court",
+   "kind": "Tube",
+   "walk": 18
   },
   "checked": "2026-12-19"
  }

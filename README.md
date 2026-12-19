@@ -65,6 +65,19 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
 - `scripts/agent_feeds.py` runs with the email reader and adds Marsh & Parsons homes straight from its
   website (many never reach the portals), keeping only those inside the drawn area. Its rents are
   weekly whole pounds, so £1,154 pw is read as £5,000, not £5,001.
+  It also reads the whole 4+ bed lettings list of Winkworth, Foxtons, KFH, Dexters, Savills, Douglas & Gordon
+  and James Anderson (about 2 minutes, once in each 3-hour slot). A live advert in the area is linked to the
+  home it matches (same street, beds and rent, within 600 m; or no street and pins within 60 m) or added as a
+  new home. What each agent says about its own adverts goes in `data/agent_status.json`, and `check_live.py`
+  goes by it: **a home its own agent calls let, let agreed or under offer comes off the list even while a
+  portal still shows it** (portals lag by days), unless that agent has another advert for it live (a relist).
+  "Taken" stands for 30 days from the day it was first seen. A taken advert is only matched to a home listed
+  on or before that day, with the same street, beds and rent, because agents leave old lets up for months.
+  Hamptons, John D Wood, Chestertons, Jacksons, Barnard Marcus and Kerr & Co sit behind a browser check no
+  script gets past. For Chestertons, Hamptons and Jacksons a status can be written into
+  `data/agent_status.json` by hand (`"chestertons:<advert number>": ["taken", "Under offer", "2026-12-19"]`,
+  or `"live"`); it counts for 30 days. A site that can't be read rests for about 3 hours and fails the
+  Action only after 2 days.
 - `scripts/stations.py` adds the nearest station and walk time. It takes the home's position from the
   advert's map pin (`check_live.coords`: Rightmove, OnTheMarket, Zoopla, OpenRent, schema.org on Foxtons
   and agents), and only falls back to looking up the street on OpenStreetMap, which misses streets like
