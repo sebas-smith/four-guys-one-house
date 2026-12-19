@@ -11,6 +11,16 @@
   ]
  },
  {
+  "id": "zoopla-68020927",
+  "title": "Hereward Road",
+  "rent": 4000,
+  "why": "Taken down on OnTheMarket; only the sweep can read Zoopla",
+  "since": null,
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/68020927/"
+  ]
+ },
+ {
   "id": "rightmove-94297608",
   "title": "Clapham Common, London, SW4",
   "rent": 4400,
@@ -87,6 +97,27 @@
   "since": null,
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74735584/"
+  ]
+ },
+ {
+  "id": "onthemarket-12219314",
+  "title": "Amerland Road, Wandsworth, London, SW18, SW18 1PZ",
+  "rent": 4250,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-19",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/62218615/",
+   "https://search.savills.com/property-detail/gbpurepul220064l"
+  ]
+ },
+ {
+  "id": "zoopla-74936470",
+  "title": "Tintern Close, Putney Hill SW15, SW15 2HF",
+  "rent": 4250,
+  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-19",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74936470/"
   ]
  }
 ]
