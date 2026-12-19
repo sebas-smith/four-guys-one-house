@@ -78,18 +78,6 @@
   ]
  },
  {
-  "id": "onthemarket-20659623",
-  "title": "Schubert Road, London, SW15",
-  "rent": 4850,
-  "why": "Let agreed on Rightmove; only the sweep can read Zoopla",
-  "since": null,
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74643750/",
-   "https://www.openrent.co.uk/3093543",
-   "https://www.chestertons.co.uk/properties/22311568/lettings/PUL200072"
-  ]
- },
- {
   "id": "rightmove-95327973",
   "title": "Tooting Bec, London, SW17, SW17 7NE",
   "rent": 4750,
@@ -108,16 +96,6 @@
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/62218615/",
    "https://search.savills.com/property-detail/gbpurepul220064l"
-  ]
- },
- {
-  "id": "zoopla-74936470",
-  "title": "Tintern Close, Putney Hill SW15, SW15 2HF",
-  "rent": 4250,
-  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-19",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/74936470/"
   ]
  }
 ]
