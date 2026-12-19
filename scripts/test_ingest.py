@@ -529,12 +529,24 @@ def test_agent_feeds():
     assert af.pin_twin([dict(side, title="Noyna Road, SW17")], row("X2", "Other Road, SW19", 3250, "live", at=[51.4439, -0.22251])) is None
     assert af.taken_twin(homes + [dict(by["twin"], id="twin2")], row("X1", "Noyna Road, London, SW17", 4300, "taken")) is None
     for words, want in (("Under Offer", "taken"), ("Let Agreed", "taken"), ("Let", "taken"), ("To Let", "live"), ("Available", "live"),
-                        ("New Instruction", "live"), ("Coming soon", "unknown"), ("", "unknown"), (None, "unknown")):
+                        ("New Instruction", "live"), ("Coming soon", "unknown"), ("", "unknown"), (None, "unknown"),
+                        ("Short Let", "unknown"), ("Unavailable", "unknown"), ("  let   agreed ", "taken")):
         assert af.state(words) == want, (words, af.state(words))
     assert af.state("", "live") == "live"
     bare = [{"id": "bare", "title": "Bare Road, SW17", "rent": 4000, "beds": 4, "status": "new", "url": wk.format("bare-road", "TOO260800")}]
     af.feed(bare, [row("TOO260800", "Bare Road, London, SW17", 4000, "live")], {}, "2026-12-19", [], [])  # no links: no crash
     assert bare[0]["links"] == [bare[0]["url"]]
+    # a portal home with only `url` keeps that advert when an agent's is linked to it
+    solo = [{"id": "solo", "title": "Solo Road, SW17", "rent": 4000, "beds": 4, "baths": 2, "status": "new", "url": rm.format(20)}]
+    af.feed(solo, [row("TOO260801", "Solo Road, London, SW17", 4000, "live")], {}, "2026-12-19", [], [])
+    assert solo[0]["links"] == [rm.format(20), wk.format("solo-road", "TOO260801")], solo
+    # the agent's label turning unfamiliar clears what it said before
+    said = {"winkworth:too260608": ["taken", "Let Agreed", "2026-12-19"]}
+    af.feed(homes, [dict(row("TOO260608", "Noyna Road, London, SW17", 4300, "unknown"), label="Short Let")], said, "2026-12-21", [], [])
+    assert said == {}, said
+    # two homes on one pin, or other baths: no pin twin
+    assert af.pin_twin([side, dict(side, id="side2")], row("X2", side["title"], 3250, "live", at=[51.4439, -0.22251])) is None
+    assert af.pin_twin([dict(side, baths=5)], row("X2", side["title"], 3250, "live", at=[51.4439, -0.22251])) is None
 
     pad = "x" * 6000
     live = (200, pad + "content='4 bedroom house for rent in A Road, SW17 for £4,300 pcm'")
@@ -577,7 +589,8 @@ def test_agent_feeds():
     try:
         assert cl.agent_said(ch, "2026-12-25") == "let" and cl.agent_said(ch, "2027-02-01") is None
         cl._said["chestertons:22346923"][2] = datetime.date.today().isoformat()
-        assert cl.verdict(ch, 403, ch, "") == "let"
+        assert cl.verdict(ch, 403, ch, "") == "let" and cl.verdict(ch, 404, ch, "") == "let"  # deleted after letting: still let
+        assert cl.verdict("https://www.chestertons.co.uk/properties/1/lettings/X", 404, "", "") == "removed"
         # a feed agent: taken stands for TAKEN_DAYS even when its list can't be read; live needs a fresh read
         w = wk.format("noyna-road", "TOO260608")
         cl._said.update({"_read": {"winkworth": "2026-12-01"}, "winkworth:too260608": ["taken", "Let Agreed", "2026-12-01"],

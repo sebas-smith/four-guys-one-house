@@ -111,6 +111,8 @@ def blocked(html):
 def verdict(url, code, final, html):
     """'let', 'removed', 'live' or None (couldn't tell)."""
     site = site_of(url)
+    if site in FEED_SITES | HAND_SITES and agent_said(url) == "let":
+        return "let"  # before the 404: an agent often deletes a let advert, and "removed" alone wouldn't settle it
     if code in (404, 410):
         return "removed"
     if site in FEED_SITES:  # the advert page isn't read: the agent's own list says (agent_feeds.py)

@@ -39,10 +39,11 @@ jobs:
         run: python scripts/ingest_alerts.py
       - run: pip install curl_cffi pillow
       # Emails are read every run (about every 10 minutes); agent and portal websites only once in each 3-hour slot.
-      # The cache entry is the "already read in this slot" marker, saved when the job succeeds.
+      # The cache entry is the "already read in this slot" marker, saved straight after the read whether or not
+      # it worked: a site that stays down must not make every 10-minute run read all the agents again.
       - id: slot
         run: echo "slot=$(( $(date +%s) / 10800 ))" >> "$GITHUB_OUTPUT"
-      - uses: actions/cache@v4
+      - uses: actions/cache/restore@v4
         id: agents_read
         with:
           path: .agents-read
@@ -54,6 +55,11 @@ jobs:
         run: |
           date > .agents-read
           python scripts/agent_feeds.py --ids-out "$RUNNER_TEMP/added.txt"
+      - uses: actions/cache/save@v4
+        if: always() && steps.agents_read.outputs.cache-hit != 'true'
+        with:
+          path: .agents-read
+          key: agents-read-${{ steps.slot.outputs.slot }}
       - name: Nearest stations for new homes
         continue-on-error: true
         run: python scripts/stations.py

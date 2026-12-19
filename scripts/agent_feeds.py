@@ -115,15 +115,18 @@ def get(url, **kw):
             time.sleep(3)
 
 
+TAKEN_WORDS = {"under offer", "let agreed", "let", "let stc", "let agreed stc", "let subject to contract", "taken", "reserved"}
+LIVE_WORDS = {"to let", "available", "new instruction", "new", "reduced", "price reduced", "for rent", "to rent"}
+
+
 def state(label, blank="unknown"):
     """'live', 'taken' or 'unknown' from an agent's own status words; `blank` for no label at all (on sites where
-    a live advert has none). Only words we know: an unfamiliar label must never take a home off the list."""
-    words = (label or "").strip().lower()
+    a live advert has none). Only whole labels we know: an unfamiliar one ("Short Let", "Unavailable") must never
+    take a home off the list or vouch for it."""
+    words = re.sub(r"\s+", " ", (label or "").strip().lower())
     if not words:
         return blank
-    if re.search(r"under offer|let agreed|\blet\b(?! only)|\blet stc|taken|reserved|withdrawn", words) and not re.search(r"\bto let\b", words):
-        return "taken"
-    return "live" if re.search(r"\bto let\b|available|new instruction|^new$|reduced|for rent|to rent", words) else "unknown"
+    return "taken" if words in TAKEN_WORDS else "live" if words in LIVE_WORDS else "unknown"
 
 
 def winkworth(wanted):
@@ -359,7 +362,7 @@ def polite(url, **kw):
 
 def mostly_read(site, failed, tried):
     """A few unreadable adverts are skipped, but if many fail the list is incomplete and must not be trusted."""
-    if tried and failed > max(3, tried // 4):
+    if failed > tried // 4:
         raise RuntimeError(f"{site}: {failed} of {tried} adverts could not be read (blocked or format changed)")
 
 
@@ -433,9 +436,12 @@ def dexters(wanted):
             if int(beds.group(1)) < MIN_BEDS or not LOW <= rent <= HIGH:
                 continue
             photo = re.search(r'(https://[^"\' ]+/property_image\.[^"\' ]+/' + pid + r'/[^"\' ]+\.jpe?g)', page)
-            taken = pid not in available or label.lower() != "to let"
+            # In the available search and not labelled let: live. Out of it and not labelled to let: taken.
+            # Anything else contradicts itself, so it says nothing.
+            said = state(label)
+            how = ("unknown" if said == "taken" else "live") if pid in available else ("unknown" if said == "live" else "taken")
             homes.append({"site": "dexters", "id": pid, "url": url, "title": title, "rent": rent, "beds": int(beds.group(1)),
-                          "baths": int(baths.group(1)) if baths else None, "lat": lat, "lng": lng, "state": "taken" if taken else "live",
+                          "baths": int(baths.group(1)) if baths else None, "lat": lat, "lng": lng, "state": how,
                           "label": label or "Let", "photo": photo.group(1) if photo else None})
         except Exception:
             failed += 1
@@ -469,12 +475,14 @@ def taken_twin(listings, row):
 
 
 def pin_twin(listings, row):
-    """For an advert or home with no street in its title ("Wimbledon Park Side" reads as an area): the listed home
-    with the same beds and rent (within £50) whose pin is within PIN metres."""
+    """For an advert or home with no street in its title ("Wimbledon Park Side" reads as an area): the one listed
+    home with the same beds, baths within one and rent within £50 whose pin is within PIN metres."""
     road = street(row["title"])
-    return next((h for h in listings if h.get("status") != "gone" and h.get("loc") and h.get("beds") == row["beds"] and h.get("rent")
-                 and abs(h["rent"] - row["rent"]) <= 50 and not (road and street(h.get("title")))
-                 and metres(h["loc"], (row["lat"], row["lng"])) <= PIN), None)
+    fits = [h for h in listings if h.get("status") != "gone" and h.get("loc") and h.get("beds") == row["beds"] and h.get("rent")
+            and abs(h["rent"] - row["rent"]) <= 50 and not (road and street(h.get("title")))
+            and not (row.get("baths") and h.get("baths") and abs(row["baths"] - h["baths"]) > 1)
+            and metres(h["loc"], (row["lat"], row["lng"])) <= PIN]
+    return fits[0] if len(fits) == 1 else None
 
 
 def feed(listings, rows, status, today, added, newly_taken):
@@ -489,21 +497,26 @@ def feed(listings, rows, status, today, added, newly_taken):
         home, was = linked.get(key), status.get(key)
         if home and not home.get("links"):
             home["links"] = [home["url"]]
+        if row["state"] == "unknown":  # the agent's word is no longer clear: what it said before no longer stands
+            status.pop(key, None)
+            continue
         if not home:
-            if row["state"] == "unknown" or not inside(row["lat"], row["lng"]) or excluded(row["title"], url):
+            if not inside(row["lat"], row["lng"]) or excluded(row["title"], url):
                 continue
             if not MIN_RENT <= row["rent"] <= MAX_RENT or (row["beds"] or 0) < MIN_BEDS:
                 continue
             if row["state"] == "taken":
                 # Agents leave old lets up for months (Dexters, KFH). Only an advert first seen taken on or after the
                 # day the home was listed can be about this letting, so every taken advert in the area is remembered.
-                first = status.setdefault(key, ["taken", row["label"], today])[2] if site in FEED_SITES else today
+                first = status.setdefault(key, ["taken", row["label"], today])[2]
                 home = taken_twin([h for h in listings if (h.get("added") or "") <= first], row)
             else:
                 home = same_home([h for h in listings if near(h, row)], row["title"], row["rent"], row["beds"], row["baths"], [url]) \
                     or pin_twin(listings, row)
             if home:
-                home.setdefault("links", []).append(url)
+                if not home.get("links"):
+                    home["links"] = [home["url"]] if home.get("url") else []
+                home["links"].append(url)
                 linked[key] = home
                 added.append(f"{url} linked to existing {home['id']}" + (f" ({row['label']})" if row["state"] == "taken" else ""))
             elif row["state"] == "live":
@@ -569,12 +582,13 @@ def main():
         except Exception as e:  # noqa: BLE001
             fail(site, label, e)
             continue
-        if site in FEED_SITES:  # a fresh picture of this agent: adverts no longer on its list drop out
-            seen = {advert_key(r["url"]) for r in rows}
-            for key in [k for k in status if k.startswith(site + ":") and k not in seen]:
-                # ...but a taken one is kept for TAKEN_DAYS: agents drop let adverts while a portal still shows them
-                if status[key][0] != "taken" or (datetime.date.today() - datetime.date.fromisoformat(status[key][2])).days > TAKEN_DAYS:
-                    del status[key]
+        # A fresh picture of this agent: adverts no longer on its list drop out, but a taken one is kept for
+        # TAKEN_DAYS, since agents drop let adverts while a portal still shows them.
+        seen = {advert_key(r["url"]) for r in rows}
+        for key in [k for k in status if k.startswith(site + ":") and k not in seen]:
+            if status[key][0] != "taken" or (datetime.date.today() - datetime.date.fromisoformat(status[key][2])).days > TAKEN_DAYS:
+                del status[key]
+        if site in FEED_SITES:
             status.setdefault("_read", {})[site] = today
         before = len(added)
         feed(listings, rows, status, today, added, newly_taken)
