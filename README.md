@@ -190,9 +190,9 @@ Standouts leave out homes with an `off_market` warning (an advert let agreed whi
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
 
-## Likes, comments and Remove
+## Likes and comments
 
-Every card ends in a row of four labelled buttons: **Like**, **Not for me**, **Comment** and **...**. Like and
+Every card ends in a row of three labelled buttons: **Like**, **Not for me** and **Comment**. Like and
 Not for me are one vote a person a home (pressing the other switches it, pressing yours again takes it back) and
 show how many of us pressed them. Comment opens the home's comments under the card (one card at a time): who
 likes it, who doesn't, who hasn't voted, every comment in order, and a box to write one. Anyone can comment or
@@ -201,10 +201,11 @@ offered as one-tap comments. Who pressed what and the latest comment are also on
 row on a wide screen, along the photo's bottom edge on a phone); pressing that opens the comments too. Every
 card stays the same height.
 
-Votes never hide a home. The Wishlist tab is every home with a like, most likes first (the rent and furnishing
-filters don't apply there). "Remove from the list" is inside the "..." menu and asks "Remove ... for everyone?"
-first; a removed home leaves Active, Standouts, the Wishlist and the map and shows only under All, marked
-"Removed by Thomas" with a "Put back" button. Votes and comments are kept through both.
+Nothing here hides a home. The Wishlist tab is every home with a like: homes still to let first, then most
+likes first (the rent and furnishing filters and the sort box don't apply there). Deleting a comment shows an
+Undo for a few seconds. On a touch screen the comment box doesn't take the keyboard until it is tapped. There
+was a "Remove from the list" for everyone from 15 to 20 Dec; nobody used it and Seb had it taken out (the
+database rules still accept `/removed`, and the page ignores it).
 
 **Who you are.** The four names are fixed (`US` in `app.js`: Jamie, Luca, Seb, Thomas). The first press asks
 "Who are you?" with four buttons and nothing to type; the name is kept in the browser (`fgoh-who`) and shown in
@@ -221,12 +222,12 @@ only holds names, votes and comments.
 ```
 /v1/picks/<home id>/vote/<name>   { "up": true (like) or false (not for me), "text": "", "at": ms }
 /v1/picks/<home id>/said/<key>    { "by": name, "text": comment (1-300 characters), "at": ms }   key: "<ms>-<6 letters>"
-/v1/picks/<home id>/removed       { "by": name, "at": ms }
 ```
 
 The database's rules (Realtime Database > Rules in the console) allow exactly those writes and nothing else,
 and only with one of the four names: adding or renaming a person means changing `US` and the rules. A vote's
-`text` is where comments lived before 20 Dec (one a person, only with a vote); the page still shows any it finds.
+`text` is where comments lived before 20 Dec (one a person, only with a vote); the page still shows any it finds
+and moves it to `said` when that vote changes.
 A vote or comment saved under a home that was later merged into another follows its advert to the surviving home
 (`index()` in `app.js`). To read everything:
 `curl https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1.json`. The scripts don't

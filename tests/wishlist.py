@@ -1,4 +1,4 @@
-"""Who are you?, Like, Not for me, comments and Remove on the site, start to finish, in a phone-sized and a desktop-sized Chrome. The shared
+"""Who are you?, Like, Not for me and comments on the site, start to finish, in a phone-sized and a desktop-sized Chrome. The shared
 database is faked here (nothing is written to the real one): the page's requests to it are answered from `db`.
 
     pip install playwright && playwright install chromium
@@ -65,7 +65,7 @@ async def run(p, width, height, phone):
     check("page is not wider than the screen", await page.evaluate("document.documentElement.scrollWidth <= innerWidth"))
     check("the row of buttons fits its card", await page.evaluate(fits))
     check("tabs fit their boxes", await page.evaluate("[...document.querySelectorAll('.tab')].every((t) => t.scrollWidth <= t.clientWidth + 1)"))
-    check("buttons say what they do", [await page.locator(".row").first.locator(f".act.{k} .word").inner_text() for k in ("up", "down")] == ["Like", "Not for me"])
+    check("buttons say what they do", await page.locator(".row").first.locator(".act .word").all_inner_texts() == ["Like", "Not for me", "Comment"] and await page.locator(".row").first.locator(".act .word").evaluate_all("(a) => a.every((x) => x.offsetWidth > 0)"))
     if phone:
         check("buttons are big enough to tap", await page.evaluate("[...document.querySelectorAll('.row .act')].every((b) => b.offsetHeight >= 44 && b.offsetWidth >= 44)"))
     ids = await page.evaluate("[...document.querySelectorAll('.row')].slice(0, 3).map((r) => r.dataset.id)")
@@ -92,6 +92,9 @@ async def run(p, width, height, phone):
 
     # a comment needs no vote
     await row(2).locator(".act.talk").click()
+    await row(2).locator(".whytext").wait_for()
+    if phone:
+        check("pressing Comment doesn't raise the keyboard", await page.evaluate("document.activeElement.dataset.act") == "talk")
     await row(2).locator(".whytext").fill("Is this on a main road?")
     await row(2).locator(".why .go").click()
     await page.wait_for_function("[...document.querySelectorAll('.sayline')].some((p) => p.textContent.includes('main road'))")
@@ -148,7 +151,17 @@ async def run(p, width, height, phone):
     check("names on the card are never cut short", await row(1).locator(who + " .side.up, " + who + " .side.down").evaluate_all("(a) => a.every((x) => x.scrollWidth <= x.clientWidth + 1)"))
     check("the comments fit the card", await row(1).locator(".why").evaluate("(w) => w.scrollWidth <= w.clientWidth + 1"))
     if phone:
-        check("opening the comments doesn't raise the keyboard", await page.evaluate("document.activeElement.className") != "whytext")
+        check("deleting a comment doesn't raise the keyboard", await page.evaluate("document.activeElement.className") != "whytext")
+
+    # a comment of mine that was saved on my vote (before 20 Dec) survives the vote being switched and taken back
+    put(db, f"/picks/{ids[1]}/vote/Seb", {"up": False, "text": "Old style comment", "at": 1900000000000})
+    await page.evaluate("reload()")
+    await page.wait_for_function("[...document.querySelectorAll('.sayline')].some((p) => p.textContent.includes('Old style comment'))")
+    await row(1).locator(".act.down").click()
+    await page.wait_for_function("(id) => document.querySelector(`.row[data-id='${id}'] .act.down`).getAttribute('aria-pressed') === 'false'", arg=ids[1])
+    check("taking a vote back keeps the comment that was saved on it", "Seb" not in db["picks"][ids[1]]["vote"] and [(c["text"], c["at"]) for c in said(1)][0] == ("Old style comment", 1900000000000))
+    await row(1).locator(".act.down").click()
+    await page.wait_for_function("(id) => document.querySelector(`.row[data-id='${id}'] .act.down`).getAttribute('aria-pressed') === 'true'", arg=ids[1])
 
     # switching my vote, and taking it back
     await row(1).locator(".act.up").click()
@@ -170,42 +183,10 @@ async def run(p, width, height, phone):
     await page.locator("#me").click()
     await page.locator("dialog.who .chip", has_text="Seb").click()
 
-    # Remove is in the "..." menu and asks first; Cancel changes nothing; Remove takes it off Active and the Wishlist but keeps the votes
-    check("the menu is shut until pressed", await row(1).locator(".menu").is_hidden())
-    await row(1).locator(".act.dots").click()
-    await row(1).locator(".menuitem").click()
-    await page.locator("dialog.who .go.plain").click()
-    check("Cancel removes nothing", "removed" not in db["picks"][ids[1]] and await count("Active") == active)
-    await row(1).locator(".act.dots").click()
-    if SHOTS:
-        await page.screenshot(path=str(SHOTS / f"menu-{width}.png"))
-    await row(1).locator(".menuitem").click()
-    if SHOTS:
-        await page.screenshot(path=str(SHOTS / f"remove-{width}.png"))
-    await page.locator("dialog.who .go.danger").click()
-    await page.wait_for_function("(n) => +[...document.querySelectorAll('.tab')].find((b) => b.firstChild.textContent === 'Active').querySelector('.n').textContent === n", arg=active - 1)
-    check("removed home leaves Active and the Wishlist", db["picks"][ids[1]]["removed"]["by"] == "Seb" and await row(1).count() == 0 and await count("Wishlist") == 1)
-    await page.locator(".toast .undo").click()
-    await page.wait_for_function("(n) => +[...document.querySelectorAll('.tab')].find((b) => b.firstChild.textContent === 'Active').querySelector('.n').textContent === n", arg=active)
-    check("Undo puts it straight back", "removed" not in db["picks"][ids[1]] and await row(1).count() == 1)
-    await row(1).locator(".act.dots").click()
-    await row(1).locator(".menuitem").click()
-    await page.locator("dialog.who .go.danger").click()
-    await page.wait_for_function("(n) => +[...document.querySelectorAll('.tab')].find((b) => b.firstChild.textContent === 'Active').querySelector('.n').textContent === n", arg=active - 1)
-    await page.locator(".tab", has_text="All").click()
-    await page.locator("#search").fill(await page.evaluate("(id) => rows.find((r) => r.id === id).title", ids[1]))
-    check("under All, marked Removed by Seb", "REMOVED BY SEB" in (await row(1).locator(".tags").inner_text()).upper())
-    if SHOTS:
-        await row(1).screenshot(path=str(SHOTS / f"removed-{width}.png"))
-    if phone:
-        check("Put back is big enough to tap", await row(1).locator(".tag.back").evaluate("(b) => { const r = b.getBoundingClientRect(), a = getComputedStyle(b, '::after'); return r.height - parseFloat(a.top) - parseFloat(a.bottom) >= 32; }"))
-    await row(1).locator(".tag.back").click()
-    await page.locator("#search").fill("")
-    check("Put back returns it, votes and comments kept", "removed" not in db["picks"][ids[1]] and await count("Active") == active and db["picks"][ids[1]]["vote"]["Luca"]["text"] == "Kitchen is tiny" and len(said(1)) == 1)
-
     # the wishlist tab: most hearts first, filters hidden
     await page.locator(".tab", has_text="Wishlist").click()
     check("wishlist: most hearts first, filters hidden", await page.evaluate("[...document.querySelectorAll('.row')].map((r) => r.dataset.id)") == [ids[0], ids[1]] and await page.locator("#filters").is_hidden())
+    check("no Remove anywhere", await page.locator(".menu, .act.dots").count() == 0)
     if SHOTS:
         await page.screenshot(path=str(SHOTS / f"wishlist-tab-{width}.png"))
 

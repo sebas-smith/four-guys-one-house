@@ -246,10 +246,14 @@ Read README.md first: it explains the search, the data and every script and work
   from the canvas above. Built: the four names are fixed (`US` in `app.js`: Jamie, Luca, Seb, Thomas), picked
   from four buttons with nothing to type, kept under a new key (`fgoh-who`, so every device is asked once
   more) and shown in a button at the top right of the page that changes it. Option A: a row of labelled
-  buttons at the foot of every card (Like, Not for me, Comment, "..." with Remove inside), comments are a
+  buttons at the foot of every card (Like, Not for me, Comment), comments are a
   thread anyone can write to without voting (`/v1/picks/<id>/said/<key>`), and the latest comment shows on the
   card. The database rules were changed in the console to allow `said` and only the four names (`people` is
-  gone); the three comments that lived on votes were moved over. See README "Likes, comments and Remove".
+  gone); the three comments that lived on votes were moved over. See README "Likes and comments".
+  "Remove from the list" is gone altogether: Seb asked whether it was useful (0 uses in five days) and said drop it.
+  A UI review and a code review by Claude subagents found 11 and 5 real faults, all fixed (keyboard popping up on
+  phones, cut-off names, no Undo, a failed send losing the text). The GPT review hung and used up the ChatGPT
+  limit until 18:44, so the 18:00 sweep of 20 Dec may have failed: check it.
   Left alone at Seb's word: three likes saved as "Seb" on 20 Dec at 14:44 and 15:00 (St John's Hill, Undine
   Street, Selkirk Road) that may be Jamie's. B (four faces, wishlist by agreement, nudges) and C
   ("since you last looked") are not built.
