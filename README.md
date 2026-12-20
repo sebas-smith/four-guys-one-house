@@ -190,20 +190,27 @@ Standouts leave out homes with an `off_market` warning (an advert let agreed whi
 The scripts still respect `shortlist`, `viewing` and `applied` if one is set by hand, but the site
 no longer has tabs or tags for them.
 
-## Hearts, thumbs-down and Remove
+## Likes, comments and Remove
 
-Each card has a heart and a thumbs-down on its photo, each with how many of us pressed it; the first names are
-on the card too (with the labels on a wide screen, along the photo's bottom edge on a phone). Every card stays
-the same height. One vote a person a home: pressing the other one switches it, pressing yours again takes it
-back. A press opens a panel under that card (one at a time; the line of names opens it too) with everyone's vote
-and comment, a box for your own comment (optional; a thumbs-down also offers the usual reasons as one-tap
-chips) and "Remove from the list".
+Every card ends in a row of four labelled buttons: **Like**, **Not for me**, **Comment** and **...**. Like and
+Not for me are one vote a person a home (pressing the other switches it, pressing yours again takes it back) and
+show how many of us pressed them. Comment opens the home's comments under the card (one card at a time): who
+likes it, who doesn't, who hasn't voted, every comment in order, and a box to write one. Anyone can comment or
+reply, vote or no vote, as often as they like, and delete their own. After a Not for me the usual reasons are
+offered as one-tap comments. Who pressed what and the latest comment are also on the card itself (in the button
+row on a wide screen, along the photo's bottom edge on a phone); pressing that opens the comments too. Every
+card stays the same height.
 
-Votes never hide a home. The Wishlist tab is every home with a heart, most hearts first (the rent and furnishing
-filters don't apply there). "Remove from the list" asks "Remove ... for everyone?" first; a removed home leaves
-Active, Standouts, the Wishlist and the map and shows only under All, marked "Removed by Tom" with a "Put back"
-button. Votes and comments are kept through both. The first press asks "Who are you?" once per device (kept in
-the browser; "Not you?" at the foot of the page changes it).
+Votes never hide a home. The Wishlist tab is every home with a like, most likes first (the rent and furnishing
+filters don't apply there). "Remove from the list" is inside the "..." menu and asks "Remove ... for everyone?"
+first; a removed home leaves Active, Standouts, the Wishlist and the map and shows only under All, marked
+"Removed by Thomas" with a "Put back" button. Votes and comments are kept through both.
+
+**Who you are.** The four names are fixed (`US` in `app.js`: Jamie, Luca, Seb, Thomas). The first press asks
+"Who are you?" with four buttons and nothing to type; the name is kept in the browser (`fgoh-who`) and shown in
+a button at the top right of the page, which changes it. (Until 20 Dec the name was typed or picked from names
+already used, and changed from a link at the very foot of the page: Jamie picked "Seb" by accident and Seb typed
+a comment in as a name.)
 
 None of this is in the repo. It lives in a Firebase Realtime Database, project `four-guys-one-house`
 (Belgium), owned by the bot Google account: https://console.firebase.google.com/project/four-guys-one-house/database
@@ -212,14 +219,16 @@ within a second. Anyone who has the site's address could write to it: Seb chose 
 only holds names, votes and comments.
 
 ```
-/v1/picks/<home id>/vote/<name>   { "up": true (heart) or false, "text": comment or "", "at": ms }
+/v1/picks/<home id>/vote/<name>   { "up": true (like) or false (not for me), "text": "", "at": ms }
+/v1/picks/<home id>/said/<key>    { "by": name, "text": comment (1-300 characters), "at": ms }   key: "<ms>-<6 letters>"
 /v1/picks/<home id>/removed       { "by": name, "at": ms }
-/v1/people/<name>                 true: names offered by "Who are you?"
 ```
 
-The database's rules (Realtime Database > Rules in the console) allow exactly those writes and nothing else. A
-vote saved under a home that was later merged into another follows its advert to the surviving home (`index()`
-in `app.js`). To read everything:
+The database's rules (Realtime Database > Rules in the console) allow exactly those writes and nothing else,
+and only with one of the four names: adding or renaming a person means changing `US` and the rules. A vote's
+`text` is where comments lived before 20 Dec (one a person, only with a vote); the page still shows any it finds.
+A vote or comment saved under a home that was later merged into another follows its advert to the surviving home
+(`index()` in `app.js`). To read everything:
 `curl https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1.json`. The scripts don't
 read it. `python tests/wishlist.py` runs the whole flow in phone- and desktop-sized Chrome against a fake
 database.

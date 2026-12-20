@@ -104,24 +104,30 @@ function deadSites(r) {
 }
 function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; }
 
-// ---- Hearts, thumbs-down and comments, shared by the four of us ----
+// ---- Like, Not for me and comments, shared by the four of us ----
 // Kept in a Firebase Realtime Database (the bot Google account's project "four-guys-one-house"), read and written
 // straight from the page with no sign-in: anyone with the site's address can change it, which Seb accepted (15 Dec).
-//   /v1/picks/<home id>/vote/<name>   { up: true (heart) or false (thumbs-down), text: a comment or "", at: when }
+//   /v1/picks/<home id>/vote/<name>   { up: true (like) or false (not for me), text: "", at: when }
+//   /v1/picks/<home id>/said/<key>    { by: name, text: a comment, at: when }: the home's comments, by anyone, vote or no vote
 //   /v1/picks/<home id>/removed       { by: name, at: when }: taken off the list for everyone, until put back
-//   /v1/people/<name>                 true: the names offered by "Who are you?"
-// Each of us has one vote a home. Votes never hide a home; "Remove from the list" does (after asking), and it
-// then shows only under All, with "Put back". Votes and comments stay through both.
+// Each of us has one vote a home and as many comments as we like. Votes never hide a home; "Remove from the list"
+// (in the card's "..." menu) does, after asking, and it then shows only under All, with "Put back". Votes and
+// comments stay through both.
 const DB = "https://four-guys-one-house-default-rtdb.europe-west1.firebasedatabase.app/v1";
 const REASONS = ["Too expensive", "Far from a station", "Bad commute", "Too small", "No living room", "Too few bathrooms", "Don't like the area", "Looks rough"];
+// The four of us. The names are fixed (Seb, 20 Dec): a typed name box let a comment be saved as a person.
+const US = ["Jamie", "Luca", "Seb", "Thomas"];
 let shared = {};    // the database's /v1, kept up to date by listen()
-let me = null;      // this device's name, asked the first time a heart or thumb is pressed
-try { me = localStorage.getItem("fgoh-me") || null; } catch {}
-let asking = null, draft = null;  // the home whose panel is open under its card, and a comment typed there but not saved yet
-// home id -> { vote: {name: {up, text, at}}, removed: {by, at} or null, from: [the pick ids it came from] }. A pick whose home
-// was merged into another (its id is gone) follows the advert: "rightmove-123456" goes to the home with that link.
+// This device's name: picked the first time something is pressed, shown at the top of the page, changed there.
+// (Kept under a new key on 20 Dec so every device is asked once more: one had been set to the wrong person.)
+let me = null;
+try { const n = localStorage.getItem("fgoh-who"); me = US.includes(n) ? n : null; } catch {}
+let asking = null, draft = null;  // the home whose comments are open under its card, and a comment typed there but not sent yet
+// home id -> { vote: {name: {up, text, at}}, said: {key: {by, text, at, pid}}, removed: {by, at} or null, from: [the pick ids it
+// came from] }. A pick whose home was merged into another (its id is gone) follows the advert: "rightmove-123456"
+// goes to the home with that link.
 let byHome = new Map(), alias = null;
-const NONE = { vote: {}, removed: null, from: [] };
+const NONE = { vote: {}, said: {}, removed: null, from: [] };
 const has = (o, k) => !!o && k != null && Object.prototype.hasOwnProperty.call(o, k);  // not `in`: a name could be "constructor"
 function index() {
   if (!alias && rows.length) {
@@ -133,18 +139,26 @@ function index() {
   for (const [pid, p] of Object.entries(shared.picks || {})) {
     const n = /\d{5,}/.exec(pid), id = alias && (alias.get(pid) || (n && alias.get(`${pid.split("-")[0]}-${n[0]}`)));
     if (!id || !p) continue;
-    const h = byHome.get(id) || { vote: {}, removed: null, from: [] };
-    Object.assign(h.vote, p.vote); h.removed = p.removed || h.removed; h.from.push(pid); byHome.set(id, h);
+    const h = byHome.get(id) || { vote: {}, said: {}, removed: null, from: [] };
+    Object.assign(h.vote, p.vote); h.removed = p.removed || h.removed; h.from.push(pid);
+    for (const [key, c] of Object.entries(p.said || {})) if (c && typeof c === "object") h.said[key] = { ...c, pid };
+    byHome.set(id, h);
   }
 }
 const said = (r) => byHome.get(r.id) || NONE;
-// [name, vote] in the order they were cast; the names on one side; my own vote; who removed it (or null).
-const votes = (r) => Object.entries(said(r).vote).filter(([, v]) => v && typeof v.up === "boolean").sort((a, b) => (a[1].at || 0) - (b[1].at || 0));
+// [name, vote] in the order they were cast (only the four of us); the names on one side; my own vote; who removed it (or null).
+const votes = (r) => Object.entries(said(r).vote).filter(([n, v]) => US.includes(n) && v && typeof v.up === "boolean").sort((a, b) => (a[1].at || 0) - (b[1].at || 0));
 const names = (r, up) => votes(r).filter(([, v]) => v.up === up).map(([n]) => n);
 const mine = (r) => has(said(r).vote, me) ? said(r).vote[me] : null;
 const removed = (r) => said(r).removed;
+// The home's comments, oldest first. One typed with a vote before 20 Dec (the vote's own `text`) counts as that
+// person's comment at the time of the vote; it has no key.
+const thread = (r) => [
+  ...Object.entries(said(r).said).filter(([, c]) => US.includes(c.by) && typeof c.text === "string" && c.text).map(([key, c]) => ({ key, pid: c.pid, by: c.by, text: c.text, at: +c.at || 0 })),
+  ...votes(r).filter(([, v]) => typeof v.text === "string" && v.text).map(([by, v]) => ({ key: null, by, text: v.text, at: +v.at || 0 })),
+].sort((a, b) => a.at - b.at);
 // What a card shows of all this: when it hasn't changed, the card is left alone.
-const sig = (r) => JSON.stringify([said(r).vote, said(r).removed, me, asking === r.id]);
+const sig = (r) => JSON.stringify([said(r).vote, said(r).said, said(r).removed, me, asking === r.id]);
 
 // One value in the local copy: "/picks/x/want/Seb" -> shared.picks.x.want.Seb (null takes it out).
 function setPath(path, value) {
@@ -215,52 +229,56 @@ function changed() {
   }
   back();
 }
-function toast(text) {
+// A short message at the foot of the screen; with `undo` it carries an Undo button and stays longer.
+function toast(text, undo) {
+  document.querySelectorAll(".toast").forEach((x) => x.remove());
   const t = el("div", "toast", text); t.setAttribute("role", "status");
-  document.body.append(t); setTimeout(() => t.remove(), 5000);
+  if (undo) { const b = el("button", "undo", "Undo"); b.type = "button"; b.onclick = () => { t.remove(); undo(); }; t.append(b); }
+  document.body.append(t); setTimeout(() => t.remove(), undo ? 9000 : 5000);
 }
+// A mouse and keyboard: the comment box takes the keyboard as the comments open. On a touch screen it doesn't
+// (that would raise the on-screen keyboard over the comments someone came to read), until the box is tapped.
+const typist = () => !!window.matchMedia && matchMedia("(hover: hover) and (pointer: fine)").matches;
+const boxOr = (act) => typist() ? "whytext" : act;
+// Bring the open comments into view (they can open below the bottom of the screen).
+const reveal = (id) => setTimeout(() => { const w = [...document.querySelectorAll(".row")].filter((x) => x.dataset.id === id).map((x) => x.querySelector(".why")).find(Boolean); if (w) w.scrollIntoView({ block: "nearest" }); }, 0);
 
-// Who is pressing: asked once per device, then remembered. Names already in use are offered as buttons.
-// A name is a key in the database: none of the characters it forbids, 20 at most, and not a word JavaScript
-// objects already own ("constructor").
-const cleanName = (s) => { const n = s.replace(/[.$#\[\]\/\u0000-\u001f]/g, "").replace(/\s+/g, " ").trim().slice(0, 20).trim(); return n in {} ? "" : n; };
-function everyone() {
-  const names = new Set(Object.keys(shared.people || {}));
-  for (const p of Object.values(shared.picks || {})) for (const n of Object.keys(p.vote || {})) names.add(n);
-  return [...names].filter((n) => cleanName(n) === n).sort((a, b) => a.localeCompare(b));
-}
+// Who is pressing: one of the four, picked from buttons (nothing to type) the first time something is pressed
+// on this device, then remembered. The name sits at the top of the page, where a press changes it.
+const PERSON = '<svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="5.5" r="2.75"/><path d="M2.5 14a5.5 5.5 0 0 1 11 0"/></svg>';
 function askWho(then) {
-  const d = el("dialog", "who"), names = everyone();
-  const pick = (name) => {
-    me = name; try { localStorage.setItem("fgoh-me", me); } catch {}
-    d.close(); whoami();
-    if (!has(shared.people, me)) send(`/people/${me}`, true); else changed();
-    if (then) then();
-  };
-  d.append(el("h2", null, "Who are you?"), el("p", null, "So the others can see whose pick it is. Asked once on this phone or computer."));
-  if (names.length) {
-    const list = el("div", "names");
-    for (const n of names) { const b = el("button", "chip", n); b.type = "button"; b.onclick = () => pick(n); list.append(b); }
-    d.append(list);
+  const d = el("dialog", "who"), list = el("div", "names");
+  d.append(el("h2", null, "Who are you?"), el("p", null, "Your likes and comments from this phone or computer are saved under your name. You can change it from the top of the page."));
+  for (const n of US) {
+    const b = el("button", "chip", n); b.type = "button"; b.setAttribute("aria-pressed", String(n === me));
+    b.onclick = () => {
+      const was = me;
+      me = n; try { localStorage.setItem("fgoh-who", me); } catch {}
+      d.close(); whoami(); changed();
+      if (was !== me) toast(`You're ${me} here. To change it, press your name at the top of the page.`);
+      if (then) then();
+    };
+    list.append(b);
   }
-  const form = el("form", "newname"), box = el("input"), go = el("button", "go", "That's me");
-  box.placeholder = names.length ? "Not listed? Your first name" : "Your first name"; box.maxLength = 20; box.setAttribute("aria-label", "Your first name"); box.autocomplete = "given-name";
-  form.onsubmit = (e) => { e.preventDefault(); const n = cleanName(box.value); if (!n) { box.focus(); return; } pick(names.find((x) => x.toLowerCase() === n.toLowerCase()) || n); };
-  form.append(box, go);
-  const no = el("button", "mini", "Cancel"); no.type = "button"; no.onclick = () => d.close();
-  d.append(form, no);
+  const no = el("button", "go plain", "Cancel"), row = el("div", "newname"); no.type = "button"; no.onclick = () => d.close();
+  row.append(no); d.append(list, row);
   d.addEventListener("close", () => d.remove());
-  document.body.append(d); d.showModal();
+  // a press outside the box closes it; Enter picks nothing by accident (the keyboard starts on my own name, or on none)
+  d.onclick = (e) => { const b = d.getBoundingClientRect(); if (e.target === d && (e.clientX < b.left || e.clientX > b.right || e.clientY < b.top || e.clientY > b.bottom)) d.close(); };
+  d.tabIndex = -1; document.body.append(d); d.showModal();
+  (list.querySelector('[aria-pressed="true"]') || d).focus();
 }
 const withMe = (then) => { if (me) then(); else askWho(then); };
-// Under the page's foot: whose picks this device saves, and a way to change it.
+// At the top of the page: whose likes and comments this device saves. Pressing it changes the name.
 function whoami() {
-  let p = $("whoami");
-  if (!p) { p = el("p", "foot"); p.id = "whoami"; $("foot").after(p); }
-  p.textContent = "";
-  if (!me) return;
-  const b = el("button", "mini", "Not you?"); b.type = "button"; b.onclick = () => askWho();
-  p.append(`On this device, hearts and comments are saved as ${me}. `, b);
+  let b = $("me");
+  if (!b) {
+    const head = document.querySelector("header"); if (!head) return;
+    b = el("button", "me"); b.id = "me"; b.type = "button"; b.onclick = () => askWho(); head.prepend(b);
+  }
+  b.innerHTML = PERSON; b.append(me || "Who are you?"); b.classList.toggle("ask", !me);
+  b.title = me ? `Likes and comments from this device are saved as ${me}. Press to change it` : "Pick your name, so the others see whose likes and comments these are";
+  b.setAttribute("aria-label", me ? `You are ${me}. Change who you are` : "Who are you? Pick your name");
 }
 
 // A vote is written under the home's own id; one left under a merged home's old id is cleared with it.
@@ -272,92 +290,153 @@ function setRemoved(r, on) {
   for (const pid of said(r).from) if (pid !== r.id && (shared.picks[pid] || {}).removed) send(`/picks/${pid}/removed`, null);
   send(`/picks/${r.id}/removed`, on ? { by: me, at: Date.now() } : null);
 }
+// A comment gets a key of its own (the time, then a few random letters), so two people writing at once both land.
+function say(r, text) {
+  text = text.replace(/\s+/g, " ").trim().slice(0, 300);
+  if (!text) return;
+  const at = Date.now();
+  send(`/picks/${r.id}/said/${at}-${Math.random().toString(36).slice(2, 8)}`, { by: me, text, at });
+}
+// Deleting my comment is one press, so it can be undone.
+function unsay(r, c) {
+  const my = mine(r);
+  if (c.key) send(`/picks/${c.pid}/said/${c.key}`, null);
+  else if (my) setVote(r, { up: my.up, text: "", at: my.at || Date.now() });
+  else return;
+  toast("Comment deleted.", () => {
+    if (c.key) send(`/picks/${c.pid}/said/${c.key}`, { by: c.by, text: c.text, at: c.at });
+    else { const now = mine(r); if (now) setVote(r, { up: now.up, text: c.text, at: now.at || Date.now() }); }
+  });
+}
 const ACT = {
   up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
   down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>',
+  talk: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1.1-4.6A8 8 0 1 1 21 12Z"/></svg>',
+  more: '<svg viewBox="0 0 24 24" aria-hidden="true" class="dots"><circle cx="5" cy="12" r="1.9"/><circle cx="12" cy="12" r="1.9"/><circle cx="19" cy="12" r="1.9"/></svg>',
 };
-// The two buttons on a card's photo: a heart and a thumbs-down, each with how many of us pressed it. Mine is
-// filled in. Pressing one casts (or switches) my vote and opens the panel under the card, where a comment can
-// be added; pressing mine again takes it back.
-function actions(r) {
-  const box = el("div", "acts"), my = mine(r);
-  for (const [kind, up, word] of [["up", true, "Heart"], ["down", false, "Thumbs-down"]]) {
+// "Seb", "Seb and Jamie", "Seb, Jamie and Luca".
+const listed = (a) => a.length < 3 ? a.join(" and ") : `${a.slice(0, -1).join(", ")} and ${a[a.length - 1]}`;
+const closeMenus = () => document.querySelectorAll(".menu:not([hidden])").forEach((m) => { m.hidden = true; m.previousElementSibling.setAttribute("aria-expanded", "false"); });
+document.addEventListener("click", closeMenus);
+document.addEventListener("keydown", (e) => {
+  const m = e.key === "Escape" && document.querySelector(".menu:not([hidden])");
+  if (m) { const b = m.previousElementSibling; closeMenus(); b.focus(); }
+});
+// The row of buttons along the foot of every card, each saying what it does: Like and Not for me (my one vote:
+// pressing the other switches it, pressing mine again takes it back; each shows how many of us pressed it),
+// Comment (opens the comments under the card; anyone can write, vote or no vote) and "..." (Remove from the
+// list, kept out of the way). Between them on a wide screen: who pressed what and the latest comment.
+function bar(r) {
+  const box = el("div", "bar"), my = mine(r), gone = removed(r), talk = thread(r).length;
+  for (const [kind, up, word] of [["up", true, "Like"], ["down", false, "Not for me"]]) {
     const n = names(r, up).length, on = !!my && my.up === up, b = el("button", "act " + kind); b.type = "button"; b.dataset.act = kind;
-    b.innerHTML = ACT[kind]; if (n) b.append(el("span", "n", n));
-    const label = on ? `Take back my ${word.toLowerCase()}` : up ? "Heart: put it on the wishlist" : "Thumbs-down: I have an issue with it";
-    b.setAttribute("aria-pressed", String(on)); b.title = label; b.setAttribute("aria-label", `${label}: ${r.title}${n ? `, ${n} so far` : ""}`);
+    b.innerHTML = ACT[kind]; b.append(el("span", "word", word)); if (n) b.append(el("span", "n", n));
+    const label = on ? (up ? "You like it. Press to take that back" : "You said it's not for you. Press to take that back")
+      : up ? "Like: puts it on the wishlist" : "Not for me: tells the others you'd rather not";
+    b.setAttribute("aria-pressed", String(on)); b.title = label; b.setAttribute("aria-label", `${word}${n ? `, ${n} so far` : ""}. ${label}: ${r.title}`);
     b.onclick = () => withMe(() => {
       const now = mine(r);
-      focusNext = [r.id, kind]; draft = null;
-      if (now && now.up === up) { if (asking === r.id) asking = null; setVote(r, null); return; }
-      asking = r.id; setVote(r, { up, text: "", at: Date.now() });
+      focusNext = [r.id, kind];
+      if (now && now.up === up) { setVote(r, null); return; }
+      const open = !up && asking !== r.id;  // a "not for me" opens the comments: the usual reasons are one tap there
+      if (open) { asking = r.id; draft = null; }
+      setVote(r, { up, text: (now && now.text) || "", at: Date.now() });
+      if (open) reveal(r.id);
     });
     box.append(b);
   }
+  const c = el("button", "act talk"); c.type = "button"; c.dataset.act = "talk";
+  c.innerHTML = ACT.talk; c.append(el("span", "word", "Comment")); if (talk) c.append(el("span", "n", talk));
+  c.title = talk ? `Read the ${talk === 1 ? "comment" : `${talk} comments`}, or add one` : "Add a comment or ask the others something";
+  c.setAttribute("aria-label", `Comments${talk ? `, ${talk}` : ""}: ${r.title}`); c.setAttribute("aria-expanded", String(asking === r.id));
+  c.onclick = () => { const open = asking !== r.id; asking = open ? r.id : null; draft = null; focusNext = [r.id, open ? boxOr("talk") : "talk"]; changed(); if (open) reveal(r.id); };
+  box.append(c);
+  const who = whoLine(r, "inline"); if (who) box.append(who);
+  const wrap = el("div", "morewrap"), more = el("button", "act dots"), menu = el("div", "menu"); more.type = "button"; more.dataset.act = "more";
+  more.innerHTML = ACT.more; more.title = "More"; more.setAttribute("aria-label", `More: ${gone ? "put back on" : "remove from"} the list`);
+  more.setAttribute("aria-haspopup", "true"); more.setAttribute("aria-expanded", "false"); menu.hidden = true;
+  const item = el("button", "menuitem" + (gone ? "" : " danger"), gone ? "Put back on the list" : "Remove from the list…"); item.type = "button";
+  item.onclick = () => { focusNext = [r.id, "more"]; if (gone) putBack(r); else withMe(() => askRemove(r)); };
+  menu.append(item);
+  more.onclick = (e) => { e.stopPropagation(); const open = menu.hidden; closeMenus(); menu.hidden = !open; more.setAttribute("aria-expanded", String(open)); if (open) item.focus(); };
+  wrap.addEventListener("focusout", (e) => { if (!wrap.contains(e.relatedTarget)) closeMenus(); });  // tabbing on shuts it
+  wrap.append(more, menu); box.append(wrap);
   return box;
 }
-// Who pressed what, in one short line: a heart and the names, a thumb and the names. It is a button: pressing it
-// opens the panel with their comments. On wide screens it sits with the card's labels, on phones on the photo.
+// Who pressed what and the latest comment, in one short line: a heart and the names, a thumb and the names, a
+// speech bubble and "Seb: Maybe a busy road?". It is a button: pressing it opens the comments. On wide screens it
+// sits in the row of buttons, on phones along the bottom of the photo. Long text is cut with "...".
 function whoLine(r, cls) {
-  const ups = names(r, true), downs = names(r, false);
-  if (!ups.length && !downs.length) return null;
+  const ups = names(r, true), downs = names(r, false), last = thread(r).pop();
+  if (!ups.length && !downs.length && !last) return null;
   const b = el("button", "votes " + cls); b.type = "button"; b.dataset.act = "votes";
   for (const [kind, list] of [["up", ups], ["down", downs]]) if (list.length) { const part = el("span", "side " + kind); part.innerHTML = ACT[kind]; part.append(list.join(", ")); b.append(part); }
-  const says = [ups.length && `Hearts: ${ups.join(", ")}`, downs.length && `Thumbs-down: ${downs.join(", ")}`].filter(Boolean).join(". ");
+  if (last) { const part = el("span", "side talk"); part.innerHTML = ACT.talk; part.append(el("b", null, last.by), `: ${last.text}`); b.append(part); }
+  const says = [ups.length && `${listed(ups)} like${ups.length === 1 ? "s" : ""} it`, downs.length && `Not for ${listed(downs)}`, last && `${last.by} wrote: ${last.text}`].filter(Boolean).join(". ");
   b.title = `${says}. Show the comments`; b.setAttribute("aria-label", b.title); b.setAttribute("aria-expanded", String(asking === r.id));
-  b.onclick = () => { asking = asking === r.id ? null : r.id; draft = null; focusNext = [r.id, "votes"]; changed(); };
+  b.onclick = () => { asking = asking === r.id ? null : r.id; draft = null; focusNext = [r.id, "votes"]; changed(); if (asking === r.id) reveal(r.id); };
   return b;
 }
-// The panel under a card (one at a time): everyone's vote and comment, a box for my comment, and the way to take
-// the home off the list for everyone (or put it back).
+const saidOn = (at) => at ? new Date(at).toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
+// The comments under a card (one card at a time): who likes it, who doesn't and who hasn't said; every comment
+// in order (mine can be deleted); and a box to write one, whether or not I have voted.
 function panel(r) {
-  const box = el("div", "why"), my = mine(r), gone = removed(r);
-  const shut = el("button", "shut", "✕"); shut.type = "button"; shut.title = "Close"; shut.setAttribute("aria-label", "Close");
-  shut.onclick = () => { asking = null; draft = null; focusNext = [r.id, my ? (my.up ? "up" : "down") : "votes"]; changed(); };
+  const box = el("div", "why"), my = mine(r), all = thread(r);
+  const shut = el("button", "shut", "✕"); shut.type = "button"; shut.title = "Close"; shut.setAttribute("aria-label", "Close the comments");
+  shut.onclick = () => { asking = null; draft = null; focusNext = [r.id, "talk"]; changed(); };
   box.append(shut);
+  box.onkeydown = (e) => { if (e.key === "Escape") { e.stopPropagation(); shut.click(); } };
+  const ups = names(r, true), downs = names(r, false), yet = US.filter((n) => !ups.includes(n) && !downs.includes(n));
+  const tally = el("p", "tally");
+  for (const [kind, list, text] of [["up", ups, `${listed(ups)} like${ups.length === 1 ? "s" : ""} it`], ["down", downs, `Not for ${listed(downs)}`]])
+    if (list.length) { const s = el("span", "side " + kind); s.innerHTML = ACT[kind]; s.append(text); tally.append(s); }
+  if (yet.length) tally.append(el("span", "side yet", yet.length === US.length ? "Nobody has voted yet" : `Not voted yet: ${[...yet.filter((n) => n === me).map(() => "you"), ...yet.filter((n) => n !== me)].join(", ")}`));
+  box.append(tally);
   const list = el("div", "say");
-  for (const [name, v] of votes(r)) {
-    const p = el("p", "sayline " + (v.up ? "up" : "down")); p.innerHTML = ACT[v.up ? "up" : "down"];
-    const t = el("span"); t.append(el("b", null, name)); if (v.text) t.append(`: ${v.text}`); p.append(t); list.append(p);
-  }
-  if (!list.children.length) list.append(el("p", "saynote", "Nobody has hearted or thumbed this one yet."));
-  box.append(list);
-  if (my) {
-    const form = el("form", "mine"), input = el("input", "whytext"), ok = el("button", "go", "Save");
-    const save = (t) => { t = t.replace(/\s+/g, " ").trim().slice(0, 160); draft = null; focusNext = [r.id, "whytext"]; setVote(r, { up: my.up, text: t, at: my.at || Date.now() }); };
-    if (!my.up) {
-      const chips = el("div", "chips");
-      for (const reason of REASONS) { const b = el("button", "chip", reason); b.type = "button"; b.setAttribute("aria-pressed", String(my.text === reason)); b.onclick = () => save(reason); chips.append(b); }
-      form.append(chips);
+  for (const c of all) {
+    const p = el("p", "sayline"), head = el("span", "sayhead");
+    head.append(el("b", null, c.by), el("span", "ago", saidOn(c.at)));
+    if (c.by === me) {
+      const del = el("button", "mini", "Delete"); del.type = "button"; del.setAttribute("aria-label", `Delete my comment: ${c.text}`);
+      del.onclick = () => { focusNext = [r.id, boxOr("talk")]; unsay(r, c); };
+      head.append(del);
     }
-    input.placeholder = my.up ? "What do you like about it? (optional)" : "What's the issue? (optional)"; input.maxLength = 160;
-    input.value = draft != null ? draft : my.text || ""; input.setAttribute("aria-label", "Your comment"); input.dataset.act = "whytext"; input.enterKeyHint = "done";
-    input.oninput = () => { draft = input.value; };
-    form.onsubmit = (e) => { e.preventDefault(); save(input.value); };
-    const line = el("div", "whyrow"); line.append(input, ok); form.append(line); box.append(form);
-  } else box.append(el("p", "saynote", "Press the heart or the thumbs-down to add yours."));
-  const foot = el("div", "whyfoot");
-  if (gone) {
-    const back = el("button", "mini", "Put back on the list"); back.type = "button"; back.onclick = () => putBack(r);
-    foot.append(`Removed by ${gone.by || "someone"}. `, back);
-  } else {
-    const b = el("button", "mini danger", "Remove from the list"); b.type = "button"; b.dataset.act = "remove"; b.onclick = () => withMe(() => askRemove(r));
-    foot.append(b);
+    p.append(head, el("span", "saytext", c.text)); list.append(p);
   }
-  box.append(foot);
+  if (all.length) box.append(list);
+  const form = el("form", "mine"), input = el("input", "whytext"), ok = el("button", "go", "Send");
+  const post = (t, from) => withMe(() => { draft = null; focusNext = [r.id, from || "whytext"]; say(r, t); });
+  // After a "not for me" with nothing written yet: the usual reasons, one tap each.
+  if (my && !my.up && !all.some((c) => c.by === me)) {
+    const chips = el("div", "chips"); chips.setAttribute("role", "group"); chips.setAttribute("aria-label", "Why not?");
+    for (const reason of REASONS) { const b = el("button", "chip", reason); b.type = "button"; b.onclick = () => post(reason, boxOr("talk")); chips.append(b); }
+    form.append(chips);
+  }
+  input.placeholder = all.length ? "Reply…" : my && !my.up ? "Or say why…" : "Write a comment…";
+  input.maxLength = 300; input.value = draft != null ? draft : ""; input.dataset.act = "whytext"; input.enterKeyHint = "send"; input.autocomplete = "off";
+  input.setAttribute("aria-label", me ? `Your comment, as ${me}` : "Your comment");
+  input.oninput = () => { draft = input.value; };
+  form.onsubmit = (e) => { e.preventDefault(); if (!input.value.trim()) { input.focus(); return; } post(input.value); };
+  const line = el("div", "whyrow"); line.append(input, ok); form.append(line); box.append(form);
+  if (me) {  // the wrong name is put right here too, where it is noticed
+    const note = el("p", "saynote", `You're writing as ${me}. `), not = el("button", "mini", "Not you?"); not.type = "button"; not.onclick = () => askWho();
+    note.append(not); box.append(note);
+  }
   return box;
 }
-function putBack(r) { focusNext = [r.id, "up"]; setRemoved(r, false); toast(`${shortAddress(r.title || "It")} is back on the list.`); }
+function putBack(r) { setRemoved(r, false); toast(`${shortAddress(r.title || "It")} is back on the list.`); }
+// The "..." button of a home's card, if the card is on the page: where the keyboard goes back to after the menu's dialog.
+const moreOf = (r) => [...document.querySelectorAll(".row")].filter((x) => x.dataset.id === r.id).map((x) => x.querySelector('[data-act="more"]')).find(Boolean);
 // "Remove ... for everyone?": nothing is removed without a yes.
 function askRemove(r) {
   const d = el("dialog", "who"), yes = el("button", "go danger", "Remove"), no = el("button", "go plain", "Cancel"), row = el("div", "newname");
   d.append(el("h2", null, `Remove ${shortAddress(r.title || "this home")} for everyone?`),
-    el("p", null, "It leaves Active, Standouts, the Wishlist and the map for all four of us. Hearts and comments are kept, and anyone can put it back from the All tab."));
+    el("p", null, "It leaves Active, Standouts, the Wishlist and the map for all four of us. Likes and comments are kept, and anyone can put it back from the All tab."));
   yes.type = no.type = "button";
-  yes.onclick = () => { d.close(); asking = null; draft = null; setRemoved(r, true); toast(`Removed. It's under All if you want it back.`); };
+  yes.onclick = () => { d.close(); asking = null; draft = null; setRemoved(r, true); toast("Removed. It's under All if you want it back.", () => setRemoved(r, false)); };
   no.onclick = () => d.close();
   row.append(no, yes); d.append(row);
-  d.addEventListener("close", () => d.remove());
+  d.addEventListener("close", () => { d.remove(); const b = moreOf(r); if (b) b.focus(); });
   document.body.append(d); d.showModal(); no.focus();
 }
 
@@ -365,6 +444,8 @@ function matches(r, anyFurnish) {
   if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
   // The wishlist is everything any of us has hearted (and nobody removed), whatever the rent and furnishing filters say (they are hidden there).
   if (filter === "wishlist") return names(r, true).length > 0 && !removed(r);
+  // A home one of us removed is always under All, whatever the rent and furnishing filters say: that is where "Put back" is.
+  if (filter === "all" && removed(r)) return true;
   if (!rentOk(r) || !(anyFurnish || furnishOk(r))) return false;
   const open = !CLOSED.includes(r.status) && r.sharers !== "no" && !removed(r);
   if (filter === "active") return open;
@@ -379,8 +460,9 @@ function visible() {
     cheapest: (a, b) => (a.rent || 9e9) - (b.rent || 9e9),
   }[sort];
   const list = rows.filter((r) => matches(r)).sort(by);
-  // Wishlist: the homes with most hearts come first; between equals, the one with fewer thumbs-down.
-  return filter === "wishlist" ? list.sort((a, b) => names(b, true).length - names(a, true).length || names(a, false).length - names(b, false).length) : list;
+  // Wishlist: homes still to let before ones that have gone; then most likes first; between equals, fewer "not for me".
+  const shut = (r) => +CLOSED.includes(r.status);
+  return filter === "wishlist" ? list.sort((a, b) => shut(a) - shut(b) || names(b, true).length - names(a, true).length || names(a, false).length - names(b, false).length) : list;
 }
 
 function renderTabs() {
@@ -483,7 +565,8 @@ function photos(r) {
   return out;
 }
 
-// Every card is the same four lines beside (on a phone: under) a photo frame of one size, so cards are all the
+// Every card is the same four lines beside (on a phone: under) a photo frame of one size, then the row of
+// buttons (Like, Not for me, Comment, ...), so cards are all the
 // same height and each thing is in the same place on every card:
 //   1  street                                   earlier rent crossed out (if it changed), rent a month
 //   2  beds, baths, furnishing, move-in         rent each
@@ -595,7 +678,6 @@ function card(r) {
   if (r.sharers === "no") tags.append(el("span", "tag warn", "No sharers"));
   if (r.sharers === "ok") tags.append(el("span", "tag", "Sharers OK"));
   if (standout(r)) tags.append(el("span", "tag star", "Standout"));
-  const who = whoLine(r, "inline"); if (who) tags.prepend(who);
 
   // 4. The adverts, and when the home reached the list.
   const foot = el("div", "line links");
@@ -622,10 +704,10 @@ function card(r) {
 
   const body = el("div", "body");
   body.append(line("one", addr, rent), line("two", meta, pp), line("three", walk, tags), foot);
-  // The photo's frame also holds the heart and thumbs-down and, on phones, the line of who pressed them.
+  // On phones the photo's frame also holds the line of who pressed what and the latest comment.
   const pic = el("div", "pic"), onPic = whoLine(r, "onpic");
-  pic.append(shot, actions(r)); if (onPic) pic.append(onPic);
-  row.append(pic, body);
+  pic.append(shot); if (onPic) pic.append(onPic);
+  row.append(pic, body, bar(r));
   if (notes) row.append(notes);
   if (asking === r.id) row.append(panel(r));
   return row;
@@ -645,7 +727,7 @@ function renderView() {
     b.onclick = () => { view = k; history.replaceState(null, "", k === "map" ? "#map" : location.pathname + location.search); render(); };
     box.append(b);
   }
-  $("sortbox").hidden = view === "map";  // the order of a list means nothing on a map
+  $("sortbox").hidden = view === "map" || filter === "wishlist";  // the order of a list means nothing on a map; the wishlist has its own order
 }
 
 function render() {
@@ -665,7 +747,7 @@ function render() {
   }
   if (!items.length) {
     const e = el("div", "empty");
-    if (filter === "wishlist" && !query) e.append(el("strong", null, "Nothing on the wishlist yet"), "Press the heart on a home's photo to add it.");
+    if (filter === "wishlist" && !query) e.append(el("strong", null, "Nothing on the wishlist yet"), "Press Like on a home to add it.");
     else e.append(el("strong", null, "Nothing here"), "Try another filter or search.");
     list.append(e); return;
   }

@@ -241,6 +241,18 @@ Read README.md first: it explains the search, the data and every script and work
   me, not voted yet), the wishlist grouped by how many agree, and a banner "Jamie likes 5 homes you haven't
   voted on"; C a "Since you last looked" list (who liked what, liked homes now let) and a real thread per home.
   Seb has not chosen. A comment-only entry needs a new shape in the database (today a comment lives on a vote).
+- 20 Dec: Jamie picked "Seb" by accident in "Who are you?" on his phone and Seb had typed a comment in as a
+  name, so Seb asked for it fixed and the wishlist made better; he chose a fixed list of names and "I guess A"
+  from the canvas above. Built: the four names are fixed (`US` in `app.js`: Jamie, Luca, Seb, Thomas), picked
+  from four buttons with nothing to type, kept under a new key (`fgoh-who`, so every device is asked once
+  more) and shown in a button at the top right of the page that changes it. Option A: a row of labelled
+  buttons at the foot of every card (Like, Not for me, Comment, "..." with Remove inside), comments are a
+  thread anyone can write to without voting (`/v1/picks/<id>/said/<key>`), and the latest comment shows on the
+  card. The database rules were changed in the console to allow `said` and only the four names (`people` is
+  gone); the three comments that lived on votes were moved over. See README "Likes, comments and Remove".
+  Left alone at Seb's word: three likes saved as "Seb" on 20 Dec at 14:44 and 15:00 (St John's Hill, Undine
+  Street, Selkirk Road) that may be Jamie's. B (four faces, wishlist by agreement, nudges) and C
+  ("since you last looked") are not built.
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
