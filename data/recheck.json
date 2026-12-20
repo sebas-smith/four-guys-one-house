@@ -11,6 +11,17 @@
   ]
  },
  {
+  "id": "rightmove-93981180",
+  "title": "Pevensey Road",
+  "rent": 3900,
+  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-20",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/64640284/",
+   "https://www.barnardmarcus.co.uk/properties/22192437/lettings/P5516F5615-388DD828"
+  ]
+ },
+ {
   "id": "zoopla-68020927",
   "title": "Hereward Road",
   "rent": 4000,
@@ -28,6 +39,17 @@
   "since": null,
   "links": [
    "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305"
+  ]
+ },
+ {
+  "id": "zoopla-74559212",
+  "title": "Ringford Road SW18",
+  "rent": 4500,
+  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-20",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74559212/",
+   "https://www.zoopla.co.uk/to-rent/details/74906628/"
   ]
  },
  {
