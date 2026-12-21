@@ -5495,7 +5495,8 @@
    "Price rise: £4,490 to £4,650 on the live adverts (16 Dec).",
    "Price cut on Rightmove: £4,650 to £4,500 (2026-12-16).",
    "Price cut: £4,500 to £4,495 on the live adverts (19 Dec).",
-   "Price rise on Onthemarket: £4,495 to £4,500 (2026-12-21)."
+   "Price rise on Onthemarket: £4,495 to £4,500 (2026-12-21).",
+   "Price rise on Rightmove: £4,495 to £4,500 (2026-12-21)."
   ],
   "checked": "2026-12-20",
   "station": {
@@ -5806,7 +5807,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/2935f31c8/95072430/2935f31c8db332c240f685147d232513_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20408114/1654121247/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/19662505/1619907425/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/19662505/1619907425/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/property-photo/3dadf5f10/94771239/3dadf5f10b989ebdf78b52b3c28ba203.jpeg"
   ],
   "furnished": "either",
   "commute_cycle": {
