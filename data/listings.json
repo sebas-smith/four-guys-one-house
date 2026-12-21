@@ -29138,7 +29138,10 @@
   },
   "commute_traffic": {
    "wentworth": 44
-  }
+  },
+  "not_same": [
+   "onthemarket-18619018"
+  ]
  },
  {
   "id": "marsh-parsons-bkl070196",
@@ -48086,6 +48089,84 @@
   },
   "commute_traffic": {
    "wentworth": 70
+  }
+ },
+ {
+  "id": "onthemarket-18619018",
+  "title": "Lochaline Street, London W6",
+  "area": "W6",
+  "rent": 4750,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/18619018/",
+  "links": [
+   "https://www.onthemarket.com/details/18619018/"
+  ],
+  "source": "alert",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T17:28Z",
+  "notes": [
+   "From an email on 2026-12-21: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-21",
+    4750,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg",
+  "loc": [
+   51.486631,
+   -0.223926
+  ],
+  "station": {
+   "name": "Hammersmith",
+   "kind": "Tube",
+   "walk": 10
+  },
+  "not_same": [
+   "onthemarket-10566174"
+  ],
+  "commute": {
+   "lcp": 44,
+   "tritax": 47,
+   "q5": 46,
+   "wentworth": 36
+  },
+  "commute_cycle": {
+   "lcp": 29,
+   "tritax": 28,
+   "q5": 31
+  },
+  "commute_lime": {
+   "lcp": [
+    36,
+    "Shepherd's Bush (Central Line)",
+    11,
+    "Tube"
+   ],
+   "tritax": [
+    38,
+    "Barons Court",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    37,
+    "Barons Court",
+    4,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 42
   }
  }
 ]
