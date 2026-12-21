@@ -28375,7 +28375,7 @@
   "id": "zoopla-74444273",
   "title": "Crefeld Close, Fulham, London W6",
   "area": "Fulham",
-  "rent": 4750,
+  "rent": 4500,
   "beds": 5,
   "baths": 2,
   "available": "Now",
@@ -28392,7 +28392,8 @@
   "added": "2026-10-25",
   "checked": "2026-12-21",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-21)."
   ],
   "prices": [
    [
@@ -28403,6 +28404,11 @@
    [
     "2026-11-03",
     4750,
+    "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4500,
     "onthemarket"
    ]
   ],
@@ -28449,7 +28455,10 @@
   },
   "commute_traffic": {
    "wentworth": 46
-  }
+  },
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20494281/1667898758/image-0-480x320.jpg"
+  ]
  },
  {
   "id": "rightmove-94314492",
