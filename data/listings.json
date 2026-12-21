@@ -12268,7 +12268,7 @@
   "baths": 4,
   "available": "2026-12-30",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/96293523",
   "links": [
    "https://www.rightmove.co.uk/properties/93981180",
@@ -12291,7 +12291,9 @@
    "Back inside the search area: all of Tooting is in (13 Dec). Already let.",
    "Back on Rightmove as a new advert (live 13 Dec), found by a search of the whole area.",
    "Let agreed on OnTheMarket, still live on Rightmove (13 Dec).",
-   "Let agreed on OnTheMarket; Zoopla advert not checked yet (20 Dec)."
+   "Let agreed on OnTheMarket; Zoopla advert not checked yet (20 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-21).",
+   "Let agreed on OnTheMarket (21 Dec)."
   ],
   "checked": "2026-12-21",
   "station": {
@@ -12386,12 +12388,10 @@
    "wentworth": 64
   },
   "off_market": {
-   "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-21",
-   "unconfirmed": true
+   "why": "Let agreed on OnTheMarket",
+   "checked": "2026-12-21"
   },
-  "furnished": "unfurnished",
-  "unconfirmed": "2026-12-20"
+  "furnished": "unfurnished"
  },
  {
   "id": "rightmove-93983979",
@@ -13572,7 +13572,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-19",
+  "sweep_live": "2026-12-21",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19443,7 +19443,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-19",
+  "sweep_live": "2026-12-21",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475"
@@ -22585,7 +22585,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23271,7 +23271,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23631,7 +23631,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24414,7 +24414,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24537,7 +24537,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -26749,7 +26749,7 @@
   "baths": 2,
   "available": "",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/94523199",
   "links": [
    "https://www.rightmove.co.uk/properties/94523199",
@@ -26771,7 +26771,9 @@
    "Price cut on Onthemarket: £4,675 to £4,500 (2026-11-13).",
    "Price rise on Zoopla: £4,500 to £4,675 (2026-11-13).",
    "Price cut on Zoopla: £4,675 to £4,500 (2026-12-03).",
-   "Let agreed on Rightmove; Zoopla advert not checked yet (20 Dec)."
+   "Let agreed on Rightmove; Zoopla advert not checked yet (20 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-21).",
+   "Let agreed on Rightmove (21 Dec)."
   ],
   "prices": [
    [
@@ -26876,11 +26878,9 @@
    "https://www.rightmove.co.uk/properties/96092979",
    "https://www.kfh.co.uk/property-to-rent/5-bedroom-house-to-rent-in-ringford-road-east-putney-london-sw18-103772/"
   ],
-  "unconfirmed": "2026-12-20",
   "off_market": {
-   "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-21",
-   "unconfirmed": true
+   "why": "Let agreed on Rightmove",
+   "checked": "2026-12-21"
   }
  },
  {
@@ -29255,7 +29255,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -36277,7 +36277,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37396,7 +37396,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-19",
+  "sweep_live": "2026-12-21",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -38344,7 +38344,7 @@
   "baths": 1,
   "available": "2027-01-09",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.zoopla.co.uk/to-rent/details/74756477/",
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74756477/",
@@ -38353,11 +38353,12 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Zoopla; Zoopla advert not checked yet (24 Nov).",
-   "ChatGPT sweep says live: still available (2026-11-24)."
+   "ChatGPT sweep says live: still available (2026-11-24).",
+   "ChatGPT sweep says removed (2026-12-21)."
   ],
   "prices": [
    [
@@ -38416,6 +38417,10 @@
   },
   "commute_traffic": {
    "wentworth": 73
+  },
+  "off_market": {
+   "why": "ChatGPT sweep says removed",
+   "checked": "2026-12-21"
   }
  },
  {
@@ -39311,7 +39316,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.openrent.co.uk/3113509",
   "links": [
    "https://www.openrent.co.uk/3113509"
@@ -39320,7 +39325,8 @@
   "added": "2026-11-16",
   "added_at": "2026-11-16T17:47Z",
   "notes": [
-   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London"
+   "From an email on 2026-11-16: New properties found for your search: Wandsworth, London",
+   "ChatGPT sweep says let agreed (2026-12-21)."
   ],
   "prices": [
    [
@@ -39344,7 +39350,7 @@
    "q5": 54,
    "wentworth": 41
   },
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "furnished": "furnished",
   "photo": "https://imagescdn.openrent.co.uk/listings/2337080/o_1il62nt753c31882pgn1n021e0h0.JPG",
   "commute_cycle": {
@@ -39369,6 +39375,10 @@
   },
   "commute_traffic": {
    "wentworth": 52
+  },
+  "off_market": {
+   "why": "ChatGPT sweep says let agreed",
+   "checked": "2026-12-21"
   }
  },
  {
@@ -40197,7 +40207,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -40939,7 +40949,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41701,7 +41711,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -43113,7 +43123,7 @@
   "baths": 2,
   "available": "2027-01-30",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/12219314/",
   "links": [
    "https://www.onthemarket.com/details/12219314/",
@@ -43127,7 +43137,9 @@
   "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Taken down on OnTheMarket; Zoopla advert not checked yet (19 Dec)."
+   "Taken down on OnTheMarket; Zoopla advert not checked yet (19 Dec).",
+   "ChatGPT sweep says removed (2026-12-21).",
+   "Advert taken down on OnTheMarket (21 Dec)."
   ],
   "prices": [
    [
@@ -43198,11 +43210,9 @@
    "https://www.onthemarket.com/details/12219314/",
    "https://www.rightmove.co.uk/properties/95910951"
   ],
-  "unconfirmed": "2026-12-19",
   "off_market": {
-   "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-21",
-   "unconfirmed": true
+   "why": "Advert taken down on OnTheMarket",
+   "checked": "2026-12-21"
   }
  },
  {
@@ -44553,7 +44563,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -45964,7 +45974,7 @@
   "baths": 2,
   "available": "2026-09-28",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.ld.london/properties-to-let/yeldham-road-hammersmith-london-w-6/50e93b7c-5b30-4867-9d40-e3c17516ee50",
   "links": [
    "https://www.ld.london/properties-to-let/yeldham-road-hammersmith-london-w-6/50e93b7c-5b30-4867-9d40-e3c17516ee50"
@@ -45972,9 +45982,11 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "ChatGPT sweep says removed (2026-12-21).",
+   "Advert taken down on ld (21 Dec)."
   ],
   "prices": [
    [
@@ -46026,6 +46038,13 @@
   },
   "commute_traffic": {
    "wentworth": 42
+  },
+  "down": [
+   "https://www.ld.london/properties-to-let/yeldham-road-hammersmith-london-w-6/50e93b7c-5b30-4867-9d40-e3c17516ee50"
+  ],
+  "off_market": {
+   "why": "Advert taken down on ld",
+   "checked": "2026-12-21"
   }
  },
  {
@@ -46153,7 +46172,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "loc": [
    51.44799,
    -0.140688
@@ -46525,7 +46544,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47063,7 +47082,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-19",
+  "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -47534,7 +47553,7 @@
   "beds": 4,
   "baths": 2,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20987137/",
   "links": [
@@ -47546,7 +47565,9 @@
    "https://www.onthemarket.com/details/21005040/",
    "https://www.rightmove.co.uk/properties/96629697",
    "https://www.rightmove.co.uk/properties/96638085",
-   "https://www.dexters.co.uk/property-for-rent/maisonette-to-rent-in-selkirk-road-london-sw17/289827"
+   "https://www.dexters.co.uk/property-for-rent/maisonette-to-rent-in-selkirk-road-london-sw17/289827",
+   "https://www.zoopla.co.uk/to-rent/details/75027557/",
+   "https://www.zoopla.co.uk/to-rent/details/75025583/"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47956,14 +47977,15 @@
   "area": "Battersea",
   "rent": 4100,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "2027-01-23",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20998475/",
   "links": [
    "https://www.onthemarket.com/details/20998475/",
-   "https://www.rightmove.co.uk/properties/96631923"
+   "https://www.rightmove.co.uk/properties/96631923",
+   "https://www.zoopla.co.uk/to-rent/details/66088637/"
   ],
   "source": "alert",
   "added": "2026-12-21",
@@ -48019,7 +48041,8 @@
   },
   "commute_traffic": {
    "wentworth": 67
-  }
+  },
+  "checked": "2026-12-21"
  },
  {
   "id": "rightmove-96639879",
@@ -48103,14 +48126,16 @@
   "area": "W6",
   "rent": 4750,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/18619018/",
   "links": [
    "https://www.onthemarket.com/details/18619018/",
-   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-lochaline-street-london-w6/267621"
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-lochaline-street-london-w6/267621",
+   "https://www.rightmove.co.uk/properties/96644775",
+   "https://www.zoopla.co.uk/to-rent/details/72313612/"
   ],
   "source": "alert",
   "added": "2026-12-21",
@@ -48128,6 +48153,11 @@
     "2026-12-21",
     4750,
     "dexters"
+   ],
+   [
+    "2026-12-21",
+    4750,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -48179,6 +48209,7 @@
   },
   "commute_traffic": {
    "wentworth": 42
-  }
+  },
+  "checked": "2026-12-21"
  }
 ]
