@@ -17755,7 +17755,8 @@
   "not_same": [
    "onthemarket-18198277",
    "onthemarket-20987137",
-   "onthemarket-20994433"
+   "onthemarket-20994433",
+   "onthemarket-21005040"
   ],
   "furnished": "part",
   "commute_cycle": {
@@ -41796,6 +41797,7 @@
   "not_same": [
    "onthemarket-20987137",
    "onthemarket-20994433",
+   "onthemarket-21005040",
    "zoopla-74411323"
   ],
   "commute": {
@@ -47524,7 +47526,8 @@
    "https://www.rightmove.co.uk/properties/96591753",
    "https://www.zoopla.co.uk/to-rent/details/75017414/",
    "https://www.marshandparsons.co.uk/properties-to-rent/london/property/TOL240302/selkirk-road/",
-   "https://www.onthemarket.com/details/20994433/"
+   "https://www.onthemarket.com/details/20994433/",
+   "https://www.onthemarket.com/details/21005040/"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47532,7 +47535,8 @@
   "notes": [
    "From an email on 2026-12-18: New properties in London (drawn area)",
    "From an email on 2026-12-21: New properties in London (drawn area)",
-   "Same house as onthemarket-20994433: by its photos; merged (21 Dec)."
+   "Same house as onthemarket-20994433: by its photos; merged (21 Dec).",
+   "Same house as onthemarket-21005040: by its photos; merged (21 Dec)."
   ],
   "prices": [
    [
