@@ -5494,7 +5494,8 @@
    "Price cut: £4,500 to £4,490 on the live adverts (12 Dec).",
    "Price rise: £4,490 to £4,650 on the live adverts (16 Dec).",
    "Price cut on Rightmove: £4,650 to £4,500 (2026-12-16).",
-   "Price cut: £4,500 to £4,495 on the live adverts (19 Dec)."
+   "Price cut: £4,500 to £4,495 on the live adverts (19 Dec).",
+   "Price rise on Onthemarket: £4,495 to £4,500 (2026-12-21)."
   ],
   "checked": "2026-12-20",
   "station": {
@@ -5776,6 +5777,11 @@
    [
     "2026-12-19",
     4495,
+    "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4500,
     "onthemarket"
    ]
   ],
