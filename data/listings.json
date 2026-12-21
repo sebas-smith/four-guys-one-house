@@ -28393,7 +28393,8 @@
   "checked": "2026-12-21",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-21)."
+   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-21).",
+   "Price cut on Rightmove: £4,750 to £4,500 (2026-12-21)."
   ],
   "prices": [
    [
@@ -28410,6 +28411,11 @@
     "2026-12-21",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4500,
+    "rightmove"
    ]
   ],
   "station": {
@@ -48164,7 +48170,8 @@
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1c47ffb0/96644775/f1c47ffb084f39021812d1bb74e4843e_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg",
   "loc": [
@@ -48227,7 +48234,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/21006767/",
   "links": [
-   "https://www.onthemarket.com/details/21006767/"
+   "https://www.onthemarket.com/details/21006767/",
+   "https://www.rightmove.co.uk/properties/96646764"
   ],
   "source": "alert",
   "added": "2026-12-21",
@@ -48240,10 +48248,16 @@
     "2026-12-21",
     4000,
     "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4000,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9a16c267f/96646764/9a16c267f204a22b08957616fe2b8734_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg",
   "furnished": "furnished",
