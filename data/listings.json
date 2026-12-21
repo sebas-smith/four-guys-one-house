@@ -47545,7 +47545,8 @@
    "https://www.onthemarket.com/details/20994433/",
    "https://www.onthemarket.com/details/21005040/",
    "https://www.rightmove.co.uk/properties/96629697",
-   "https://www.rightmove.co.uk/properties/96638085"
+   "https://www.rightmove.co.uk/properties/96638085",
+   "https://www.dexters.co.uk/property-for-rent/maisonette-to-rent-in-selkirk-road-london-sw17/289827"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47584,6 +47585,11 @@
     "2026-12-21",
     3800,
     "rightmove"
+   ],
+   [
+    "2026-12-21",
+    3800,
+    "dexters"
    ]
   ],
   "photos_seen": [
@@ -48103,7 +48109,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/18619018/",
   "links": [
-   "https://www.onthemarket.com/details/18619018/"
+   "https://www.onthemarket.com/details/18619018/",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-lochaline-street-london-w6/267621"
   ],
   "source": "alert",
   "added": "2026-12-21",
@@ -48116,6 +48123,11 @@
     "2026-12-21",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4750,
+    "dexters"
    ]
   ],
   "photos_seen": [
