@@ -47802,5 +47802,81 @@
   "commute_traffic": {
    "wentworth": 46
   }
+ },
+ {
+  "id": "onthemarket-20995595",
+  "title": "Oakmead Road, London, SW12",
+  "area": "SW12",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-04",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20995595/",
+  "links": [
+   "https://www.onthemarket.com/details/20995595/"
+  ],
+  "source": "alert",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T12:49Z",
+  "notes": [
+   "From an email on 2026-12-21: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-21",
+    4000,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20995595/1667921988/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20995595/1667921988/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.442569,
+   -0.151979
+  ],
+  "station": {
+   "name": "Balham",
+   "kind": "Tube",
+   "walk": 2
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 39,
+   "q5": 37,
+   "wentworth": 51
+  },
+  "commute_cycle": {
+   "lcp": 37,
+   "tritax": 45,
+   "q5": 29
+  },
+  "commute_lime": {
+   "lcp": [
+    41,
+    "Balham Station",
+    3,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Balham Station",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    37,
+    "Balham Station",
+    3,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 74
+  }
  }
 ]
