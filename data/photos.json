@@ -932,6 +932,23 @@
 ],
 "read": "2026-12-21"
 },
+"https://www.onthemarket.com/details/21006767/": {
+"hashes": [
+"71e7d199c371be9f",
+"cc0c1e2326869697",
+"072c0c0d7c6870f0",
+"c060602121583d77",
+"cc4848c0c0ce6660",
+"9993a3a7863f3b72",
+"338ccdc9c9cc7c18",
+"086cccde9e6e3c96",
+"382d29a6aebb6767",
+"cf6c74783e1e7fef",
+"4dedf1f6d7f3ad9e",
+"676666296b873e3e"
+],
+"read": "2026-12-21"
+},
 "https://www.openrent.co.uk/3093543": {
 "hashes": [
 "4f076d2d0d979e3f",
@@ -3149,6 +3166,20 @@
 "49696963cbb9f0e8"
 ],
 "read": "2026-12-18"
+},
+"https://www.rightmove.co.uk/properties/96572478": {
+"hashes": [
+"8e9c6f6d6d5ccecf",
+"1f0f736e49e02624",
+"de3e1f465e34765e",
+"3f2e4f6b67cbdbdb",
+"042347464c4e67b3",
+"6f3b4f6ded9dad69",
+"072fdbd7f3b33f0d",
+"3333333333f5f533",
+"5e3c393898d8ccc6"
+],
+"read": "2026-12-21"
 },
 "https://www.rightmove.co.uk/properties/96591753": {
 "hashes": [

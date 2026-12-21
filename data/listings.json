@@ -47543,7 +47543,10 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-21"
+  "checked": "2026-12-21",
+  "not_same": [
+   "onthemarket-21006767"
+  ]
  },
  {
   "id": "onthemarket-20987137",
@@ -48211,5 +48214,84 @@
    "wentworth": 42
   },
   "checked": "2026-12-21"
+ },
+ {
+  "id": "onthemarket-21006767",
+  "title": "Glasford Street, London, SW17",
+  "area": "SW17",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-12",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21006767/",
+  "links": [
+   "https://www.onthemarket.com/details/21006767/"
+  ],
+  "source": "alert",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T21:34Z",
+  "notes": [
+   "From an email on 2026-12-21: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-21",
+    4000,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.42166,
+   -0.162819
+  ],
+  "station": {
+   "name": "Tooting",
+   "kind": "Rail",
+   "walk": 4
+  },
+  "not_same": [
+   "rightmove-96572478"
+  ],
+  "commute": {
+   "lcp": 50,
+   "tritax": 49,
+   "q5": 48,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 51,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Colliers Wood Station",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    46,
+    "Colliers Wood Station",
+    7,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 67
+  }
  }
 ]
