@@ -19442,7 +19442,8 @@
   "furnished": "furnished",
   "sweep_live": "2026-12-19",
   "not_same": [
-   "onthemarket-20793864"
+   "onthemarket-20793864",
+   "onthemarket-20998475"
   ],
   "commute_cycle": {
    "tritax": 34,
@@ -47912,5 +47913,69 @@
    "wentworth": 74
   },
   "checked": "2026-12-21"
+ },
+ {
+  "id": "onthemarket-20998475",
+  "title": "Freke Road, Battersea SW11",
+  "area": "Battersea",
+  "rent": 4100,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-23",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/20998475/",
+  "links": [
+   "https://www.onthemarket.com/details/20998475/"
+  ],
+  "source": "alert",
+  "added": "2026-12-21",
+  "added_at": "2026-12-21T13:29Z",
+  "notes": [
+   "From an email on 2026-12-21: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-21",
+    4100,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/20998475/1667928655/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/20998475/1667928655/image-0-480x320.jpg",
+  "furnished": "either",
+  "loc": [
+   51.464273,
+   -0.151718
+  ],
+  "station": {
+   "name": "Clapham Common",
+   "kind": "Tube",
+   "walk": 17
+  },
+  "not_same": [
+   "rightmove-94297608"
+  ],
+  "commute": {
+   "lcp": 45,
+   "tritax": 43,
+   "q5": 37,
+   "wentworth": 51
+  },
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 32,
+   "q5": 18
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 67
+  }
  }
 ]
