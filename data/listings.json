@@ -47487,7 +47487,8 @@
   "links": [
    "https://www.onthemarket.com/details/20987137/",
    "https://www.rightmove.co.uk/properties/96591753",
-   "https://www.zoopla.co.uk/to-rent/details/75017414/"
+   "https://www.zoopla.co.uk/to-rent/details/75017414/",
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/TOL240302/selkirk-road/"
   ],
   "source": "alert",
   "added": "2026-12-18",
@@ -47505,6 +47506,11 @@
     "2026-12-18",
     3800,
     "rightmove"
+   ],
+   [
+    "2026-12-21",
+    3800,
+    "marshandparsons"
    ]
   ],
   "photos_seen": [
