@@ -40550,7 +40550,7 @@
   "id": "onthemarket-20785680",
   "title": "Trevelyan Road, London SW17",
   "area": "SW17",
-  "rent": 4350,
+  "rent": 4250,
   "beds": 4,
   "baths": null,
   "available": "",
@@ -40566,7 +40566,8 @@
   "added": "2026-11-19",
   "added_at": "2026-11-19T12:21Z",
   "notes": [
-   "From an email on 2026-11-19: New properties in London (drawn area)"
+   "From an email on 2026-11-19: New properties in London (drawn area)",
+   "Price cut on Onthemarket: £4,350 to £4,250 (2026-12-22)."
   ],
   "prices": [
    [
@@ -40583,6 +40584,11 @@
     "2026-11-19",
     4350,
     "rightmove"
+   ],
+   [
+    "2026-12-22",
+    4250,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
