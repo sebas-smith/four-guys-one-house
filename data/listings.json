@@ -13586,7 +13586,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-21",
+  "sweep_live": "2026-12-22",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19457,7 +19457,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-21",
+  "sweep_live": "2026-12-22",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475"
@@ -22599,7 +22599,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23285,7 +23285,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23645,7 +23645,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24428,7 +24428,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24551,7 +24551,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29276,7 +29276,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -29700,9 +29700,9 @@
   "rent": 3500,
   "beds": 4,
   "baths": 1,
-  "available": "2026-12-28",
+  "available": "2031-12-29",
   "sharers": "unknown",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/19039243/",
   "links": [
    "https://www.onthemarket.com/details/19039243/",
@@ -29714,7 +29714,9 @@
   "notes": [
    "From an email on 2026-10-26: New properties in London (drawn area)",
    "From an email on 2026-10-26: fourguys, we've found you 2 properties in SW London house",
-   "Let agreed on OnTheMarket; Zoopla advert not checked yet (22 Dec)."
+   "Let agreed on OnTheMarket; Zoopla advert not checked yet (22 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-22).",
+   "Let agreed on OnTheMarket (22 Dec)."
   ],
   "prices": [
    [
@@ -29787,11 +29789,9 @@
    "https://www.onthemarket.com/details/19039243/",
    "https://www.rightmove.co.uk/properties/173406872"
   ],
-  "unconfirmed": "2026-12-22",
   "off_market": {
-   "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-22",
-   "unconfirmed": true
+   "why": "Let agreed on OnTheMarket",
+   "checked": "2026-12-22"
   }
  },
  {
@@ -36324,7 +36324,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37443,7 +37443,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-21",
+  "sweep_live": "2026-12-22",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40254,7 +40254,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41007,7 +41007,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41044,9 +41044,9 @@
   "area": "Tooting",
   "rent": 3500,
   "beds": 4,
-  "baths": null,
+  "baths": 3,
   "available": "2026-12-28",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20789672/",
   "links": [
@@ -41084,6 +41084,11 @@
     "2026-12-22",
     3500,
     "onthemarket"
+   ],
+   [
+    "2026-12-22",
+    3500,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -41778,7 +41783,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -44630,7 +44635,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -46239,7 +46244,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "loc": [
    51.44799,
    -0.140688
@@ -46611,7 +46616,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47152,7 +47157,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-21",
+  "checked": "2026-12-22",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48396,13 +48401,15 @@
   "area": "SW17",
   "rent": 4200,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/16152446/",
   "links": [
-   "https://www.onthemarket.com/details/16152446/"
+   "https://www.onthemarket.com/details/16152446/",
+   "https://www.rightmove.co.uk/properties/96666936",
+   "https://www.zoopla.co.uk/to-rent/details/68809716/"
   ],
   "source": "alert",
   "added": "2026-12-22",
@@ -48415,6 +48422,11 @@
     "2026-12-22",
     4200,
     "onthemarket"
+   ],
+   [
+    "2026-12-22",
+    4200,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -48463,6 +48475,7 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "checked": "2026-12-22"
  }
 ]
