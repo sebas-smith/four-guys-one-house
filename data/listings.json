@@ -35083,7 +35083,8 @@
    "From an email on 2026-11-16: New listings: 6 new properties to rent in Putney",
    "Same house as zoopla-74773767 by its photos; merged (02 Dec).",
    "Same house as onthemarket-20760282: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec).",
-   "Price cut: £3,600 to £3,500 on the live adverts (22 Dec)."
+   "Price cut: £3,600 to £3,500 on the live adverts (22 Dec).",
+   "Price cut on Onthemarket: £3,600 to £3,500 (2026-12-22)."
   ],
   "prices": [
    [
@@ -35145,6 +35146,11 @@
     "2026-12-22",
     3500,
     "rightmove"
+   ],
+   [
+    "2026-12-22",
+    3500,
+    "onthemarket"
    ]
   ],
   "loc": [
