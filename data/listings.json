@@ -12245,7 +12245,8 @@
    "wentworth": 45
   },
   "not_same": [
-   "onthemarket-20789672"
+   "onthemarket-20789672",
+   "onthemarket-21016466"
   ],
   "furnished": "unfurnished",
   "commute_cycle": {
@@ -41041,7 +41042,7 @@
   "id": "onthemarket-20789672",
   "title": "Merton Road, Tooting, SW18 5SW",
   "area": "Tooting",
-  "rent": 3600,
+  "rent": 3500,
   "beds": 4,
   "baths": null,
   "available": "2026-12-28",
@@ -41051,13 +41052,17 @@
   "links": [
    "https://www.onthemarket.com/details/20789672/",
    "https://www.rightmove.co.uk/properties/95670834",
-   "https://www.zoopla.co.uk/to-rent/details/74810790/"
+   "https://www.zoopla.co.uk/to-rent/details/74810790/",
+   "https://www.onthemarket.com/details/21016466/"
   ],
   "source": "alert",
   "added": "2026-11-19",
   "added_at": "2026-11-19T19:21Z",
   "notes": [
-   "From an email on 2026-11-19: New properties in London (drawn area)"
+   "From an email on 2026-11-19: New properties in London (drawn area)",
+   "Prices differ across sites: £3,600 vs £3,500. Showing the lower; see price history.",
+   "From an email on 2026-12-22: New properties in London (drawn area)",
+   "Same house as onthemarket-21016466: by its photos; merged (22 Dec)."
   ],
   "prices": [
    [
@@ -41074,6 +41079,11 @@
     "2026-11-20",
     3600,
     "zoopla"
+   ],
+   [
+    "2026-12-22",
+    3500,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
@@ -48373,5 +48383,80 @@
    "wentworth": 67
   },
   "checked": "2026-12-22"
+ },
+ {
+  "id": "onthemarket-16152446",
+  "title": "Moring Road, London SW17",
+  "area": "SW17",
+  "rent": 4200,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/16152446/",
+  "links": [
+   "https://www.onthemarket.com/details/16152446/"
+  ],
+  "source": "alert",
+  "added": "2026-12-22",
+  "added_at": "2026-12-22T15:21Z",
+  "notes": [
+   "From an email on 2026-12-22: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-22",
+    4200,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/16152446/1668388572/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/16152446/1668388572/image-0-480x320.jpg",
+  "loc": [
+   51.427739,
+   -0.153713
+  ],
+  "station": {
+   "name": "Tooting Bec",
+   "kind": "Tube",
+   "walk": 16
+  },
+  "commute": {
+   "lcp": 54,
+   "tritax": 56,
+   "q5": 52,
+   "wentworth": 50
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 49,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    49,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    47,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
  }
 ]
