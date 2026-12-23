@@ -15,6 +15,10 @@ The plan wins when both are there (20 of 32 agreed on 23 Dec 2026; the rest were
 homes then, 42 had a box, 40 a readable plan, 50 one or the other; the rest give no size anywhere and stay without.
 Each plan is read once: data/floorplans.json keeps {plan image address: sq ft, or 0 for "says nothing usable"}.
 
+The same reading also keeps each plan's room measurements (data/rooms.json: per plan the rooms in metres, per
+advert its plans and the agent's firm). Two agents' adverts for one home have different photos and differently drawn plans, but the
+rooms measure the same: photo_dupes.py uses `rooms_of` and `same_rooms` to merge them.
+
 Usage: python scripts/floor_size.py <plan image address or file>...   prints what each plan says (for checking)
 """
 import collections
@@ -26,6 +30,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEN = ROOT / "data" / "floorplans.json"
+ROOMS = ROOT / "data" / "rooms.json"
 LOW, HIGH = 400, 6000  # sq ft: anything outside is a mistyped box or a misread plan, not a 4-bed home
 SQM = 10.764
 
@@ -109,6 +114,41 @@ def plan_says(text):
     return round(max(good))
 
 
+_SIDE = r"(\d{1,2}[.,]\d{1,2})\s*(m?)"
+_ROOM_M = re.compile(_SIDE + r"\s*[x×X]\s*" + _SIDE + r"(?![\d'’′])")
+_FEET = r"(\d{1,2})\s*['’′`]\s*(\d{1,2})?\s*(?:\"|”|″|'')?"
+_ROOM_FT = re.compile(_FEET + r"\s*[x×X]\s*" + _FEET)
+
+
+def rooms_on(text):
+    """The rooms measured on a floorplan, each as [longer side, shorter side] in metres, biggest first.
+    Metres when the plan gives them ("4.42m x 3.28m": at least one side must carry its "m"), else feet and inches."""
+    metres = [(float(a.replace(",", ".")), float(b.replace(",", "."))) for a, am, b, bm in _ROOM_M.findall(text) if am or bm]
+    feet = [((int(a) + int(ai or 0) / 12) * 0.3048, (int(b) + int(bi or 0) / 12) * 0.3048)
+            for a, ai, b, bi in _ROOM_FT.findall(text) if int(ai or 0) < 12 and int(bi or 0) < 12]
+    sides = metres if len(metres) >= 3 else feet
+    return sorted(([round(max(s), 2), round(min(s), 2)] for s in sides if 1.2 <= min(s) and max(s) <= 12), reverse=True)
+
+
+ROOM_GAP = 0.2  # metres: two agents measuring one room differ by about this much
+
+
+def same_rooms(a, b):
+    """True when two lists of rooms are one home measured twice: at least four rooms each, all but one of the
+    shorter list found in the longer (each side within ROOM_GAP, a room used once), and no more than a few rooms
+    of the longer left over (one plan may leave out the hall or the bathroom)."""
+    small, big = sorted((a or [], b or []), key=len)
+    if len(small) < 4 or len(small) < 0.6 * len(big):
+        return False
+    left, hits = list(big), 0
+    for room in small:
+        fits = [r for r in left if abs(r[0] - room[0]) <= ROOM_GAP and abs(r[1] - room[1]) <= ROOM_GAP]
+        if fits:
+            left.remove(min(fits, key=lambda r: abs(r[0] - room[0]) + abs(r[1] - room[1])))
+            hits += 1
+    return hits >= max(4, len(small) - 1)
+
+
 _ocr = None
 
 
@@ -119,7 +159,13 @@ def words(image_bytes):
     from PIL import Image
     from rapidocr_onnxruntime import RapidOCR
     _ocr = _ocr or RapidOCR()
-    img = Image.open(io.BytesIO(image_bytes)).convert("RGB")
+    img = Image.open(io.BytesIO(image_bytes))
+    if img.mode in ("RGBA", "LA", "P"):  # a see-through plan is black on nothing: put it on white
+        img = img.convert("RGBA")
+        white = Image.new("RGBA", img.size, "white")
+        white.alpha_composite(img)
+        img = white
+    img = img.convert("RGB")
     k = 1800 / max(img.size)  # the small print reads best at about this size
     if k > 1.15 or k < 0.6:
         img = img.resize((int(img.width * k), int(img.height * k)), Image.LANCZOS)
@@ -128,39 +174,53 @@ def words(image_bytes):
 
 
 _seen = None
+_rooms = None
 _no_ocr = False
+
+
+def _load():
+    global _seen, _rooms
+    if _seen is None:
+        _seen = json.load(open(SEEN, encoding="utf-8")) if SEEN.exists() else {}
+        _rooms = json.load(open(ROOMS, encoding="utf-8")) if ROOMS.exists() else {}
+        for key in ("plans", "adverts", "agents"):
+            _rooms.setdefault(key, {})
 
 
 def plan_size(plan_url):
     """Sq ft printed on a floorplan image, or None. Read once: the answer is kept in data/floorplans.json.
     A plan that couldn't be downloaded is tried again next time."""
-    global _seen, _no_ocr
-    if _seen is None:
-        _seen = json.load(open(SEEN, encoding="utf-8")) if SEEN.exists() else {}
-    if plan_url in _seen:
-        return _seen[plan_url] or None
+    global _no_ocr
+    _load()
+    known = _seen.get(plan_url) or None  # a size read before the rooms were kept: still good if this reading fails
+    if plan_url in _seen and plan_url in _rooms["plans"]:
+        return known
     if _no_ocr:
-        return None
+        return known
     try:
         from curl_cffi import requests
         r = requests.get(plan_url, impersonate="chrome", timeout=30)
         if r.status_code != 200 or len(r.content) < 2000:
-            return None
+            return known
     except ImportError:
-        return None
+        return known
     except Exception as e:  # noqa: BLE001 - the network: try again another day
         print(f"  skip plan {plan_url}: {e}"[:150])
-        return None
+        return known
+    rooms = []
     try:
-        size = plan_says(words(r.content))
+        text = words(r.content)
+        size, rooms = plan_says(text), rooms_on(text)
     except ImportError as e:
         _no_ocr = True
         print(f"  floorplans not read: {e} (pip install rapidocr-onnxruntime pillow)")
-        return None
+        return known
     except Exception as e:  # noqa: BLE001 - not an image we can open (a PDF, a broken file): it won't be next time either
         print(f"  can't read plan {plan_url}: {e}"[:150])
         size = None
+    size = size or known
     _seen[plan_url] = size or 0
+    _rooms["plans"][plan_url] = rooms
     return size
 
 
@@ -168,16 +228,50 @@ def save():
     """Write down the plans read in this run (call once, at the end)."""
     if _seen is not None:
         json.dump(_seen, open(SEEN, "w", encoding="utf-8"), indent=0, ensure_ascii=False, sort_keys=True)
+        json.dump(_rooms, open(ROOMS, "w", encoding="utf-8"), separators=(",", ":"), ensure_ascii=False, sort_keys=True)
 
 
 def read(url, html):
     """What one live advert says: ("plan", sq ft), ("box", sq ft) or None."""
-    for p in plans(url, html):
-        size = plan_size(p)
+    found = plans(url, html)
+    sizes = [plan_size(p) for p in found]  # every plan is read: each also gives its rooms
+    _load()
+    if found:
+        _rooms["adverts"][url] = found
+    if agent(url, html):
+        _rooms["agents"][url] = agent(url, html)
+    for size in sizes:
         if size:
             return ("plan", size)
     size = stated(url, html)
     return ("box", size) if size else None
+
+
+def agent(url, html):
+    """The letting agent's firm on a Rightmove or OnTheMarket advert, lower case letters only ("foxtons"), or ""."""
+    site = site_of(url)
+    m = (re.search(r'href="/estate-agents/agent/([^/"]+)/', html) if site == "rightmove"
+         else re.search(r'"companyName":"([^"]+)"', html) if site == "onthemarket" else None)
+    name = re.sub(r"\\u0026(?:amp;)?|&amp;|\band\b|lettings|[^a-z]", "", m.group(1).lower().replace("-", " ")) if m else ""
+    return name
+
+
+def agent_of(url):
+    """The firm read off an advert before (see `agent`); for an agent's own website, its name ("foxtons.co.uk" -> "foxtons")."""
+    _load()
+    host = re.sub(r"^https?://(?:www\.)?", "", url).split("/")[0]
+    if site_of(url) in ("rightmove", "onthemarket"):
+        return _rooms["agents"].get(url, "")
+    name = "" if re.search(r"zoopla|openrent", host) else host.split(".")[0]
+    return {"kfh": "kinleighfolkardhayward", "marshandparsons": "marshparsons", "douglasandgordon": "douglasgordon"}.get(name, name)
+
+
+def rooms_of(url):
+    """The rooms on an advert's floorplans (all its plans together: one image a floor is common), or [].
+    A plan the advert carries twice counts once."""
+    _load()
+    lists = {json.dumps(_rooms["plans"].get(p, [])) for p in _rooms["adverts"].get(url, [])}
+    return sorted((r for rooms in lists for r in json.loads(rooms)), reverse=True)
 
 
 def pick(said):
@@ -197,4 +291,4 @@ if __name__ == "__main__":
     for arg in sys.argv[1:]:
         data = requests.get(arg, impersonate="chrome", timeout=30).content if arg.startswith("http") else Path(arg).read_bytes()
         text = words(data)
-        print(arg, "->", plan_says(text), "\n  ", text.encode("ascii", "replace").decode()[:1500])
+        print(arg, "->", plan_says(text), rooms_on(text), "\n  ", text.encode("ascii", "replace").decode()[:1500])

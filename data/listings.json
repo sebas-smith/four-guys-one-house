@@ -19130,7 +19130,7 @@
   "id": "zoopla-73897773",
   "title": "Lexton Gardens, Streatham Hill / Balham, London SW12",
   "area": "Balham",
-  "rent": 4500,
+  "rent": 4299,
   "beds": 5,
   "baths": 2,
   "available": "Now",
@@ -19149,7 +19149,10 @@
    "https://www.onthemarket.com/details/20973661/",
    "https://www.rightmove.co.uk/properties/96543711",
    "https://www.zoopla.co.uk/to-rent/details/75007231/",
-   "https://www.foxtons.co.uk/properties-to-rent/sw12/chpk0203337"
+   "https://www.foxtons.co.uk/properties-to-rent/sw12/chpk0203337",
+   "https://www.zoopla.co.uk/to-rent/details/75038241/",
+   "https://www.onthemarket.com/details/21020496/",
+   "https://www.rightmove.co.uk/properties/96689214"
   ],
   "source": "sweep",
   "added": "2026-10-18",
@@ -19165,7 +19168,10 @@
    "From an email on 2026-12-17: New properties in London (drawn area)",
    "Same house as onthemarket-20973661: same street, beds and rent (another agent's or a relisted advert); merged (17 Dec).",
    "From an email on 2026-12-17: fourguys, we've found you 3 properties in SW London house v6",
-   "Same house as rightmove-96543711: by its photos; merged (17 Dec)."
+   "Same house as rightmove-96543711: by its photos; merged (17 Dec).",
+   "Prices differ across sites: £4,500 vs £4,299. Showing the lower; see price history.",
+   "From an email on 2026-12-23: New listings: 24 new properties to rent in Putney",
+   "Same home as zoopla-75038241: Lexton Gardens: Keating Estates' advert (£4,299) for the house Foxtons has at £4,500; same rooms, kitchen and bathrooms in the photos; checked by eye, merged (23 Dec)."
   ],
   "station": {
    "name": "Streatham Hill",
@@ -19212,6 +19218,21 @@
     "2026-12-19",
     4500,
     "foxtons"
+   ],
+   [
+    "2026-12-23",
+    4299,
+    "zoopla"
+   ],
+   [
+    "2026-12-23",
+    4299,
+    "onthemarket"
+   ],
+   [
+    "2026-12-23",
+    4299,
+    "rightmove"
    ]
   ],
   "added_at": "2026-10-18T16:08Z",
@@ -34351,13 +34372,20 @@
   "links": [
    "https://www.onthemarket.com/details/20665648/",
    "https://www.zoopla.co.uk/to-rent/details/74652316/",
-   "https://www.rightmove.co.uk/properties/95105559"
+   "https://www.rightmove.co.uk/properties/95105559",
+   "https://www.onthemarket.com/details/20987551/",
+   "https://www.rightmove.co.uk/properties/96594078",
+   "https://www.zoopla.co.uk/to-rent/details/75017796/",
+   "https://www.foxtons.co.uk/properties-to-rent/sw17/chpk0388572"
   ],
   "source": "alert",
   "added": "2026-10-31",
   "added_at": "2026-10-31T21:36Z",
   "notes": [
-   "From an email on 2026-10-31: New properties in London (drawn area)"
+   "From an email on 2026-10-31: New properties in London (drawn area)",
+   "Prices differ across sites: £4,200 vs £4,000. Showing the lower; see price history.",
+   "From an email on 2026-12-18: New properties in London (drawn area)",
+   "Same home as onthemarket-20987551: Valnay Street: Foxtons' advert (£4,200) for the house the landlord has on OpenRent at £4,000, whose advert shows Foxtons' floorplan of it; same bay-windowed room; checked by eye, merged (23 Dec)."
   ],
   "prices": [
    [
@@ -34374,6 +34402,21 @@
     "2026-11-04",
     4000,
     "rightmove"
+   ],
+   [
+    "2026-12-18",
+    4200,
+    "onthemarket"
+   ],
+   [
+    "2026-12-18",
+    4200,
+    "rightmove"
+   ],
+   [
+    "2026-12-19",
+    4200,
+    "foxtons"
    ]
   ],
   "loc": [
@@ -34421,7 +34464,8 @@
   },
   "commute_traffic": {
    "wentworth": 68
-  }
+  },
+  "sqft": 1308
  },
  {
   "id": "openrent-3088683",
@@ -40827,7 +40871,8 @@
    "https://www.foxtons.co.uk/properties-to-rent/w4/chwk0003092",
    "https://www.rightmove.co.uk/properties/95663610",
    "https://www.zoopla.co.uk/to-rent/details/68203028/",
-   "https://www.onthemarket.com/details/8737954/"
+   "https://www.onthemarket.com/details/8737954/",
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-barrowgate-road-london-w4/289966"
   ],
   "source": "alert",
   "added": "2026-11-19",
@@ -40836,9 +40881,17 @@
    "From an email on 2026-11-19: fourguys, we've found you 4 properties in SW London house v4",
    "From an email on 2026-11-20: New properties in London (drawn area)",
    "Same house as onthemarket-8737954 by its photos; merged (20 Nov).",
-   "Price cut on Zoopla: £4,750 to £4,500 (2026-11-20)."
+   "Price cut on Zoopla: £4,750 to £4,500 (2026-11-20).",
+   "Prices differ across sites: £4,750 vs £4,500. Showing the lower; see price history.",
+   "From the Dexters website on 2026-12-23.",
+   "Same home as dexters-289966: Barrowgate Road: Dexters' advert (£4,750) for the house Chestertons and Foxtons have; same rooms in the photos; checked by eye, merged (23 Dec)."
   ],
   "prices": [
+   [
+    "",
+    4750,
+    "zoopla"
+   ],
    [
     "2026-11-19",
     4750,
@@ -40855,11 +40908,6 @@
     "onthemarket"
    ],
    [
-    "",
-    4750,
-    "zoopla"
-   ],
-   [
     "2026-11-20",
     4500,
     "zoopla"
@@ -40868,6 +40916,11 @@
     "2026-12-19",
     4750,
     "foxtons"
+   ],
+   [
+    "2026-12-23",
+    4750,
+    "dexters"
    ]
   ],
   "photos_seen": [
@@ -45122,7 +45175,9 @@
    "https://www.douglasandgordon.com/rent/property-details/81158/kersfield-road-sw15/",
    "https://www.onthemarket.com/details/18226595/",
    "https://www.onthemarket.com/details/20862884/",
-   "https://www.rightmove.co.uk/properties/96115803"
+   "https://www.rightmove.co.uk/properties/96115803",
+   "https://www.onthemarket.com/details/20862885/",
+   "https://www.rightmove.co.uk/properties/96115809"
   ],
   "source": "sweep",
   "added": "2026-12-03",
@@ -45131,7 +45186,10 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; douglasandgordon advert not checked yet (3 Dec).",
-   "Advert live on OnTheMarket (4 Dec)."
+   "Advert live on OnTheMarket (4 Dec).",
+   "Prices differ across sites: £5,000 vs £3,500. Showing the lower; see price history.",
+   "From an email on 2026-12-03: New properties in London (drawn area)",
+   "Same home as onthemarket-20862885: Kersfield Road: Douglas & Gordon's second advert for the same maisonette (£5,000, the same words and consecutive advert numbers); checked by eye, merged (23 Dec)."
   ],
   "furnished": "unfurnished",
   "prices": [
@@ -45146,9 +45204,24 @@
     "rightmove"
    ],
    [
+    "2026-12-03",
+    5000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-03",
+    5000,
+    "rightmove"
+   ],
+   [
     "2026-12-19",
     3500,
     "douglasandgordon"
+   ],
+   [
+    "2026-12-23",
+    5000,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -45390,81 +45463,6 @@
    "rightmove-96418173"
   ],
   "sqft": 1547
- },
- {
-  "id": "onthemarket-20862885",
-  "title": "Kersfield Road, SW15",
-  "area": "SW15",
-  "rent": 5000,
-  "beds": 4,
-  "baths": null,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/20862885/",
-  "links": [
-   "https://www.onthemarket.com/details/20862885/",
-   "https://www.rightmove.co.uk/properties/96115809"
-  ],
-  "source": "alert",
-  "added": "2026-12-03",
-  "added_at": "2026-12-03T12:44Z",
-  "notes": [
-   "From an email on 2026-12-03: New properties in London (drawn area)"
-  ],
-  "prices": [
-   [
-    "2026-12-03",
-    5000,
-    "onthemarket"
-   ],
-   [
-    "2026-12-03",
-    5000,
-    "rightmove"
-   ]
-  ],
-  "photos_seen": [
-   "https://media.onthemarket.com/properties/20862885/1662294996/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/5309fa2e3/96115809/5309fa2e336ea330caceac79a449892d_max_296x197.jpeg"
-  ],
-  "photo": "https://media.onthemarket.com/properties/20862885/1662294996/image-0-480x320.jpg",
-  "furnished": "unfurnished",
-  "loc": [
-   51.453501,
-   -0.218556
-  ],
-  "station": {
-   "name": "East Putney",
-   "kind": "Tube",
-   "walk": 12
-  },
-  "commute": {
-   "lcp": 59,
-   "tritax": 58,
-   "q5": 49,
-   "wentworth": 43
-  },
-  "checked": "2026-12-23",
-  "commute_cycle": {
-   "tritax": 36,
-   "q5": 33,
-   "lcp": 37
-  },
-  "commute_lime": {
-   "tritax": null,
-   "q5": [
-    46,
-    "Putney Bridge Station",
-    8,
-    "Tube"
-   ],
-   "lcp": null
-  },
-  "commute_traffic": {
-   "wentworth": 52
-  },
-  "sqft": 982
  },
  {
   "id": "zoopla-71419260",
@@ -47875,100 +47873,6 @@
   "sqft": 1167
  },
  {
-  "id": "onthemarket-20987551",
-  "title": "Valnay Street, Tooting, London, SW17",
-  "area": "Tooting",
-  "rent": 4200,
-  "beds": 5,
-  "baths": 3,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/20987551/",
-  "links": [
-   "https://www.onthemarket.com/details/20987551/",
-   "https://www.rightmove.co.uk/properties/96594078",
-   "https://www.zoopla.co.uk/to-rent/details/75017796/",
-   "https://www.foxtons.co.uk/properties-to-rent/sw17/chpk0388572"
-  ],
-  "source": "alert",
-  "added": "2026-12-18",
-  "added_at": "2026-12-18T15:12Z",
-  "notes": [
-   "From an email on 2026-12-18: New properties in London (drawn area)"
-  ],
-  "prices": [
-   [
-    "2026-12-18",
-    4200,
-    "onthemarket"
-   ],
-   [
-    "2026-12-18",
-    4200,
-    "rightmove"
-   ],
-   [
-    "2026-12-19",
-    4200,
-    "foxtons"
-   ]
-  ],
-  "photos_seen": [
-   "https://media.onthemarket.com/properties/20987551/1667155361/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c8c84ba7d/96594078/c8c84ba7d750bb1925089c1f82ff82f0_max_296x197.jpeg",
-   "https://media.onthemarket.com/properties/20987551/1667611867/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/bdf48fa45b34176e3f8ad8565a7e04caefea48f7.jpg"
-  ],
-  "photo": "https://media.onthemarket.com/properties/20987551/1667155361/image-0-480x320.jpg",
-  "furnished": "unfurnished",
-  "loc": [
-   51.426897,
-   -0.164148
-  ],
-  "station": {
-   "name": "Tooting Broadway",
-   "kind": "Tube",
-   "walk": 5
-  },
-  "commute": {
-   "lcp": 46,
-   "tritax": 44,
-   "q5": 42,
-   "wentworth": 48
-  },
-  "commute_cycle": {
-   "lcp": 44,
-   "tritax": 52,
-   "q5": 37
-  },
-  "commute_lime": {
-   "lcp": [
-    50,
-    "Balham Station",
-    12,
-    "Tube and bus"
-   ],
-   "tritax": [
-    48,
-    "Balham Station",
-    12,
-    "Tube"
-   ],
-   "q5": [
-    47,
-    "Balham Station",
-    12,
-    "Tube and bus"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 67
-  },
-  "checked": "2026-12-23",
-  "sqft": 1308
- },
- {
   "id": "jamesanderson-roehampton-lane-putney-sw15-7",
   "title": "Roehampton Lane, Putney, SW15",
   "area": "Putney",
@@ -48677,97 +48581,6 @@
   "checked": "2026-12-23"
  },
  {
-  "id": "zoopla-75038241",
-  "title": "Lexton Gardens, London SW12",
-  "area": "SW12",
-  "rent": 4299,
-  "beds": 5,
-  "baths": null,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.zoopla.co.uk/to-rent/details/75038241/",
-  "links": [
-   "https://www.zoopla.co.uk/to-rent/details/75038241/",
-   "https://www.onthemarket.com/details/21020496/",
-   "https://www.rightmove.co.uk/properties/96689214"
-  ],
-  "source": "alert",
-  "added": "2026-12-23",
-  "added_at": "2026-12-23T12:39Z",
-  "notes": [
-   "From an email on 2026-12-23: New listings: 24 new properties to rent in Putney"
-  ],
-  "prices": [
-   [
-    "2026-12-23",
-    4299,
-    "zoopla"
-   ],
-   [
-    "2026-12-23",
-    4299,
-    "onthemarket"
-   ],
-   [
-    "2026-12-23",
-    4299,
-    "rightmove"
-   ]
-  ],
-  "photos_seen": [
-   "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
-   "https://media.onthemarket.com/properties/21020496/1668948018/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/00cb87831/96689214/00cb87831a5fc4e36cdd0622e2de4a91_max_296x197.jpeg"
-  ],
-  "photo": "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
-  "furnished": "either",
-  "sqft": 1891,
-  "loc": [
-   51.444538,
-   -0.132299
-  ],
-  "station": {
-   "name": "Streatham Hill",
-   "kind": "Rail",
-   "walk": 12
-  },
-  "commute": {
-   "lcp": 48,
-   "tritax": 45,
-   "q5": 42,
-   "wentworth": 55
-  },
-  "commute_cycle": {
-   "lcp": 46,
-   "tritax": 38,
-   "q5": 27
-  },
-  "commute_lime": {
-   "lcp": [
-    39,
-    "Stockwell Station",
-    13,
-    "Tube and bus"
-   ],
-   "tritax": [
-    38,
-    "Stockwell Station",
-    13,
-    "Tube"
-   ],
-   "q5": [
-    35,
-    "Stockwell Station",
-    13,
-    "Tube and bus"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 77
-  }
- },
- {
   "id": "zoopla-75038079",
   "title": "Brudenell Road, London SW17",
   "area": "SW17",
@@ -49009,78 +48822,6 @@
   },
   "commute_traffic": {
    "wentworth": 73
-  }
- },
- {
-  "id": "dexters-289966",
-  "title": "Barrowgate Road, Chiswick, W4",
-  "area": "Chiswick",
-  "rent": 4750,
-  "beds": 4,
-  "baths": 2,
-  "available": "",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-barrowgate-road-london-w4/289966",
-  "links": [
-   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-barrowgate-road-london-w4/289966"
-  ],
-  "source": "agent",
-  "added": "2026-12-23",
-  "added_at": "2026-12-23T18:11Z",
-  "notes": [
-   "From the Dexters website on 2026-12-23."
-  ],
-  "loc": [
-   51.4888,
-   -0.26936
-  ],
-  "photo": "https://a19c53f45b440f049d21-3f2703e71e5f5fed646a243f2d21abcb.ssl.cf3.rackcdn.com/property_image.858cm626.v1/to-rent/Barrowgate-Road-London-W4/289966/289966_3g1ovjuxtg6mlzrtab6u9ab5s.jpg",
-  "prices": [
-   [
-    "2026-12-23",
-    4750,
-    "dexters"
-   ]
-  ],
-  "station": {
-   "name": "Gunnersbury",
-   "kind": "Tube",
-   "walk": 8
-  },
-  "commute": {
-   "lcp": 52,
-   "tritax": 55,
-   "q5": 53,
-   "wentworth": 31
-  },
-  "commute_cycle": {
-   "lcp": 36,
-   "tritax": 36,
-   "q5": 39
-  },
-  "commute_lime": {
-   "lcp": [
-    44,
-    "Shepherd's Bush (Central Line)",
-    19,
-    "Tube"
-   ],
-   "tritax": [
-    46,
-    "Turnham Green",
-    6,
-    "Tube"
-   ],
-   "q5": [
-    44,
-    "Turnham Green",
-    6,
-    "Tube"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 37
   }
  }
 ]

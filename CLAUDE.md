@@ -281,6 +281,19 @@ Read README.md first: it explains the search, the data and every script and work
   Chiswick, beside Wandsworth 5 km and Hammersmith 3 km. No in-area home in the new circles was missing from the list.
   The two Glasford Street SW17 adverts (KFH £4,350, the landlord's own on OpenRent £4,000) are one flat by their
   photos: merged into `rightmove-95970105`, shown at £4,000. Its landlord says the four-sharer licence is still awaited.
+- 23 Dec (evening): Seb found Oakhill Court (Foxtons) and "Upper Richmond Road" (Dexters) on the list as two homes:
+  "has to stop happening". One flat, but two photo shoots, two floorplan drawings, two street names and pins 720 m
+  apart, so `photo_dupes.py` never compared them. Now every live pair with the same beds, rent within 8% and pins
+  within 1 km is compared, and merged when the rooms on their floorplans measure the same and two different agents
+  have it, or when their rents were changed on the same two or more days (`fact_twin`; rents within £50 either way).
+  `floor_size.py` keeps each plan's rooms and each advert's agent in `data/rooms.json`, and now reads see-through
+  PNG plans (they were read as black). The first version merged Ibsley Gardens with Alton Road (two Foxtons
+  maisonettes on one estate, same layout): hence "two different agents". A Claude subagent's review found four real
+  faults, all fixed. Merged by eye the same evening: Oakhill Court, Lexton Gardens (Keating £4,299 / Foxtons £4,500),
+  Valnay Street (Foxtons £4,200 / landlord on OpenRent £4,000), Barrowgate Road (Dexters as a third agent), Kersfield
+  Road (Douglas & Gordon's £5,000 advert is the £3,500 maisonette again). Still not automatic: one home with two
+  agents at rents more than £50 apart (they show under "couldn't tell" in the run's log when on one street).
+  Several Foxtons adverts on the list are SHORT LET versions at a higher rent of homes also listed as long lets.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

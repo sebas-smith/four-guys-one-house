@@ -666,6 +666,54 @@ def test_photo_dupes():
         left = json.load(open(f, encoding="utf-8"))
         assert [h["id"] for h in left] == ["onthemarket-10", "onthemarket-13"], [h["id"] for h in left]  # the twin merged
         assert not any(h.get("not_same") for h in left), "same street, different photos: undecided, never 'different'"
+    # Two agents, two photo shoots, two street names, pins 720 m apart: Oakhill Court / Upper Richmond Road (23 Dec).
+    import floor_size as fs
+    oak = {"id": "foxtons-1", "title": "Oakhill Court", "rent": 3500, "beds": 4, "baths": 1, "loc": [51.4588519, -0.2085097],
+           "links": ["https://www.rightmove.co.uk/properties/1"], "status": "new", "added": "2026-10-08",
+           "prices": [["2026-10-08", 4000, "rightmove"], ["2026-11-04", 3750, "rightmove"], ["2026-12-03", 3500, "rightmove"]]}
+    urr = dict(oak, id="rightmove-2", title="Upper Richmond Road", loc=[51.4611202, -0.2182336], added="2026-10-06",
+               links=["https://www.rightmove.co.uk/properties/2"],
+               prices=[["2026-10-06", 4000, "rightmove"], ["2026-11-04", 3750, "rightmove"], ["2026-12-03", 3550, "rightmove"]])
+    other = dict(oak, id="rightmove-3", title="Disraeli Road", loc=[51.4609, -0.2131], links=["https://www.rightmove.co.uk/properties/3"],
+                 prices=[["2026-10-01", 3500, "rightmove"]])
+    assert pd.far(oak, urr) and not pd.far(c1, c2)
+    assert (urr, oak) in list(pd.candidates([oak, urr])) and not list(pd.candidates([oak, dict(urr, loc=[51.4700, -0.2182])]))
+    assert pd.moves(urr) == {"2026-11-04": 3750, "2026-12-03": 3550}
+    assert "same days" in pd.fact_twin(oak, urr)                                  # cut together on 4 Nov and 3 Dec
+    assert pd.fact_twin(oak, dict(urr, prices=urr["prices"][:2])) is None         # one shared day is a coincidence
+    assert pd.fact_twin(oak, other) is None and pd.fact_twin(oak, dict(urr, baths=2)) is None
+    assert pd.fact_twin(oak, dict(urr, rent=3700)) is None and pd.fact_twin(oak, dict(urr, beds=5)) is None
+    real_rooms = fs.rooms_of, fs.agent_of
+    firms = {"1": "foxtons", "2": "dexters", "3": "foxtons"}
+    fs.agent_of = lambda u: firms.get(u[-1], "")
+    plans = {"1": [[4.88, 3.81], [4.42, 4.12], [4.42, 3.66], [4.42, 3.28], [3.66, 3.35], [2.97, 2.06]],
+             "2": [[4.91, 3.68], [4.41, 3.98], [4.41, 3.66], [4.27, 3.29], [3.77, 3.64], [3.0, 2.11]],
+             "3": [[5.2, 3.9], [4.0, 3.1], [3.6, 2.9], [3.5, 2.4], [2.6, 2.2]]}
+    fs.rooms_of = lambda u: plans.get(u[-1], [])
+    try:
+        quiet = dict(urr, prices=[], baths=None, rent=3540)
+        assert "rooms" in pd.fact_twin(oak, quiet) and pd.fact_twin(oak, other) is None
+        assert pd.fact_twin(oak, dict(quiet, rent=3700)) is None                  # the flat upstairs, at another rent
+        firms["2"] = "foxtonsputney"  # one firm with both live: two maisonettes of one estate (Ibsley Gardens / Alton Road)
+        assert pd.fact_twin(oak, quiet) is None
+        firms["2"] = ""               # a firm we couldn't read: not merged on rooms
+        assert pd.fact_twin(oak, quiet) is None
+        firms["2"] = "dexters"
+        with tempfile.TemporaryDirectory() as d:
+            f = Path(d) / "l.json"
+            json.dump([oak, dict(urr, prices=[]), other], open(f, "w", encoding="utf-8"))
+            real = pd.CACHE, pd.advert_hashes
+            pd.CACHE = Path(d) / "photos.json"
+            pd.advert_hashes = lambda u, cache: [("%016x" % (int(u[-1]) * 0x1111111111111111))] * 6  # three photo shoots
+            try:
+                pd.main(False, f)
+            finally:
+                pd.CACHE, pd.advert_hashes = real
+            left = json.load(open(f, encoding="utf-8"))
+            assert [h["id"] for h in left] == ["rightmove-2", "rightmove-3"], [h["id"] for h in left]
+            assert not any(h.get("not_same") for h in left), "far apart with different photos: never marked different"
+    finally:
+        fs.rooms_of, fs.agent_of = real_rooms
 
 
 def test_floor_size():
@@ -705,6 +753,22 @@ def test_floor_size():
     assert fs.pick([("plan", 1504), ("plan", 1587)]) == 1504
     assert fs.pick([("box", 1300), ("box", 1304), ("box", 1304)]) == 1304
     assert fs.pick([None, None]) is None and fs.pick([]) is None
+    # rooms: metres when the plan gives them (a side must carry its "m": "6.9 x 6.6" is a misread 9'9 x 6'9), else feet
+    fox = fs.rooms_on("N | BEDROOM3 | MAINBEDROOM | 14'6 x 10'9 | 16'0 x 12'6 | 4.42m x 3.28m | 4.88m x 3.81m | BALCONY | KITCHEN | 12'0 x 11'0 | "
+                      "RECEPTIONROOM | 3.66m x 3.35m | 14'6 x 13'6 | 4.42m x 4.12m | BEDROOM4 | 6.9 x 6.6 | 2.97m x 2.06m | BEDROOM2 | 14'6 x 12'0 | 4.42m x 3.66m")
+    dex = fs.rooms_on("Bedroom | Reception Room | 4.27m x 3.29m | 4.91m x3.68m | (14'0 x 10'10) | (16'1 x 12'1) | Balcony | Kitchen | 3.77mx3.64m | "
+                      "Bedroom | (12'4 x 11'11) | 4.41m x 3.98m | (14'6 x 13'1) | Bedroom | 3.00mx2.11m | (9'10 x6'11) | Bedroom | 4.41mx3.66m | (14'6 x 12'0)")
+    assert fox == [[4.88, 3.81], [4.42, 4.12], [4.42, 3.66], [4.42, 3.28], [3.66, 3.35], [2.97, 2.06]] and len(dex) == 6
+    assert fs.same_rooms(fox, dex) and fs.same_rooms(dex, fox)                    # Oakhill Court, drawn by Foxtons and by Dexters
+    assert fs.rooms_on("(14'0 x 10'10) | (16'1 x 12'1) | 12'4 x 11'11 | 9'10 x6'11")[0] == [4.9, 3.68]
+    assert not fs.same_rooms(fox, [[5.2, 3.9], [4.0, 3.1], [3.6, 2.9], [3.5, 2.4], [2.6, 2.2]])
+    assert not fs.same_rooms(fox[:3], dex[:3]) and not fs.same_rooms(fox, dex + [[3.0, 3.0]] * 6)   # too few rooms; too many left over
+    assert not fs.same_rooms(fox, []) and not fs.same_rooms(None, None)
+    assert fs.agent("https://www.rightmove.co.uk/properties/1", '<a href="/estate-agents/agent/Kinleigh-Folkard-and-Hayward---Lettings/Putney-1.html">') == "kinleighfolkardhayward"
+    assert fs.agent("https://www.onthemarket.com/details/1/", '"companyName":"Kinleigh Folkard &amp; Hayward","websiteUrl"') == "kinleighfolkardhayward"
+    assert fs.agent("https://www.onthemarket.com/details/1/", r'"companyName":"Marsh \u0026amp; Parsons","websiteUrl"') == "marshparsons"
+    assert fs.agent("https://www.zoopla.co.uk/to-rent/details/1/", '"companyName":"Foxtons"') == ""
+    assert fs.agent_of("https://www.foxtons.co.uk/properties-to-rent/sw15/x") == "foxtons" and fs.agent_of("https://www.openrent.co.uk/1") == ""
 
 
 if __name__ == "__main__":

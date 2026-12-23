@@ -70,7 +70,9 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   is read once (`data/floorplans.json`: plan address -> sq ft, 0 for "says nothing usable"). On 23 Dec 2026, 88 of
   135 active homes got a size (75 from a plan, 13 from a box); the rest have no plan and no box (32 on the portals,
   13 only on OpenRent or an agent's site), and show none. `python scripts/floor_size.py <plan address or file>`
-  prints what one plan says. If the OCR package is missing the check carries on without plans and says so.
+  prints what one plan says. The same reading keeps each plan's room measurements in `data/rooms.json` (per plan
+  the rooms in metres, per advert its plans), which `photo_dupes.py` uses to spot one home listed by two agents.
+  If the OCR package is missing the check carries on without plans and says so.
 - `scripts/agent_feeds.py` runs with the email reader and adds Marsh & Parsons homes straight from its
   website (many never reach the portals), keeping only those inside the drawn area. Its rents are
   weekly whole pounds, so £1,154 pw is read as £5,000, not £5,001.
@@ -109,6 +111,15 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   within £50 and were added within 14 days (`vague_twin`). GitHub can't place or open Zoopla and OpenRent
   adverts, so run `python scripts/stations.py` then `python scripts/photo_dupes.py` on a home computer now and
   then: there both sites can be read, and anything GitHub left as "couldn't tell" gets settled.
+  Two agents' adverts for one home can have different photos, differently drawn floorplans, different street
+  names and map pins far apart (Oakhill Court by Foxtons and "Upper Richmond Road" by Dexters, 720 m apart, were
+  one flat: 23 Dec). So every live pair with the same beds, rent within 8% and pins within 1 km is compared too,
+  and merged on either of two facts (`fact_twin`): the rooms on their floorplans measure the same (each side
+  within 20 cm, all but one room, at least four: `floor_size.same_rooms`), or their rents were changed on the
+  same two or more days to the same figures (same baths). Either way the rents must now be within £50, because
+  flats stacked in one block measure the same too; and the very same drawing on two adverts live on one portal is
+  not merged (one agent letting two flats of one block). No advert is opened for these far-apart pairs (only
+  photos already read count), and they are never marked different.
   `scripts/split_merged.py` was a one-off (25 Oct) that split homes merged by mistake.
 - `scripts/commutes.py` runs after `stations.py` and times each live home's journey to our workplaces
   (`data/workplaces.json`: LCP on Wigmore Street, Tritax in Soho, Q5 in Westminster by public transport
