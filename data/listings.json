@@ -48970,5 +48970,89 @@
   "commute_traffic": {
    "wentworth": 70
   }
+ },
+ {
+  "id": "onthemarket-21023068",
+  "title": "Shepherds Bush Road, London, W6",
+  "area": "Shepherds Bush",
+  "rent": 3705,
+  "beds": 4,
+  "baths": null,
+  "available": "2026-12-24",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21023068/",
+  "links": [
+   "https://www.onthemarket.com/details/21023068/",
+   "https://www.zoopla.co.uk/to-rent/details/75039715/"
+  ],
+  "source": "alert",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T15:27Z",
+  "notes": [
+   "From an email on 2026-12-23: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-23",
+    3705,
+    "onthemarket"
+   ],
+   [
+    "2026-12-23",
+    3705,
+    "zoopla"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21023068/1669115585/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/de4aaa3cf87c779d976e117a72c53147c556a541.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21023068/1669115585/image-0-480x320.jpg",
+  "furnished": "either",
+  "sqft": 1284,
+  "loc": [
+   51.502007,
+   -0.222729
+  ],
+  "station": {
+   "name": "Goldhawk Road",
+   "kind": "Tube",
+   "walk": 4
+  },
+  "commute": {
+   "lcp": 32,
+   "tritax": 36,
+   "q5": 46,
+   "wentworth": 39
+  },
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 25,
+   "q5": 28
+  },
+  "commute_lime": {
+   "lcp": [
+    28,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "tritax": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    37,
+    "High Street Kensington Station",
+    10,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 47
+  }
  }
 ]
