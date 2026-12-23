@@ -48825,7 +48825,8 @@
   "url": "https://www.zoopla.co.uk/to-rent/details/75038241/",
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/75038241/",
-   "https://www.onthemarket.com/details/21020496/"
+   "https://www.onthemarket.com/details/21020496/",
+   "https://www.rightmove.co.uk/properties/96689214"
   ],
   "source": "alert",
   "added": "2026-12-23",
@@ -48843,11 +48844,17 @@
     "2026-12-23",
     4299,
     "onthemarket"
+   ],
+   [
+    "2026-12-23",
+    4299,
+    "rightmove"
    ]
   ],
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
-   "https://media.onthemarket.com/properties/21020496/1668948018/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/21020496/1668948018/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/00cb87831/96689214/00cb87831a5fc4e36cdd0622e2de4a91_max_296x197.jpeg"
   ],
   "photo": "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
   "furnished": "either",
@@ -48984,7 +48991,8 @@
   "url": "https://www.onthemarket.com/details/21023068/",
   "links": [
    "https://www.onthemarket.com/details/21023068/",
-   "https://www.zoopla.co.uk/to-rent/details/75039715/"
+   "https://www.zoopla.co.uk/to-rent/details/75039715/",
+   "https://www.rightmove.co.uk/properties/96697338"
   ],
   "source": "alert",
   "added": "2026-12-23",
@@ -49002,11 +49010,17 @@
     "2026-12-23",
     3705,
     "zoopla"
+   ],
+   [
+    "2026-12-23",
+    3705,
+    "rightmove"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21023068/1669115585/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/de4aaa3cf87c779d976e117a72c53147c556a541.jpg"
+   "https://lid.zoocdn.com/645/430/de4aaa3cf87c779d976e117a72c53147c556a541.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8d066b4f1/96697338/8d066b4f1907ff7baba8bc6d7f611b85_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/21023068/1669115585/image-0-480x320.jpg",
   "furnished": "either",
