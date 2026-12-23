@@ -48479,5 +48479,71 @@
    "wentworth": 69
   },
   "checked": "2026-12-22"
+ },
+ {
+  "id": "onthemarket-21018573",
+  "title": "Ibsley Gardens, Roehampton, London, SW15",
+  "area": "Roehampton",
+  "rent": 3600,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21018573/",
+  "links": [
+   "https://www.onthemarket.com/details/21018573/"
+  ],
+  "source": "alert",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T06:48Z",
+  "notes": [
+   "From an email on 2026-12-23: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-23",
+    3600,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.446076,
+   -0.242631
+  ],
+  "station": {
+   "name": "Barnes",
+   "kind": "Rail",
+   "walk": 37
+  },
+  "commute": {
+   "lcp": 57,
+   "tritax": 58,
+   "q5": 49,
+   "wentworth": 41
+  },
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 42,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    53,
+    "Putney Bridge Station",
+    15,
+    "Tube and bus"
+   ],
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 52
+  }
  }
 ]
