@@ -44142,6 +44142,11 @@
     "2026-12-23",
     4000,
     "zoopla"
+   ],
+   [
+    "2026-12-23",
+    4350,
+    "kfh"
    ]
   ],
   "loc": [
@@ -49076,6 +49081,78 @@
   },
   "commute_traffic": {
    "wentworth": 73
+  }
+ },
+ {
+  "id": "dexters-289966",
+  "title": "Barrowgate Road, Chiswick, W4",
+  "area": "Chiswick",
+  "rent": 4750,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-barrowgate-road-london-w4/289966",
+  "links": [
+   "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-barrowgate-road-london-w4/289966"
+  ],
+  "source": "agent",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T18:11Z",
+  "notes": [
+   "From the Dexters website on 2026-12-23."
+  ],
+  "loc": [
+   51.4888,
+   -0.26936
+  ],
+  "photo": "https://a19c53f45b440f049d21-3f2703e71e5f5fed646a243f2d21abcb.ssl.cf3.rackcdn.com/property_image.858cm626.v1/to-rent/Barrowgate-Road-London-W4/289966/289966_3g1ovjuxtg6mlzrtab6u9ab5s.jpg",
+  "prices": [
+   [
+    "2026-12-23",
+    4750,
+    "dexters"
+   ]
+  ],
+  "station": {
+   "name": "Gunnersbury",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 52,
+   "tritax": 55,
+   "q5": 53,
+   "wentworth": 31
+  },
+  "commute_cycle": {
+   "lcp": 36,
+   "tritax": 36,
+   "q5": 39
+  },
+  "commute_lime": {
+   "lcp": [
+    44,
+    "Shepherd's Bush (Central Line)",
+    19,
+    "Tube"
+   ],
+   "tritax": [
+    46,
+    "Turnham Green",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Turnham Green",
+    6,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 37
   }
  }
 ]
