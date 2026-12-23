@@ -49068,5 +49068,82 @@
   "commute_traffic": {
    "wentworth": 47
   }
+ },
+ {
+  "id": "onthemarket-21023917",
+  "title": "Clarence Mews, London SW12",
+  "area": "SW12",
+  "rent": 4250,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21023917/",
+  "links": [
+   "https://www.onthemarket.com/details/21023917/"
+  ],
+  "source": "alert",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T17:09Z",
+  "notes": [
+   "From an email on 2026-12-23: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-23",
+    4250,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21023917/1669159987/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21023917/1669159987/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "sqft": 1173,
+  "loc": [
+   51.450017,
+   -0.148974
+  ],
+  "station": {
+   "name": "Clapham South",
+   "kind": "Tube",
+   "walk": 5
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 38,
+   "q5": 35,
+   "wentworth": 53
+  },
+  "commute_cycle": {
+   "lcp": 33,
+   "tritax": 41,
+   "q5": 26
+  },
+  "commute_lime": {
+   "lcp": [
+    41,
+    "Clapham South",
+    6,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Clapham South",
+    6,
+    "Tube"
+   ],
+   "q5": [
+    35,
+    "Clapham South",
+    6,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 73
+  }
  }
 ]
