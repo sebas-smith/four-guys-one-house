@@ -131,6 +131,7 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .fact.train > span, .fact.furn > span { overflow: hidden; text-overflow: ellipsis; }
 .fact.furn { flex: 0 1 auto; min-width: 0; }
 .line.two .pp { flex-shrink: 0; }
+.fact.nosize { color: var(--muted); }
 .fact.near b { color: var(--accent); }
 .fact.near svg { stroke: var(--accent); }
 .fact { position: relative; }

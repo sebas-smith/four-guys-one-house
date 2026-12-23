@@ -416,8 +416,28 @@ function panel(r) {
   }
   return box;
 }
+// What the search box looks through for a home: its street line, its area, its nearest station, its postcode
+// district and that district's usual name (an advert titled "Glasford Street, London, SW17" is found by "tooting").
+// Every word typed has to be there, in any order; capitals, apostrophes and commas don't matter.
+const DISTRICT = {
+  SW4: "Clapham", SW5: "Earls Court", SW6: "Fulham", SW8: "Battersea Nine Elms", SW9: "Stockwell", SW10: "Chelsea West Brompton",
+  SW11: "Battersea", SW12: "Balham", SW13: "Barnes", SW14: "Mortlake East Sheen", SW15: "Putney", SW16: "Streatham", SW17: "Tooting",
+  SW18: "Wandsworth", SW19: "Wimbledon", SW20: "Raynes Park", W3: "Acton", W4: "Chiswick", W6: "Hammersmith", W12: "Shepherds Bush",
+  W14: "West Kensington", CR4: "Mitcham",
+};
+const plain = (t) => t.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9£]+/g, " ").trim();
+const hay = new WeakMap();
+function words(r) {
+  if (!hay.has(r)) {
+    const text = `${r.title || ""} ${r.area || ""}`, found = text.toUpperCase().match(/\b(?:SW|W|CR)\d{1,2}(?=\b|\s?\d[A-Z]{2}\b)/g) || [];
+    hay.set(r, " " + plain([text, r.station ? r.station.name : "", ...found.map((d) => DISTRICT[d] || "")].join(" ")) + " ");
+  }
+  return hay.get(r);
+}
+// A word matches from the start of a word ("toot" finds Tooting; "w6" doesn't find SW6).
+const found = (r) => plain(query).split(" ").every((w) => words(r).includes(" " + w));
 function matches(r, anyFurnish) {
-  if (query && !`${r.title} ${r.area}`.toLowerCase().includes(query)) return false;
+  if (query && !found(r)) return false;
   // The wishlist is everything any of us likes, whatever the rent and furnishing filters say (they are hidden there).
   if (filter === "wishlist") return names(r, true).length > 0;
   if (!rentOk(r) || !(anyFurnish || furnishOk(r))) return false;
@@ -622,6 +642,10 @@ function card(r) {
   if (r.sqft) {
     const f = fact("size", r.sqft.toLocaleString("en-GB"), unit(), "floor area");
     f.title = `${r.sqft.toLocaleString("en-GB")} sq ft (${Math.round(r.sqft / 10.764)} sq m) of floor, as the advert or its floorplan says`; meta.append(f);
+  }
+  else if (!CLOSED.includes(r.status)) {  // said plainly, so a card without a size doesn't look broken
+    const f = fact("size", "", "No size", "given", "nosize");
+    f.title = "None of this home's adverts gives its floor size, or a floorplan that states it"; meta.append(f);
   }
   if (moveIn(r)) {
     const when = moveIn(r).replace(/^Available /, ""), f = fact("date", "", when[0].toUpperCase() + when.slice(1), "move-in");
