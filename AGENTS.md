@@ -271,7 +271,7 @@ Read README.md first: it explains the search, the data and every script and work
   reads), then the EPC rating (on about two thirds of adverts); council tax band is on only a fifth. Not built.
   Later the same day Seb found a card with no size "annoying" and that searching "tooting" missed Glasford Street
   (titled only "London, SW17"): a home with no size now says "No size" in grey, and the search also looks at the
-  station, the postcode district and the district's name (`DISTRICT` in `app.js`), any word order.
+  station, the postcode district and its name (`DISTRICT`) and the neighbourhood the map position is in (`PLACES`), any word order.
   A Codex subagent reviewed the change (nine small points, the real ones fixed).
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 

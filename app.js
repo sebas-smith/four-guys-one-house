@@ -417,7 +417,8 @@ function panel(r) {
   return box;
 }
 // What the search box looks through for a home: its street line, its area, its nearest station, its postcode
-// district and that district's usual name (an advert titled "Glasford Street, London, SW17" is found by "tooting").
+// district and that district's usual name (an advert titled "Glasford Street, London, SW17" is found by "tooting"),
+// and the neighbourhoods its map position falls in (PLACES).
 // Every word typed has to be there, in any order; capitals, apostrophes and commas don't matter.
 const DISTRICT = {
   SW4: "Clapham", SW5: "Earls Court", SW6: "Fulham", SW8: "Battersea Nine Elms", SW9: "Stockwell", SW10: "Chelsea West Brompton",
@@ -425,12 +426,25 @@ const DISTRICT = {
   SW18: "Wandsworth", SW19: "Wimbledon", SW20: "Raynes Park", W3: "Acton", W4: "Chiswick", W6: "Hammersmith", W12: "Shepherds Bush",
   W14: "West Kensington", CR4: "Mitcham",
 };
+// Neighbourhoods by where they are, so a home is found by the name of the place it stands in whatever its advert
+// calls it: [name, lat, lon, km from that centre]. Rough circles that overlap on purpose (a home between Tooting
+// and Balham is found by both); it only decides what a search finds.
+const PLACES = [
+  ["Tooting", 51.4300, -0.1650, 1.4], ["Balham", 51.4431, -0.1525, 1.1], ["Clapham", 51.4600, -0.1400, 1.4], ["Battersea", 51.4720, -0.1600, 1.6],
+  ["Wandsworth", 51.4580, -0.1910, 1.2], ["Earlsfield", 51.4423, -0.1877, 0.9], ["Southfields", 51.4452, -0.2066, 0.9], ["Putney", 51.4613, -0.2165, 1.3],
+  ["Roehampton", 51.4500, -0.2420, 1.2], ["Fulham", 51.4770, -0.2000, 1.5], ["Hammersmith", 51.4927, -0.2248, 1.1], ["Shepherds Bush", 51.5058, -0.2265, 1.1],
+  ["Chiswick", 51.4890, -0.2620, 1.5], ["East Acton", 51.5168, -0.2475, 0.9], ["West Kensington", 51.4905, -0.2065, 0.7], ["Barons Court", 51.4905, -0.2139, 0.6],
+  ["Earls Court", 51.4914, -0.1934, 0.7], ["Barnes", 51.4670, -0.2420, 1.2], ["Stockwell", 51.4723, -0.1229, 0.8], ["Streatham Hill", 51.4381, -0.1270, 0.8],
+  ["Wandsworth Common", 51.4460, -0.1630, 0.8], ["Clapham Junction", 51.4643, -0.1703, 0.8],
+];
+const near = (loc) => !Array.isArray(loc) ? [] : PLACES.filter(([, lat, lon, km]) =>
+  Math.hypot((loc[0] - lat) * 111.2, (loc[1] - lon) * 111.2 * Math.cos(lat * Math.PI / 180)) <= km).map(([name]) => name);
 const plain = (t) => t.toLowerCase().replace(/['’]/g, "").replace(/[^a-z0-9£]+/g, " ").trim();
 const hay = new WeakMap();
 function words(r) {
   if (!hay.has(r)) {
     const text = `${r.title || ""} ${r.area || ""}`, found = text.toUpperCase().match(/\b(?:SW|W|CR)\d{1,2}(?=\b|\s?\d[A-Z]{2}\b)/g) || [];
-    hay.set(r, " " + plain([text, r.station ? r.station.name : "", ...found.map((d) => DISTRICT[d] || "")].join(" ")) + " ");
+    hay.set(r, " " + plain([text, r.station ? r.station.name : "", ...found.map((d) => DISTRICT[d] || ""), ...near(r.loc)].join(" ")) + " ");
   }
   return hay.get(r);
 }

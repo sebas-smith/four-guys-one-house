@@ -195,6 +195,8 @@ square foot a month ("£2.61/sq ft": lower is more home for the money). The sort
 "Biggest first"; homes with no size come last in both and say "No size" in grey.
 The search box looks through the street line, the area, the nearest station, the postcode district and that
 district's usual name (`DISTRICT` in `app.js`: "tooting" finds a home titled only "Glasford Street, London, SW17");
+and the neighbourhoods the home's map position falls in (`PLACES`: rough overlapping circles, so "balham" finds
+Mayford Road, whose advert names no area);
 every word typed must match the start of a word, in any order. On phones the units read "ft²" and furnishing is shortened
 ("Part furn."); furnishing is the last fact and the one that is cut with "..." when a line is full.
 A filter row under the tabs narrows every tab: a rent slider (the most we'd pay a month, £3,000 to £5,000 in £50 steps; far right is any rent) and furnishing chips (Furnished, Part furnished, Unfurnished, Unknown). Pick
