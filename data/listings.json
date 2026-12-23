@@ -2879,7 +2879,8 @@
   },
   "commute_traffic": {
    "wentworth": 58
-  }
+  },
+  "sqft": 1147
  },
  {
   "id": "groves-2544",
@@ -5856,7 +5857,8 @@
   },
   "commute_traffic": {
    "wentworth": 60
-  }
+  },
+  "sqft": 1300
  },
  {
   "id": "openrent-2924031",
@@ -6346,7 +6348,8 @@
   },
   "commute_traffic": {
    "wentworth": 52
-  }
+  },
+  "sqft": 1033
  },
  {
   "id": "openrent-3006244",
@@ -8035,7 +8038,8 @@
   },
   "commute_traffic": {
    "wentworth": 72
-  }
+  },
+  "sqft": 1594
  },
  {
   "id": "openrent-3063443",
@@ -8410,7 +8414,8 @@
   },
   "down": [
    "https://www.rightmove.co.uk/properties/95466834"
-  ]
+  ],
+  "sqft": 1115
  },
  {
   "id": "rightmove-162782246",
@@ -10340,7 +10345,8 @@
   },
   "commute_traffic": {
    "wentworth": 60
-  }
+  },
+  "sqft": 2390
  },
  {
   "id": "rightmove-93037332",
@@ -10447,7 +10453,8 @@
   },
   "commute_traffic": {
    "wentworth": 75
-  }
+  },
+  "sqft": 1050
  },
  {
   "id": "rightmove-93106824",
@@ -12271,7 +12278,8 @@
   },
   "commute_traffic": {
    "wentworth": 55
-  }
+  },
+  "sqft": 1437
  },
  {
   "id": "rightmove-93981180",
@@ -12592,7 +12600,8 @@
   },
   "commute_traffic": {
    "wentworth": 55
-  }
+  },
+  "sqft": 1211
  },
  {
   "id": "rightmove-93995352",
@@ -13772,7 +13781,8 @@
   },
   "commute_traffic": {
    "wentworth": 65
-  }
+  },
+  "sqft": 1097
  },
  {
   "id": "zoopla-68443899",
@@ -16624,7 +16634,8 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "sqft": 818
  },
  {
   "id": "zoopla-74238873",
@@ -19313,7 +19324,8 @@
   },
   "photos_seen": [
    "https://media.onthemarket.com/properties/20973661/1667638991/image-0-480x320.jpg"
-  ]
+  ],
+  "sqft": 1732
  },
  {
   "id": "rightmove-94297608",
@@ -20255,7 +20267,8 @@
   },
   "commute_traffic": {
    "wentworth": 76
-  }
+  },
+  "sqft": 1388
  },
  {
   "id": "rightmove-94432608",
@@ -20535,7 +20548,8 @@
   },
   "commute_traffic": {
    "wentworth": 74
-  }
+  },
+  "sqft": 1504
  },
  {
   "id": "jacksons-20841003",
@@ -21518,7 +21532,8 @@
   },
   "commute_traffic": {
    "wentworth": 51
-  }
+  },
+  "sqft": 779
  },
  {
   "id": "rightmove-94306125",
@@ -23484,7 +23499,8 @@
   },
   "commute_traffic": {
    "wentworth": 70
-  }
+  },
+  "sqft": 818
  },
  {
   "id": "onthemarket-20462346",
@@ -24778,7 +24794,8 @@
   },
   "commute_traffic": {
    "wentworth": 68
-  }
+  },
+  "sqft": 1130
  },
  {
   "id": "openrent-3040857",
@@ -26702,7 +26719,8 @@
   },
   "commute_traffic": {
    "wentworth": 67
-  }
+  },
+  "sqft": 915
  },
  {
   "id": "zoopla-74546235",
@@ -27443,7 +27461,8 @@
   },
   "commute_traffic": {
    "wentworth": 76
-  }
+  },
+  "no_size": "The advert's floorplan (2,194 sq ft) is another house's: Wanstead Road, Bromley (found 15 Dec)"
  },
  {
   "id": "rightmove-94611774",
@@ -28394,7 +28413,8 @@
   "off_market": {
    "why": "Let on Dexters",
    "checked": "2026-12-23"
-  }
+  },
+  "sqft": 948
  },
  {
   "id": "zoopla-74444273",
@@ -28489,7 +28509,8 @@
   },
   "photos_seen": [
    "https://media.onthemarket.com/properties/20494281/1667898758/image-0-480x320.jpg"
-  ]
+  ],
+  "sqft": 867
  },
  {
   "id": "rightmove-94314492",
@@ -28674,7 +28695,8 @@
   },
   "commute_traffic": {
    "wentworth": 44
-  }
+  },
+  "sqft": 957
  },
  {
   "id": "zoopla-74588671",
@@ -28755,7 +28777,8 @@
   },
   "commute_traffic": {
    "wentworth": 44
-  }
+  },
+  "sqft": 919
  },
  {
   "id": "foxtons-chpk2207750",
@@ -28946,7 +28969,8 @@
   },
   "commute_traffic": {
    "wentworth": 42
-  }
+  },
+  "sqft": 661
  },
  {
   "id": "zoopla-74314978",
@@ -29172,7 +29196,8 @@
   },
   "not_same": [
    "onthemarket-18619018"
-  ]
+  ],
+  "sqft": 1479
  },
  {
   "id": "marsh-parsons-bkl070196",
@@ -29802,7 +29827,8 @@
   "off_market": {
    "why": "Let agreed on OnTheMarket",
    "checked": "2026-12-22"
-  }
+  },
+  "sqft": 1140
  },
  {
   "id": "onthemarket-20629394",
@@ -31347,7 +31373,8 @@
   },
   "commute_traffic": {
    "wentworth": 48
-  }
+  },
+  "sqft": 799
  },
  {
   "id": "foxtons-chpk2315177",
@@ -31569,7 +31596,8 @@
   },
   "commute_traffic": {
    "wentworth": 73
-  }
+  },
+  "sqft": 1846
  },
  {
   "id": "zoopla-74625691",
@@ -33008,7 +33036,8 @@
   },
   "commute_traffic": {
    "wentworth": 53
-  }
+  },
+  "sqft": 916
  },
  {
   "id": "rightmove-94740525",
@@ -33108,7 +33137,8 @@
   },
   "commute_traffic": {
    "wentworth": 49
-  }
+  },
+  "sqft": 1771
  },
  {
   "id": "rightmove-94709247",
@@ -33428,7 +33458,8 @@
   "down": [
    "https://www.onthemarket.com/details/20812331/",
    "https://www.rightmove.co.uk/properties/95810694"
-  ]
+  ],
+  "sqft": 1254
  },
  {
   "id": "rightmove-94585347",
@@ -33513,7 +33544,8 @@
   },
   "commute_traffic": {
    "wentworth": 47
-  }
+  },
+  "sqft": 904
  },
  {
   "id": "rightmove-94359414",
@@ -33904,7 +33936,8 @@
   "commute_traffic": {
    "wentworth": 47
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "sqft": 1691
  },
  {
   "id": "rightmove-92745345",
@@ -34030,7 +34063,8 @@
   "down": [
    "https://www.onthemarket.com/details/20710688/",
    "https://www.rightmove.co.uk/properties/95978619"
-  ]
+  ],
+  "sqft": 950
  },
  {
   "id": "rightmove-92270673",
@@ -34347,7 +34381,8 @@
   },
   "commute_traffic": {
    "wentworth": 64
-  }
+  },
+  "sqft": 1451
  },
  {
   "id": "onthemarket-20665648",
@@ -34960,7 +34995,8 @@
   },
   "commute_traffic": {
    "wentworth": 59
-  }
+  },
+  "sqft": 1418
  },
  {
   "id": "onthemarket-20681902",
@@ -35210,7 +35246,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a437b444f/96267207/a437b444f1356207106655c671338aba_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20742584/1658133677/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c9c0aa078/95391579/c9c0aa07896ac58ae23db714ef9bf40a_max_296x197.jpeg"
-  ]
+  ],
+  "sqft": 1145
  },
  {
   "id": "foxtons-ptny5244025",
@@ -35461,7 +35498,8 @@
   },
   "commute_traffic": {
    "wentworth": 70
-  }
+  },
+  "sqft": 1155
  },
  {
   "id": "foxtons-chpk2613628",
@@ -35705,7 +35743,8 @@
   },
   "commute_traffic": {
    "wentworth": 74
-  }
+  },
+  "sqft": 1140
  },
  {
   "id": "zoopla-74689037",
@@ -36698,7 +36737,8 @@
   },
   "commute_traffic": {
    "wentworth": 70
-  }
+  },
+  "sqft": 1217
  },
  {
   "id": "onthemarket-20721171",
@@ -36794,7 +36834,8 @@
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/8d3bd8a7d8a2832520dc0c35a2e38385d38a264b.jpg",
    "https://media.onthemarket.com/properties/20898093/1663503050/image-0-480x320.jpg"
-  ]
+  ],
+  "sqft": 1743
  },
  {
   "id": "onthemarket-20719552",
@@ -37949,7 +37990,8 @@
   },
   "commute_traffic": {
    "wentworth": 41
-  }
+  },
+  "sqft": 1198
  },
  {
   "id": "rightmove-95375640",
@@ -38717,7 +38759,8 @@
   "commute_traffic": {
    "wentworth": 36
   },
-  "furnished": "unfurnished"
+  "furnished": "unfurnished",
+  "sqft": 1504
  },
  {
   "id": "onthemarket-20701356",
@@ -38932,7 +38975,8 @@
   },
   "commute_traffic": {
    "wentworth": 44
-  }
+  },
+  "sqft": 1087
  },
  {
   "id": "rightmove-95488119",
@@ -39092,7 +39136,8 @@
   },
   "commute_traffic": {
    "wentworth": 62
-  }
+  },
+  "sqft": 893
  },
  {
   "id": "onthemarket-20766281",
@@ -39298,7 +39343,8 @@
   },
   "commute_traffic": {
    "wentworth": 70
-  }
+  },
+  "sqft": 1752
  },
  {
   "id": "rightmove-95497104",
@@ -39599,7 +39645,8 @@
   },
   "commute_traffic": {
    "wentworth": 38
-  }
+  },
+  "sqft": 1122
  },
  {
   "id": "onthemarket-20773432",
@@ -39911,7 +39958,8 @@
   },
   "commute_traffic": {
    "wentworth": 56
-  }
+  },
+  "sqft": 1371
  },
  {
   "id": "rightmove-89648727",
@@ -40490,7 +40538,8 @@
   },
   "commute_traffic": {
    "wentworth": 53
-  }
+  },
+  "sqft": 1033
  },
  {
   "id": "rightmove-95640420",
@@ -40698,7 +40747,8 @@
   },
   "commute_traffic": {
    "wentworth": 66
-  }
+  },
+  "sqft": 1077
  },
  {
   "id": "onthemarket-20786240",
@@ -40905,7 +40955,8 @@
   },
   "commute_traffic": {
    "wentworth": 36
-  }
+  },
+  "sqft": 1594
  },
  {
   "id": "onthemarket-20780779",
@@ -41228,7 +41279,8 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "sqft": 849
  },
  {
   "id": "onthemarket-20794094",
@@ -41314,7 +41366,8 @@
   },
   "commute_traffic": {
    "wentworth": 74
-  }
+  },
+  "sqft": 720
  },
  {
   "id": "zoopla-74816875",
@@ -41571,7 +41624,8 @@
   },
   "commute_traffic": {
    "wentworth": 64
-  }
+  },
+  "sqft": 1486
  },
  {
   "id": "rightmove-95690313",
@@ -41775,7 +41829,8 @@
   },
   "commute_traffic": {
    "wentworth": 71
-  }
+  },
+  "sqft": 1254
  },
  {
   "id": "jorgensen-turner-4030",
@@ -41944,7 +41999,8 @@
   },
   "commute_traffic": {
    "wentworth": 67
-  }
+  },
+  "sqft": 1206
  },
  {
   "id": "winkworth-too260623",
@@ -42046,7 +42102,8 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "sqft": 1358
  },
  {
   "id": "onthemarket-20802643",
@@ -42438,7 +42495,8 @@
   "down": [
    "https://www.onthemarket.com/details/20818144/",
    "https://www.rightmove.co.uk/properties/95844474"
-  ]
+  ],
+  "sqft": 1617
  },
  {
   "id": "rightmove-95847972",
@@ -42606,7 +42664,8 @@
   },
   "commute_traffic": {
    "wentworth": 38
-  }
+  },
+  "sqft": 1279
  },
  {
   "id": "onthemarket-20824133",
@@ -42851,7 +42910,8 @@
   },
   "commute_traffic": {
    "wentworth": 57
-  }
+  },
+  "sqft": 1436
  },
  {
   "id": "onthemarket-20827203",
@@ -42950,7 +43010,8 @@
   },
   "commute_traffic": {
    "wentworth": 65
-  }
+  },
+  "sqft": 1162
  },
  {
   "id": "rightmove-95917044",
@@ -43589,7 +43650,8 @@
   },
   "commute_traffic": {
    "wentworth": 74
-  }
+  },
+  "sqft": 871
  },
  {
   "id": "onthemarket-20351578",
@@ -43767,7 +43829,8 @@
   },
   "commute_traffic": {
    "wentworth": 42
-  }
+  },
+  "sqft": 1368
  },
  {
   "id": "rightmove-95980371",
@@ -43957,7 +44020,8 @@
   },
   "not_same": [
    "zoopla-68020927"
-  ]
+  ],
+  "sqft": 1328
  },
  {
   "id": "rightmove-95970105",
@@ -44057,7 +44121,8 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "sqft": 1199
  },
  {
   "id": "jorgensen-turner-4269",
@@ -44258,7 +44323,8 @@
   },
   "commute_traffic": {
    "wentworth": 56
-  }
+  },
+  "sqft": 1303
  },
  {
   "id": "zoopla-74881177",
@@ -44413,7 +44479,8 @@
   "off_market": {
    "why": "Let agreed on Rightmove, still live on OnTheMarket",
    "checked": "2026-12-22"
-  }
+  },
+  "sqft": 1424
  },
  {
   "id": "onthemarket-20857187",
@@ -44611,7 +44678,8 @@
   },
   "commute_traffic": {
    "wentworth": 44
-  }
+  },
+  "sqft": 1075
  },
  {
   "id": "openrent-3132349",
@@ -45110,7 +45178,8 @@
   },
   "commute_traffic": {
    "wentworth": 52
-  }
+  },
+  "sqft": 982
  },
  {
   "id": "onthemarket-20859624",
@@ -45193,7 +45262,8 @@
   },
   "commute_traffic": {
    "wentworth": 68
-  }
+  },
+  "sqft": 1966
  },
  {
   "id": "zoopla-74912460",
@@ -45305,7 +45375,8 @@
   },
   "not_same": [
    "rightmove-96418173"
-  ]
+  ],
+  "sqft": 1547
  },
  {
   "id": "onthemarket-20862885",
@@ -45379,7 +45450,8 @@
   },
   "commute_traffic": {
    "wentworth": 52
-  }
+  },
+  "sqft": 982
  },
  {
   "id": "zoopla-71419260",
@@ -45455,7 +45527,8 @@
   },
   "commute_traffic": {
    "wentworth": 66
-  }
+  },
+  "sqft": 838
  },
  {
   "id": "onthemarket-20872670",
@@ -45731,7 +45804,8 @@
    "https://media.onthemarket.com/properties/20878525/1662947378/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/11592974ea58742e5fdfe3948f9fdebb70f6d182.jpg"
   ],
-  "photo": "https://media.onthemarket.com/properties/20878525/1662947378/image-0-480x320.jpg"
+  "photo": "https://media.onthemarket.com/properties/20878525/1662947378/image-0-480x320.jpg",
+  "sqft": 1168
  },
  {
   "id": "onthemarket-20878752",
@@ -45802,7 +45876,8 @@
   },
   "commute_traffic": {
    "wentworth": 63
-  }
+  },
+  "sqft": 1007
  },
  {
   "id": "zoopla-51027591",
@@ -45883,7 +45958,8 @@
    "https://www.rightmove.co.uk/properties/96209916"
   ],
   "sweep_live": "2026-12-12",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "sqft": 1314
  },
  {
   "id": "zoopla-74936470",
@@ -46060,7 +46136,8 @@
   "commute_traffic": {
    "wentworth": 67
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1570
  },
  {
   "id": "lawsons-daughters-50e93b7c-5b30-4867-9d40-e3c17516ee50",
@@ -46239,7 +46316,8 @@
   "commute_traffic": {
    "wentworth": 49
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1059
  },
  {
   "id": "openrent-3140200",
@@ -46512,7 +46590,8 @@
   "commute_traffic": {
    "wentworth": 48
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1352
  },
  {
   "id": "marshandparsons-FLL070005",
@@ -46608,7 +46687,8 @@
   "down": [
    "https://www.onthemarket.com/details/20917647/",
    "https://www.rightmove.co.uk/properties/96366192"
-  ]
+  ],
+  "sqft": 1290
  },
  {
   "id": "openrent-3143186",
@@ -46771,7 +46851,8 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1233
  },
  {
   "id": "onthemarket-20952249",
@@ -46869,7 +46950,8 @@
   "checked": "2026-12-22",
   "down": [
    "https://www.kfh.co.uk/property-to-rent/4-bedroom-property-to-rent-in-wimbledon-park-side-southfields-london-sw19-103853/"
-  ]
+  ],
+  "sqft": 1240
  },
  {
   "id": "openrent-3144932",
@@ -47078,7 +47160,8 @@
   "commute_traffic": {
    "wentworth": 43
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1490
  },
  {
   "id": "onthemarket-20971417",
@@ -47335,7 +47418,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8aac2e184/94755489/8aac2e1849e277975fa3112676d54b32_max_296x197.jpeg"
   ],
   "furnished": "unfurnished",
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1892
  },
  {
   "id": "rightmove-96568428",
@@ -47559,7 +47643,8 @@
   "commute_traffic": {
    "wentworth": 69
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1729
  },
  {
   "id": "rightmove-96572478",
@@ -47772,7 +47857,8 @@
    "wentworth": 67
   },
   "checked": "2026-12-22",
-  "furnished": "furnished"
+  "furnished": "furnished",
+  "sqft": 1167
  },
  {
   "id": "onthemarket-20987551",
@@ -47865,7 +47951,8 @@
   "commute_traffic": {
    "wentworth": 67
   },
-  "checked": "2026-12-22"
+  "checked": "2026-12-22",
+  "sqft": 1308
  },
  {
   "id": "jamesanderson-roehampton-lane-putney-sw15-7",
@@ -47997,7 +48084,8 @@
   },
   "commute_traffic": {
    "wentworth": 46
-  }
+  },
+  "sqft": 1173
  },
  {
   "id": "onthemarket-20995595",

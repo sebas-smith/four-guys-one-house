@@ -105,6 +105,11 @@ def from_advert(home):
                 home["available"] = move_in([available(url, html)])
             if not home.get("photo") and photo(url, html):  # and its photo
                 home["photo"] = photo(url, html)
+            if not home.get("sqft") and not home.get("no_size"):  # and its floor size (floor_size.py)
+                import floor_size
+                size = floor_size.pick([floor_size.read(url, html)])
+                if size:
+                    home["sqft"] = size
             where = coords(url, html)
             if where:
                 return where
@@ -136,6 +141,8 @@ def main(redo, path=LISTINGS):
         out = rule_out_south(listings)
     finally:
         json.dump(geo, open(GEO, "w", encoding="utf-8"), indent=0, sort_keys=True)
+        if "floor_size" in sys.modules and path == LISTINGS:  # floorplans read for new homes (from_advert)
+            sys.modules["floor_size"].save()
         json.dump(listings, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
     print(f"stations added to {done} homes; {sum(1 for h in listings if not h.get('station'))} without one; "
           f"{out} ruled out as south of Earlsfield")

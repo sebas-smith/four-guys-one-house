@@ -56,6 +56,11 @@ function save() {
 }
 
 const gbp = (n) => "£" + Math.round(n).toLocaleString("en-GB");
+// `sqft` is the home's floor area in square feet, read by floor_size.py from the advert or its floorplan; missing
+// when neither says. The rent for each square foot a month ("£3.07") is how two homes of different sizes compare.
+const perSqft = (r) => r.rent && r.sqft ? r.rent / r.sqft : null;
+// "sq ft" on a wide screen, "ft²" on a phone, where the facts line has no room to spare (style.css shows one of the two).
+const unit = (before) => { const u = el("span", "unit"); u.append(before || "", el("span", "wide", "sq ft"), el("span", "tight", "ft²")); return u; };
 // Only https links are shown; anything else (javascript:, http:, junk) is dropped.
 const safe = (u) => { try { return new URL(u).protocol === "https:" ? u : null; } catch { return null; } };
 // Site key from a URL's hostname: "search.savills.com" -> "savills", "www.rightmove.co.uk" -> "rightmove".
@@ -427,7 +432,9 @@ function visible() {
   const by = {
     newest: (a, b) => (b.added_at || b.added || "").localeCompare(a.added_at || a.added || ""),
     cheapest: (a, b) => (a.rent || 9e9) - (b.rent || 9e9),
-  }[sort];
+    biggest: (a, b) => (b.sqft || 0) - (a.sqft || 0) || (a.rent || 9e9) - (b.rent || 9e9),
+    value: (a, b) => (perSqft(a) || 9e9) - (perSqft(b) || 9e9) || (a.rent || 9e9) - (b.rent || 9e9),  // homes with no size last
+  }[sort] || ((a, b) => 0);
   const list = rows.filter((r) => matches(r)).sort(by);
   // Wishlist: homes still to let before ones that have gone; then most likes first; between equals, fewer "not for me".
   const shut = (r) => +CLOSED.includes(r.status);
@@ -445,7 +452,7 @@ function renderTabs() {
     bar.append(b);
   }
   const s = el("select", "sort"); s.setAttribute("aria-label", "Sort");
-  for (const [k, l] of [["newest", "Newest first"], ["cheapest", "Cheapest first"]]) {
+  for (const [k, l] of [["newest", "Newest first"], ["cheapest", "Cheapest first"], ["value", "Lowest £/sq ft"], ["biggest", "Biggest first"]]) {
     const o = el("option", null, l); o.value = k; o.selected = sort === k; s.append(o);
   }
   s.onchange = () => { sort = s.value; try { localStorage.setItem("fgoh-sort", sort); } catch {} render(); };
@@ -507,6 +514,7 @@ const ICON = {
   date: '<rect x="2" y="3" width="12" height="11" rx="1.5"/><path d="M2 6.5h12M5 1.5v3M11 1.5v3"/>',
   home: '<path d="M2 7.5L8 2.5l6 5M3.5 6.5v7h9v-7M6.5 13.5v-4h3v4"/>',
   clock: '<circle cx="8" cy="8" r="6"/><path d="M8 4.5V8l2.3 1.5"/>',
+  size: '<path d="M2.5 6V2.5H6M10 2.5h3.5V6M13.5 10v3.5H10M6 13.5H2.5V10M2.5 2.5l4 4M13.5 13.5l-4-4"/>',
   train: '<rect x="3.5" y="1.5" width="9" height="10" rx="2"/><path d="M3.5 7.5h9M5.5 14.5l1.5-3M10.5 14.5L9 11.5M6.2 9.6h.01M9.8 9.6h.01"/>',
 };
 // One fact: its icon, then the value. `strong` is the part to pick out (the count, the minutes); `word` is what
@@ -516,7 +524,7 @@ function fact(icon, strong, rest, word, cls) {
   s.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON[icon]}</svg>`;
   const text = el("span");
   if (strong) text.append(el("b", null, strong));
-  if (rest) text.append(strong ? " " + rest : rest);
+  if (rest) text.append(strong ? " " : "", ...[].concat(rest));  // text, or elements (a word with a short form for phones)
   text.append(el("span", "sr", (word ? " " + word : "") + ","));
   s.append(text);
   return s;
@@ -538,12 +546,13 @@ function photos(r) {
 // buttons (Like, Not for me, Comment, ...), so cards are all the
 // same height and each thing is in the same place on every card:
 //   1  street                                   earlier rent crossed out (if it changed), rent a month
-//   2  beds, baths, furnishing, move-in         rent each
+//   2  beds, baths, size, move-in, furnishing   rent a square foot, rent each
 //   3  walk to the station                      labels: Standout, Sharers OK, warnings
 //   4  Open on ..., Also on ...                 when it was added
 // Nothing wraps: a long street or station is cut with "..." (the full text is its tooltip), and extra adverts
 // sit behind "+2".
 const FURNISH_SHORT = { furnished: "Furnished", part: "Part furnished", unfurnished: "Unfurnished", either: "Furnished or not" };
+const FURNISH_TIGHT = { furnished: "Furnished", part: "Part furn.", unfurnished: "Unfurn.", either: "Either" };  // on a phone
 const ALSO = 2;  // up to this many other adverts are all named; with more, one is named and the rest sit behind "+N"
 
 // A street line short enough for one line: "Elms Crescent, London, SW4, SW4 8QE" -> "Elms Crescent, SW4 8QE".
@@ -610,12 +619,25 @@ function card(r) {
   const meta = el("div", "meta");
   if (r.beds) meta.append(fact("bed", r.beds, "", r.beds > 1 ? "bedrooms" : "bedroom"));
   if (r.baths) meta.append(fact("bath", r.baths, "", r.baths > 1 ? "bathrooms" : "bathroom"));
-  if (FURNISH_SHORT[r.furnished]) { const f = fact("sofa", "", FURNISH_SHORT[r.furnished]); f.title = FURNISHED[r.furnished]; meta.append(f); }
+  if (r.sqft) {
+    const f = fact("size", r.sqft.toLocaleString("en-GB"), unit(), "floor area");
+    f.title = `${r.sqft.toLocaleString("en-GB")} sq ft (${Math.round(r.sqft / 10.764)} sq m) of floor, as the advert or its floorplan says`; meta.append(f);
+  }
   if (moveIn(r)) {
     const when = moveIn(r).replace(/^Available /, ""), f = fact("date", "", when[0].toUpperCase() + when.slice(1), "move-in");
     f.title = moveIn(r); meta.append(f);
   }
+  // Furnishing comes last and is the one fact that gives way: on a full line it is cut with "..." (full text in its tooltip).
+  if (FURNISH_SHORT[r.furnished]) {
+    const f = fact("sofa", "", [el("span", "wide", FURNISH_SHORT[r.furnished]), el("span", "tight", FURNISH_TIGHT[r.furnished])], "", "furn");
+    f.title = FURNISHED[r.furnished]; meta.append(f);
+  }
   const pp = el("div", "pp");
+  if (perSqft(r)) {  // the rent for each square foot a month: lower is more home for the money
+    const v = el("span", "sqft"); v.append(el("b", null, "£" + perSqft(r).toFixed(2)), el("span", "sr", " a month for each square foot,"), unit("/"));
+    v.lastChild.setAttribute("aria-hidden", "true");  // the words before it already say it
+    v.title = `${gbp(r.rent)} a month for ${r.sqft.toLocaleString("en-GB")} sq ft: £${perSqft(r).toFixed(2)} a square foot`; pp.append(v);
+  }
   if (r.rent) {
     const each = r.rent / PEOPLE;
     const e = el("span", "each " + (each <= TARGET_PP ? "good" : each <= MAX_PP ? "warn" : "bad"));

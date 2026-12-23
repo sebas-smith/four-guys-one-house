@@ -17,6 +17,7 @@ adverts can be read, the sweep's word stands.
 homes, plus any flagged (used after a sweep). An advert only counts as taken down on a 404/410 or
 when the site sends us to its search or address page; a block or captcha page counts as unknown.
 A home with no photo gets the first live advert's main photo.
+Each live advert's floor size is read too (`sqft`, see floor_size.py: the floorplan first, then the advert's size box).
 """
 import datetime
 import json
@@ -28,6 +29,7 @@ from pathlib import Path
 from curl_cffi import CurlHttpVersion, requests
 
 sys.path.insert(0, str(Path(__file__).parent))
+import floor_size  # noqa: E402
 from ingest_alerts import avail_date, furnish_word, same_price, shown_rent  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -427,7 +429,7 @@ def main():
             continue
         if home.get("status") == "gone" and not mine and not flagged:
             continue
-        results, asks, said, free = {}, {}, [], []
+        results, asks, said, free, sizes = {}, {}, [], [], []
         links = [u for u in home.get("links") or [home.get("url")] if u]
         for url in links:
             code, final, html = fetch(url)
@@ -435,6 +437,7 @@ def main():
             if results[url] == "live":
                 said.append(furnishing(url, html))
                 free.append(available(url, html))
+                sizes.append(floor_size.read(url, html))
                 pic = None if home.get("photo") else photo(url, html)
                 if pic:
                     home["photo"] = pic
@@ -534,6 +537,10 @@ def main():
             home["furnished"] = furnished(said)
         if move_in(free):
             home["available"] = move_in(free)
+        if home.get("no_size"):  # set by hand, with the reason: this home's adverts give a size that isn't its own
+            home.pop("sqft", None)
+        elif floor_size.pick(sizes):
+            home["sqft"] = floor_size.pick(sizes)
         if asks and live and home.get("rent"):
             if reprice(home, asks, today, day):
                 repriced += 1
@@ -542,6 +549,8 @@ def main():
         if checked % 50 == 0:
             print(f"... {checked} homes checked")
     if "--dry-run" not in args:
+        if path == LISTINGS:
+            floor_size.save()
         json.dump(listings, open(path, "w", encoding="utf-8"), indent=1, ensure_ascii=False)
         if path == LISTINGS:
             print(f"{write_recheck(listings)} homes held for the ChatGPT sweep to recheck (data/recheck.json)")

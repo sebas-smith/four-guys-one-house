@@ -60,6 +60,15 @@ jobs:
         with:
           path: .agents-read
           key: agents-read-${{ steps.slot.outputs.slot }}
+      # Reading floorplans (floor_size.py) needs an OCR package of about 80 MB: only fetched when this run brought
+      # something new. Without it a new home's size waits for the morning check. The second half is for a runner
+      # with no libGL, which the package's opencv needs.
+      - id: fresh
+        run: git diff --quiet -- data/ || echo "yes=true" >> "$GITHUB_OUTPUT"
+      - name: Floorplan reader
+        if: steps.fresh.outputs.yes == 'true'
+        continue-on-error: true
+        run: pip install rapidocr-onnxruntime && (python -c "import rapidocr_onnxruntime" || (sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libglib2.0-0))
       - name: Nearest stations for new homes
         continue-on-error: true
         run: python scripts/stations.py

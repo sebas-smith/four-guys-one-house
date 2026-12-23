@@ -465,6 +465,7 @@ def test_check_live():
     assert out["gone"]["status"] == "gone" and out["gone"]["off_market"]["why"] == "Advert taken down on Rightmove"
     test_photo_dupes()
     test_agent_feeds()
+    test_floor_size()
 
 
 def test_agent_feeds():
@@ -665,6 +666,45 @@ def test_photo_dupes():
         left = json.load(open(f, encoding="utf-8"))
         assert [h["id"] for h in left] == ["onthemarket-10", "onthemarket-13"], [h["id"] for h in left]  # the twin merged
         assert not any(h.get("not_same") for h in left), "same street, different photos: undecided, never 'different'"
+
+
+def test_floor_size():
+    """floor_size.py: what a floorplan's words, an advert's size box and a home's several adverts add up to."""
+    import floor_size as fs
+    says = fs.plan_says
+    # the words rapidocr read off real plans on 23 Dec 2026
+    assert says("BRATHWAYROAD,SW18 | Approx.grossinternalarea | 1437SqFt./133.4SqM. | 128SqFt./11.9SqM.ReducedHeadroom/Eaves | "
+                "76SqFt./7.1SqM.Shed | 1641SqFt./152.4SqM.IncludingReducedHeadroom/Eaves&Shed | Shed | 12'0x6'6") == 1437  # not the shed's total
+    assert says("ApproximateGrossInternalArea=111.3sqm/1198sqft | EavesStorage/ReducedHeadroom=9.8sqm/105sqft | Total=121.1sqm/1303sqft | "
+                "27.2sqm/293sqft | 39.9sqm/429sqft | Ground Floor | 44.2sqm/476sqft") == 1198
+    assert says("Approximate Gross Internal Area(excluding reduced headroom/eaves / outbuildings) | Ground floor=611 sq.ft.(56.8 sq.m.) | "
+                "First floor =594 sq.ft.(55.2 sq.m.) | Second floor = 307 sq.ft. (28.5 sq. m.) | Total =1587sq.ft.(147.5 sq.m.)") == 1587  # not a floor
+    assert says("Total area (approx.): 139.7 sq. m (1,503.7 sq. ft) | (Excluding Eaves)") == 1504
+    assert says("Total area: approx. 61.4 sq. metres (660.9 sq. feet) | Flat 2") == 661
+    assert says("TOTALVISTA | 164.53SqM-1771SqFt") == 1771
+    assert says("APPROXIMATEGROSSINTERNALAREA | GARDEN | 222SQM2390SQFT | 21.79x6.39M") == 2390
+    assert says("APPROXIMATEGROSSINTERNALAREA | 222SQM72390SQFT") is None      # a "/" read as a 7: the two units no longer agree
+    assert says("Total area 1,304 sq ft | Bedroom 3.44m x 3.42m") is None       # sq ft alone, nothing to check it against
+    assert says("Bedroom | 4.4m x 2.8m | Garden") is None
+    assert says("GroundFloor | FirstFloor | ApproximateFloorArea | ApproximateFloorArea | 987sq.ft | 885sq.ft | (91.72 sq.m) | (82.17 sq.m)") == 1872  # floors, no total
+    assert says("Terrace area (approx.): 7.8 sq. m (83.9 sq. ft)") is None      # too small to be the home
+    rm = "https://www.rightmove.co.uk/properties/94312734"
+    assert fs.stated(rm, 'data-testid="info-reel-SIZE-text"><p class="Z7">1,147 sq ft</p>') == 1147
+    assert fs.stated(rm, 'data-testid="info-reel-SIZE-text"><p class="Z7">1 sq ft</p>') is None  # typed in wrong by the agent
+    assert fs.stated("https://www.onthemarket.com/details/20408114/", '"minimumAreaSqM":121,"minimumAreaSqFt":1304') == 1304
+    assert fs.stated("https://www.zoopla.co.uk/to-rent/details/74671724/", '{"@type":"PropertyValue","name":"Floor size","value":"1,147 sq. ft"}') == 1147
+    assert fs.stated("https://www.openrent.co.uk/1", "approximately 1,304 sq ft of accommodation") is None  # only the size box counts
+    # only the advert's own plan, never one from the "similar homes" strip
+    page = ('"https://media.rightmove.co.uk/property-floorplan/84c3ab1f7/94312734/84c3ab1f76217482c825999ef6224de9.png" '
+            '"https://media.rightmove.co.uk/property-floorplan/aaaa/11111111/bbbb.jpeg" https://media.rightmove.co.uk/dir/property-floorplan/84c3ab1f7/94312734/84c3_max_296x197.png')
+    assert fs.plans(rm, page) == ["https://media.rightmove.co.uk/property-floorplan/84c3ab1f7/94312734/84c3ab1f76217482c825999ef6224de9.png"]
+    assert fs.plans("https://www.zoopla.co.uk/to-rent/details/1/", r'floorPlan\":{\"image\":[{\"caption\":null,\"filename\":\"b635e2.jpg\"}],\"pdf\":null}') == ["https://lc.zoocdn.com/b635e2.jpg"]
+    assert fs.plans("https://www.zoopla.co.uk/to-rent/details/1/", r'floorPlan\":{\"image\":null,\"pdf\":null}') == []
+    # a home's adverts: plans before size boxes, the commonest figure, the smaller on a tie
+    assert fs.pick([("box", 947), ("plan", 1254), None]) == 1254
+    assert fs.pick([("plan", 1504), ("plan", 1587)]) == 1504
+    assert fs.pick([("box", 1300), ("box", 1304), ("box", 1304)]) == 1304
+    assert fs.pick([None, None]) is None and fs.pick([]) is None
 
 
 if __name__ == "__main__":

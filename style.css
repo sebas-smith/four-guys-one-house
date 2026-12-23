@@ -73,6 +73,8 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
   .filters .chip { white-space: nowrap; }
 }
 @media (min-width: 641px) and (max-width: 800px) { .filters .chips { flex-wrap: wrap; } }
+/* The narrowest side-by-side cards have no room for the furnishing once a size is shown (the chips above still filter by it). */
+@media (min-width: 641px) and (max-width: 720px) { .fact.furn { display: none; } }
 /* Phones: the slider gets the full width and a thumb big enough for a finger; the chips become a 2 by 2 grid of
    large buttons. */
 @media (max-width: 640px) {
@@ -126,13 +128,20 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .fact.train { flex: 0 1 auto; min-width: 0; }
 .fact.tomap { cursor: pointer; }
 .fact.tomap:hover > span, .fact.tomap:focus-visible > span { text-decoration: underline; text-decoration-color: var(--muted); text-underline-offset: 3px; }
-.fact.train > span { overflow: hidden; text-overflow: ellipsis; }
+.fact.train > span, .fact.furn > span { overflow: hidden; text-overflow: ellipsis; }
+.fact.furn { flex: 0 1 auto; min-width: 0; }
+.line.two .pp { flex-shrink: 0; }
 .fact.near b { color: var(--accent); }
 .fact.near svg { stroke: var(--accent); }
 .fact { position: relative; }
 .sr { position: absolute; left: 0; top: 0; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 .pp { flex: 0 1 auto; min-width: 0; display: flex; align-items: baseline; gap: 8px; font-size: 13px; line-height: 1.5; color: var(--muted); font-variant-numeric: tabular-nums; }
 .pp b { font-weight: 700; }
+/* The rent for each square foot, beside the rent each: "£3.07/sq ft". Plain, no colour: it is for comparing. */
+.sqft { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.sqft b { color: var(--ink); font-weight: 600; }
+/* Words with a shorter form for phones: "sq ft" / "ft²", "Part furnished" / "Part furn.". */
+.tight { display: none; }
 .each.good b { color: var(--good); } .each.warn b { color: var(--warn); } .each.bad b { color: var(--bad); }
 /* A changed rent: the earlier one crossed out beside today's. It is a button: pressing it opens the steps. */
 .rentbox { flex: none; display: flex; align-items: baseline; gap: 8px; }
@@ -256,6 +265,11 @@ header { position: relative; }
   .addr { grid-area: addr; }
   .rentbox { grid-area: total; flex-direction: row-reverse; }
   .pp { grid-area: pp; justify-self: start; min-width: 0; max-width: 100%; }
+  .sqft { order: 1; }  /* after the rent each, which stays beside the rent */
+  .each { flex: none; }
+  .meta { gap: 10px; }
+  .wide { display: none; }
+  .tight { display: inline; }
   .alt .word { display: none; }
   .meta { grid-area: meta; }
   .fact.train { grid-area: walk; justify-self: start; max-width: 100%; }

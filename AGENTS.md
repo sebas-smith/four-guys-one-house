@@ -257,6 +257,19 @@ Read README.md first: it explains the search, the data and every script and work
   Left alone at Seb's word: three likes saved as "Seb" on 20 Dec at 14:44 and 15:00 (St John's Hill, Undine
   Street, Selkirk Road) that may be Jamie's. B (four faces, wishlist by agreement, nudges) and C
   ("since you last looked") are not built.
+- 23 Dec: Seb asked for the floor size and the rent per square foot on the cards, "for all active and all future".
+  New `scripts/floor_size.py` (`sqft` on a home): the floorplan image first, read with OCR (`rapidocr-onnxruntime`)
+  and believed only when its sq ft and sq m figures agree, else the advert's own size box (agents type that in:
+  of 32 homes with both, 12 boxes were off). `check_live.py` reads it every morning and `stations.py` for a new home
+  as it arrives; each plan is read once (`data/floorplans.json`). 87 of 133 active homes have a size; the rest have
+  no plan and no box. The card shows "1,437 sq ft" among the facts (order now beds, baths, size, move-in,
+  furnishing; furnishing is the one cut with "..." on a full line) and "£2.61/sq ft" beside the rent each; the sort
+  box has "Lowest £/sq ft" and "Biggest first". On phones: "ft²" and "Part furn.". Cards measured the same height at
+  1084, 780, 730, 390 and 360px. `no_size` (by hand, with the reason) keeps a size off a home: set on Copthorne
+  Avenue, whose advert uses another house's floorplan. Asked what else would be as useful, Codex suggested the
+  smallest bedroom's size and whether there is a separate living room (both on the floorplan the OCR already
+  reads), then the EPC rating (on about two thirds of adverts); council tax band is on only a fifth. Not built.
+  A Codex subagent reviewed the change (nine small points, the real ones fixed).
 - `AGENTS.md` is a Codex copy of this file ("Codex" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)

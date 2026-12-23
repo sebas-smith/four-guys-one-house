@@ -25,6 +25,9 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install curl_cffi pillow
+      - name: Floorplan reader (floor_size.py; the second half is for a runner with no libGL, which its opencv needs)
+        continue-on-error: true
+        run: pip install rapidocr-onnxruntime && (python -c "import rapidocr_onnxruntime" || (sudo apt-get update -qq && sudo apt-get install -y -qq libgl1 libglib2.0-0))
       - name: Merge sweep files not merged yet
         # every sweep CSV that's new or rewritten, including any whose run GitHub dropped
         run: python scripts/merge_sweep.py --pending --ids-out "$RUNNER_TEMP/added.txt"

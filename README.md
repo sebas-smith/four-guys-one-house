@@ -62,6 +62,15 @@ Site: https://sebas-smith.github.io/four-guys-one-house/
   When the portal's field is empty or "Ask agent" it falls back to the advert's own tags, bullets and
   description ("offered fully furnished"). It reads the move-in date the same way (`available`: a date, or
   "Now" when the advert says now or the date has passed; the answer most adverts give, earliest on a tie).
+  It also reads the floor size (`sqft`) through `scripts/floor_size.py`: first off the advert's floorplan image
+  (Rightmove, OnTheMarket, Zoopla, Foxtons), read with OCR (`rapidocr-onnxruntime`, a pip package with its own
+  models) and only believed when the plan gives the area in both sq ft and sq m and the two agree; else from the
+  advert's own size box. Where a plan gives the gross internal area and a bigger total with eaves, a shed or a
+  garage, the first is used. The plan beats the box because agents type the box in (some say "1 sq ft"). Each plan
+  is read once (`data/floorplans.json`: plan address -> sq ft, 0 for "says nothing usable"). On 23 Dec 2026, 88 of
+  135 active homes got a size (75 from a plan, 13 from a box); the rest have no plan and no box (32 on the portals,
+  13 only on OpenRent or an agent's site), and show none. `python scripts/floor_size.py <plan address or file>`
+  prints what one plan says. If the OCR package is missing the check carries on without plans and says so.
 - `scripts/agent_feeds.py` runs with the email reader and adds Marsh & Parsons homes straight from its
   website (many never reach the portals), keeping only those inside the drawn area. Its rents are
   weekly whole pounds, so £1,154 pw is read as £5,000, not £5,001.
@@ -181,6 +190,10 @@ A `no` the scripts set records why in `ruled_out`, so a later sweep can undo it 
 say); a `no` set by hand has no `ruled_out` and sticks. Homes with `sharers: "no"` are hidden from
 Active whatever their status (the In budget tab went on 2 Dec: the rent dropdown does that). Cards show a photo, the time a home was added, the move-in
 date when the advert gives one, the furnishing, and price history; notes stay in the data but aren't shown.
+A home with a size (`sqft`) shows it among the facts ("1,437 sq ft") and, beside the rent each, the rent for each
+square foot a month ("£2.61/sq ft": lower is more home for the money). The sort box has "Lowest £/sq ft" and
+"Biggest first"; homes with no size come last in both. On phones the units read "ft²" and furnishing is shortened
+("Part furn."); furnishing is the last fact and the one that is cut with "..." when a line is full.
 A filter row under the tabs narrows every tab: a rent slider (the most we'd pay a month, £3,000 to £5,000 in £50 steps; far right is any rent) and furnishing chips (Furnished, Part furnished, Unfurnished, Unknown). Pick
 any number of chips; none means all. A first visit starts with Furnished, Part furnished and Unknown picked.
 Each chip shows how many homes it would add on the current tab; the tab shows how many are left. `either` homes
@@ -248,5 +261,7 @@ title or an advert link), `off_market` (`{why, checked}`, set by `check_live.py`
 while the home is still live, set by `check_live.py`),
 `not_same` (ids of homes that look alike but aren't; `dedupe.py` never merges them),
 `furnished` (`furnished` / `part` / `unfurnished` / `either` when the landlord will do both; missing when no
-advert says), `sweep_live` (the last day a sweep found a held home live) and `recheck` (why the sweep should
+advert says), `sqft` (floor area in square feet, from the floorplan or the advert, see `floor_size.py`; missing
+when neither says), `no_size` (set by hand, with the reason, on a home whose adverts give a size that isn't its
+own: `check_live.py` then leaves `sqft` off), `sweep_live` (the last day a sweep found a held home live) and `recheck` (why the sweep should
 open it again; both set by the scripts).
