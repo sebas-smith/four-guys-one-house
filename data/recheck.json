@@ -1,16 +1,5 @@
 [
  {
-  "id": "jacksons-22191308",
-  "title": "Tranmere Road",
-  "rent": 4500,
-  "why": "Taken down on Rightmove; Jacksons advert not checked yet",
-  "since": "2026-12-18",
-  "links": [
-   "https://www.jacksonsestateagents.com/properties/22191308/lettings",
-   "https://www.zoopla.co.uk/to-rent/details/74427945/"
-  ]
- },
- {
   "id": "zoopla-68020927",
   "title": "Hereward Road",
   "rent": 4000,
@@ -28,6 +17,16 @@
   "since": null,
   "links": [
    "https://www.openrent.co.uk/property-to-rent/london/4-bed-flat-clapham-common-sw4/1432305"
+  ]
+ },
+ {
+  "id": "rightmove-94212078",
+  "title": "Abdale Road, Shepherds Bush",
+  "rent": 4800,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-23",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74841817/"
   ]
  },
  {
