@@ -43668,7 +43668,7 @@
   "id": "zoopla-74882073",
   "title": "Eridge Road, Chiswick, London W4, W4 1BH",
   "area": "Chiswick",
-  "rent": 4800,
+  "rent": 4600,
   "beds": 4,
   "baths": 2,
   "available": "2027-01-21",
@@ -43686,7 +43686,8 @@
   "added_at": "2026-11-30T18:06Z",
   "checked": "2026-12-22",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,800 to £4,600 (2026-12-23)."
   ],
   "prices": [
    [
@@ -43697,6 +43698,11 @@
    [
     "2026-11-30",
     4800,
+    "onthemarket"
+   ],
+   [
+    "2026-12-23",
+    4600,
     "onthemarket"
    ]
   ],
@@ -43723,7 +43729,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/20840518/1661624071/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/881cabf26/95973462/881cabf26d69028c6501a80287cc4c48_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/3b26c3b6b141563ae2e0ade9a7aa9bd24255fa9a.jpg"
+   "https://lid.zoocdn.com/645/430/3b26c3b6b141563ae2e0ade9a7aa9bd24255fa9a.jpg",
+   "https://media.onthemarket.com/properties/20840518/1668776543/image-0-480x320.jpg"
   ],
   "furnished": "unfurnished",
   "commute_cycle": {
