@@ -179,6 +179,15 @@ h1 { font-family: var(--display); font-stretch: 80%; font-weight: 800; font-size
 .bar { grid-column: 1 / -1; display: flex; align-items: center; gap: 6px; min-width: 0; margin-top: 12px; padding-top: 10px; border-top: 1px solid var(--line); }
 .act { flex: none; height: 34px; padding: 0 11px; border: 1px solid color-mix(in srgb, var(--line) 45%, var(--muted)); border-radius: 8px; background: none; color: var(--ink); display: inline-flex; align-items: center; justify-content: center; gap: 6px;
   font-size: 13px; font-weight: 600; line-height: 1; white-space: nowrap; cursor: pointer; }
+/* Google Maps: a link that looks like the buttons beside it on a wide screen; on a phone a plain link at the end
+   of the "Open on" line (the row of buttons has no room for a fourth). */
+.gmap { text-decoration: none; white-space: nowrap; }
+.gmap svg { flex: none; width: 15px; height: 15px; fill: none; stroke: currentColor; stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.gmap.inbar { flex: none; height: 34px; padding: 0 11px; border: 1px solid color-mix(in srgb, var(--line) 45%, var(--muted)); border-radius: 8px; color: var(--ink);
+  display: inline-flex; align-items: center; gap: 6px; font-size: 13px; font-weight: 600; line-height: 1; }
+.gmap.inbar .arrow { display: none; }
+@media (hover: hover) { .gmap.inbar:hover { border-color: var(--ink); } }
+.gmap.inline, .brk { display: none; }
 .act svg { flex: none; width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .act .n { color: var(--muted); font-variant-numeric: tabular-nums; }
 @media (hover: hover) { .act:hover { border-color: var(--ink); } }
@@ -279,7 +288,11 @@ header { position: relative; }
   /* "Open on" has a line to itself; under it the other adverts on the left and when it was added on the right. */
   .links { grid-area: links; flex-wrap: wrap; align-items: center; row-gap: 2px; margin-top: 2px; }
   .alt { align-items: center; }
-  .open { flex: 1 1 100%; overflow: hidden; text-overflow: ellipsis; }
+  .open { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+  .gmap.inbar { display: none; }
+  .gmap.inline { flex: none; position: relative; display: inline-flex; align-items: center; gap: 4px; color: var(--accent); font-weight: 600; }
+  .gmap.inline::after { content: ""; position: absolute; inset: -8px -6px; }
+  .brk { display: block; flex: 0 0 100%; height: 0; }
   .alt { flex: 1 1 0; min-height: 1.5em; }
   .addr { font-size: 18px; }
   .when .word { display: none; }

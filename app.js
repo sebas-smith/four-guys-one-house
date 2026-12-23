@@ -316,6 +316,18 @@ function unsay(r, c) {
     else { const now = mine(r); if (now) setVote(r, { up: now.up, text: c.text, at: now.at || Date.now() }); }
   });
 }
+// "Google Maps": opens the home there in a new tab, at the advert's map pin (portals often put the pin near the
+// house rather than on it), or by its street line when we have no position. On a wide screen it is a button in
+// the row with Like and Comment; on a phone, where that row is full, it sits at the end of the "Open on" line.
+function googleMaps(r, cls) {
+  const full = [r.title, r.area].filter(Boolean).join(", "), a = el("a", cls);
+  a.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(Array.isArray(r.loc) ? `${r.loc[0]},${r.loc[1]}` : `${full}, London`);
+  a.target = "_blank"; a.rel = "noopener";
+  a.innerHTML = `<svg viewBox="0 0 16 16" aria-hidden="true">${ICON.pin}</svg>`; a.append(el("span", "word", "Google Maps"), el("span", "arrow", " ↗"));
+  a.title = Array.isArray(r.loc) ? "Open in Google Maps, at the advert's map pin (often near the house, not on it)" : "Look this street up in Google Maps";
+  a.setAttribute("aria-label", `Open ${r.title} in Google Maps`);
+  return a;
+}
 const ACT = {
   up: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>',
   down: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 14V2M9 18.12 10 14H4.17a2 2 0 0 1-1.92-2.56l2.33-8A2 2 0 0 1 6.5 2H20a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-2.76a2 2 0 0 0-1.79 1.11L12 22a3.13 3.13 0 0 1-3-3.88Z"/></svg>',
@@ -351,7 +363,7 @@ function bar(r) {
   c.title = talk ? `Read the ${talk === 1 ? "comment" : `${talk} comments`}, or add one` : "Add a comment or ask the others something";
   c.setAttribute("aria-label", `Comments${talk ? `, ${talk}` : ""}: ${r.title}`); c.setAttribute("aria-expanded", String(asking === r.id));
   c.onclick = () => { const open = asking !== r.id; asking = open ? r.id : null; draft = null; focusNext = [r.id, open ? boxOr("talk") : "talk"]; changed(); if (open) reveal(r.id); };
-  box.append(c);
+  box.append(c, googleMaps(r, "gmap inbar"));
   const who = whoLine(r, "inline"); if (who) box.append(who);
   return box;
 }
@@ -707,6 +719,7 @@ function card(r) {
   // 4. The adverts, and when the home reached the list.
   const foot = el("div", "line links");
   if (main) foot.append(link(main, "open", `Open on ${named(main)} ↗`));
+  foot.append(googleMaps(r, "gmap inline"), el("span", "brk"));  // phones only (style.css): Google Maps ends the "Open on" line
   // The other adverts that are still up (one home has 60 dead relists); all of them only if none is known live.
   const others = (ok.length ? ok : links).filter((u) => u !== main), alt = el("span", "alt");
   const also = (list) => { alt.textContent = ""; const lead = el("span", null, "Also"); lead.append(el("span", "word", " on")); alt.append(lead); list.forEach((u) => alt.append(link(u, null, named(u)))); };

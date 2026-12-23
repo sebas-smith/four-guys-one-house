@@ -272,6 +272,8 @@ Read README.md first: it explains the search, the data and every script and work
   Later the same day Seb found a card with no size "annoying" and that searching "tooting" missed Glasford Street
   (titled only "London, SW17"): a home with no size now says "No size" in grey, and the search also looks at the
   station, the postcode district and its name (`DISTRICT`) and the neighbourhood the map position is in (`PLACES`), any word order.
+  Seb also asked for an "open in Google Maps" button: every card has one (`googleMaps`; beside Comment on a wide
+  screen, at the end of the "Open on" line on a phone), opening the advert's map pin.
   A Claude subagent reviewed the change (nine small points, the real ones fixed).
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 

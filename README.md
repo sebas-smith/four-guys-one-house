@@ -197,7 +197,10 @@ The search box looks through the street line, the area, the nearest station, the
 district's usual name (`DISTRICT` in `app.js`: "tooting" finds a home titled only "Glasford Street, London, SW17");
 and the neighbourhoods the home's map position falls in (`PLACES`: rough overlapping circles, so "balham" finds
 Mayford Road, whose advert names no area);
-every word typed must match the start of a word, in any order. On phones the units read "ft²" and furnishing is shortened
+every word typed must match the start of a word, in any order.
+Every card has a "Google Maps" link (`googleMaps` in `app.js`: a button beside Comment on a wide screen, the end of
+the "Open on" line on a phone) that opens Google Maps at the advert's map pin, or looks the street up when the home
+has no position. On phones the units read "ft²" and furnishing is shortened
 ("Part furn."); furnishing is the last fact and the one that is cut with "..." when a line is full.
 A filter row under the tabs narrows every tab: a rent slider (the most we'd pay a month, £3,000 to £5,000 in £50 steps; far right is any rent) and furnishing chips (Furnished, Part furnished, Unfurnished, Unknown). Pick
 any number of chips; none means all. A first visit starts with Furnished, Part furnished and Unknown picked.
