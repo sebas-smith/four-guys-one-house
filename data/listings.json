@@ -41157,7 +41157,8 @@
    "https://www.onthemarket.com/details/20789672/",
    "https://www.rightmove.co.uk/properties/95670834",
    "https://www.zoopla.co.uk/to-rent/details/74810790/",
-   "https://www.onthemarket.com/details/21016466/"
+   "https://www.onthemarket.com/details/21016466/",
+   "https://www.zoopla.co.uk/to-rent/details/75033470/"
   ],
   "source": "alert",
   "added": "2026-11-19",
@@ -41193,6 +41194,11 @@
     "2026-12-22",
     3500,
     "rightmove"
+   ],
+   [
+    "2026-12-23",
+    3500,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -47850,7 +47856,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ed58554da/96591753/ed58554daf3dcf962b77011545e81c11_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/ea32af9640557c5fca06473289cf1046fdfe9768.jpg",
    "https://media.onthemarket.com/properties/21005040/1667952976/image-0-480x320.jpg",
-   "https://media.onthemarket.com/properties/20994433/1667918301/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/20994433/1667918301/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/3e67b76ba2a3e561e7105fa50603b72c3e9f6d72.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/20987137/1667137465/image-0-480x320.jpg",
   "loc": [
@@ -48410,7 +48417,8 @@
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1c47ffb0/96644775/f1c47ffb084f39021812d1bb74e4843e_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1c47ffb0/96644775/f1c47ffb084f39021812d1bb74e4843e_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/44f0ef157c50e78f75ffde929fa5aca97ab591e1.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/18619018/1667979399/image-0-480x320.jpg",
   "loc": [
@@ -48476,7 +48484,8 @@
   "links": [
    "https://www.onthemarket.com/details/21006767/",
    "https://www.rightmove.co.uk/properties/96646764",
-   "https://www.openrent.co.uk/3152568"
+   "https://www.openrent.co.uk/3152568",
+   "https://www.zoopla.co.uk/to-rent/details/75029437/"
   ],
   "source": "alert",
   "added": "2026-12-21",
@@ -48499,6 +48508,11 @@
     "2026-12-22",
     4000,
     "openrent"
+   ],
+   [
+    "2026-12-23",
+    4000,
+    "zoopla"
    ]
   ],
   "photos_seen": [
@@ -48591,7 +48605,8 @@
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/16152446/1668388572/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/32a472797/96666936/32a47279788bb26715ba765651b1af3b_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/32a472797/96666936/32a47279788bb26715ba765651b1af3b_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/6ca498644780cc4da51f17148d0a4cfb8c704d59.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/16152446/1668388572/image-0-480x320.jpg",
   "loc": [
@@ -48653,7 +48668,8 @@
   "url": "https://www.onthemarket.com/details/21018573/",
   "links": [
    "https://www.onthemarket.com/details/21018573/",
-   "https://www.rightmove.co.uk/properties/96677802"
+   "https://www.rightmove.co.uk/properties/96677802",
+   "https://www.zoopla.co.uk/to-rent/details/75035927/"
   ],
   "source": "alert",
   "added": "2026-12-23",
@@ -48671,11 +48687,17 @@
     "2026-12-23",
     3600,
     "rightmove"
+   ],
+   [
+    "2026-12-23",
+    3600,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fd959dd53/96677802/fd959dd53aa81abb8f159825d4435f3a_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fd959dd53/96677802/fd959dd53aa81abb8f159825d4435f3a_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/7eadc87ffa20bf278791996c89ce90f34e34dc10.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -48727,7 +48749,8 @@
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/96681948",
   "links": [
-   "https://www.rightmove.co.uk/properties/96681948"
+   "https://www.rightmove.co.uk/properties/96681948",
+   "https://www.zoopla.co.uk/to-rent/details/75036757/"
   ],
   "source": "alert",
   "added": "2026-12-23",
@@ -48740,10 +48763,16 @@
     "2026-12-23",
     4200,
     "rightmove"
+   ],
+   [
+    "2026-12-23",
+    4200,
+    "zoopla"
    ]
   ],
   "photos_seen": [
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/512e23319/96681948/512e23319d8ac8ba31b94968e938415a_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/512e23319/96681948/512e23319d8ac8ba31b94968e938415a_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/818ea799b5a806a93dc112d34e3a53d6b65cd7a2.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/512e23319/96681948/512e23319d8ac8ba31b94968e938415a_max_296x197.jpeg",
   "furnished": "furnished",
@@ -48782,5 +48811,164 @@
   },
   "sqft": 1206,
   "checked": "2026-12-23"
+ },
+ {
+  "id": "zoopla-75038241",
+  "title": "Lexton Gardens, London SW12",
+  "area": "SW12",
+  "rent": 4299,
+  "beds": 5,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/75038241/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/75038241/",
+   "https://www.onthemarket.com/details/21020496/"
+  ],
+  "source": "alert",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T12:39Z",
+  "notes": [
+   "From an email on 2026-12-23: New listings: 24 new properties to rent in Putney"
+  ],
+  "prices": [
+   [
+    "2026-12-23",
+    4299,
+    "zoopla"
+   ],
+   [
+    "2026-12-23",
+    4299,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
+   "https://media.onthemarket.com/properties/21020496/1668948018/image-0-480x320.jpg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/db84394e6a9bf0d4aa70e926305428f8c1f9672a.jpg",
+  "furnished": "either",
+  "sqft": 1891,
+  "loc": [
+   51.444538,
+   -0.132299
+  ],
+  "station": {
+   "name": "Streatham Hill",
+   "kind": "Rail",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 45,
+   "q5": 42,
+   "wentworth": 55
+  },
+  "commute_cycle": {
+   "lcp": 46,
+   "tritax": 38,
+   "q5": 27
+  },
+  "commute_lime": {
+   "lcp": [
+    39,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    38,
+    "Stockwell Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    35,
+    "Stockwell Station",
+    13,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 77
+  }
+ },
+ {
+  "id": "zoopla-75038079",
+  "title": "Brudenell Road, London SW17",
+  "area": "SW17",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/75038079/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/75038079/"
+  ],
+  "source": "alert",
+  "added": "2026-12-23",
+  "added_at": "2026-12-23T12:39Z",
+  "notes": [
+   "From an email on 2026-12-23: New listings: 24 new properties to rent in Putney"
+  ],
+  "prices": [
+   [
+    "2026-12-23",
+    4000,
+    "zoopla"
+   ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/3ec7a8c3514d0054d660036105c76e14b18147ca.jpg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/3ec7a8c3514d0054d660036105c76e14b18147ca.jpg",
+  "loc": [
+   51.432369,
+   -0.1593596
+  ],
+  "station": {
+   "name": "Tooting Bec",
+   "kind": "Tube",
+   "walk": 6
+  },
+  "commute": {
+   "lcp": 46,
+   "tritax": 44,
+   "q5": 40,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 49,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    46,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    44,
+    "Balham Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    40,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 70
+  }
  }
 ]
