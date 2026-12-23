@@ -44077,10 +44077,10 @@
   "id": "rightmove-95970105",
   "title": "Glasford Street, Tooting, London, SW17, SW17 9HN",
   "area": "Tooting",
-  "rent": 4350,
+  "rent": 4000,
   "beds": 4,
   "baths": 2,
-  "available": "2026-12-12",
+  "available": "2027-01-12",
   "sharers": "ok",
   "status": "new",
   "url": "https://www.rightmove.co.uk/properties/95970105",
@@ -44089,7 +44089,11 @@
    "https://www.onthemarket.com/details/20840033/",
    "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-tooting-london-16793/",
    "https://www.rightmove.co.uk/properties/96533340",
-   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-london-sw17-16793/"
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-glasford-street-london-sw17-16793/",
+   "https://www.onthemarket.com/details/21006767/",
+   "https://www.rightmove.co.uk/properties/96646764",
+   "https://www.openrent.co.uk/3152568",
+   "https://www.zoopla.co.uk/to-rent/details/75029437/"
   ],
   "source": "sweep",
   "added": "2026-11-30",
@@ -44098,7 +44102,10 @@
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (1 Dec).",
-   "Advert live on OnTheMarket (16 Dec)."
+   "Advert live on OnTheMarket (16 Dec).",
+   "Prices differ across sites: £4,350 vs £4,000. Showing the lower; see price history.",
+   "From an email on 2026-12-21: New properties in London (drawn area)",
+   "Same flat as onthemarket-21006767 (the landlord's own OpenRent advert, £4,000; KFH asks £4,350): same rooms in the photos, checked by eye; merged (23 Dec)."
   ],
   "prices": [
    [
@@ -44115,6 +44122,26 @@
     "2026-12-19",
     4350,
     "kfh"
+   ],
+   [
+    "2026-12-21",
+    4000,
+    "onthemarket"
+   ],
+   [
+    "2026-12-21",
+    4000,
+    "rightmove"
+   ],
+   [
+    "2026-12-22",
+    4000,
+    "openrent"
+   ],
+   [
+    "2026-12-23",
+    4000,
+    "zoopla"
    ]
   ],
   "loc": [
@@ -44172,7 +44199,10 @@
   "commute_traffic": {
    "wentworth": 69
   },
-  "sqft": 1199
+  "sqft": 1199,
+  "not_same": [
+   "rightmove-96572478"
+  ]
  },
  {
   "id": "jorgensen-turner-4269",
@@ -48469,105 +48499,6 @@
   },
   "checked": "2026-12-23",
   "sqft": 1054
- },
- {
-  "id": "onthemarket-21006767",
-  "title": "Glasford Street, London, SW17",
-  "area": "SW17",
-  "rent": 4000,
-  "beds": 4,
-  "baths": null,
-  "available": "2027-01-12",
-  "sharers": "unknown",
-  "status": "new",
-  "url": "https://www.onthemarket.com/details/21006767/",
-  "links": [
-   "https://www.onthemarket.com/details/21006767/",
-   "https://www.rightmove.co.uk/properties/96646764",
-   "https://www.openrent.co.uk/3152568",
-   "https://www.zoopla.co.uk/to-rent/details/75029437/"
-  ],
-  "source": "alert",
-  "added": "2026-12-21",
-  "added_at": "2026-12-21T21:34Z",
-  "notes": [
-   "From an email on 2026-12-21: New properties in London (drawn area)"
-  ],
-  "prices": [
-   [
-    "2026-12-21",
-    4000,
-    "onthemarket"
-   ],
-   [
-    "2026-12-21",
-    4000,
-    "rightmove"
-   ],
-   [
-    "2026-12-22",
-    4000,
-    "openrent"
-   ],
-   [
-    "2026-12-23",
-    4000,
-    "zoopla"
-   ]
-  ],
-  "photos_seen": [
-   "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/9a16c267f/96646764/9a16c267f204a22b08957616fe2b8734_max_296x197.jpeg"
-  ],
-  "photo": "https://media.onthemarket.com/properties/21006767/1667998388/image-0-480x320.jpg",
-  "furnished": "furnished",
-  "loc": [
-   51.42166,
-   -0.162819
-  ],
-  "station": {
-   "name": "Tooting",
-   "kind": "Rail",
-   "walk": 4
-  },
-  "not_same": [
-   "rightmove-96572478"
-  ],
-  "commute": {
-   "lcp": 50,
-   "tritax": 49,
-   "q5": 48,
-   "wentworth": 48
-  },
-  "commute_cycle": {
-   "lcp": 46,
-   "tritax": 51,
-   "q5": 39
-  },
-  "commute_lime": {
-   "lcp": [
-    50,
-    "Colliers Wood Station",
-    7,
-    "Tube and bus"
-   ],
-   "tritax": [
-    48,
-    "Colliers Wood Station",
-    7,
-    "Tube"
-   ],
-   "q5": [
-    46,
-    "Colliers Wood Station",
-    7,
-    "Tube and bus"
-   ]
-  },
-  "commute_traffic": {
-   "wentworth": 67
-  },
-  "checked": "2026-12-23"
  },
  {
   "id": "onthemarket-16152446",
