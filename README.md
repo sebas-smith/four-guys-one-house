@@ -153,8 +153,8 @@ with headers, account links and tracking query strings removed).
    of Tooting, out to Wandsworth borough's edge, and 15 Dec for the SW12 streets off King's Avenue, east of Clapham South). `stations.py` rules out
    any home placed south of that line (`search_area.south_out`), whichever alert or sweep found it. Save Zoopla's alert
    from its list view: the map view says "0 results" for the shape though the search works. OpenRent can't draw and only
-   emails daily: it has three alerts, 5 km round Wandsworth, 3 km round Wimbledon and 3 km round
-   Hammersmith.
+   emails daily: it has four alerts, 5 km round Wandsworth and 3 km each round Hammersmith,
+   Tooting and Chiswick (23 Dec: Tooting replaced Wimbledon, Chiswick added).
 4. Gmail settings > Accounts > Grant access to your account: add each housemate as a delegate.
 
 ## Run locally

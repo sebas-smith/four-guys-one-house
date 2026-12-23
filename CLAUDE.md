@@ -275,6 +275,12 @@ Read README.md first: it explains the search, the data and every script and work
   Seb also asked for an "open in Google Maps" button: every card has one (`googleMaps`; beside Comment on a wide
   screen, at the end of the "Open on" line on a phone), opening the advert's map pin.
   A Claude subagent reviewed the change (nine small points, the real ones fixed).
+- 23 Dec (later): Seb signed in to OpenRent in Chrome. Its three alerts were all running; measured against the
+  drawn area, the Wimbledon circle covered almost none of it and west Chiswick and Furzedown were outside every
+  circle, so (Seb agreed) the Wimbledon alert is deleted and two are new: 3 km round Tooting and 3 km round
+  Chiswick, beside Wandsworth 5 km and Hammersmith 3 km. No in-area home in the new circles was missing from the list.
+  The two Glasford Street SW17 adverts (KFH £4,350, the landlord's own on OpenRent £4,000) are one flat by their
+  photos: merged into `rightmove-95970105`, shown at £4,000. Its landlord says the four-sharer licence is still awaited.
 - `AGENTS.md` is a Codex copy of this file ("Claude" -> "Codex"); regenerate it when this file changes.
 
 ## The site has to be good (Seb, 2 Dec)
