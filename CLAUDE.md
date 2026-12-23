@@ -261,7 +261,7 @@ Read README.md first: it explains the search, the data and every script and work
   New `scripts/floor_size.py` (`sqft` on a home): the floorplan image first, read with OCR (`rapidocr-onnxruntime`)
   and believed only when its sq ft and sq m figures agree, else the advert's own size box (agents type that in:
   of 32 homes with both, 12 boxes were off). `check_live.py` reads it every morning and `stations.py` for a new home
-  as it arrives; each plan is read once (`data/floorplans.json`). 87 of 133 active homes have a size; the rest have
+  as it arrives; each plan is read once (`data/floorplans.json`). 84 of the 133 homes on the Active tab have a size; the rest have
   no plan and no box. The card shows "1,437 sq ft" among the facts (order now beds, baths, size, move-in,
   furnishing; furnishing is the one cut with "..." on a full line) and "£2.61/sq ft" beside the rent each; the sort
   box has "Lowest £/sq ft" and "Biggest first". On phones: "ft²" and "Part furn.". Cards measured the same height at
