@@ -268,7 +268,7 @@ Read README.md first: it explains the search, the data and every script and work
   1084, 780, 730, 390 and 360px. `no_size` (by hand, with the reason) keeps a size off a home: set on Copthorne
   Avenue, whose advert uses another house's floorplan. Asked what else would be as useful, Claude suggested the
   smallest bedroom's size and whether there is a separate living room (both on the floorplan the OCR already
-  reads), then the EPC rating (on about two thirds of adverts); council tax band is on only a fifth. Not built.
+  reads), then the EPC rating (on about two thirds of adverts); council tax band is on only a fifth. Not built: Seb said the fourth bedroom is easy to see in the photos.
   Later the same day Seb found a card with no size "annoying" and that searching "tooting" missed Glasford Street
   (titled only "London, SW17"): a home with no size now says "No size" in grey, and the search also looks at the
   station, the postcode district and its name (`DISTRICT`) and the neighbourhood the map position is in (`PLACES`), any word order.
