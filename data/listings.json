@@ -48835,5 +48835,159 @@
   "commute_traffic": {
    "wentworth": 73
   }
+ },
+ {
+  "id": "onthemarket-21025840",
+  "title": "Malthouse Drive, London W4",
+  "area": "W4",
+  "rent": 4900,
+  "beds": 5,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21025840/",
+  "links": [
+   "https://www.onthemarket.com/details/21025840/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T09:59Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    4900,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21025840/1669286238/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21025840/1669286238/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1850,
+  "loc": [
+   51.484541,
+   -0.251316
+  ],
+  "station": {
+   "name": "Turnham Green",
+   "kind": "Tube",
+   "walk": 20
+  },
+  "commute": {
+   "lcp": 52,
+   "tritax": 57,
+   "q5": 57,
+   "wentworth": 34
+  },
+  "commute_cycle": {
+   "lcp": 34,
+   "tritax": 34,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    42,
+    "Shepherd's Bush (Central Line)",
+    17,
+    "Tube"
+   ],
+   "tritax": [
+    44,
+    "Hammersmith (District and Piccadilly) Station",
+    11,
+    "Tube and bus"
+   ],
+   "q5": [
+    43,
+    "Stamford Brook",
+    6,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 43
+  }
+ },
+ {
+  "id": "onthemarket-17169208",
+  "title": "Ansell Road, London SW17",
+  "area": "SW17",
+  "rent": 3700,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/17169208/",
+  "links": [
+   "https://www.onthemarket.com/details/17169208/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T09:59Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    3700,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/17169208/1669286263/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/17169208/1669286263/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1151,
+  "loc": [
+   51.433098,
+   -0.165475
+  ],
+  "station": {
+   "name": "Tooting Bec",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 45,
+   "tritax": 43,
+   "q5": 39,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 49,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    47,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ],
+   "tritax": [
+    45,
+    "Balham Station",
+    10,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Balham Station",
+    10,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 68
+  }
  }
 ]
