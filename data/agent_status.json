@@ -1,10 +1,5 @@
 {
- "_failed": {
-  "savills": [
-   "2026-12-24",
-   "2026-12-24T09:03+00:00"
-  ]
- },
+ "_failed": {},
  "_read": {
   "dexters": "2026-12-24",
   "douglasandgordon": "2026-12-24",
@@ -72,6 +67,11 @@
   "taken",
   "Let",
   "2026-12-19"
+ ],
+ "dexters:250694": [
+  "live",
+  "To Let",
+  "2026-12-24"
  ],
  "dexters:251150": [
   "taken",
@@ -272,6 +272,11 @@
   "live",
   "To Let",
   "2026-12-23"
+ ],
+ "dexters:290048": [
+  "live",
+  "To Let",
+  "2026-12-24"
  ],
  "douglasandgordon:32905": [
   "taken",
