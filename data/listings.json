@@ -43823,6 +43823,7 @@
   },
   "not_same": [
    "onthemarket-20605689",
+   "onthemarket-21026046",
    "zoopla-74745564"
   ],
   "commute": {
@@ -48848,13 +48849,15 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/21025840/",
   "links": [
-   "https://www.onthemarket.com/details/21025840/"
+   "https://www.onthemarket.com/details/21025840/",
+   "https://www.onthemarket.com/details/21026047/"
   ],
   "source": "alert",
   "added": "2026-12-24",
   "added_at": "2026-12-24T09:59Z",
   "notes": [
-   "From an email on 2026-12-24: New properties in London (drawn area)"
+   "From an email on 2026-12-24: New properties in London (drawn area)",
+   "Same house as onthemarket-21026047: by its photos; merged (24 Dec)."
   ],
   "prices": [
    [
@@ -48988,6 +48991,163 @@
   },
   "commute_traffic": {
    "wentworth": 68
+  }
+ },
+ {
+  "id": "onthemarket-21026049",
+  "title": "Whitehall Park Road, London W4",
+  "area": "W4",
+  "rent": 4500,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21026049/",
+  "links": [
+   "https://www.onthemarket.com/details/21026049/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T10:18Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    4500,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21026049/1669288124/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21026049/1669288124/image-0-480x320.jpg",
+  "furnished": "either",
+  "sqft": 1313,
+  "loc": [
+   51.485902,
+   -0.275151
+  ],
+  "station": {
+   "name": "Gunnersbury",
+   "kind": "Tube",
+   "walk": 10
+  },
+  "commute": {
+   "lcp": 59,
+   "tritax": 56,
+   "q5": 54,
+   "wentworth": 32
+  },
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 39,
+   "q5": 41
+  },
+  "commute_lime": {
+   "lcp": [
+    47,
+    "Hammersmith (H&C and Circle Lines)",
+    16,
+    "Tube and bus"
+   ],
+   "tritax": [
+    49,
+    "Turnham Green",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    47,
+    "Turnham Green",
+    9,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 38
+  }
+ },
+ {
+  "id": "onthemarket-21026046",
+  "title": "Somerset Road, London W4",
+  "area": "W4",
+  "rent": 4250,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21026046/",
+  "links": [
+   "https://www.onthemarket.com/details/21026046/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T10:18Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    4250,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21026046/1669288121/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21026046/1669288121/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "sqft": 1352,
+  "loc": [
+   51.500717,
+   -0.263572
+  ],
+  "station": {
+   "name": "South Acton",
+   "kind": "Overground",
+   "walk": 7
+  },
+  "not_same": [
+   "zoopla-74882073"
+  ],
+  "commute": {
+   "lcp": 53,
+   "tritax": 53,
+   "q5": 51,
+   "wentworth": 34
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 47,
+   "q5": 40
+  },
+  "commute_lime": {
+   "lcp": [
+    39,
+    "Shepherd's Bush (Central Line)",
+    14,
+    "Tube"
+   ],
+   "tritax": [
+    42,
+    "Shepherd's Bush (Central Line)",
+    14,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Turnham Green",
+    5,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 41
   }
  }
 ]

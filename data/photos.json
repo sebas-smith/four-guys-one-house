@@ -379,6 +379,23 @@
 ],
 "read": "2026-12-15"
 },
+"https://www.onthemarket.com/details/18735490/": {
+"hashes": [
+"5fb3abcbcb638d1d",
+"330f4f4b5f534f8f",
+"878dcdcdcdc4ccbc",
+"cbcfcbcbedccd8d8",
+"050c2d25cdcdc705",
+"0f0e9c8c8dc9dd1e",
+"0707262e0e2d2506",
+"9fc6c6c6c69c9c3e",
+"0f0dc94d4d0dc98d",
+"279fe646d26a5667",
+"8fcfcacccdc6c789",
+"4c2bb39393971313"
+],
+"read": "2026-12-24"
+},
 "https://www.onthemarket.com/details/18863172/": {
 "hashes": [
 "c6ccd13337528c4d",
@@ -756,6 +773,20 @@
 ],
 "read": "2026-12-08"
 },
+"https://www.onthemarket.com/details/20840518/": {
+"hashes": [
+"3f0e661d16767b5f",
+"059b864e8e8787a7",
+"198b25b939e48607",
+"efaf84b1a1bc194b",
+"8ecc662c6d6db736",
+"6383111949cc87a5",
+"b1bfefa537463f3e",
+"2f675767671575c1",
+"27919314143170c3"
+],
+"read": "2026-12-24"
+},
 "https://www.onthemarket.com/details/20841546/": {
 "hashes": [
 "08222624a69070e9",
@@ -1063,6 +1094,49 @@
 "f8ddf1299d53535e"
 ],
 "read": "2026-12-23"
+},
+"https://www.onthemarket.com/details/21025840/": {
+"hashes": [
+"ad26c6f561192d4b",
+"d171d2d2d2993193",
+"0c1e8cade0383838",
+"43434c5b9ae7c6ce",
+"651dcd24f898a0f0",
+"4743c131332d65e3",
+"2f2763e4e5252b4c"
+],
+"read": "2026-12-24"
+},
+"https://www.onthemarket.com/details/21026046/": {
+"hashes": [
+"7b5c7c3c1d1cdecf",
+"c3562d3170c99d3c",
+"262c5192820f1d0d",
+"49737b7bebdb26c3",
+"076b3434f2b63637",
+"074f4f4b4947c361",
+"196369691919c1c9",
+"b1c7e76773070307"
+],
+"read": "2026-12-24"
+},
+"https://www.onthemarket.com/details/21026047/": {
+"hashes": [
+"ad26c6f561192d4b",
+"1c1e8cade0383838",
+"2f2763e4e5252b4c",
+"d171d2d2d299b193",
+"6515c934f898a0f0",
+"43434c5b9ae7c6ce",
+"0743c931332d65e3"
+],
+"read": "2026-12-24"
+},
+"https://www.onthemarket.com/details/21026049/": {
+"hashes": [
+"263ed4dcdcddd8cd"
+],
+"read": "2026-12-24"
 },
 "https://www.onthemarket.com/details/8737954/": {
 "hashes": [
@@ -2638,6 +2712,23 @@
 "0604242c24ec6252"
 ],
 "read": "2026-11-16"
+},
+"https://www.rightmove.co.uk/properties/95550195": {
+"hashes": [
+"5fb3abcbcb638d1d",
+"330f4f4b5f53cf8f",
+"868dcdcdcdc4ccbc",
+"cbcfcbcbedccd8d8",
+"050c2d25cdcdc705",
+"0f0e9c8c8dcddd1e",
+"0707262e2e2d6506",
+"8fc6c6c6c69c9c3e",
+"0d0dc94d4d0dc98d",
+"279fe246d26a5667",
+"8fcfcacccdc6c789",
+"4c2bb39393971313"
+],
+"read": "2026-12-24"
 },
 "https://www.rightmove.co.uk/properties/95581752": {
 "hashes": [
