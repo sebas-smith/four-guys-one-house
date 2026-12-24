@@ -49295,5 +49295,81 @@
    "wentworth": 64
   },
   "checked": "2026-12-24"
+ },
+ {
+  "id": "onthemarket-18694346",
+  "title": "Ashvale Road, London SW17",
+  "area": "SW17",
+  "rent": 4200,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/18694346/",
+  "links": [
+   "https://www.onthemarket.com/details/18694346/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T13:02Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    4200,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/18694346/1669316261/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/18694346/1669316261/image-0-480x320.jpg",
+  "sqft": 1515,
+  "loc": [
+   51.427703,
+   -0.16549
+  ],
+  "station": {
+   "name": "Tooting Broadway",
+   "kind": "Tube",
+   "walk": 3
+  },
+  "commute": {
+   "lcp": 43,
+   "tritax": 41,
+   "q5": 37,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 52,
+   "q5": 36
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ],
+   "tritax": [
+    48,
+    "Balham Station",
+    13,
+    "Tube"
+   ],
+   "q5": [
+    44,
+    "Balham Station",
+    13,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 68
+  }
  }
 ]
