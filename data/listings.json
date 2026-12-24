@@ -34457,6 +34457,11 @@
     "2026-12-24",
     4000,
     "rightmove"
+   ],
+   [
+    "2026-12-24",
+    4200,
+    "foxtons"
    ]
   ],
   "loc": [
@@ -49274,7 +49279,8 @@
   "url": "https://www.onthemarket.com/details/21026194/",
   "links": [
    "https://www.onthemarket.com/details/21026194/",
-   "https://www.rightmove.co.uk/properties/96711330"
+   "https://www.rightmove.co.uk/properties/96711330",
+   "https://search.savills.com/property-detail/gbwarebbl260041l"
   ],
   "source": "alert",
   "added": "2026-12-24",
@@ -49292,6 +49298,11 @@
     "2026-12-24",
     4000,
     "rightmove"
+   ],
+   [
+    "2026-12-24",
+    4000,
+    "savills"
    ]
   ],
   "photos_seen": [
