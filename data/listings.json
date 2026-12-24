@@ -49149,5 +49149,82 @@
   "commute_traffic": {
    "wentworth": 41
   }
+ },
+ {
+  "id": "onthemarket-21026194",
+  "title": "Burntwood Lane, London, SW17",
+  "area": "SW17",
+  "rent": 4000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21026194/",
+  "links": [
+   "https://www.onthemarket.com/details/21026194/"
+  ],
+  "source": "alert",
+  "added": "2026-12-24",
+  "added_at": "2026-12-24T10:41Z",
+  "notes": [
+   "From an email on 2026-12-24: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-24",
+    4000,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21026194/1669292393/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21026194/1669292393/image-0-480x320.jpg",
+  "furnished": "unfurnished",
+  "sqft": 1674,
+  "loc": [
+   51.436188,
+   -0.185023
+  ],
+  "station": {
+   "name": "Earlsfield",
+   "kind": "Rail",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 51,
+   "tritax": 49,
+   "q5": 43,
+   "wentworth": 48
+  },
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 48,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    16,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 64
+  }
  }
 ]
