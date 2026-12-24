@@ -1095,6 +1095,19 @@
 ],
 "read": "2026-12-23"
 },
+"https://www.onthemarket.com/details/21023068/": {
+"hashes": [
+"4f04242484941607",
+"185b0797974b5978",
+"1794d1c3c3cd983b",
+"b3838383c3e5b139",
+"278f6b6163d89c73",
+"79694949cb737878",
+"213191a266e6e0ec",
+"9cda1a62aa290c4e"
+],
+"read": "2026-12-24"
+},
 "https://www.onthemarket.com/details/21025840/": {
 "hashes": [
 "ad26c6f561192d4b",
@@ -3487,6 +3500,19 @@
 "f0ddf1299d53535e"
 ],
 "read": "2026-12-23"
+},
+"https://www.rightmove.co.uk/properties/96697338": {
+"hashes": [
+"4f04442484941607",
+"1a5b0797974b5978",
+"1795d1c3c3cd983b",
+"a3838383c3e5b139",
+"07876b6163d89c73",
+"79694b49cb737878",
+"203191a266e6e1ec",
+"9cda1a62aa2b0c4e"
+],
+"read": "2026-12-24"
 },
 "https://www.rightmove.co.uk/properties/96709962": {
 "hashes": [
