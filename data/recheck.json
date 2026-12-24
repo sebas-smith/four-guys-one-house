@@ -1,5 +1,17 @@
 [
  {
+  "id": "rightmove-93960771",
+  "title": "Brathway Road",
+  "rent": 3800,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-24",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/73573147/",
+   "https://www.johndwood.co.uk/properties/22191327/lettings/SOL230069",
+   "https://www.johndwood.co.uk/properties/22331832/lettings/SOL230069"
+  ]
+ },
+ {
   "id": "zoopla-68020927",
   "title": "Hereward Road",
   "rent": 4000,
@@ -30,6 +42,16 @@
   ]
  },
  {
+  "id": "rightmove-92745345",
+  "title": "Rowditch Lane, Battersea, SW11",
+  "rent": 3500,
+  "why": "Let agreed on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-24",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74710340/"
+  ]
+ },
+ {
   "id": "rightmove-95327973",
   "title": "Tooting Bec, London, SW17, SW17 7NE",
   "rent": 4750,
@@ -37,6 +59,17 @@
   "since": null,
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74735584/"
+  ]
+ },
+ {
+  "id": "zoopla-74936122",
+  "title": "Fieldhouse Road, London SW12, SW12 0HJ",
+  "rent": 4400,
+  "why": "Taken down on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-24",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74936122/",
+   "https://www.openrent.co.uk/3137806"
   ]
  }
 ]
