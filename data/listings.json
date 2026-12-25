@@ -13539,7 +13539,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-24",
+  "sweep_live": "2026-12-25",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19444,7 +19444,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-24",
+  "sweep_live": "2026-12-25",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475"
@@ -22591,7 +22591,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23277,7 +23277,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23638,7 +23638,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24421,7 +24421,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24544,7 +24544,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29293,7 +29293,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -36420,7 +36420,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37552,7 +37552,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-24",
+  "sweep_live": "2026-12-25",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40375,7 +40375,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41140,7 +41140,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41940,7 +41940,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -44856,7 +44856,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -46450,7 +46450,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "loc": [
    51.44799,
    -0.140688
@@ -46824,7 +46824,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47368,7 +47368,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48746,7 +48746,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2026-12-24"
+  "checked": "2026-12-25"
  },
  {
   "id": "onthemarket-21023068",
@@ -49544,7 +49544,7 @@
   "source": "sweep",
   "added": "2026-12-24",
   "added_at": "2026-12-24T18:06Z",
-  "checked": "2026-12-24",
+  "checked": "2026-12-25",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -49598,6 +49598,545 @@
   },
   "commute_traffic": {
    "wentworth": 47
+  }
+ },
+ {
+  "id": "marsh-parsons-csv150268",
+  "title": "Taybridge Road, Clapham Common Northside, SW11",
+  "area": "Battersea",
+  "rent": 4801,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSV150268/taybridge-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSV150268/taybridge-road/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Advert taken down on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4801,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/e8d79c85320ef6d57cc67d153ef1747b",
+  "loc": [
+   51.4654471,
+   -0.1527938
+  ],
+  "station": {
+   "name": "Wandsworth Road",
+   "kind": "Overground",
+   "walk": 18
+  },
+  "commute": {
+   "lcp": 39,
+   "tritax": 41,
+   "q5": 24,
+   "wentworth": 51
+  },
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 31,
+   "q5": 17
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 67
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSV150268/taybridge-road/"
+  ],
+  "off_market": {
+   "why": "Advert taken down on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-asl250013",
+  "title": "Sundew Avenue, Acton, W12 0RT",
+  "area": "East Acton",
+  "rent": 4000,
+  "beds": 5,
+  "baths": 4,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.onthemarket.com/details/18942686/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/ASL250013/sundew-avenue/",
+   "https://www.onthemarket.com/details/18942686/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Advert taken down on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4000,
+    "onthemarket"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/d5f972174b8eed3041f8bbce423dd223",
+  "sqft": 1748,
+  "loc": [
+   51.510823,
+   -0.243312
+  ],
+  "station": {
+   "name": "East Acton",
+   "kind": "Tube",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 42,
+   "tritax": 46,
+   "q5": 58,
+   "wentworth": 41
+  },
+  "commute_cycle": {
+   "lcp": 36,
+   "tritax": 40,
+   "q5": 47
+  },
+  "commute_lime": {
+   "lcp": [
+    35,
+    "East Acton Station",
+    5,
+    "Tube"
+   ],
+   "tritax": [
+    38,
+    "East Acton Station",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    45,
+    "Ravenscourt Park Station",
+    10,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 50
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/ASL250013/sundew-avenue/",
+   "https://www.onthemarket.com/details/18942686/"
+  ],
+  "off_market": {
+   "why": "Advert taken down on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-fll150071",
+  "title": "Dawes Road, Bishops Park, SW6",
+  "area": "Fulham",
+  "rent": 4749,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL150071/dawes-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL150071/dawes-road/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Let agreed on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4749,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/4b102dbe288b4c80b0d77e9d5fe720c8",
+  "loc": [
+   51.4802057,
+   -0.2030493
+  ],
+  "station": {
+   "name": "Parsons Green",
+   "kind": "Tube",
+   "walk": 9
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 40,
+   "q5": 40,
+   "wentworth": 40
+  },
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 24,
+   "q5": 23
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    35,
+    "Earl's Court Station",
+    8,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 46
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/FLL150071/dawes-road/"
+  ],
+  "off_market": {
+   "why": "Let agreed on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-csz201980",
+  "title": "Penrose Mews, Bishops Park, SW6",
+  "area": "Fulham",
+  "rent": 4498,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSZ201980/penrose-mews/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSZ201980/penrose-mews/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Let agreed on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4498,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/223e8e78a4462bd1ff57b41cfbd770d3",
+  "loc": [
+   51.4823763,
+   -0.214305
+  ],
+  "station": {
+   "name": "Barons Court",
+   "kind": "Tube",
+   "walk": 14
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 42,
+   "q5": 40,
+   "wentworth": 38
+  },
+  "commute_cycle": {
+   "lcp": 26,
+   "tritax": 25,
+   "q5": 27
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    35,
+    "Earl's Court Station",
+    8,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 45
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSZ201980/penrose-mews/"
+  ],
+  "off_market": {
+   "why": "Let agreed on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-vbr2218960",
+  "title": "Clifton Avenue, W12 9DR",
+  "area": "Shepherd's Bush",
+  "rent": 4450,
+  "beds": 5,
+  "baths": 3,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.onthemarket.com/details/18319740/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2218960/clifton-avenue/",
+   "https://www.onthemarket.com/details/18319740/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Advert taken down on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4450,
+    "onthemarket"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/9dbd78e481ffd9192e648dce2d9c7e37",
+  "furnished": "unfurnished",
+  "sqft": 1837,
+  "loc": [
+   51.505872,
+   -0.243714
+  ],
+  "station": {
+   "name": "Shepherd's Bush Market",
+   "kind": "Tube",
+   "walk": 20
+  },
+  "commute": {
+   "lcp": 38,
+   "tritax": 41,
+   "q5": 51,
+   "wentworth": 39
+  },
+  "commute_cycle": {
+   "lcp": 28,
+   "tritax": 31,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Shepherd's Bush (Central Line)",
+    8,
+    "Tube"
+   ],
+   "tritax": [
+    36,
+    "Shepherd's Bush (Central Line)",
+    8,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Ravenscourt Park Station",
+    7,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 47
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/VBR2218960/clifton-avenue/",
+   "https://www.onthemarket.com/details/18319740/"
+  ],
+  "off_market": {
+   "why": "Advert taken down on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-csg211960",
+  "title": "Percy Road, W12",
+  "area": "Shepherd's Bush",
+  "rent": 4996,
+  "beds": 5,
+  "baths": 4,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSG211960/percy-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSG211960/percy-road/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Advert taken down on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4996,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/033bbc4825e43a3b62978b8b5946b8d6",
+  "loc": [
+   51.504333,
+   -0.2389019
+  ],
+  "station": {
+   "name": "Shepherd's Bush Market",
+   "kind": "Tube",
+   "walk": 15
+  },
+  "commute": {
+   "lcp": 38,
+   "tritax": 42,
+   "q5": 52,
+   "wentworth": 38
+  },
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 30,
+   "q5": 33
+  },
+  "commute_lime": {
+   "lcp": [
+    32,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "tritax": [
+    35,
+    "Shepherd's Bush (Central Line)",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    41,
+    "Ravenscourt Park Station",
+    6,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 47
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/CSG211960/percy-road/"
+  ],
+  "off_market": {
+   "why": "Advert taken down on Marsh & Parsons",
+   "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "marsh-parsons-bkl090357",
+  "title": "Uxbridge Road, W12",
+  "area": "Shepherd's Bush",
+  "rent": 4052,
+  "beds": 4,
+  "baths": 2,
+  "available": "",
+  "sharers": "unknown",
+  "status": "gone",
+  "url": "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BKL090357/uxbridge-road/",
+  "links": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BKL090357/uxbridge-road/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-25",
+  "added_at": "2026-12-25T18:07Z",
+  "checked": "2026-12-25",
+  "notes": [
+   "Found by ChatGPT sweep (unverified).",
+   "Advert taken down on Marsh & Parsons (25 Dec)."
+  ],
+  "prices": [
+   [
+    "2026-12-25",
+    4052,
+    "marshandparsons"
+   ]
+  ],
+  "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/392b9ebb6470d8d1277f2936a3d025eb",
+  "loc": [
+   51.5060297,
+   -0.2180489
+  ],
+  "station": {
+   "name": "Shepherd's Bush",
+   "kind": "Overground",
+   "walk": 1
+  },
+  "commute": {
+   "lcp": 27,
+   "tritax": 30,
+   "q5": 41,
+   "wentworth": 46
+  },
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 26,
+   "q5": 29
+  },
+  "commute_lime": {
+   "lcp": [
+    28,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "tritax": [
+    31,
+    "Shepherd's Bush (Central Line)",
+    3,
+    "Tube"
+   ],
+   "q5": [
+    39,
+    "High Street Kensington Station",
+    12,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 53
+  },
+  "down": [
+   "https://www.marshandparsons.co.uk/properties-to-rent/london/property/BKL090357/uxbridge-road/"
+  ],
+  "off_market": {
+   "why": "Advert taken down on Marsh & Parsons",
+   "checked": "2026-12-25"
   }
  }
 ]
