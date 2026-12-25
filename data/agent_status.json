@@ -1,12 +1,12 @@
 {
  "_failed": {},
  "_read": {
-  "dexters": "2026-12-24",
-  "douglasandgordon": "2026-12-24",
-  "jamesanderson": "2026-12-24",
-  "kfh": "2026-12-24",
-  "savills": "2026-12-24",
-  "winkworth": "2026-12-24"
+  "dexters": "2026-12-25",
+  "douglasandgordon": "2026-12-25",
+  "jamesanderson": "2026-12-25",
+  "kfh": "2026-12-25",
+  "savills": "2026-12-25",
+  "winkworth": "2026-12-25"
  },
  "chestertons:22196186": [
   "taken",
@@ -392,6 +392,11 @@
   "taken",
   "Under offer",
   "2026-12-19"
+ ],
+ "savills:gbwarebbl260041l": [
+  "live",
+  "New",
+  "2026-12-25"
  ],
  "winkworth:chi220036": [
   "taken",
