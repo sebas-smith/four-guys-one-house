@@ -13539,7 +13539,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-25",
+  "sweep_live": "2026-12-26",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19444,7 +19444,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-25",
+  "sweep_live": "2026-12-26",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475",
@@ -22593,7 +22593,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23279,7 +23279,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23640,7 +23640,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24423,7 +24423,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24546,7 +24546,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29295,7 +29295,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -36422,7 +36422,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37554,7 +37554,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-25",
+  "sweep_live": "2026-12-26",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40377,7 +40377,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41142,7 +41142,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41944,7 +41944,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -44860,7 +44860,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -46454,7 +46454,7 @@
    ]
   ],
   "furnished": "furnished",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "loc": [
    51.44799,
    -0.140688
@@ -46828,7 +46828,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47372,7 +47372,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48752,7 +48752,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2026-12-25"
+  "checked": "2026-12-26"
  },
  {
   "id": "onthemarket-21023068",
@@ -49550,7 +49550,7 @@
   "source": "sweep",
   "added": "2026-12-24",
   "added_at": "2026-12-24T18:06Z",
-  "checked": "2026-12-25",
+  "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -50227,14 +50227,15 @@
   "area": "Battersea",
   "rent": 3750,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "2027-02-12",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/21037315/",
   "links": [
    "https://www.onthemarket.com/details/21037315/",
-   "https://www.rightmove.co.uk/properties/96776496"
+   "https://www.rightmove.co.uk/properties/96776496",
+   "https://www.zoopla.co.uk/to-rent/details/75059409/"
   ],
   "source": "alert",
   "added": "2026-12-26",
@@ -50297,13 +50298,15 @@
   "area": "Earlsfield",
   "rent": 3600,
   "beds": 4,
-  "baths": null,
+  "baths": 2,
   "available": "2027-01-16",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "new",
   "url": "https://www.onthemarket.com/details/21040498/",
   "links": [
-   "https://www.onthemarket.com/details/21040498/"
+   "https://www.onthemarket.com/details/21040498/",
+   "https://www.rightmove.co.uk/properties/96792258",
+   "https://www.zoopla.co.uk/to-rent/details/75062993/"
   ],
   "source": "alert",
   "added": "2026-12-26",
@@ -50316,6 +50319,11 @@
     "2026-12-26",
     3600,
     "onthemarket"
+   ],
+   [
+    "2026-12-26",
+    3600,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -50366,6 +50374,75 @@
   },
   "commute_traffic": {
    "wentworth": 65
+  },
+  "checked": "2026-12-26"
+ },
+ {
+  "id": "zoopla-75058962",
+  "title": "Victoria Rise, Clapham Common, SW4 0PE",
+  "area": "Clapham",
+  "rent": 4200,
+  "beds": 4,
+  "baths": 2,
+  "available": "2027-02-13",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/75058962/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/75058962/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-26",
+  "added_at": "2026-12-26T18:01Z",
+  "checked": "2026-12-26",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-26",
+    4200,
+    "zoopla"
+   ]
+  ],
+  "loc": [
+   51.4623975,
+   -0.1477747
+  ],
+  "station": {
+   "name": "Clapham Common",
+   "kind": "Tube",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 39,
+   "q5": 27,
+   "wentworth": 52
+  },
+  "commute_cycle": {
+   "lcp": 26,
+   "tritax": 32,
+   "q5": 21
+  },
+  "commute_lime": {
+   "lcp": [
+    38,
+    "Clapham Common",
+    4,
+    "Tube and bus"
+   ],
+   "tritax": [
+    35,
+    "Clapham Common",
+    4,
+    "Tube"
+   ],
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 69
   }
  }
 ]
