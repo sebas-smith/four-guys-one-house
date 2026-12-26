@@ -19447,7 +19447,8 @@
   "sweep_live": "2026-12-25",
   "not_same": [
    "onthemarket-20793864",
-   "onthemarket-20998475"
+   "onthemarket-20998475",
+   "onthemarket-21036885"
   ],
   "commute_cycle": {
    "tritax": 34,
@@ -41344,6 +41345,7 @@
   ],
   "furnished": "furnished",
   "not_same": [
+   "onthemarket-21036885",
    "rightmove-94297608"
   ],
   "commute_cycle": {
@@ -48232,6 +48234,7 @@
    "walk": 17
   },
   "not_same": [
+   "onthemarket-21036885",
    "rightmove-94297608"
   ],
   "commute": {
@@ -50137,6 +50140,73 @@
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
    "checked": "2026-12-25"
+  }
+ },
+ {
+  "id": "onthemarket-21036885",
+  "title": "near London - Drawn area (£3,000 - £5,000 pcm)",
+  "area": "",
+  "rent": 4200,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-13",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21036885/",
+  "links": [
+   "https://www.onthemarket.com/details/21036885/"
+  ],
+  "source": "alert",
+  "added": "2026-12-26",
+  "added_at": "2026-12-26T08:51Z",
+  "notes": [
+   "From an email on 2026-12-26: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-26",
+    4200,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21036885/1669551009/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21036885/1669551009/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 807,
+  "loc": [
+   51.464336,
+   -0.148672
+  ],
+  "station": {
+   "name": "Clapham Common",
+   "kind": "Tube",
+   "walk": 13
+  },
+  "not_same": [
+   "onthemarket-20793864",
+   "onthemarket-20998475",
+   "rightmove-94297608"
+  ],
+  "commute": {
+   "lcp": 38,
+   "tritax": 41,
+   "q5": 26,
+   "wentworth": 52
+  },
+  "commute_cycle": {
+   "lcp": 25,
+   "tritax": 32,
+   "q5": 17
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 68
   }
  }
 ]
