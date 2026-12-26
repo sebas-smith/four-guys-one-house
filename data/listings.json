@@ -35136,7 +35136,7 @@
   "id": "onthemarket-18863172",
   "title": "Colebrook Close, Putney, SW15 3HZ",
   "area": "Putney",
-  "rent": 3500,
+  "rent": 3400,
   "beds": 4,
   "baths": 1,
   "available": "2027-01-30",
@@ -35178,7 +35178,8 @@
    "Same house as zoopla-74773767 by its photos; merged (02 Dec).",
    "Same house as onthemarket-20760282: same street, beds and rent (another agent's or a relisted advert); merged (05 Dec).",
    "Price cut: £3,600 to £3,500 on the live adverts (22 Dec).",
-   "Price cut on Onthemarket: £3,600 to £3,500 (2026-12-22)."
+   "Price cut on Onthemarket: £3,600 to £3,500 (2026-12-22).",
+   "Price cut on Onthemarket: £3,500 to £3,400 (2026-12-26)."
   ],
   "prices": [
    [
@@ -35245,6 +35246,11 @@
     "2026-12-22",
     3500,
     "onthemarket"
+   ],
+   [
+    "2026-12-26",
+    3400,
+    "onthemarket"
    ]
   ],
   "loc": [
@@ -35292,7 +35298,8 @@
    "https://media.onthemarket.com/properties/20891070/1663258657/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/a437b444f/96267207/a437b444f1356207106655c671338aba_max_296x197.jpeg",
    "https://media.onthemarket.com/properties/20742584/1658133677/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c9c0aa078/95391579/c9c0aa07896ac58ae23db714ef9bf40a_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c9c0aa078/95391579/c9c0aa07896ac58ae23db714ef9bf40a_max_296x197.jpeg",
+   "https://media.onthemarket.com/properties/20760282/1669592271/image-0-480x320.jpg"
   ],
   "sqft": 1145
  },
