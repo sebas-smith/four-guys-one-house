@@ -50290,5 +50290,82 @@
    "wentworth": 60
   },
   "checked": "2026-12-26"
+ },
+ {
+  "id": "onthemarket-21040498",
+  "title": "Fieldview, Earlsfield, London, SW18",
+  "area": "Earlsfield",
+  "rent": 3600,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-16",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21040498/",
+  "links": [
+   "https://www.onthemarket.com/details/21040498/"
+  ],
+  "source": "alert",
+  "added": "2026-12-26",
+  "added_at": "2026-12-26T17:36Z",
+  "notes": [
+   "From an email on 2026-12-26: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-26",
+    3600,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21040498/1669582260/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21040498/1669582260/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1255,
+  "loc": [
+   51.442928,
+   -0.177756
+  ],
+  "station": {
+   "name": "Earlsfield",
+   "kind": "Rail",
+   "walk": 11
+  },
+  "commute": {
+   "lcp": 55,
+   "tritax": 53,
+   "q5": 52,
+   "wentworth": 50
+  },
+  "commute_cycle": {
+   "lcp": 39,
+   "tritax": 47,
+   "q5": 31
+  },
+  "commute_lime": {
+   "lcp": [
+    46,
+    "Balham Station",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": [
+    44,
+    "Balham Station",
+    9,
+    "Tube"
+   ],
+   "q5": [
+    39,
+    "Clapham Junction Station",
+    13,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 65
+  }
  }
 ]
