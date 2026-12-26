@@ -50208,5 +50208,67 @@
   "commute_traffic": {
    "wentworth": 68
   }
+ },
+ {
+  "id": "onthemarket-21037315",
+  "title": "Bowstead Court, Parkham Street, Battersea SW11",
+  "area": "Battersea",
+  "rent": 3750,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-12",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21037315/",
+  "links": [
+   "https://www.onthemarket.com/details/21037315/"
+  ],
+  "source": "alert",
+  "added": "2026-12-26",
+  "added_at": "2026-12-26T09:24Z",
+  "notes": [
+   "From an email on 2026-12-26: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-26",
+    3750,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21037315/1669552599/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21037315/1669552599/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 876,
+  "loc": [
+   51.47504,
+   -0.172962
+  ],
+  "station": {
+   "name": "Imperial Wharf",
+   "kind": "Rail",
+   "walk": 11
+  },
+  "commute": {
+   "lcp": 37,
+   "tritax": 40,
+   "q5": 36,
+   "wentworth": 46
+  },
+  "commute_cycle": {
+   "lcp": 24,
+   "tritax": 22,
+   "q5": 17
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 60
+  }
  }
 ]
