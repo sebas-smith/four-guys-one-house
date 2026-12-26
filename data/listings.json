@@ -50306,7 +50306,8 @@
   "links": [
    "https://www.onthemarket.com/details/21040498/",
    "https://www.rightmove.co.uk/properties/96792258",
-   "https://www.zoopla.co.uk/to-rent/details/75062993/"
+   "https://www.zoopla.co.uk/to-rent/details/75062993/",
+   "https://www.kfh.co.uk/property-to-rent/4-bedroom-apartment-to-rent-in-fieldview-earlsfield-london-sw18-103927/"
   ],
   "source": "alert",
   "added": "2026-12-26",
@@ -50324,6 +50325,11 @@
     "2026-12-26",
     3600,
     "rightmove"
+   ],
+   [
+    "2026-12-26",
+    3600,
+    "kfh"
    ]
   ],
   "photos_seen": [
