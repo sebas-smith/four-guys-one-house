@@ -1196,7 +1196,7 @@
    "Advert taken down on dexters (31 Oct).",
    "Advert taken down on Dexters (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Park",
    "kind": "Tube",
@@ -1211,7 +1211,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-the-crescent-london-sw19/280611",
@@ -1355,7 +1355,7 @@
    "Advert says not suitable for sharers.",
    "Let agreed on Foxtons (23 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham Junction",
    "kind": "Rail",
@@ -1384,7 +1384,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -1410,7 +1410,7 @@
    "Let agreed on Foxtons (27 Oct).",
    "Advert taken down on Foxtons (9 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -1425,7 +1425,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4275949,
@@ -1468,7 +1468,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on Foxtons (17 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -1545,7 +1545,7 @@
   "ruled_out": "south of Earlsfield",
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -1644,7 +1644,7 @@
    "Let agreed on Foxtons (7 Nov).",
    "Advert taken down on Foxtons (17 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -1681,7 +1681,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -1709,7 +1709,7 @@
    "Let agreed on Foxtons (30 Oct).",
    "Advert taken down on Foxtons (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -1724,7 +1724,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4619262,
@@ -1763,7 +1763,7 @@
    "Let agreed on Foxtons (31 Oct).",
    "Advert taken down on Foxtons (5 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -1778,7 +1778,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4505216,
@@ -1811,7 +1811,7 @@
    "Imported from the old ChatGPT tracker (status: unavailable).",
    "Advert taken down on Foxtons (22 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Balham",
    "kind": "Tube",
@@ -1826,7 +1826,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4446855,
@@ -1907,7 +1907,7 @@
    "Prices differ across sites: £5,000 vs £4,000. Showing the lower; see price history.",
    "Advert taken down on Foxtons (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -1937,7 +1937,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4079236,
@@ -2012,7 +2012,7 @@
    "Let agreed on OnTheMarket (18 Oct).",
    "Advert taken down on Foxtons (26 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Haydons Road",
    "kind": "Rail",
@@ -2027,7 +2027,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4231965,
@@ -2072,7 +2072,7 @@
    "ChatGPT sweep says removed (2026-11-27).",
    "Advert taken down on Foxtons (27 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -2140,7 +2140,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -2169,7 +2169,7 @@
    "Let agreed on Foxtons (6 Nov).",
    "Advert taken down on Foxtons (16 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -2212,7 +2212,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -2284,7 +2284,7 @@
    "Let agreed on Foxtons (11 Nov).",
    "Advert taken down on Foxtons (29 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -2299,7 +2299,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.3945498,
@@ -2335,7 +2335,7 @@
    "Price changed from £3,300 to £2,950 (2026-10-18).",
    "Advert taken down on Foxtons (3 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -2360,7 +2360,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.foxtons.co.uk/properties-to-rent/kt3/chpk2840342",
@@ -2425,7 +2425,7 @@
    "Out of area: Isleworth, Osterley and New Malden dropped from the search on 2026-10-18.",
    "Advert taken down on Foxtons (18 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -2440,7 +2440,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4010582,
@@ -2477,7 +2477,7 @@
    "ChatGPT sweep says removed (2026-11-11).",
    "Advert taken down on Foxtons (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -2492,7 +2492,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4071288,
@@ -2537,7 +2537,7 @@
    "Let agreed on Foxtons (1 Dec).",
    "Advert taken down on Foxtons (7 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "prices": [
    [
     "2026-09-25",
@@ -2547,7 +2547,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "station": {
    "name": "Streatham Hill",
@@ -2629,7 +2629,7 @@
    "Let agreed on Foxtons (31 Oct).",
    "Advert taken down on Foxtons (29 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Merton",
    "kind": "Rail",
@@ -2649,7 +2649,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4020218,
@@ -2687,7 +2687,7 @@
    "Let agreed on Foxtons (27 Oct).",
    "Advert taken down on Foxtons (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham Junction",
    "kind": "Rail",
@@ -2702,7 +2702,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4612352,
@@ -2734,7 +2734,7 @@
    "Let agreed on Foxtons (27 Oct).",
    "Advert taken down on Foxtons (18 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting",
    "kind": "Rail",
@@ -2749,7 +2749,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4183874,
@@ -2798,7 +2798,7 @@
    "Price cut: £3,550 to £3,500 on the live adverts (5 Dec).",
    "Same flat as rightmove-93989001 (Dexters, listed as Upper Richmond Road): same building, kitchen, balcony and floorplan layout in the photos, checked by eye; merged (23 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -2959,7 +2959,7 @@
    "Let agreed on Rightmove (16 Nov).",
    "Advert taken down on Rightmove (26 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -2982,7 +2982,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -3012,7 +3012,7 @@
    "Let agreed on Rightmove (12 Nov).",
    "Advert taken down on Rightmove (27 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Malden Manor",
    "kind": "Rail",
@@ -3034,7 +3034,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -4126,7 +4126,7 @@
    "Let agreed on marshandparsons (26 Oct).",
    "Let agreed on Marsh & Parsons (20 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -4156,7 +4156,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4263271,
@@ -4485,7 +4485,7 @@
    "Let agreed on marshandparsons (26 Oct).",
    "Let agreed on Marsh & Parsons (20 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -4505,7 +4505,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4274087,
@@ -4750,7 +4750,7 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-09-25.",
    "Advert taken down on Rightmove (10 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -4787,7 +4787,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -4861,7 +4861,7 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-09-25.",
    "Advert taken down on Rightmove (2 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -4887,7 +4887,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/92631645",
@@ -4922,7 +4922,7 @@
    "ChatGPT sweep says let agreed (2026-11-11).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Balham",
    "kind": "Tube",
@@ -4942,7 +4942,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4402238,
@@ -4979,7 +4979,7 @@
    "ChatGPT sweep says removed (2026-10-25).",
    "Advert taken down on OnTheMarket (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -4994,7 +4994,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4477788,
@@ -5031,7 +5031,7 @@
    "Taken down on Rightmove; Jacksons advert not checked yet (18 Dec).",
    "Advert taken down on Rightmove (23 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -5095,7 +5095,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -5122,7 +5122,7 @@
    "Advert taken down on kfh (31 Oct).",
    "Advert taken down on KFH (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -5137,7 +5137,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4240455,
@@ -5170,7 +5170,7 @@
    "Advert taken down on kfh (24 Oct).",
    "Advert taken down on KFH (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -5190,7 +5190,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4063782,
@@ -5222,7 +5222,7 @@
    "Advert taken down on kfh (25 Oct).",
    "Advert taken down on KFH (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Town",
    "kind": "Rail",
@@ -5237,7 +5237,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4597694,
@@ -5484,7 +5484,7 @@
   "id": "openrent-2923219",
   "title": "St. Ann's Park Road",
   "area": "Wandsworth",
-  "rent": 4650,
+  "rent": 4600,
   "beds": 4,
   "baths": 2,
   "available": "Now",
@@ -5549,9 +5549,10 @@
    "Price cut: £4,500 to £4,495 on the live adverts (19 Dec).",
    "Price rise on Onthemarket: £4,495 to £4,500 (2026-12-21).",
    "Price rise on Rightmove: £4,495 to £4,500 (2026-12-21).",
-   "Price rise: £4,495 to £4,650 on the live adverts (22 Dec)."
+   "Price rise: £4,495 to £4,650 on the live adverts (22 Dec).",
+   "Price cut: £4,650 to £4,600 on the live adverts (27 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Town",
    "kind": "Rail",
@@ -5857,6 +5858,16 @@
     "2026-12-22",
     4650,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    4600,
+    "rightmove"
+   ],
+   [
+    "2026-12-27",
+    4600,
+    "onthemarket"
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c1884ddc6/94093686/c1884ddc65530d8c9d8eb7ef7dcb0e44_max_476x317.jpeg",
@@ -6067,7 +6078,7 @@
    "Let agreed on OpenRent (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -6087,7 +6098,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4079236,
@@ -6168,7 +6179,7 @@
    "Let agreed on OpenRent (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon",
    "kind": "Tube",
@@ -6183,7 +6194,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4209682,
@@ -6223,7 +6234,7 @@
    "Ruled out: now a single room at £650 in Mitcham (CR4) (31 Oct).",
    "Advert taken down on Rightmove (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting",
    "kind": "Rail",
@@ -6253,7 +6264,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -6298,7 +6309,7 @@
    "Price changed from £3,395 to £3,400 (2026-11-12).",
    "Price cut: £3,400 to £3,395 on the live adverts (13 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -6430,7 +6441,7 @@
    "Let agreed on OpenRent (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -6445,7 +6456,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.432369,
@@ -6487,7 +6498,7 @@
    "From an email on 2026-11-19: fourguys, we've found you 4 properties in SW London house v4",
    "Same house as rightmove-95651175 by its photos; merged (20 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -6587,7 +6598,7 @@
    "Taken down on Rightmove; OpenRent advert not checked yet (17 Nov).",
    "Advert taken down on Rightmove (22 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Balham",
    "kind": "Tube",
@@ -6657,7 +6668,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -6762,7 +6773,7 @@
    "Price rise: £3,550 to £3,600 on the live adverts (25 Nov).",
    "Price rise: £3,600 to £3,800 on the live adverts (26 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting",
    "kind": "Rail",
@@ -7091,7 +7102,7 @@
    "Price cut: £4,250 to £4,000 on the live adverts (30 Nov).",
    "Under offer on Savills (19 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -7199,7 +7210,7 @@
   },
   "off_market": {
    "why": "Under offer on Savills",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -7313,7 +7324,7 @@
    "Taken down on Rightmove; OpenRent advert not checked yet (13 Nov).",
    "Advert taken down on Rightmove (18 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -7350,7 +7361,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -7379,7 +7390,7 @@
    "Price cut: £3,000 to £2,950 on the live adverts (26 Nov).",
    "Advert taken down on Rightmove (21 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Streatham Common",
    "kind": "Rail",
@@ -7420,7 +7431,7 @@
   "furnished": "furnished",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -7447,7 +7458,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on Rightmove (14 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Chase",
    "kind": "Rail",
@@ -7487,7 +7498,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -7588,7 +7599,7 @@
    "Same house as rightmove-95305434 by its photos; merged (10 Nov).",
    "Price cut on Rightmove: £4,298 to £3,900 (2026-12-16)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Town",
    "kind": "Rail",
@@ -7793,7 +7804,7 @@
    "Advert taken down on Zoopla (1 Dec).",
    "Advert taken down on OnTheMarket (2 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -7832,7 +7843,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -7905,7 +7916,7 @@
    "Advert taken down on Zoopla (1 Dec).",
    "Advert taken down on OnTheMarket (2 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -7939,7 +7950,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -8014,7 +8025,7 @@
    "Marsh & Parsons advert: licensed for family occupation only (31 Oct).",
    "Merged in rightmove-94939650: the same house (3 Nov audit)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Road",
    "kind": "Overground",
@@ -8163,7 +8174,7 @@
    "Let agreed on OpenRent (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham North",
    "kind": "Tube",
@@ -8183,7 +8194,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4603703,
@@ -8218,7 +8229,7 @@
    "ChatGPT sweep says let agreed (2026-12-05).",
    "Advert taken down on OnTheMarket (5 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -8257,7 +8268,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -8337,7 +8348,7 @@
    "Price cut on Onthemarket: £3,800 to £3,750 (2026-11-24).",
    "Price cut on Zoopla: £3,900 to £3,750 (2026-12-03)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -8530,7 +8541,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -8545,7 +8556,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4453532,
@@ -8761,7 +8772,7 @@
    "Let agreed on OnTheMarket (7 Nov).",
    "Advert taken down on Rightmove (25 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Motspur Park",
    "kind": "Rail",
@@ -8776,7 +8787,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.3991628,
@@ -8808,7 +8819,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -8823,7 +8834,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4538028,
@@ -8954,10 +8965,10 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4512436,
@@ -9013,9 +9024,9 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.4767537,
    -0.3155649
@@ -9082,7 +9093,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -9097,7 +9108,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4527444,
@@ -9311,7 +9322,7 @@
    "Let agreed on OnTheMarket (2 Nov).",
    "Advert taken down on Rightmove (19 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Haydons Road",
    "kind": "Rail",
@@ -9326,7 +9337,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4222296,
@@ -9718,7 +9729,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -9733,7 +9744,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4168548,
@@ -9773,7 +9784,7 @@
    "Let agreed on marshandparsons (5 Nov).",
    "Let agreed on Marsh & Parsons (20 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Park",
    "kind": "Tube",
@@ -9798,7 +9809,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4377855,
@@ -9870,7 +9881,7 @@
    "Let agreed on OnTheMarket (31 Oct).",
    "Advert taken down on Rightmove (19 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -9885,7 +9896,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4666915,
@@ -9991,7 +10002,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on Rightmove (17 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Chase",
    "kind": "Rail",
@@ -10024,7 +10035,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -10078,7 +10089,7 @@
    "Advert shows removed; outside current rent band; bedroom count below current scope (2026-10-18).",
    "Advert taken down on Rightmove (18 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -10093,7 +10104,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.444806,
@@ -10132,7 +10143,7 @@
    "Let agreed on OnTheMarket (5 Dec).",
    "Advert taken down on Rightmove (23 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -10147,7 +10158,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4532467,
@@ -10257,7 +10268,7 @@
    "Let agreed on Rightmove (11 Nov).",
    "Advert taken down on Rightmove (23 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -10286,7 +10297,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -10349,7 +10360,7 @@
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -10432,7 +10443,7 @@
    "Advert live on OnTheMarket (28 Nov).",
    "Price cut on Rightmove: £4,700 to £4,500 (2026-12-03)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham South",
    "kind": "Tube",
@@ -10573,7 +10584,7 @@
    "Let agreed on Rightmove (19 Oct).",
    "Advert taken down on Rightmove (17 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham Junction",
    "kind": "Rail",
@@ -10588,7 +10599,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4598209,
@@ -10668,7 +10679,7 @@
    "Let agreed on Rightmove (3 Dec).",
    "Under offer on Savills (20 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -10717,7 +10728,7 @@
   ],
   "off_market": {
    "why": "Under offer on Savills",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "unfurnished"
  },
@@ -10791,7 +10802,7 @@
    "Let agreed on Rightmove (17 Nov).",
    "Advert taken down on Rightmove (24 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -10846,7 +10857,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -10921,9 +10932,9 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.4648686,
    -0.3013493
@@ -10996,7 +11007,7 @@
    "Let agreed on OnTheMarket (18 Oct).",
    "Advert taken down on Rightmove (27 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -11011,7 +11022,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.3983619,
@@ -11083,7 +11094,7 @@
    "Let agreed on OnTheMarket (10 Nov).",
    "Advert taken down on Rightmove (29 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Wimbledon",
    "kind": "Tube",
@@ -11098,7 +11109,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4139686,
@@ -11170,7 +11181,7 @@
    "Let agreed on Rightmove (25 Oct).",
    "Advert taken down on Rightmove (27 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Colliers Wood",
    "kind": "Tube",
@@ -11185,7 +11196,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.421526,
@@ -11220,7 +11231,7 @@
    "Let agreed on Rightmove (25 Oct).",
    "Advert taken down on Rightmove (30 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Town",
    "kind": "Rail",
@@ -11240,7 +11251,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4526717,
@@ -11271,7 +11282,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "prices": [
    [
     "2026-09-25",
@@ -11281,7 +11292,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93482223"
@@ -11318,7 +11329,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on Rightmove (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -11359,7 +11370,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "ruled_out": "south of Earlsfield"
  },
@@ -11388,7 +11399,7 @@
    "Let agreed on Foxtons (6 Nov).",
    "Advert taken down on Foxtons (16 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -11426,7 +11437,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -11461,7 +11472,7 @@
    "Let agreed on Rightmove (14 Nov).",
    "Advert taken down on Rightmove (16 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -11513,7 +11524,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -11539,7 +11550,7 @@
    "Let agreed on Rightmove (30 Oct).",
    "Advert taken down on Rightmove (26 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Merton",
    "kind": "Rail",
@@ -11559,7 +11570,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.3997598,
@@ -11631,7 +11642,7 @@
    "ChatGPT sweep says removed (2026-11-11).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -11651,7 +11662,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4487697,
@@ -11728,7 +11739,7 @@
    "Let agreed on Rightmove (11 Nov).",
    "Advert taken down on Rightmove (19 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wandsworth Town",
    "kind": "Rail",
@@ -11751,7 +11762,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -11777,7 +11788,7 @@
    "Advert taken down on Rightmove (25 Oct).",
    "Agent name taken out of the title (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -11792,7 +11803,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4313323,
@@ -11825,7 +11836,7 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-09-30.",
    "Advert taken down on Rightmove (3 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Streatham Common",
    "kind": "Rail",
@@ -11851,7 +11862,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93718776",
@@ -11959,7 +11970,7 @@
    "Let agreed on Rightmove (30 Nov).",
    "Advert taken down on Rightmove (16 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Motspur Park",
    "kind": "Rail",
@@ -12001,7 +12012,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -12108,7 +12119,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Price cut: £3,200 to £3,000 on the live adverts (7 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -12187,7 +12198,7 @@
   "notes": [
    "Imported from the old ChatGPT tracker (status: recheck)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -12275,7 +12286,7 @@
    "Advert live on Rightmove (16 Dec).",
    "Taken down on Rightmove; Zoopla advert not checked yet (24 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -12345,7 +12356,7 @@
   "unconfirmed": "2026-12-24",
   "off_market": {
    "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "unconfirmed": true
   }
  },
@@ -12385,7 +12396,7 @@
    "ChatGPT sweep says let agreed (2026-12-21).",
    "Let agreed on OnTheMarket (21 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -12479,7 +12490,7 @@
   },
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "unfurnished"
  },
@@ -12508,7 +12519,7 @@
    "Let agreed on Rightmove (3 Nov).",
    "Advert taken down on Rightmove (24 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -12539,7 +12550,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93983979",
@@ -12573,7 +12584,7 @@
    "Price cut: £3,200 to £3,000 on the live adverts (17 Nov).",
    "Let agreed on Rightmove (23 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Morden",
    "kind": "Tube",
@@ -12627,7 +12638,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -12656,7 +12667,7 @@
    "Same street, rent, beds and baths as rightmove-94010418, which is let agreed on Rightmove/OnTheMarket; this agent site blocks checks (25 Oct).",
    "Advert taken down on Rightmove (10 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -12676,7 +12687,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4345239,
@@ -12751,7 +12762,7 @@
    "Price cut: £3,000 to £2,900 on the live adverts (3 Nov).",
    "Advert taken down on Rightmove (26 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "New Malden",
    "kind": "Rail",
@@ -12785,7 +12796,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -12849,7 +12860,7 @@
    "Let agreed on Rightmove (17 Nov).",
    "Advert taken down on Rightmove (30 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -12864,7 +12875,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4309017,
@@ -12900,7 +12911,7 @@
    "Let agreed on Rightmove (30 Oct).",
    "Advert taken down on Rightmove (8 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -12915,7 +12926,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.402706,
@@ -12950,7 +12961,7 @@
    "Let agreed on Rightmove (25 Oct).",
    "Advert taken down on Rightmove (27 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -12965,7 +12976,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4561209,
@@ -12999,7 +13010,7 @@
    "Let agreed on Rightmove (18 Oct).",
    "Advert taken down on Rightmove (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon",
    "kind": "Tube",
@@ -13014,7 +13025,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4257878,
@@ -13057,7 +13068,7 @@
    "ChatGPT sweep says live: still available (2026-11-11).",
    "Advert taken down on Rightmove (12 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Berrylands",
    "kind": "Rail",
@@ -13085,7 +13096,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -13160,7 +13171,7 @@
    "Let agreed on OnTheMarket (27 Oct).",
    "Advert taken down on Rightmove (14 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -13175,7 +13186,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4297711,
@@ -13210,7 +13221,7 @@
    "Let agreed on Rightmove (28 Oct).",
    "Advert taken down on Rightmove (9 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -13225,7 +13236,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4393358,
@@ -13297,7 +13308,7 @@
    "Let agreed on OnTheMarket (17 Nov).",
    "Advert taken down on Rightmove (6 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting",
    "kind": "Rail",
@@ -13312,7 +13323,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.423018,
@@ -13475,7 +13486,7 @@
    "Taken down on OnTheMarket; Zoopla advert not checked yet (14 Dec).",
    "ChatGPT sweep says live: still available (2026-12-15)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -13566,7 +13577,7 @@
    "Let agreed on OnTheMarket (16 Nov).",
    "Advert taken down on Rightmove (21 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -13581,7 +13592,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4313323,
@@ -13622,7 +13633,7 @@
    "Price cut on Rightmove: £3,300 to £3,200 (2026-12-11).",
    "Same house as rightmove-95881362: same street, beds and rent (another agent's or a relisted advert); merged (12 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -13756,7 +13767,7 @@
    "Let agreed on OnTheMarket (4 Dec).",
    "Advert taken down on Rightmove (6 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -13776,7 +13787,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4642245,
@@ -13814,7 +13825,7 @@
    "Let agreed on Zoopla (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Wimbledon",
    "kind": "Tube",
@@ -13840,7 +13851,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/93983895",
@@ -13879,7 +13890,7 @@
    "Advert taken down on marshandparsons (4 Dec).",
    "Advert taken down on Marsh & Parsons (20 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon",
    "kind": "Tube",
@@ -13909,7 +13920,7 @@
   "ruled_out": "south of Earlsfield",
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -13940,7 +13951,7 @@
    "Advert taken down on Rightmove (28 Nov).",
    "Back inside the search area: all of Tooting is in (13 Dec). Already let."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -13986,7 +13997,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -14063,7 +14074,7 @@
    "Same street, rent, beds and baths as zoopla-70803970, which is let agreed on Rightmove/OnTheMarket; this agent site blocks checks (25 Oct).",
    "Advert taken down on Rightmove (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -14083,7 +14094,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4378606,
@@ -14121,7 +14132,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on Rightmove (17 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -14164,7 +14175,7 @@
   "ruled_out": "south of Earlsfield",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -14189,7 +14200,7 @@
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Colliers Wood",
    "kind": "Tube",
@@ -14637,7 +14648,7 @@
    "Imported from the old ChatGPT tracker (status: unavailable). Last checked 2026-09-25.",
    "Advert taken down on Rightmove (18 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -14652,7 +14663,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4355473,
@@ -14686,7 +14697,7 @@
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (5 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -14722,7 +14733,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -14748,7 +14759,7 @@
    "Let agreed on Rightmove (18 Oct).",
    "Advert taken down on Rightmove (20 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham South",
    "kind": "Tube",
@@ -14763,7 +14774,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4506498,
@@ -14881,7 +14892,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -14896,7 +14907,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4471855,
@@ -15017,7 +15028,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -15032,7 +15043,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4290562,
@@ -15069,7 +15080,7 @@
    "Let agreed on Rightmove (10 Nov).",
    "Advert taken down on Rightmove (21 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon",
    "kind": "Tube",
@@ -15115,7 +15126,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -15145,7 +15156,7 @@
    "Let agreed on OnTheMarket (11 Nov).",
    "Advert taken down on Rightmove (29 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Earlsfield",
    "kind": "Rail",
@@ -15160,7 +15171,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4343789,
@@ -15197,7 +15208,7 @@
    "Let agreed on Zoopla (10 Nov).",
    "Advert taken down on Rightmove (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -15212,7 +15223,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4127443,
@@ -15245,7 +15256,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Park",
    "kind": "Tube",
@@ -15260,7 +15271,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4321609,
@@ -15438,7 +15449,7 @@
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (3 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -15464,7 +15475,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/92034240",
@@ -15536,7 +15547,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Park",
    "kind": "Tube",
@@ -15551,7 +15562,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.433594,
@@ -15657,7 +15668,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on OnTheMarket (2 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Raynes Park",
    "kind": "Rail",
@@ -15700,7 +15711,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -15728,7 +15739,7 @@
    "Let agreed on Rightmove (11 Nov).",
    "Advert taken down on Rightmove (17 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Chase",
    "kind": "Rail",
@@ -15743,7 +15754,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4140563,
@@ -15778,7 +15789,7 @@
    "Let agreed on OnTheMarket (25 Nov).",
    "Advert taken down on Rightmove (14 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Merton",
    "kind": "Rail",
@@ -15793,7 +15804,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4039631,
@@ -15830,7 +15841,7 @@
    "Let agreed on Foxtons (30 Oct).",
    "Advert taken down on Foxtons (10 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -15845,7 +15856,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4423581,
@@ -16115,7 +16126,7 @@
    "Let agreed on Zoopla (10 Nov).",
    "Advert taken down on OnTheMarket (11 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Haydons Road",
    "kind": "Rail",
@@ -16135,7 +16146,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4329936,
@@ -16301,7 +16312,7 @@
    "Let agreed on OnTheMarket (10 Nov).",
    "Advert taken down on Rightmove (20 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -16316,7 +16327,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4548461,
@@ -16397,7 +16408,7 @@
    "Advert live on Rightmove (2 Dec).",
    "Advert taken down on Rightmove (5 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Norbiton",
    "kind": "Rail",
@@ -16437,7 +16448,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -16467,7 +16478,7 @@
    "Let agreed on OnTheMarket (11 Nov).",
    "Advert taken down on Rightmove (28 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Morden",
    "kind": "Tube",
@@ -16482,7 +16493,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4069905,
@@ -16517,7 +16528,7 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-09-25.",
    "Found by ChatGPT sweep (live)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -16604,7 +16615,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Wimbledon Chase",
    "kind": "Rail",
@@ -16619,7 +16630,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.416382,
@@ -16655,7 +16666,7 @@
    "Let agreed on OnTheMarket (19 Oct).",
    "Advert taken down on Rightmove (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -16670,7 +16681,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4462143,
@@ -16812,7 +16823,7 @@
    "Let agreed on Rightmove (7 Nov).",
    "Let agreed on OnTheMarket (21 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -16859,7 +16870,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -16929,7 +16940,7 @@
    "Let agreed on Rightmove (11 Nov).",
    "Advert taken down on Rightmove (18 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "prices": [
    [
     "2026-09-24",
@@ -16949,7 +16960,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4457386,
@@ -17034,7 +17045,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Putney",
    "kind": "Rail",
@@ -17049,7 +17060,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4572938,
@@ -17132,7 +17143,7 @@
    "Let agreed on OnTheMarket (7 Dec).",
    "Advert taken down on Rightmove (24 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barnes",
    "kind": "Rail",
@@ -17152,7 +17163,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4612803,
@@ -17192,7 +17203,7 @@
    "Price cut: £3,500 to £3,250 on the live adverts (27 Nov).",
    "Advert taken down on Rightmove (8 Dec)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -17265,7 +17276,7 @@
   "furnished": "furnished",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -17290,7 +17301,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -17305,7 +17316,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4291022,
@@ -17338,7 +17349,7 @@
    "Marked gone: advert shows removed (2026-10-18).",
    "Advert taken down on Rightmove (25 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Putney",
    "kind": "Tube",
@@ -17353,7 +17364,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4548461,
@@ -17450,7 +17461,7 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.rightmove.co.uk/dir/property-photo/18e0aab9f/93536292/18e0aab9fa8344a944109d46d4584c94_max_476x317.jpeg",
   "loc": [
    51.4170445,
@@ -17462,7 +17473,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -17489,7 +17500,7 @@
    "Let agreed on OnTheMarket (12 Nov).",
    "Advert taken down on Rightmove (30 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -17504,7 +17515,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4291022,
@@ -17561,7 +17572,7 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.rightmove.co.uk/dir/property-photo/73b4f44b8/93597789/73b4f44b84aae2c55f0919c603737d69_max_476x317.jpeg",
   "loc": [
    51.4884878,
@@ -17639,7 +17650,7 @@
    "Found by ChatGPT sweep (live).",
    "Ruled out: rent now £2,750 on OnTheMarket, below £3,000 (31 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Wimbledon",
    "kind": "Tube",
@@ -17691,7 +17702,7 @@
    "Imported from the old ChatGPT tracker (status: verified). Last checked 2026-10-04.",
    "Found by ChatGPT sweep (live)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Broadway",
    "kind": "Tube",
@@ -17787,7 +17798,7 @@
    "Let agreed on Rightmove (25 Oct).",
    "Advert taken down on Rightmove (26 Oct)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Haydons Road",
    "kind": "Rail",
@@ -17802,7 +17813,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4329936,
@@ -17836,7 +17847,7 @@
    "Ruled out: south of Earlsfield, outside the search area.",
    "Advert taken down on OnTheMarket (16 Nov)."
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Morden",
    "kind": "Tube",
@@ -17879,7 +17890,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -18089,7 +18100,7 @@
     "onthemarket"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20541293/1651704612/image-0-1024x1024.jpg",
   "loc": [
    51.4839051,
@@ -18349,7 +18360,7 @@
     "onthemarket"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20401660/1646745784/image-0-1024x1024.jpg",
   "loc": [
    51.487693,
@@ -18368,7 +18379,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -18585,9 +18596,9 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.rightmove.co.uk/properties/92211834"
   ],
@@ -18671,9 +18682,9 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.416541,
    -0.15403
@@ -18909,7 +18920,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove (19 Oct).",
@@ -18929,7 +18940,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -18957,7 +18968,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -18977,7 +18988,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -19005,7 +19016,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (21 Oct).",
@@ -19033,7 +19044,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -19061,7 +19072,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Marsh & Parsons has this as To Let but not marketed online since 2026-06-17; probably withdrawn (25 Oct).",
@@ -19082,7 +19093,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -19109,7 +19120,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Marsh & Parsons has this as To Let but not marketed online since 2026-05-22; probably withdrawn (25 Oct).",
@@ -19130,7 +19141,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -19171,7 +19182,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-11-03: New properties found for your search: Wandsworth, London",
@@ -19321,7 +19332,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,550 to £4,450 (2026-10-22).",
@@ -19484,7 +19495,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Marked gone: advert shows removed (2026-10-22).",
@@ -19512,7 +19523,7 @@
   "added_at": "2026-10-18T16:08Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4634406,
@@ -19543,7 +19554,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (9 Nov).",
@@ -19585,7 +19596,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -19691,7 +19702,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Rightmove; Zoopla advert not checked yet (16 Nov).",
@@ -19730,7 +19741,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -19749,7 +19760,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove (22 Oct).",
@@ -19769,7 +19780,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -19797,7 +19808,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (18 Nov)."
@@ -19832,7 +19843,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -19895,7 +19906,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,300 to £4,200 (2026-10-20).",
@@ -19941,7 +19952,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -19961,7 +19972,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Foxtons (27 Oct).",
@@ -19983,7 +19994,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20013,7 +20024,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Prices differ across sites: £4,650 vs £4,400. Showing the lower; see price history.",
@@ -20065,7 +20076,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -20127,7 +20138,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,600 to £4,400 (2026-10-20).",
@@ -20174,7 +20185,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -20193,7 +20204,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -20263,7 +20274,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove (28 Oct).",
@@ -20283,7 +20294,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20312,7 +20323,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (5 Nov)."
@@ -20352,7 +20363,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -20375,7 +20386,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; conflicting let-agreed advert).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20442,7 +20453,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,500 to £4,000 (2026-10-22).",
@@ -20588,7 +20599,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20608,7 +20619,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20638,7 +20649,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Found by ChatGPT sweep (live; results-page evidence only).",
@@ -20682,7 +20693,7 @@
   },
   "off_market": {
    "why": "Let on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.onthemarket.com/details/20370358/",
@@ -20708,7 +20719,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20728,7 +20739,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20759,7 +20770,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on marshandparsons; Zoopla advert not checked yet (14 Nov).",
@@ -20807,7 +20818,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -20826,7 +20837,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20846,7 +20857,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20873,7 +20884,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20893,7 +20904,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -20963,7 +20974,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -20983,7 +20994,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21056,7 +21067,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Found by ChatGPT sweep (live).",
@@ -21105,7 +21116,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -21127,7 +21138,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on OnTheMarket (14 Dec)."
@@ -21162,7 +21173,7 @@
   "furnished": "unfurnished",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -21181,7 +21192,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -21222,7 +21233,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21242,7 +21253,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21269,7 +21280,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (22 Oct).",
@@ -21289,7 +21300,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21316,7 +21327,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21336,7 +21347,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21401,7 +21412,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21421,7 +21432,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21450,7 +21461,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -21533,7 +21544,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Found by ChatGPT sweep (live; results-page evidence only).",
@@ -21633,7 +21644,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "commute_cycle": {
    "q5": 32,
@@ -21677,7 +21688,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (17 Nov).",
@@ -21724,7 +21735,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -21746,7 +21757,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Added 2026-10-31 from a search of the whole area: on Rightmove since 2026-10-26.",
@@ -21795,7 +21806,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -21814,7 +21825,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21834,7 +21845,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21862,7 +21873,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; conflicting let-agreed advert).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21882,7 +21893,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21910,7 +21921,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct)."
@@ -21929,7 +21940,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -21956,7 +21967,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -21976,7 +21987,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22005,7 +22016,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-10-18: Test listing for the tracker",
@@ -22051,7 +22062,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -22073,7 +22084,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Found by ChatGPT sweep (live).",
@@ -22122,7 +22133,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -22141,7 +22152,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22161,7 +22172,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22191,7 +22202,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OpenRent (31 Oct).",
@@ -22214,7 +22225,7 @@
   "added_at": "2026-10-18T16:08Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4520855,
@@ -22247,7 +22258,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Found by ChatGPT sweep (live).",
@@ -22304,7 +22315,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -22323,7 +22334,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22343,7 +22354,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22370,7 +22381,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22390,7 +22401,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22426,7 +22437,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Rightmove: £3,750 to £3,600 (2026-10-30).",
@@ -22528,7 +22539,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -22547,7 +22558,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (20 Oct)."
@@ -22566,7 +22577,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22665,7 +22676,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Zoopla advert not checked yet (15 Nov).",
@@ -22712,7 +22723,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -22774,7 +22785,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22794,7 +22805,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22821,7 +22832,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Foxtons (24 Oct)."
@@ -22840,7 +22851,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22867,7 +22878,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22887,7 +22898,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22917,7 +22928,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Foxtons, still live on OnTheMarket (27 Oct).",
@@ -22940,7 +22951,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -22970,7 +22981,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -22990,7 +23001,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23017,7 +23028,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23037,7 +23048,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23064,7 +23075,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23084,7 +23095,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23113,7 +23124,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,100 to £2,950 (2026-11-03).",
@@ -23172,7 +23183,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -23191,7 +23202,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23211,7 +23222,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23398,7 +23409,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,200 to £2,950 (2026-11-18)."
@@ -23497,7 +23508,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23517,7 +23528,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23544,7 +23555,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23564,7 +23575,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23592,7 +23603,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23612,7 +23623,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23714,7 +23725,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23734,7 +23745,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23762,7 +23773,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Prices differ across sites: £4,100 vs £4,000. Showing the lower; see price history.",
@@ -23801,7 +23812,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23830,7 +23841,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; conflicting let-agreed advert).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -23850,7 +23861,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -23879,7 +23890,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct).",
@@ -23974,7 +23985,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -23993,7 +24004,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24013,7 +24024,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24040,7 +24051,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24060,7 +24071,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24087,7 +24098,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24107,7 +24118,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24134,7 +24145,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24154,7 +24165,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24181,7 +24192,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24201,7 +24212,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24228,7 +24239,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24248,7 +24259,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24275,7 +24286,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24295,7 +24306,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24322,7 +24333,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on OnTheMarket (1 Dec)."
@@ -24356,7 +24367,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -24375,7 +24386,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24395,7 +24406,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24497,7 +24508,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Marked gone: advert shows removed (2026-10-22).",
@@ -24520,7 +24531,7 @@
   "added_at": "2026-10-18T16:08Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.426738,
@@ -24621,7 +24632,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; conflicting let-agreed advert).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -24641,7 +24652,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24669,7 +24680,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; results-page evidence only).",
    "Advert taken down on marshandparsons (26 Oct).",
@@ -24689,7 +24700,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -24716,7 +24727,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms unknown (the data said 0) (31 Oct)."
@@ -24916,7 +24927,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct).",
@@ -24974,7 +24985,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -24996,7 +25007,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,750 to £4,650 (2026-10-21).",
@@ -25050,7 +25061,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -25069,7 +25080,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25089,7 +25100,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25159,7 +25170,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25179,7 +25190,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25206,7 +25217,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area."
@@ -25258,7 +25269,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (3 Nov)."
@@ -25289,7 +25300,7 @@
   },
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.onthemarket.com/details/20341486/",
@@ -25354,7 +25365,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area.",
@@ -25429,7 +25440,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25449,7 +25460,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25477,7 +25488,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live; conflicting let-agreed advert).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25497,7 +25508,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25525,7 +25536,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25545,7 +25556,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25572,7 +25583,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25592,7 +25603,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25619,7 +25630,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25639,7 +25650,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25668,7 +25679,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OpenRent (31 Oct).",
@@ -25691,7 +25702,7 @@
   "added_at": "2026-10-18T16:08Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4016321,
@@ -25719,7 +25730,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (18 Oct).",
@@ -25739,7 +25750,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -25768,7 +25779,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Rightmove: £4,750 to £4,650 (2026-10-30).",
@@ -25833,7 +25844,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -25852,7 +25863,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Marked gone: advert shows removed (2026-10-22).",
@@ -25875,7 +25886,7 @@
   "added_at": "2026-10-18T17:19Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4507477,
@@ -25901,7 +25912,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-09-14; the advert page stays up after letting) (25 Oct).",
@@ -25924,7 +25935,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -25951,7 +25962,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-09-25; the advert page stays up after letting) (25 Oct).",
@@ -25972,7 +25983,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -25999,7 +26010,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-20; the advert page stays up after letting) (25 Oct).",
@@ -26020,7 +26031,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26047,7 +26058,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-21; the advert page stays up after letting) (25 Oct).",
@@ -26068,7 +26079,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26095,7 +26106,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-23; the advert page stays up after letting) (25 Oct).",
@@ -26116,7 +26127,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26143,7 +26154,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-09-30; the advert page stays up after letting) (25 Oct).",
@@ -26164,7 +26175,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26191,7 +26202,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-07; the advert page stays up after letting) (25 Oct).",
@@ -26235,7 +26246,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-15; the advert page stays up after letting) (25 Oct).",
@@ -26257,7 +26268,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26284,7 +26295,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-09-14; the advert page stays up after letting) (25 Oct).",
@@ -26305,7 +26316,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26332,7 +26343,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-06; the advert page stays up after letting) (25 Oct).",
@@ -26353,7 +26364,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26380,7 +26391,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-03; the advert page stays up after letting) (25 Oct).",
@@ -26402,7 +26413,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26429,7 +26440,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-22; the advert page stays up after letting) (25 Oct).",
@@ -26451,7 +26462,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26478,7 +26489,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-09-14; the advert page stays up after letting) (25 Oct).",
@@ -26499,7 +26510,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26526,7 +26537,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-20; the advert page stays up after letting) (25 Oct).",
@@ -26548,7 +26559,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T17:19Z",
   "loc": [
@@ -26578,7 +26589,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-19",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,600 to £3,500 (2026-11-03).",
@@ -26721,7 +26732,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-19",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (30 Oct)."
@@ -26740,7 +26751,7 @@
   },
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-19T17:23Z",
   "loc": [
@@ -26775,7 +26786,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-20",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £5,000 to £4,675 on the live adverts (4 Nov).",
@@ -26893,7 +26904,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -26915,7 +26926,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-20",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,750 to £3,500 (2026-11-11).",
@@ -27008,7 +27019,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-21",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; OpenRent advert not checked yet (13 Nov).",
@@ -27052,7 +27063,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27073,7 +27084,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-21",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (9 Nov).",
@@ -27110,7 +27121,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27132,7 +27143,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-21",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket (5 Nov).",
@@ -27175,7 +27186,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27200,7 +27211,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-21",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Foxtons (23 Oct).",
@@ -27264,7 +27275,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-21",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Let agreed on OnTheMarket (7 Nov).",
@@ -27311,7 +27322,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27332,7 +27343,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (5 Nov).",
@@ -27463,7 +27474,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (3 Nov)."
@@ -27493,7 +27504,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/94611774"
@@ -27515,7 +27526,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "ChatGPT sweep says let agreed (2026-10-26).",
@@ -27541,7 +27552,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-22T17:29Z",
   "loc": [
@@ -27571,7 +27582,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (11 Nov).",
@@ -27616,7 +27627,7 @@
   ],
   "off_market": {
    "why": "Let agreed on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27638,7 +27649,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (24 Nov).",
@@ -27686,7 +27697,7 @@
   ],
   "off_market": {
    "why": "Let agreed on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27708,7 +27719,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct).",
@@ -27742,7 +27753,7 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.onthemarket.com/details/20605983/",
@@ -27773,7 +27784,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-23",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,000 to £3,750 (2026-10-23).",
@@ -27830,7 +27841,7 @@
   "furnished": "unfurnished",
   "off_market": {
    "why": "Advert taken down on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27852,7 +27863,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-23",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,000 to £3,800 (2026-11-10).",
@@ -27929,7 +27940,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-24",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on OnTheMarket (21 Dec)."
@@ -27964,7 +27975,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -27985,7 +27996,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-24",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,100 to £3,950 on the live adverts (7 Nov).",
@@ -28039,7 +28050,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -28063,7 +28074,7 @@
   ],
   "source": "import",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert live on Zoopla (25 Oct).",
@@ -28142,7 +28153,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -28164,7 +28175,7 @@
   ],
   "source": "import",
   "added": "2026-09-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Advert live on Rightmove (25 Oct).",
    "Split from jacksons-20627612 (25 Oct): Jacksons' Garratt Lane house (let, £4,500) and Dexters' (live, £4,700) are different houses.",
@@ -28213,7 +28224,7 @@
   ],
   "off_market": {
    "why": "Let on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -28232,7 +28243,7 @@
   ],
   "source": "import",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Let agreed on OnTheMarket, still live on Rightmove (18 Oct).",
    "Split from rightmove-93149787 (25 Oct): KFH's let-agreed Sefton Street advert is an older, different letting from Savills' live one.",
@@ -28255,7 +28266,7 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -28283,7 +28294,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Let agreed on OnTheMarket, still live on OnTheMarket (18 Oct).",
    "Split from rightmove-93328425 (25 Oct): John D Wood's Bucharest Road house (3 baths, let) and Dexters' (2 baths, live) are different houses.",
@@ -28306,7 +28317,7 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-18T16:08Z",
   "loc": [
@@ -28337,7 +28348,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Dexters (23 Dec)."
@@ -28396,7 +28407,7 @@
   ],
   "off_market": {
    "why": "Let on Dexters",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "sqft": 948
  },
@@ -28419,7 +28430,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-21).",
@@ -28513,7 +28524,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Rightmove: £4,500 to £4,250 (2026-11-10).",
@@ -28558,7 +28569,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -28577,7 +28588,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-07-30; the advert page stays up after letting) (25 Oct).",
@@ -28598,7 +28609,7 @@
   },
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-25T18:28Z",
   "loc": [
@@ -28625,7 +28636,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28701,7 +28712,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28783,7 +28794,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Rightmove: £3,500 to £3,250 (2026-10-30).",
@@ -28832,7 +28843,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -28851,7 +28862,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-07-30; the advert page stays up after letting) (25 Oct).",
@@ -28867,7 +28878,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-25T18:28Z",
   "down": [
@@ -28892,7 +28903,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -28973,7 +28984,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price changed from £4,750 to £4,500 (2026-10-27).",
@@ -29073,7 +29084,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Marsh & Parsons has this as To Let but not marketed online since 2026-07-13; probably withdrawn (25 Oct).",
@@ -29094,7 +29105,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-25T18:28Z",
   "loc": [
@@ -29121,7 +29132,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29199,7 +29210,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-14; the advert page stays up after letting) (25 Oct).",
@@ -29215,7 +29226,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "station": {
    "name": "Kensington (Olympia)",
@@ -29247,7 +29258,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on Marsh & Parsons (M&P lists it as Let, updated 2026-10-24; the advert page stays up after letting) (25 Oct).",
@@ -29268,7 +29279,7 @@
   },
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "added_at": "2026-10-25T18:28Z",
   "loc": [
@@ -29377,7 +29388,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Same house as chestertons-22296679 by its photos; merged (10 Nov).",
@@ -29509,7 +29520,7 @@
   ],
   "off_market": {
    "why": "Under offer on Chestertons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "sqft": 1050
  },
@@ -29530,7 +29541,7 @@
   ],
   "source": "search",
   "added": "2026-10-22",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Missed by the sweep; found in a portal coverage check on 25 Oct (Hillview Park Estates).",
    "Let agreed on Rightmove (3 Nov).",
@@ -29565,7 +29576,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -29584,7 +29595,7 @@
   ],
   "source": "search",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Missed by the sweep; found in a portal coverage check on 25 Oct (Rocket P M).",
    "Advert taken down on OnTheMarket (31 Oct)."
@@ -29604,7 +29615,7 @@
   "added_at": "2026-10-25T22:27Z",
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4647962,
@@ -29632,7 +29643,7 @@
   ],
   "source": "search",
   "added": "2026-10-25",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Missed by the sweep; found in a portal coverage check on 25 Oct (Landstones; advertised as £1,100 pw).",
    "Advert taken down on Rightmove (31 Oct)."
@@ -29652,7 +29663,7 @@
   "added_at": "2026-10-25T22:27Z",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "loc": [
    51.4711419,
@@ -29755,7 +29766,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Tooting Bec",
    "kind": "Tube",
@@ -29811,7 +29822,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "sqft": 1140
  },
@@ -29833,7 +29844,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-26",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Foxtons (21 Nov)."
@@ -29877,7 +29888,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -29915,9 +29926,9 @@
   },
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-26T22:45Z",
   "loc": [
    51.4776255,
@@ -30147,7 +30158,7 @@
    "kind": "Tube",
    "walk": 5
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-26T22:45Z",
   "photo": "https://dx-mail-items.s3.eu-west-2.amazonaws.com/webimg/mpa/6c5fa2bac5c6e94b3278bd1df09f9642",
   "loc": [
@@ -30290,7 +30301,7 @@
   "sweep_live": "2026-12-19",
   "off_market": {
    "why": "Under offer on Chestertons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30349,7 +30360,7 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Southfields",
    "kind": "Tube",
@@ -30407,7 +30418,7 @@
   ],
   "off_market": {
    "why": "Let agreed on KFH",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30450,7 +30461,7 @@
     "foxtons"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Balham",
    "kind": "Tube",
@@ -30475,7 +30486,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30520,7 +30531,7 @@
     "search"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Stamford Brook",
    "kind": "Tube",
@@ -30545,7 +30556,7 @@
   ],
   "off_market": {
    "why": "Under offer on Savills",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30587,7 +30598,7 @@
     "openrent"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Barons Court",
    "kind": "Tube",
@@ -30671,7 +30682,7 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "West Kensington",
    "kind": "Tube",
@@ -30696,7 +30707,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30725,7 +30736,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Added 2026-10-31 from a search of the whole area: on Rightmove since 2026-10-05.",
@@ -30821,7 +30832,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -30844,7 +30855,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Zoopla: £4,250 to £4,000 (2026-12-03).",
@@ -30922,7 +30933,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "commute_cycle": {
    "q5": 43,
@@ -30964,7 +30975,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Added 2026-10-31 from a search of the whole area: on Rightmove since 2026-10-20.",
@@ -31043,7 +31054,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31115,7 +31126,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Added 2026-10-31 from a search of the whole area: on Rightmove since 2026-09-23.",
@@ -31238,7 +31249,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "ChatGPT sweep says removed (2026-11-02).",
@@ -31269,7 +31280,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.foxtons.co.uk/properties-to-rent/w12/ptny6431059"
@@ -31291,7 +31302,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Price changed from £3,500 to £3,299 (2026-11-02).",
@@ -31378,7 +31389,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Foxtons (30 Oct).",
@@ -31422,7 +31433,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31443,7 +31454,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Foxtons; Zoopla advert not checked yet (4 Dec).",
@@ -31491,7 +31502,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31512,7 +31523,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-28",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -31601,7 +31612,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-28",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove (2 Nov).",
@@ -31640,7 +31651,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/74625691/",
@@ -31666,7 +31677,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-28",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on OnTheMarket (6 Nov)."
@@ -31718,7 +31729,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31767,7 +31778,7 @@
    "kind": "Rail",
    "walk": 13
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-28T18:37Z",
   "photo": "https://lid.zoocdn.com/u/480/360/66417817ffd7d05754a80e9ae37dcf4b9e0739dc.jpg",
   "loc": [
@@ -31786,7 +31797,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31835,7 +31846,7 @@
    "kind": "Tube",
    "walk": 7
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-29T08:26Z",
   "photo": "https://media.onthemarket.com/properties/20647670/1655328883/image-0-1024x1024.jpg",
   "loc": [
@@ -31853,7 +31864,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31896,7 +31907,7 @@
    "kind": "Tube",
    "walk": 13
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-29T15:24Z",
   "photo": "https://media.onthemarket.com/properties/15896230/1649985741/image-0-1024x1024.jpg",
   "loc": [
@@ -31915,7 +31926,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -31991,7 +32002,7 @@
    "kind": "Rail",
    "walk": 14
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-29T15:24Z",
   "photo": "https://media.onthemarket.com/properties/20651061/1655402581/image-0-1024x1024.jpg",
   "loc": [
@@ -32025,7 +32036,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-27",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "On OnTheMarket since at least 27 Oct at £3,450; reduced to £3,250 on 29 Oct.",
@@ -32088,7 +32099,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32150,7 +32161,7 @@
    "kind": "Rail",
    "walk": 15
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-30T11:41Z",
   "photo": "https://media.onthemarket.com/properties/8910110/1655608686/image-0-1024x1024.jpg",
   "loc": [
@@ -32170,7 +32181,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32239,7 +32250,7 @@
    "kind": "Rail",
    "walk": 4
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-30T17:12Z",
   "photo": "https://lid.zoocdn.com/u/480/360/7d979e56955509f2e1a949fd9ce2ee07748f9548.jpg",
   "loc": [
@@ -32258,7 +32269,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32308,9 +32319,9 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-30T17:12Z",
   "loc": [
    51.4520855,
@@ -32416,7 +32427,7 @@
    "kind": "Tube",
    "walk": 7
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-30T17:12Z",
   "photo": "https://media.onthemarket.com/properties/20659623/1655672364/image-0-1024x1024.jpg",
   "loc": [
@@ -32468,7 +32479,7 @@
   },
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32490,7 +32501,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-30",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Savills advert not checked yet (1 Dec).",
@@ -32534,7 +32545,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32557,7 +32568,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-30",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Let agreed on OnTheMarket, still live on Foxtons (13 Nov).",
@@ -32615,7 +32626,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "furnished"
  },
@@ -32638,7 +32649,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-30",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Prices differ across sites: £3,950 vs £3,700. Showing the lower; see price history.",
@@ -32710,7 +32721,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32776,7 +32787,7 @@
    "kind": "Tube",
    "walk": 3
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "added_at": "2026-10-30T21:30Z",
   "photo": "https://media.onthemarket.com/properties/20581525/1653119637/image-0-1024x1024.jpg",
   "loc": [
@@ -32797,7 +32808,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32828,7 +32839,7 @@
     "rightmove"
    ]
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.5005738,
    -0.2638076
@@ -32849,7 +32860,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32882,7 +32893,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/5835de051/94835760/5835de051c31ac467ff47dff5387e694_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.5065658,
    -0.2471978
@@ -32897,7 +32908,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -32972,7 +32983,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/f694d07d0/94741353/f694d07d09a0785f02fd010d43872fff_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "East Acton",
    "kind": "Tube",
@@ -33080,7 +33091,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/e198d172b/94740525/e198d172bfc8b122466d56cc66c5bfc3_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33165,7 +33176,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/486e359e0/94709247/486e359e07ea37c1a61b1aa76f3e9176_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33187,7 +33198,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33219,7 +33230,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/4ef431f94/92899608/4ef431f9441df4e50efbd02d715c66ef_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Chiswick Park",
    "kind": "Tube",
@@ -33240,7 +33251,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33294,7 +33305,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/408f5f2b2/94449267/408f5f2b22e6c3930b45ef31130fc8f1_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Imperial Wharf",
    "kind": "Rail",
@@ -33328,7 +33339,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "unfurnished"
  },
@@ -33389,7 +33400,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c14d748ee/94212078/c14d748ee9a4f1bfc26f91d1f36be95d_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33454,7 +33465,7 @@
   "unconfirmed": "2026-12-23",
   "off_market": {
    "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-26",
+   "checked": "2026-12-27",
    "unconfirmed": true
   }
  },
@@ -33494,7 +33505,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/958eeee08/94585347/958eeee08fd9869cc5c6096a161b53dd_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33573,7 +33584,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/771162998/94359414/771162998c8de7a4c3fb3728bd765b8c_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33597,7 +33608,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33629,7 +33640,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/0718b4bd8/94337346/0718b4bd83a11c4e9d0724783bd36f62_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Shepherd's Bush Market",
    "kind": "Tube",
@@ -33650,7 +33661,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33696,7 +33707,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/50930673e/94042167/50930673e6f5db9c3469b347889214ad_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Imperial Wharf",
    "kind": "Rail",
@@ -33743,7 +33754,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33775,7 +33786,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/c30c462b3/93713910/c30c462b36d9e749ab0b3067129e639a_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Acton",
    "kind": "Overground",
@@ -33796,7 +33807,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33828,7 +33839,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/ee1bdd9a0/94843401/ee1bdd9a04ef636df62a5157997227ae_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "South Acton",
    "kind": "Overground",
@@ -33852,7 +33863,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -33886,7 +33897,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/8bf9f7fa8/91608771/8bf9f7fa848f72b0e444a1fd088ef035_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Stamford Brook",
    "kind": "Tube",
@@ -34020,7 +34031,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/908fd60a5/92745345/908fd60a560050113f4feb73c4b90161_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Queenstown Road",
    "kind": "Rail",
@@ -34069,7 +34080,7 @@
   "sqft": 950,
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34101,7 +34112,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/3481feb5b/92270673/3481feb5bdb17e299849b6a7233b2a4c_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Queenstown Road",
    "kind": "Rail",
@@ -34119,7 +34130,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "down": [
    "https://www.rightmove.co.uk/properties/92270673"
@@ -34163,7 +34174,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/d67c97e66/93104619/d67c97e6622b28e71893af0d5562463a_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.474952,
    -0.154309
@@ -34185,7 +34196,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34217,7 +34228,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/05c1d148b/91831659/05c1d148b290d3c6cc463ec9d8cdb5f2_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Chiswick Park",
    "kind": "Tube",
@@ -34269,7 +34280,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34301,7 +34312,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/572f0bcdb/90558783/572f0bcdb1af3adcf77d7ae487903140_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Clapham Junction",
    "kind": "Rail",
@@ -34325,7 +34336,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34356,7 +34367,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/2c78d556e/89936199/2c78d556e39a5752a30600ccd15c3558_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "station": {
    "name": "Imperial Wharf",
    "kind": "Rail",
@@ -34482,7 +34493,7 @@
    "wentworth": 48
   },
   "photo": "https://media.onthemarket.com/properties/20665648/1655884170/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "either",
   "commute_cycle": {
    "lcp": 44,
@@ -34613,7 +34624,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove; Zoopla advert not checked yet (11 Nov).",
@@ -34657,7 +34668,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34678,7 +34689,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove (12 Nov).",
@@ -34707,7 +34718,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34727,7 +34738,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let on James Anderson (19 Dec)."
@@ -34784,7 +34795,7 @@
   ],
   "off_market": {
    "why": "Let on James Anderson",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -34804,7 +34815,7 @@
   "source": "sweep",
   "added": "2026-11-02",
   "added_at": "2026-11-02T18:09Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Ruled out: south of Earlsfield, outside the search area.",
@@ -35013,7 +35024,7 @@
    "wentworth": 47
   },
   "photo": "https://media.onthemarket.com/properties/20679740/1656333939/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photos_seen": [
    "https://media.onthemarket.com/properties/20679740/1656333939/image-0-480x320.jpg",
    "https://lid.zoocdn.com/645/430/4717531e1d1d3b0cdd7611c9556d28c603790454.jpg",
@@ -35064,7 +35075,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Zoopla advert not checked yet (10 Dec).",
@@ -35129,7 +35140,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -35165,7 +35176,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Merged in onthemarket-20690713: the same flat (same photos; Barnard Marcus and Hamptons adverts) (4 Nov check).",
@@ -35324,7 +35335,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Foxtons (6 Nov).",
@@ -35418,7 +35429,7 @@
   },
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -35445,7 +35456,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £3,700 to £3,600 on the live adverts (25 Nov).",
@@ -35575,7 +35586,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Price cut on Onthemarket: £4,000 to £3,650 (2026-11-16).",
@@ -35655,7 +35666,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -35677,7 +35688,7 @@
   "source": "sweep",
   "added": "2026-11-03",
   "added_at": "2026-11-03T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area."
@@ -35754,7 +35765,7 @@
    ]
   ],
   "photo": "https://media.onthemarket.com/properties/20693163/1656643579/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.446929,
    -0.145081
@@ -35859,7 +35870,7 @@
    "q5": 51,
    "wentworth": 50
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.rightmove.co.uk/dir/property-photo/d28731d69/95144457/d28731d6907eea8b0cf7b929b6813d0e_max_476x317.jpeg",
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/74689037/",
@@ -35868,7 +35879,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -35938,7 +35949,7 @@
    "q5": 49,
    "wentworth": 50
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/17971169/1656831877/image-0-1024x1024.jpg",
   "furnished": "furnished",
   "photos_seen": [
@@ -35985,7 +35996,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36040,7 +36051,7 @@
    "q5": 50,
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20698810/1656834448/image-0-1024x1024.jpg",
   "not_same": [
    "onthemarket-20701356",
@@ -36052,7 +36063,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36107,7 +36118,7 @@
    "q5": 49,
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20699030/1656834848/image-0-1024x1024.jpg",
   "down": [
    "https://www.onthemarket.com/details/20699030/",
@@ -36115,7 +36126,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36176,7 +36187,7 @@
    "q5": 43,
    "wentworth": 52
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20704076/1656997377/image-0-1024x1024.jpg",
   "down": [
    "https://www.onthemarket.com/details/20704076/",
@@ -36184,7 +36195,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36244,7 +36255,7 @@
    "wentworth": 40
   },
   "ruled_out": "no sharers",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://media.onthemarket.com/properties/20705081/1657017246/image-0-1024x1024.jpg",
   "furnished": "furnished",
   "down": [
@@ -36253,7 +36264,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36319,7 +36330,7 @@
    "wentworth": 51
   },
   "photo": "https://media.onthemarket.com/properties/15859378/1657025000/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photos_seen": [
    "https://media.onthemarket.com/properties/20759966/1658773916/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/property-photo/1068ce9fd/95490078/1068ce9fd384b9891b8747f7958a7d9f.jpeg"
@@ -36333,7 +36344,7 @@
   ],
   "off_market": {
    "why": "Under offer on Douglas & Gordon",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "part"
  },
@@ -36357,7 +36368,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Taken down on Foxtons; Zoopla advert not checked yet (11 Nov).",
@@ -36409,7 +36420,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Foxtons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36504,7 +36515,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area."
@@ -36607,7 +36618,7 @@
    "wentworth": 44
   },
   "photo": "https://media.onthemarket.com/properties/15025111/1657125380/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "part",
   "commute_cycle": {
    "tritax": 32,
@@ -36634,7 +36645,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36709,7 +36720,7 @@
    "wentworth": 43
   },
   "photo": "https://media.onthemarket.com/properties/20710650/1657175688/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "south of Earlsfield",
   "furnished": "either"
  },
@@ -36733,7 +36744,7 @@
   "source": "sweep",
   "added": "2026-11-09",
   "added_at": "2026-11-09T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove, still live on Chestertons (23 Dec)."
@@ -36802,7 +36813,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove, still live on Chestertons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36826,7 +36837,7 @@
   "source": "sweep",
   "added": "2026-11-09",
   "added_at": "2026-11-09T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -36921,7 +36932,7 @@
   "source": "sweep",
   "added": "2026-11-09",
   "added_at": "2026-11-09T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (13 Nov).",
@@ -36963,7 +36974,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -36985,7 +36996,7 @@
   "source": "sweep",
   "added": "2026-11-09",
   "added_at": "2026-11-09T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Ruled out: south of Earlsfield, outside the search area.",
@@ -37039,7 +37050,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37102,7 +37113,7 @@
    "wentworth": 37
   },
   "photo": "https://media.onthemarket.com/properties/20717197/1657463723/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "south of Earlsfield",
   "down": [
    "https://www.onthemarket.com/details/20717197/",
@@ -37110,7 +37121,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37171,14 +37182,14 @@
    "wentworth": 48
   },
   "photo": "https://media.onthemarket.com/properties/20725252/1657629517/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20725252/",
    "https://www.rightmove.co.uk/properties/95296386"
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37211,7 +37222,7 @@
    ]
   ],
   "photo": "https://media.rightmove.co.uk/dir/property-photo/a0b24da94/95302005/a0b24da94e610fd60c3b79cb11789232_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "loc": [
    51.463152,
    -0.165146
@@ -37232,7 +37243,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37306,7 +37317,7 @@
    "wentworth": 46
   },
   "photo": "https://media.rightmove.co.uk/dir/property-photo/1fa0ec535/94691706/1fa0ec5351bfdb8cd8b5091cac7abbfc_max_476x317.jpeg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "not_same": [
    "onthemarket-781011"
   ],
@@ -37320,7 +37331,7 @@
   "furnished": "unfurnished",
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37343,7 +37354,7 @@
   "source": "sweep",
   "added": "2026-11-10",
   "added_at": "2026-11-10T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From the Marsh & Parsons website on 2026-11-11.",
@@ -37398,7 +37409,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37420,7 +37431,7 @@
   "source": "sweep",
   "added": "2026-11-10",
   "added_at": "2026-11-10T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Zoopla advert not checked yet (20 Nov).",
@@ -37468,7 +37479,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37489,7 +37500,7 @@
   "source": "sweep",
   "added": "2026-11-10",
   "added_at": "2026-11-10T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Rightmove; Zoopla advert not checked yet (16 Nov).",
@@ -37719,7 +37730,7 @@
    "wentworth": 55
   },
   "photo": "https://media.onthemarket.com/properties/20728741/1657700723/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photos_seen": [
    "https://lid.zoocdn.com/645/430/924951aa24f2884d54244b4da2b546d73e79cb0f.jpg",
    "https://media.onthemarket.com/properties/20728741/1657700723/image-0-480x320.jpg",
@@ -37783,7 +37794,7 @@
    "wentworth": 46
   },
   "photo": "https://media.onthemarket.com/properties/781011/1649691517/image-0-1024x1024.jpg",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "south of Earlsfield",
   "down": [
    "https://www.onthemarket.com/details/781011/",
@@ -37791,7 +37802,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -37856,7 +37867,7 @@
    "wentworth": 41
   },
   "ruled_out": "south of Earlsfield",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "sqft": 1754
  },
@@ -37909,7 +37920,7 @@
    "q5": 49,
    "wentworth": 41
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "photo": "https://lid.zoocdn.com/u/480/360/82a8ec10f26d41ccd2b1251043285396262ce36b.png",
   "furnished": "unfurnished",
   "not_same": [
@@ -37966,7 +37977,7 @@
   "source": "sweep",
   "added": "2026-11-11",
   "added_at": "2026-11-11T18:03Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-12-01: New properties in London (drawn area)",
@@ -38081,7 +38092,7 @@
   "source": "sweep",
   "added": "2026-11-11",
   "added_at": "2026-11-11T18:03Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Rightmove; Zoopla advert not checked yet (18 Nov).",
@@ -38129,7 +38140,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38151,7 +38162,7 @@
   "source": "sweep",
   "added": "2026-11-11",
   "added_at": "2026-11-11T18:03Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (16 Nov).",
@@ -38202,7 +38213,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38287,7 +38298,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove, still live on OnTheMarket (16 Nov).",
@@ -38346,7 +38357,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "commute_cycle": {
    "lcp": 39,
@@ -38399,7 +38410,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-11-18: New listings: 9 new properties to rent in Putney",
@@ -38500,7 +38511,7 @@
   },
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38611,7 +38622,7 @@
   "source": "sweep",
   "added": "2026-11-12",
   "added_at": "2026-11-12T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; ramptonbaseley advert not checked yet (19 Nov).",
@@ -38667,7 +38678,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38717,13 +38728,13 @@
    "q5": 48,
    "wentworth": 33
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20433923/"
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38747,7 +38758,7 @@
   "source": "sweep",
   "added": "2026-11-13",
   "added_at": "2026-11-13T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-12-09: New properties in London (drawn area)",
@@ -38847,7 +38858,7 @@
   "source": "sweep",
   "added": "2026-11-13",
   "added_at": "2026-11-13T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on OnTheMarket (30 Nov)."
@@ -38884,7 +38895,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38949,13 +38960,13 @@
    "q5": 34,
    "wentworth": 49
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20757319/"
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -38977,7 +38988,7 @@
   "source": "sweep",
   "added": "2026-11-14",
   "added_at": "2026-11-14T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,150 to £4,145 on the live adverts (7 Dec)."
@@ -39109,14 +39120,14 @@
    "wentworth": 39
   },
   "ruled_out": "no sharers",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.rightmove.co.uk/properties/95488119",
    "https://www.onthemarket.com/details/20759617/"
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -39139,7 +39150,7 @@
   "source": "sweep",
   "added": "2026-11-16",
   "added_at": "2026-11-16T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,500 to £3,350 (2026-12-11).",
@@ -39227,7 +39238,7 @@
   "source": "sweep",
   "added": "2026-11-16",
   "added_at": "2026-11-16T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (14 Dec).",
@@ -39292,7 +39303,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -39383,7 +39394,7 @@
    "q5": 52,
    "wentworth": 50
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "lcp": 44,
    "tritax": 49,
@@ -39470,13 +39481,13 @@
    "q5": 43,
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.rightmove.co.uk/properties/95497104"
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -39611,7 +39622,7 @@
    "q5": 43,
    "wentworth": 38
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "no sharers",
   "down": [
    "https://www.onthemarket.com/details/20767446/",
@@ -39691,7 +39702,7 @@
    "q5": 52,
    "wentworth": 32
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "q5": 42,
@@ -39738,7 +39749,7 @@
   "source": "sweep",
   "added": "2026-11-17",
   "added_at": "2026-11-17T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,250 to £4,000 on the live adverts (30 Nov)."
@@ -39809,7 +39820,7 @@
   "source": "sweep",
   "added": "2026-11-17",
   "added_at": "2026-11-17T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; johndwood advert not checked yet (2 Dec).",
@@ -39856,7 +39867,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "unfurnished"
  },
@@ -39938,7 +39949,7 @@
   "source": "sweep",
   "added": "2026-11-17",
   "added_at": "2026-11-17T18:05Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,000 to £3,800 on the live adverts (30 Nov).",
@@ -40107,7 +40118,7 @@
    "q5": 48,
    "wentworth": 38
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "down": [
    "https://www.rightmove.co.uk/properties/89648727",
@@ -40115,7 +40126,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -40237,7 +40248,7 @@
    "q5": 47,
    "wentworth": 38
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "q5": 28,
@@ -40270,7 +40281,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -40326,7 +40337,7 @@
    "q5": 50,
    "wentworth": 41
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "either",
   "commute_cycle": {
    "lcp": 31,
@@ -40451,7 +40462,7 @@
   "source": "sweep",
   "added": "2026-11-18",
   "added_at": "2026-11-18T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket, still live on Rightmove (1 Dec).",
@@ -40503,7 +40514,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "furnished": "unfurnished",
   "commute_cycle": {
@@ -40590,7 +40601,7 @@
    "q5": 57,
    "wentworth": 42
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "q5": 36,
@@ -40678,7 +40689,7 @@
    "q5": 38,
    "wentworth": 49
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "commute_cycle": {
    "lcp": 41,
@@ -40715,7 +40726,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -40789,7 +40800,7 @@
    "q5": 48,
    "wentworth": 46
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 46,
@@ -40898,7 +40909,7 @@
    "q5": 54,
    "wentworth": 34
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "down": [
    "https://www.onthemarket.com/details/20786240/",
@@ -40906,7 +40917,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -41030,7 +41041,7 @@
    "q5": 53,
    "wentworth": 31
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 36,
@@ -41081,7 +41092,7 @@
   "source": "sweep",
   "added": "2026-11-19",
   "added_at": "2026-11-19T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (21 Nov).",
@@ -41124,7 +41135,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Winkworth",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -41289,7 +41300,7 @@
    "q5": 47,
    "wentworth": 45
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20789672/",
    "https://www.rightmove.co.uk/properties/95670834"
@@ -41338,7 +41349,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -41415,7 +41426,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -41552,7 +41563,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Zoopla advert not checked yet (4 Dec).",
@@ -41597,7 +41608,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -41672,7 +41683,7 @@
   "source": "sweep",
   "added": "2026-11-20",
   "added_at": "2026-11-20T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,250 to £3,900 on the live adverts (7 Dec).",
@@ -41814,7 +41825,7 @@
    "q5": 40,
    "wentworth": 54
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.rightmove.co.uk/properties/95690313"
   ],
@@ -41926,7 +41937,7 @@
    "q5": 53,
    "wentworth": 49
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "part",
   "commute_cycle": {
    "lcp": 50,
@@ -42096,7 +42107,7 @@
    "q5": 41,
    "wentworth": 47
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "commute_cycle": {
    "lcp": 43,
@@ -42148,7 +42159,7 @@
   "source": "sweep",
   "added": "2026-11-23",
   "added_at": "2026-11-23T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; winkworth advert not checked yet (5 Dec).",
@@ -42294,7 +42305,7 @@
    "q5": 56,
    "wentworth": 40
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "lcp": 32,
    "tritax": 36,
@@ -42329,7 +42340,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -42394,7 +42405,7 @@
    "q5": 45,
    "wentworth": 47
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "not_same": [
    "onthemarket-20824133"
   ],
@@ -42407,7 +42418,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -42470,7 +42481,7 @@
    "q5": 32,
    "wentworth": 53
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 35,
@@ -42522,7 +42533,7 @@
   "source": "sweep",
   "added": "2026-11-25",
   "added_at": "2026-11-25T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,850 to £4,750 (2026-12-11).",
@@ -42690,7 +42701,7 @@
    "q5": 49,
    "wentworth": 44
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "excluded area",
   "furnished": "furnished"
  },
@@ -42766,7 +42777,7 @@
    "q5": 56,
    "wentworth": 31
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 42,
@@ -42843,14 +42854,14 @@
    "q5": 45,
    "wentworth": 47
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "down": [
    "https://www.onthemarket.com/details/20824133/"
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -42919,7 +42930,7 @@
    "q5": 60,
    "wentworth": 39
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "down": [
    "https://www.onthemarket.com/details/20347585/",
@@ -42927,7 +42938,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -42953,7 +42964,7 @@
   "source": "sweep",
   "added": "2026-11-26",
   "added_at": "2026-11-26T18:08Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-12-08: fourguys, we've found you 1 property in SW London house v4",
@@ -43107,7 +43118,7 @@
    "q5": 55,
    "wentworth": 50
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "commute_cycle": {
    "lcp": 40,
@@ -43158,7 +43169,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -43235,7 +43246,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (27 Nov).",
@@ -43307,7 +43318,7 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -43404,7 +43415,7 @@
   "source": "sweep",
   "added": "2026-11-27",
   "added_at": "2026-11-27T18:10Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; Zoopla advert not checked yet (19 Dec).",
@@ -43482,7 +43493,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -43537,7 +43548,7 @@
    "q5": 49,
    "wentworth": 41
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 24,
@@ -43640,7 +43651,7 @@
    "q5": 49,
    "wentworth": 42
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "ruled_out": "excluded area",
   "furnished": "furnished"
  },
@@ -43752,7 +43763,7 @@
    "q5": 34,
    "wentworth": 56
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "commute_cycle": {
    "lcp": 23,
@@ -43801,7 +43812,7 @@
   "source": "sweep",
   "added": "2026-11-30",
   "added_at": "2026-11-30T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price rise on Zoopla: £4,995 to £5,250 (2026-12-01)."
@@ -43873,7 +43884,7 @@
   "source": "sweep",
   "added": "2026-11-30",
   "added_at": "2026-11-30T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,800 to £4,600 (2026-12-23).",
@@ -43979,7 +43990,7 @@
   "source": "sweep",
   "added": "2026-11-30",
   "added_at": "2026-11-30T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Under offer on Chestertons (19 Dec)."
@@ -44044,7 +44055,7 @@
   ],
   "off_market": {
    "why": "Under offer on Chestertons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -44066,7 +44077,7 @@
   "source": "sweep",
   "added": "2026-11-30",
   "added_at": "2026-11-30T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,600 to £4,300 (2026-12-08).",
@@ -44176,7 +44187,7 @@
   "source": "sweep",
   "added": "2026-11-30",
   "added_at": "2026-11-30T18:06Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Advert taken down on Rightmove (1 Dec).",
@@ -44305,7 +44316,7 @@
   "source": "sweep",
   "added": "2026-12-01",
   "added_at": "2026-12-01T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; jorgensenturner advert not checked yet (1 Dec).",
@@ -44374,7 +44385,7 @@
   },
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -44399,7 +44410,7 @@
   "source": "sweep",
   "added": "2026-12-01",
   "added_at": "2026-12-01T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Prices differ across sites: £3,900 vs £3,800. Showing the lower; see price history.",
@@ -44604,7 +44615,7 @@
    "zoopla-54944677",
    "zoopla-74588671"
   ],
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute": {
    "lcp": 45,
    "tritax": 44,
@@ -44641,7 +44652,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove, still live on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
   "sqft": 1424
  },
@@ -44664,7 +44675,7 @@
   "source": "sweep",
   "added": "2026-12-02",
   "added_at": "2026-12-02T18:15Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £4,300 to £4,150 (2026-12-10).",
@@ -44750,7 +44761,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -44818,7 +44829,7 @@
    "q5": 47,
    "wentworth": 38
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "lcp": 27,
    "q5": 28,
@@ -45027,7 +45038,7 @@
    "q5": 42,
    "wentworth": 37
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "lcp": 28,
    "q5": 29,
@@ -45062,7 +45073,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45085,7 +45096,7 @@
   "source": "sweep",
   "added": "2026-12-03",
   "added_at": "2026-12-03T18:15Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on OnTheMarket; Zoopla advert not checked yet (14 Dec).",
@@ -45162,7 +45173,7 @@
   "sweep_live": "2026-12-15",
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45184,7 +45195,7 @@
   "source": "sweep",
   "added": "2026-12-03",
   "added_at": "2026-12-03T18:15Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove, still live on OnTheMarket (8 Dec).",
@@ -45254,7 +45265,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45279,7 +45290,7 @@
   "source": "sweep",
   "added": "2026-12-03",
   "added_at": "2026-12-03T18:15Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on OnTheMarket; douglasandgordon advert not checked yet (3 Dec).",
@@ -45447,7 +45458,7 @@
    "q5": 40,
    "wentworth": 52
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "tritax": 33,
    "lcp": 26,
@@ -45542,7 +45553,7 @@
    "q5": 44,
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "lcp": 42,
    "tritax": 50,
@@ -45595,7 +45606,7 @@
   "source": "sweep",
   "added": "2026-12-04",
   "added_at": "2026-12-04T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut on Onthemarket: £3,500 to £3,400 (2026-12-26).",
@@ -45736,7 +45747,7 @@
    "q5": 44,
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "tritax": 24,
    "lcp": 25,
@@ -45756,7 +45767,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45818,7 +45829,7 @@
    "q5": 37,
    "wentworth": 49
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute_cycle": {
    "tritax": 44,
    "q5": 30,
@@ -45843,7 +45854,7 @@
   ],
   "off_market": {
    "why": "Let agreed on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45865,7 +45876,7 @@
   "source": "sweep",
   "added": "2026-12-07",
   "added_at": "2026-12-07T18:12Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Price cut: £4,440 to £4,400 on the live adverts (20 Dec).",
@@ -45955,7 +45966,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -45977,7 +45988,7 @@
   "source": "sweep",
   "added": "2026-12-07",
   "added_at": "2026-12-07T18:12Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -46049,7 +46060,7 @@
   "source": "sweep",
   "added": "2026-12-07",
   "added_at": "2026-12-07T18:12Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Taken down on Rightmove; Zoopla advert not checked yet (10 Dec).",
@@ -46131,7 +46142,7 @@
   "source": "sweep",
   "added": "2026-12-07",
   "added_at": "2026-12-07T18:12Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Let agreed on Rightmove; Zoopla advert not checked yet (19 Dec).",
@@ -46196,7 +46207,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -46287,7 +46298,7 @@
   "commute_traffic": {
    "wentworth": 67
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1570
  },
  {
@@ -46307,7 +46318,7 @@
   "source": "sweep",
   "added": "2026-12-08",
   "added_at": "2026-12-08T18:11Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "ChatGPT sweep says removed (2026-12-21).",
@@ -46369,7 +46380,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on ld",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -46467,7 +46478,7 @@
   "commute_traffic": {
    "wentworth": 49
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1059
  },
  {
@@ -46614,9 +46625,9 @@
   ],
   "off_market": {
    "why": "Advert taken down on Rightmove",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "openrent-3140459",
@@ -46741,7 +46752,7 @@
   "commute_traffic": {
    "wentworth": 48
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1352
  },
  {
@@ -46834,7 +46845,7 @@
    "https://lid.zoocdn.com/645/430/7aa51ebff2837d687a016121bc08b5d3713a9120.jpg"
   ],
   "furnished": "furnished",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20917647/",
    "https://www.rightmove.co.uk/properties/96366192"
@@ -47002,7 +47013,7 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1233
  },
  {
@@ -47098,7 +47109,7 @@
   "commute_traffic": {
    "wentworth": 52
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.kfh.co.uk/property-to-rent/4-bedroom-property-to-rent-in-wimbledon-park-side-southfields-london-sw19-103853/"
   ],
@@ -47226,7 +47237,7 @@
   "commute_traffic": {
    "wentworth": 48
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "rightmove-96498432",
@@ -47311,7 +47322,7 @@
   "commute_traffic": {
    "wentworth": 43
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1490
  },
  {
@@ -47321,7 +47332,7 @@
   "rent": 4675,
   "beds": 4,
   "baths": 2,
-  "available": "2026-12-27",
+  "available": "Now",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/20971417/",
@@ -47396,7 +47407,7 @@
   "commute_traffic": {
    "wentworth": 62
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "zoopla-75005656",
@@ -47569,7 +47580,7 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/8aac2e184/94755489/8aac2e1849e277975fa3112676d54b32_max_296x197.jpeg"
   ],
   "furnished": "unfurnished",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1892
  },
  {
@@ -47591,7 +47602,7 @@
   "source": "sweep",
   "added": "2026-12-17",
   "added_at": "2026-12-17T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "From an email on 2026-12-18: New properties found for your search: Wandsworth, London",
@@ -47665,7 +47676,7 @@
   "source": "sweep",
   "added": "2026-12-17",
   "added_at": "2026-12-17T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -47794,7 +47805,7 @@
   "commute_traffic": {
    "wentworth": 69
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1729
  },
  {
@@ -47879,7 +47890,7 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "not_same": [
    "onthemarket-21006767"
   ]
@@ -48008,7 +48019,7 @@
   "commute_traffic": {
    "wentworth": 67
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "furnished": "furnished",
   "sqft": 1167
  },
@@ -48049,7 +48060,7 @@
    "kind": "Rail",
    "walk": 6
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute": {
    "lcp": 54,
    "tritax": 53,
@@ -48113,7 +48124,7 @@
    "kind": "Tube",
    "walk": 18
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "commute": {
    "lcp": 50,
    "tritax": 54,
@@ -48221,13 +48232,13 @@
   "commute_traffic": {
    "wentworth": 74
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "down": [
    "https://www.onthemarket.com/details/20995595/"
   ],
   "off_market": {
    "why": "Advert taken down on OnTheMarket",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -48303,7 +48314,7 @@
   "commute_traffic": {
    "wentworth": 67
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1474
  },
  {
@@ -48381,7 +48392,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1697
  },
  {
@@ -48476,7 +48487,7 @@
   "commute_traffic": {
    "wentworth": 42
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1054
  },
  {
@@ -48562,7 +48573,7 @@
   "commute_traffic": {
    "wentworth": 69
   },
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "sqft": 1199
  },
  {
@@ -48645,7 +48656,7 @@
    "wentworth": 52
   },
   "sqft": 853,
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "rightmove-96681948",
@@ -48720,7 +48731,7 @@
    "wentworth": 66
   },
   "sqft": 1206,
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "zoopla-75038079",
@@ -48888,7 +48899,7 @@
   "commute_traffic": {
    "wentworth": 47
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21023917",
@@ -48966,7 +48977,7 @@
   "commute_traffic": {
    "wentworth": 73
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21025840",
@@ -49079,7 +49090,7 @@
   "commute_traffic": {
    "wentworth": 43
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-17169208",
@@ -49164,7 +49175,7 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21026049",
@@ -49250,7 +49261,7 @@
   "commute_traffic": {
    "wentworth": 38
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21026046",
@@ -49338,7 +49349,7 @@
   "commute_traffic": {
    "wentworth": 41
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21026194",
@@ -49430,7 +49441,7 @@
   "commute_traffic": {
    "wentworth": 64
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-18694346",
@@ -49515,7 +49526,7 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21027106",
@@ -49591,7 +49602,7 @@
   "commute_traffic": {
    "wentworth": 60
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "jorgensen-turner-4279",
@@ -49683,7 +49694,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Marsh & Parsons (25 Dec)."
@@ -49729,7 +49740,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -49750,7 +49761,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Marsh & Parsons (25 Dec)."
@@ -49813,7 +49824,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -49833,7 +49844,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Let agreed on Marsh & Parsons (25 Dec)."
@@ -49884,7 +49895,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -49904,7 +49915,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Let agreed on Marsh & Parsons (25 Dec)."
@@ -49955,7 +49966,7 @@
   ],
   "off_market": {
    "why": "Let agreed on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -49976,7 +49987,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Marsh & Parsons (25 Dec)."
@@ -50040,7 +50051,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -50060,7 +50071,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Marsh & Parsons (25 Dec)."
@@ -50121,7 +50132,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -50141,7 +50152,7 @@
   "source": "sweep",
   "added": "2026-12-25",
   "added_at": "2026-12-25T18:07Z",
-  "checked": "2026-12-26",
+  "checked": "2026-12-27",
   "notes": [
    "Found by ChatGPT sweep (unverified).",
    "Advert taken down on Marsh & Parsons (25 Dec)."
@@ -50202,7 +50213,7 @@
   ],
   "off_market": {
    "why": "Advert taken down on Marsh & Parsons",
-   "checked": "2026-12-26"
+   "checked": "2026-12-27"
   }
  },
  {
@@ -50279,7 +50290,7 @@
   "commute_traffic": {
    "wentworth": 68
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21037315",
@@ -50350,7 +50361,7 @@
   "commute_traffic": {
    "wentworth": 60
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-21040498",
@@ -50442,7 +50453,7 @@
   "commute_traffic": {
    "wentworth": 65
   },
-  "checked": "2026-12-26"
+  "checked": "2026-12-27"
  },
  {
   "id": "zoopla-75058962",
@@ -50519,7 +50530,7 @@
   "rent": 4250,
   "beds": 4,
   "baths": null,
-  "available": "",
+  "available": "2027-03-01",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/21040962/",
@@ -50585,7 +50596,9 @@
   },
   "commute_traffic": {
    "wentworth": 36
-  }
+  },
+  "sqft": 1131,
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-10545526",
@@ -50664,7 +50677,8 @@
   },
   "commute_traffic": {
    "wentworth": 55
-  }
+  },
+  "checked": "2026-12-27"
  },
  {
   "id": "onthemarket-15970151",
@@ -50733,6 +50747,7 @@
   },
   "commute_traffic": {
    "wentworth": 69
-  }
+  },
+  "checked": "2026-12-27"
  }
 ]
