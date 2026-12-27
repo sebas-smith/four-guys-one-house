@@ -40941,7 +40941,8 @@
    "Price cut on Zoopla: £4,750 to £4,500 (2026-11-20).",
    "Prices differ across sites: £4,750 vs £4,500. Showing the lower; see price history.",
    "From the Dexters website on 2026-12-23.",
-   "Same home as dexters-289966: Barrowgate Road: Dexters' advert (£4,750) for the house Chestertons and Foxtons have; same rooms in the photos; checked by eye, merged (23 Dec)."
+   "Same home as dexters-289966: Barrowgate Road: Dexters' advert (£4,750) for the house Chestertons and Foxtons have; same rooms in the photos; checked by eye, merged (23 Dec).",
+   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-26)."
   ],
   "prices": [
    [
@@ -40978,6 +40979,11 @@
     "2026-12-23",
     4750,
     "dexters"
+   ],
+   [
+    "2026-12-26",
+    4500,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
@@ -40985,7 +40991,8 @@
    "https://media.onthemarket.com/properties/20788551/1659602541/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/15781202d/95663610/15781202d1506cc9caf3fbf1aa709869_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/46e36ade5fd3f3de8c154fe513e0ef2a1af4992c.jpg",
-   "https://lid.zoocdn.com/645/430/5fffd83dff4088692f93f155b551f62f4085c9b5.jpg"
+   "https://lid.zoocdn.com/645/430/5fffd83dff4088692f93f155b551f62f4085c9b5.jpg",
+   "https://media.onthemarket.com/properties/8737954/1662395707/image-0-480x320.jpg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f41e91c2b/95657874/f41e91c2b40fefefe06daad0d6bd14c5_max_296x197.jpeg",
   "loc": [
@@ -45556,7 +45563,7 @@
   "id": "zoopla-71419260",
   "title": "Batten Street, Battersea Park SW11, SW11 2TH",
   "area": "Battersea",
-  "rent": 3500,
+  "rent": 3400,
   "beds": 4,
   "baths": 3,
   "available": "2027-01-05",
@@ -45573,7 +45580,8 @@
   "added_at": "2026-12-04T18:07Z",
   "checked": "2026-12-26",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £3,500 to £3,400 (2026-12-26)."
   ],
   "furnished": "furnished",
   "prices": [
@@ -45585,6 +45593,11 @@
    [
     "2026-12-04",
     3500,
+    "onthemarket"
+   ],
+   [
+    "2026-12-26",
+    3400,
     "onthemarket"
    ]
   ],
@@ -48948,7 +48961,8 @@
    "https://www.dexters.co.uk/property-for-rent/house-to-rent-in-malthouse-drive-london-w4/290048",
    "https://www.rightmove.co.uk/properties/96709962",
    "https://www.rightmove.co.uk/properties/96710649",
-   "https://www.zoopla.co.uk/to-rent/details/75043661/"
+   "https://www.zoopla.co.uk/to-rent/details/75043661/",
+   "https://www.onthemarket.com/details/20078706/"
   ],
   "source": "alert",
   "added": "2026-12-24",
@@ -48957,7 +48971,9 @@
    "From an email on 2026-12-24: New properties in London (drawn area)",
    "Same house as onthemarket-21026047: by its photos; merged (24 Dec).",
    "From an email on 2026-12-24: fourguys, we've found you 9 properties in SW London house v6",
-   "Same house as rightmove-96710649: by its photos; merged (24 Dec)."
+   "Same house as rightmove-96710649: by its photos; merged (24 Dec).",
+   "From an email on 2026-12-26: New properties in London (drawn area)",
+   "Same house as onthemarket-20078706: same street, beds and rent (another agent's or a relisted advert); merged (26 Dec)."
   ],
   "prices": [
    [
@@ -48974,6 +48990,11 @@
     "2026-12-24",
     4900,
     "rightmove"
+   ],
+   [
+    "2026-12-26",
+    4900,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
@@ -50457,6 +50478,81 @@
   },
   "commute_traffic": {
    "wentworth": 69
+  }
+ },
+ {
+  "id": "onthemarket-21040962",
+  "title": "Barrowgate Road, Chiswick, London, W4",
+  "area": "Chiswick",
+  "rent": 4250,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21040962/",
+  "links": [
+   "https://www.onthemarket.com/details/21040962/"
+  ],
+  "source": "alert",
+  "added": "2026-12-26",
+  "added_at": "2026-12-26T23:59Z",
+  "notes": [
+   "From an email on 2026-12-26: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-26",
+    4250,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21040962/1669598098/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21040962/1669598098/image-0-480x320.jpg",
+  "loc": [
+   51.488599,
+   -0.2629749
+  ],
+  "station": {
+   "name": "Chiswick Park",
+   "kind": "Tube",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 56,
+   "tritax": 54,
+   "q5": 53,
+   "wentworth": 31
+  },
+  "commute_cycle": {
+   "lcp": 35,
+   "tritax": 36,
+   "q5": 38
+  },
+  "commute_lime": {
+   "lcp": [
+    43,
+    "Shepherd's Bush (Central Line)",
+    18,
+    "Tube"
+   ],
+   "tritax": [
+    45,
+    "Turnham Green",
+    5,
+    "Tube"
+   ],
+   "q5": [
+    43,
+    "Turnham Green",
+    5,
+    "Tube"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 36
   }
  }
 ]
