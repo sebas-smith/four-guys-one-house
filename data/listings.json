@@ -40942,7 +40942,8 @@
    "Prices differ across sites: £4,750 vs £4,500. Showing the lower; see price history.",
    "From the Dexters website on 2026-12-23.",
    "Same home as dexters-289966: Barrowgate Road: Dexters' advert (£4,750) for the house Chestertons and Foxtons have; same rooms in the photos; checked by eye, merged (23 Dec).",
-   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-26)."
+   "Price cut on Onthemarket: £4,750 to £4,500 (2026-12-26).",
+   "Price cut on Rightmove: £4,750 to £4,500 (2026-12-27)."
   ],
   "prices": [
    [
@@ -40989,6 +40990,16 @@
     "2026-12-27",
     4750,
     "foxtons"
+   ],
+   [
+    "2026-12-27",
+    4500,
+    "rightmove"
+   ],
+   [
+    "2026-12-27",
+    4750,
+    "foxtons"
    ]
   ],
   "photos_seen": [
@@ -40997,7 +41008,8 @@
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/15781202d/95663610/15781202d1506cc9caf3fbf1aa709869_max_296x197.jpeg",
    "https://lid.zoocdn.com/645/430/46e36ade5fd3f3de8c154fe513e0ef2a1af4992c.jpg",
    "https://lid.zoocdn.com/645/430/5fffd83dff4088692f93f155b551f62f4085c9b5.jpg",
-   "https://media.onthemarket.com/properties/8737954/1662395707/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/8737954/1662395707/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/7b052db25/95657874/7b052db255c055db6b572681ac0e0dba_max_296x197.jpeg"
   ],
   "photo": "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f41e91c2b/95657874/f41e91c2b40fefefe06daad0d6bd14c5_max_296x197.jpeg",
   "loc": [
@@ -45586,7 +45598,8 @@
   "checked": "2026-12-26",
   "notes": [
    "Found by ChatGPT sweep (live).",
-   "Price cut on Onthemarket: £3,500 to £3,400 (2026-12-26)."
+   "Price cut on Onthemarket: £3,500 to £3,400 (2026-12-26).",
+   "Price cut on Rightmove: £3,500 to £3,400 (2026-12-27)."
   ],
   "furnished": "furnished",
   "prices": [
@@ -45604,6 +45617,11 @@
     "2026-12-26",
     3400,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    3400,
+    "rightmove"
    ]
   ],
   "loc": [
@@ -45625,7 +45643,8 @@
   "photos_seen": [
    "https://media.rightmove.co.uk/property-photo/c5d4396ad/96147936/c5d4396add41065e40204a46ebb703d2.jpeg",
    "https://media.onthemarket.com/properties/17914833/1662595154/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/0045948cad4a74b4383e92fe650a87fa09fa3305.jpg"
+   "https://lid.zoocdn.com/645/430/0045948cad4a74b4383e92fe650a87fa09fa3305.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/c5d4396ad/96147936/c5d4396add41065e40204a46ebb703d2_max_296x197.jpeg"
   ],
   "commute_cycle": {
    "q5": 21,
@@ -48956,7 +48975,7 @@
   "rent": 4900,
   "beds": 5,
   "baths": 3,
-  "available": "",
+  "available": "2027-01-11",
   "sharers": "unknown",
   "status": "new",
   "url": "https://www.onthemarket.com/details/21025840/",
@@ -48967,7 +48986,8 @@
    "https://www.rightmove.co.uk/properties/96709962",
    "https://www.rightmove.co.uk/properties/96710649",
    "https://www.zoopla.co.uk/to-rent/details/75043661/",
-   "https://www.onthemarket.com/details/20078706/"
+   "https://www.onthemarket.com/details/20078706/",
+   "https://www.rightmove.co.uk/properties/96793737"
   ],
   "source": "alert",
   "added": "2026-12-24",
@@ -48978,7 +48998,9 @@
    "From an email on 2026-12-24: fourguys, we've found you 9 properties in SW London house v6",
    "Same house as rightmove-96710649: by its photos; merged (24 Dec).",
    "From an email on 2026-12-26: New properties in London (drawn area)",
-   "Same house as onthemarket-20078706: same street, beds and rent (another agent's or a relisted advert); merged (26 Dec)."
+   "Same house as onthemarket-20078706: same street, beds and rent (another agent's or a relisted advert); merged (26 Dec).",
+   "From an email on 2026-12-27: fourguys, we've found you 5 properties in SW London house v6",
+   "Same house as rightmove-96793737: by its photos; merged (27 Dec)."
   ],
   "prices": [
    [
@@ -49000,6 +49022,11 @@
     "2026-12-26",
     4900,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    4900,
+    "rightmove"
    ]
   ],
   "photos_seen": [
@@ -50572,7 +50599,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/10545526/",
   "links": [
-   "https://www.onthemarket.com/details/10545526/"
+   "https://www.onthemarket.com/details/10545526/",
+   "https://www.rightmove.co.uk/properties/96793674"
   ],
   "source": "alert",
   "added": "2026-12-27",
@@ -50585,10 +50613,16 @@
     "2026-12-27",
     4750,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    4750,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1f9d3458/96793674/f1f9d345813b5ef67c76b14d541e47ab_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -50644,7 +50678,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/15970151/",
   "links": [
-   "https://www.onthemarket.com/details/15970151/"
+   "https://www.onthemarket.com/details/15970151/",
+   "https://www.rightmove.co.uk/properties/96793581"
   ],
   "source": "alert",
   "added": "2026-12-27",
@@ -50657,10 +50692,16 @@
     "2026-12-27",
     4500,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    4500,
+    "rightmove"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg",
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fb8040c9d/96793581/fb8040c9de1f2ef65c7f30096f1cfccc_max_296x197.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg",
   "furnished": "furnished",
