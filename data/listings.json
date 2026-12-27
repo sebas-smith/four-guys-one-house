@@ -31102,7 +31102,11 @@
   ],
   "down": [
    "https://www.zoopla.co.uk/to-rent/details/73900859/"
-  ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/6a1ac03aa1ad821579929ab286fe177ff5ba1a6e.jpg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/6a1ac03aa1ad821579929ab286fe177ff5ba1a6e.jpg"
  },
  {
   "id": "onthemarket-20397950",
@@ -50535,7 +50539,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/21040962/",
   "links": [
-   "https://www.onthemarket.com/details/21040962/"
+   "https://www.onthemarket.com/details/21040962/",
+   "https://www.zoopla.co.uk/to-rent/details/75063422/"
   ],
   "source": "alert",
   "added": "2026-12-26",
@@ -50548,10 +50553,16 @@
     "2026-12-26",
     4250,
     "onthemarket"
+   ],
+   [
+    "2026-12-27",
+    4250,
+    "zoopla"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/21040962/1669598098/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/21040962/1669598098/image-0-480x320.jpg",
+   "https://lid.zoocdn.com/645/430/cc125c9e8aff82e22fd6c65b69f2ffa8c3069a06.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21040962/1669598098/image-0-480x320.jpg",
   "loc": [
@@ -50613,7 +50624,8 @@
   "url": "https://www.onthemarket.com/details/10545526/",
   "links": [
    "https://www.onthemarket.com/details/10545526/",
-   "https://www.rightmove.co.uk/properties/96793674"
+   "https://www.rightmove.co.uk/properties/96793674",
+   "https://www.zoopla.co.uk/to-rent/details/68287337/"
   ],
   "source": "alert",
   "added": "2026-12-27",
@@ -50631,11 +50643,17 @@
     "2026-12-27",
     4750,
     "rightmove"
+   ],
+   [
+    "2026-12-27",
+    4750,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1f9d3458/96793674/f1f9d345813b5ef67c76b14d541e47ab_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/f1f9d3458/96793674/f1f9d345813b5ef67c76b14d541e47ab_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/031faf51bc30ff44318a8ffe22f13c5934e71f32.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -50693,7 +50711,8 @@
   "url": "https://www.onthemarket.com/details/15970151/",
   "links": [
    "https://www.onthemarket.com/details/15970151/",
-   "https://www.rightmove.co.uk/properties/96793581"
+   "https://www.rightmove.co.uk/properties/96793581",
+   "https://www.zoopla.co.uk/to-rent/details/68545139/"
   ],
   "source": "alert",
   "added": "2026-12-27",
@@ -50711,11 +50730,17 @@
     "2026-12-27",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-27",
+    4500,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fb8040c9d/96793581/fb8040c9de1f2ef65c7f30096f1cfccc_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fb8040c9d/96793581/fb8040c9de1f2ef65c7f30096f1cfccc_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/357282dfdac81f85f695c780d2f42a122b7cd69f.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -50749,5 +50774,80 @@
    "wentworth": 69
   },
   "checked": "2026-12-27"
+ },
+ {
+  "id": "zoopla-75064082",
+  "title": "Linom Road, Clapham North SW4",
+  "area": "Clapham",
+  "rent": 5000,
+  "beds": 4,
+  "baths": null,
+  "available": "",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.zoopla.co.uk/to-rent/details/75064082/",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/75064082/"
+  ],
+  "source": "alert",
+  "added": "2026-12-27",
+  "added_at": "2026-12-27T17:16Z",
+  "notes": [
+   "From an email on 2026-12-27: fourguysonehouse, your weekly property update is here for Putney!"
+  ],
+  "prices": [
+   [
+    "2026-12-27",
+    5000,
+    "zoopla"
+   ]
+  ],
+  "photos_seen": [
+   "https://lid.zoocdn.com/645/430/8ddf32f93e813e6be443b68ffbf4ef07a9e54a0f.jpg"
+  ],
+  "photo": "https://lid.zoocdn.com/645/430/8ddf32f93e813e6be443b68ffbf4ef07a9e54a0f.jpg",
+  "loc": [
+   51.4607797,
+   -0.1273074
+  ],
+  "station": {
+   "name": "Clapham North",
+   "kind": "Tube",
+   "walk": 9
+  },
+  "commute": {
+   "lcp": 40,
+   "tritax": 38,
+   "q5": 36,
+   "wentworth": 57
+  },
+  "commute_cycle": {
+   "lcp": 40,
+   "tritax": 33,
+   "q5": 22
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    7,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    28,
+    "Clapham North",
+    3,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 76
+  }
  }
 ]
