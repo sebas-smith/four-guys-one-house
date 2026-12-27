@@ -50631,5 +50631,67 @@
   "commute_traffic": {
    "wentworth": 55
   }
+ },
+ {
+  "id": "onthemarket-15970151",
+  "title": "Ingelow Road, Battersea, London, SW8",
+  "area": "Battersea",
+  "rent": 4500,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-27",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/15970151/",
+  "links": [
+   "https://www.onthemarket.com/details/15970151/"
+  ],
+  "source": "alert",
+  "added": "2026-12-27",
+  "added_at": "2026-12-27T00:56Z",
+  "notes": [
+   "From an email on 2026-12-27: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-27",
+    4500,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/15970151/1669614611/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1127,
+  "loc": [
+   51.471191,
+   -0.150287
+  ],
+  "station": {
+   "name": "Queenstown Road",
+   "kind": "Rail",
+   "walk": 9
+  },
+  "commute": {
+   "lcp": 36,
+   "tritax": 37,
+   "q5": 27,
+   "wentworth": 52
+  },
+  "commute_cycle": {
+   "lcp": 23,
+   "tritax": 24,
+   "q5": 15
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": null
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
  }
 ]
