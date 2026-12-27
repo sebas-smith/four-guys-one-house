@@ -50559,5 +50559,77 @@
   "commute_traffic": {
    "wentworth": 36
   }
+ },
+ {
+  "id": "onthemarket-10545526",
+  "title": "Crowthorne Close, Southfields, London, SW18",
+  "area": "Southfields",
+  "rent": 4750,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-08",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/10545526/",
+  "links": [
+   "https://www.onthemarket.com/details/10545526/"
+  ],
+  "source": "alert",
+  "added": "2026-12-27",
+  "added_at": "2026-12-27T00:36Z",
+  "notes": [
+   "From an email on 2026-12-27: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-27",
+    4750,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/10545526/1669608058/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1207,
+  "loc": [
+   51.446476,
+   -0.206086
+  ],
+  "station": {
+   "name": "Southfields",
+   "kind": "Tube",
+   "walk": 1
+  },
+  "commute": {
+   "lcp": 46,
+   "tritax": 47,
+   "q5": 45,
+   "wentworth": 45
+  },
+  "commute_cycle": {
+   "lcp": 43,
+   "tritax": 42,
+   "q5": 34
+  },
+  "commute_lime": {
+   "lcp": [
+    50,
+    "East Putney",
+    9,
+    "Tube and bus"
+   ],
+   "tritax": null,
+   "q5": [
+    42,
+    "Clapham Junction Station",
+    16,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 55
+  }
  }
 ]
