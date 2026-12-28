@@ -50951,5 +50951,81 @@
    "wentworth": 70
   },
   "checked": "2026-12-28"
+ },
+ {
+  "id": "onthemarket-21044463",
+  "title": "Church Lane, London, SW17",
+  "area": "SW17",
+  "rent": 3800,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-29",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21044463/",
+  "links": [
+   "https://www.onthemarket.com/details/21044463/"
+  ],
+  "source": "alert",
+  "added": "2026-12-28",
+  "added_at": "2026-12-28T15:25Z",
+  "notes": [
+   "From an email on 2026-12-28: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-28",
+    3800,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21044463/1669777970/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21044463/1669777970/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.425979,
+   -0.158359
+  ],
+  "station": {
+   "name": "Tooting",
+   "kind": "Rail",
+   "walk": 12
+  },
+  "commute": {
+   "lcp": 51,
+   "tritax": 49,
+   "q5": 45,
+   "wentworth": 49
+  },
+  "commute_cycle": {
+   "lcp": 44,
+   "tritax": 49,
+   "q5": 37
+  },
+  "commute_lime": {
+   "lcp": [
+    48,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ],
+   "tritax": [
+    46,
+    "Balham Station",
+    11,
+    "Tube"
+   ],
+   "q5": [
+    42,
+    "Balham Station",
+    11,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 69
+  }
  }
 ]
