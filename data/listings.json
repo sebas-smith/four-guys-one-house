@@ -50858,5 +50858,82 @@
   },
   "furnished": "furnished",
   "checked": "2026-12-27"
+ },
+ {
+  "id": "onthemarket-21044326",
+  "title": "Hosack Road London SW17",
+  "area": "SW17",
+  "rent": 4500,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-01-15",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21044326/",
+  "links": [
+   "https://www.onthemarket.com/details/21044326/"
+  ],
+  "source": "alert",
+  "added": "2026-12-28",
+  "added_at": "2026-12-28T13:47Z",
+  "notes": [
+   "From an email on 2026-12-28: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-28",
+    4500,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21044326/1669773791/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21044326/1669773791/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "sqft": 1530,
+  "loc": [
+   51.441048,
+   -0.159279
+  ],
+  "station": {
+   "name": "Balham",
+   "kind": "Tube",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 48,
+   "tritax": 46,
+   "q5": 42,
+   "wentworth": 51
+  },
+  "commute_cycle": {
+   "lcp": 37,
+   "tritax": 45,
+   "q5": 29
+  },
+  "commute_lime": {
+   "lcp": [
+    41,
+    "Balham Station",
+    4,
+    "Tube and bus"
+   ],
+   "tritax": [
+    39,
+    "Balham Station",
+    4,
+    "Tube"
+   ],
+   "q5": [
+    35,
+    "Balham Station",
+    4,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 70
+  }
  }
 ]
