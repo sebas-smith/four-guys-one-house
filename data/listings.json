@@ -44229,7 +44229,8 @@
    "Advert live on OnTheMarket (16 Dec).",
    "Prices differ across sites: £4,350 vs £4,000. Showing the lower; see price history.",
    "From an email on 2026-12-21: New properties in London (drawn area)",
-   "Same flat as onthemarket-21006767 (the landlord's own OpenRent advert, £4,000; KFH asks £4,350): same rooms in the photos, checked by eye; merged (23 Dec)."
+   "Same flat as onthemarket-21006767 (the landlord's own OpenRent advert, £4,000; KFH asks £4,350): same rooms in the photos, checked by eye; merged (23 Dec).",
+   "Price rise on Onthemarket: £4,000 to £4,350 (2026-12-29)."
   ],
   "prices": [
    [
@@ -48658,7 +48659,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg",
    "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/fd959dd53/96677802/fd959dd53aa81abb8f159825d4435f3a_max_296x197.jpeg",
-   "https://lid.zoocdn.com/645/430/7eadc87ffa20bf278791996c89ce90f34e34dc10.jpg"
+   "https://lid.zoocdn.com/645/430/7eadc87ffa20bf278791996c89ce90f34e34dc10.jpg",
+   "https://media.onthemarket.com/properties/21018573/1669682475/image-0-480x320.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21018573/1668830976/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -49082,7 +49084,8 @@
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21025840/1669286238/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/910f4911d/96709962/910f4911d0b9b9449d89cb1deae6281f_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/910f4911d/96709962/910f4911d0b9b9449d89cb1deae6281f_max_296x197.jpeg",
+   "https://media.onthemarket.com/properties/21026047/1669288122/image-0-480x320.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21025840/1669286238/image-0-480x320.jpg",
   "furnished": "either",
