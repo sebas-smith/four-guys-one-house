@@ -6901,7 +6901,7 @@
    "https://www.rightmove.co.uk/properties/92658141",
    "https://www.onthemarket.com/details/20205412/"
   ],
-  "sweep_live": "2026-12-28",
+  "sweep_live": "2026-12-29",
   "recheck": "Taken down on Rightmove; only the sweep can read OpenRent"
  },
  {
@@ -13566,7 +13566,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-28",
+  "sweep_live": "2026-12-29",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19471,7 +19471,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-28",
+  "sweep_live": "2026-12-29",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475",
@@ -22620,7 +22620,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23306,7 +23306,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23667,7 +23667,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24450,7 +24450,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24573,7 +24573,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29323,7 +29323,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -36475,7 +36475,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37607,7 +37607,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-28",
+  "sweep_live": "2026-12-29",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40430,7 +40430,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41219,7 +41219,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -42021,7 +42021,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -44938,7 +44938,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -46924,7 +46924,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47468,7 +47468,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48849,7 +48849,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2026-12-28"
+  "checked": "2026-12-29"
  },
  {
   "id": "onthemarket-21023068",
@@ -49664,7 +49664,7 @@
   "source": "sweep",
   "added": "2026-12-24",
   "added_at": "2026-12-24T18:06Z",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -50515,7 +50515,7 @@
   "source": "sweep",
   "added": "2026-12-26",
   "added_at": "2026-12-26T18:01Z",
-  "checked": "2026-12-28",
+  "checked": "2026-12-29",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -51075,5 +51075,86 @@
    "wentworth": 69
   },
   "checked": "2026-12-29"
+ },
+ {
+  "id": "rightmove-96826158",
+  "title": "Tintern Street, London, SW4 7PZ",
+  "area": "Clapham",
+  "rent": 4500,
+  "beds": 4,
+  "baths": 2,
+  "available": "2027-02-01",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.rightmove.co.uk/properties/96826158",
+  "links": [
+   "https://www.rightmove.co.uk/properties/96826158",
+   "https://www.onthemarket.com/details/21047232/"
+  ],
+  "source": "sweep",
+  "added": "2026-12-29",
+  "added_at": "2026-12-29T18:09Z",
+  "checked": "2026-12-29",
+  "notes": [
+   "Found by ChatGPT sweep (live)."
+  ],
+  "furnished": "furnished",
+  "prices": [
+   [
+    "2026-12-29",
+    4500,
+    "rightmove"
+   ],
+   [
+    "2026-12-29",
+    4500,
+    "onthemarket"
+   ]
+  ],
+  "photo": "https://media.rightmove.co.uk/dir/property-photo/75e287583/96826158/75e28758360a80f39359c245154fc593_max_476x317.jpeg",
+  "sqft": 1361,
+  "loc": [
+   51.461727,
+   -0.12345
+  ],
+  "station": {
+   "name": "Clapham North",
+   "kind": "Tube",
+   "walk": 9
+  },
+  "commute": {
+   "lcp": 41,
+   "tritax": 40,
+   "q5": 34,
+   "wentworth": 58
+  },
+  "commute_cycle": {
+   "lcp": 41,
+   "tritax": 33,
+   "q5": 22
+  },
+  "commute_lime": {
+   "lcp": [
+    33,
+    "Stockwell Station",
+    7,
+    "Tube and bus"
+   ],
+   "tritax": [
+    32,
+    "Stockwell Station",
+    7,
+    "Tube"
+   ],
+   "q5": [
+    29,
+    "Stockwell Station",
+    7,
+    "Tube and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 78
+  }
  }
 ]
