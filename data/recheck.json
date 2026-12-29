@@ -1,14 +1,13 @@
 [
  {
-  "id": "rightmove-93960771",
-  "title": "Brathway Road",
+  "id": "openrent-3016979",
+  "title": "Seely Road",
   "rent": 3800,
-  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-  "since": "2026-12-24",
+  "why": "Taken down on Rightmove; only the sweep can read OpenRent",
+  "since": null,
   "links": [
-   "https://www.zoopla.co.uk/to-rent/details/73573147/",
-   "https://www.johndwood.co.uk/properties/22191327/lettings/SOL230069",
-   "https://www.johndwood.co.uk/properties/22331832/lettings/SOL230069"
+   "https://www.openrent.co.uk/property-to-rent/london/4-bed-end-terrace-seely-road-sw17/3016979",
+   "https://www.zoopla.co.uk/to-rent/details/74065772/"
   ]
  },
  {
