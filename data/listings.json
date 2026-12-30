@@ -51154,7 +51154,8 @@
   "status": "new",
   "url": "https://www.onthemarket.com/details/21048748/",
   "links": [
-   "https://www.onthemarket.com/details/21048748/"
+   "https://www.onthemarket.com/details/21048748/",
+   "https://www.openrent.co.uk/3158103"
   ],
   "source": "alert",
   "added": "2026-12-30",
@@ -51167,10 +51168,16 @@
     "2026-12-30",
     4180,
     "onthemarket"
+   ],
+   [
+    "2026-12-30",
+    4180,
+    "openrent"
    ]
   ],
   "photos_seen": [
-   "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg"
+   "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg",
+   "https://imagescdn.openrent.co.uk/listings/3158103/o_1kb2et04k194l1lgs1ns3pnmosa1.JPG"
   ],
   "photo": "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg",
   "furnished": "furnished",
