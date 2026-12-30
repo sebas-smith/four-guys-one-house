@@ -1,16 +1,5 @@
 [
  {
-  "id": "openrent-3016979",
-  "title": "Seely Road",
-  "rent": 3800,
-  "why": "Taken down on Rightmove; only the sweep can read OpenRent",
-  "since": null,
-  "links": [
-   "https://www.openrent.co.uk/property-to-rent/london/4-bed-end-terrace-seely-road-sw17/3016979",
-   "https://www.zoopla.co.uk/to-rent/details/74065772/"
-  ]
- },
- {
   "id": "zoopla-68020927",
   "title": "Hereward Road",
   "rent": 4000,
@@ -31,6 +20,16 @@
   ]
  },
  {
+  "id": "zoopla-74575023",
+  "title": "Copthorne Avenue, London SW12 0JZ",
+  "rent": 3950,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-30",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74575023/"
+  ]
+ },
+ {
   "id": "rightmove-95327973",
   "title": "Tooting Bec, London, SW17, SW17 7NE",
   "rent": 4750,
@@ -38,6 +37,27 @@
   "since": null,
   "links": [
    "https://www.zoopla.co.uk/to-rent/details/74735584/"
+  ]
+ },
+ {
+  "id": "rightmove-95690313",
+  "title": "Englewood Road, London",
+  "rent": 4600,
+  "why": "Taken down on Rightmove; Zoopla advert not checked yet",
+  "since": "2026-12-30",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/74898004/",
+   "https://www.openrent.co.uk/3131383"
+  ]
+ },
+ {
+  "id": "onthemarket-18641821",
+  "title": "Pennard Road, London W12, W12 8DS",
+  "rent": 3850,
+  "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
+  "since": "2026-12-30",
+  "links": [
+   "https://www.zoopla.co.uk/to-rent/details/72339592/"
   ]
  }
 ]
