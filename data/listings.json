@@ -41370,7 +41370,7 @@
   "id": "onthemarket-20793864",
   "title": "Cedars Road, Clapham Common, SW4 0PN",
   "area": "Clapham",
-  "rent": 4200,
+  "rent": 4000,
   "beds": 4,
   "baths": 2,
   "available": "2027-01-19",
@@ -41387,7 +41387,8 @@
   "added_at": "2026-11-20T18:11Z",
   "checked": "2026-12-29",
   "notes": [
-   "Found by ChatGPT sweep (live)."
+   "Found by ChatGPT sweep (live).",
+   "Price cut on Onthemarket: £4,200 to £4,000 (2026-12-30)."
   ],
   "prices": [
    [
@@ -41398,6 +41399,11 @@
    [
     "2026-11-20",
     4200,
+    "onthemarket"
+   ],
+   [
+    "2026-12-30",
+    4000,
     "onthemarket"
    ]
   ],
