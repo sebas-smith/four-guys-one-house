@@ -13571,7 +13571,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2026-12-29",
+  "sweep_live": "2026-12-30",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19479,7 +19479,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2026-12-29",
+  "sweep_live": "2026-12-30",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475",
@@ -22628,7 +22628,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23314,7 +23314,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23675,7 +23675,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24458,7 +24458,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24581,7 +24581,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -27356,7 +27356,7 @@
   "baths": 1,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95110635",
   "links": [
    "https://www.rightmove.co.uk/properties/94604028",
@@ -27415,7 +27415,9 @@
    "ChatGPT sweep says live: still available (2026-12-02).",
    "Address corrected from Alderbrook Road: the Zoopla advert has said Copthorne Avenue, SW12 0JZ since early November (15 Dec).",
    "Live on Rightmove as a second advert, 95110635 (15 Dec).",
-   "Taken down on Rightmove; Zoopla advert not checked yet (30 Dec)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (30 Dec).",
+   "ChatGPT sweep says removed (2026-12-30).",
+   "Advert taken down on Rightmove (30 Dec)."
   ],
   "prices": [
    [
@@ -27481,11 +27483,9 @@
    "wentworth": 76
   },
   "no_size": "The advert's floorplan (2,194 sq ft) is another house's: Wanstead Road, Bromley (found 15 Dec)",
-  "unconfirmed": "2026-12-30",
   "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-30",
-   "unconfirmed": true
+   "why": "Advert taken down on Rightmove",
+   "checked": "2026-12-30"
   }
  },
  {
@@ -29337,7 +29337,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -33598,11 +33598,12 @@
   "beds": 4,
   "baths": 2,
   "available": "",
-  "sharers": "unknown",
+  "sharers": "ok",
   "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/94359414",
   "links": [
-   "https://www.rightmove.co.uk/properties/94359414"
+   "https://www.rightmove.co.uk/properties/94359414",
+   "https://www.zoopla.co.uk/to-rent/details/74520690/"
   ],
   "source": "backfill",
   "added": "2026-10-31",
@@ -33644,7 +33645,8 @@
   "off_market": {
    "why": "Advert taken down on Rightmove",
    "checked": "2026-12-30"
-  }
+  },
+  "furnished": "furnished"
  },
  {
   "id": "rightmove-94337346",
@@ -36490,7 +36492,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37622,7 +37624,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2026-12-29",
+  "sweep_live": "2026-12-30",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40445,7 +40447,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41234,7 +41236,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -41835,7 +41837,7 @@
   "baths": 2,
   "available": "Now",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.rightmove.co.uk/properties/95690313",
   "links": [
    "https://www.rightmove.co.uk/properties/95690313",
@@ -41848,7 +41850,9 @@
   "added_at": "2026-11-20T13:16Z",
   "notes": [
    "From an email on 2026-11-20: fourguys, we've found you 2 properties in SW London house v4",
-   "Taken down on Rightmove; Zoopla advert not checked yet (30 Dec)."
+   "Taken down on Rightmove; Zoopla advert not checked yet (30 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-30).",
+   "Advert taken down on Rightmove (30 Dec)."
   ],
   "prices": [
    [
@@ -41922,11 +41926,9 @@
   "commute_traffic": {
    "wentworth": 73
   },
-  "unconfirmed": "2026-12-30",
   "off_market": {
-   "why": "Taken down on Rightmove; Zoopla advert not checked yet",
-   "checked": "2026-12-30",
-   "unconfirmed": true
+   "why": "Advert taken down on Rightmove",
+   "checked": "2026-12-30"
   }
  },
  {
@@ -42056,7 +42058,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -44973,7 +44975,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -46959,7 +46961,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47239,7 +47241,7 @@
   "baths": 2,
   "available": "2027-01-04",
   "sharers": "ok",
-  "status": "new",
+  "status": "gone",
   "url": "https://www.onthemarket.com/details/18641821/",
   "links": [
    "https://www.onthemarket.com/details/18641821/",
@@ -47252,7 +47254,9 @@
    "From an email on 2026-12-15: New properties in London (drawn area)",
    "Found by ChatGPT sweep (live).",
    "Same house as zoopla-72339592: by its photos; merged (16 Dec).",
-   "Let agreed on OnTheMarket; Zoopla advert not checked yet (30 Dec)."
+   "Let agreed on OnTheMarket; Zoopla advert not checked yet (30 Dec).",
+   "ChatGPT sweep says let agreed (2026-12-30).",
+   "Let agreed on OnTheMarket (30 Dec)."
   ],
   "prices": [
    [
@@ -47318,11 +47322,9 @@
   "down": [
    "https://www.onthemarket.com/details/18641821/"
   ],
-  "unconfirmed": "2026-12-30",
   "off_market": {
-   "why": "Let agreed on OnTheMarket; Zoopla advert not checked yet",
-   "checked": "2026-12-30",
-   "unconfirmed": true
+   "why": "Let agreed on OnTheMarket",
+   "checked": "2026-12-30"
   }
  },
  {
@@ -47513,7 +47515,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48894,7 +48896,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2026-12-29"
+  "checked": "2026-12-30"
  },
  {
   "id": "onthemarket-21023068",
@@ -49709,7 +49711,7 @@
   "source": "sweep",
   "added": "2026-12-24",
   "added_at": "2026-12-24T18:06Z",
-  "checked": "2026-12-29",
+  "checked": "2026-12-30",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
