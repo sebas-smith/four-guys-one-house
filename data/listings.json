@@ -51193,5 +51193,71 @@
   "commute_traffic": {
    "wentworth": 78
   }
+ },
+ {
+  "id": "onthemarket-21048748",
+  "title": "Eccles Road, London, SW11",
+  "area": "SW11",
+  "rent": 4180,
+  "beds": 4,
+  "baths": null,
+  "available": "2027-02-01",
+  "sharers": "unknown",
+  "status": "new",
+  "url": "https://www.onthemarket.com/details/21048748/",
+  "links": [
+   "https://www.onthemarket.com/details/21048748/"
+  ],
+  "source": "alert",
+  "added": "2026-12-30",
+  "added_at": "2026-12-30T12:54Z",
+  "notes": [
+   "From an email on 2026-12-30: New properties in London (drawn area)"
+  ],
+  "prices": [
+   [
+    "2026-12-30",
+    4180,
+    "onthemarket"
+   ]
+  ],
+  "photos_seen": [
+   "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg"
+  ],
+  "photo": "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg",
+  "furnished": "furnished",
+  "loc": [
+   51.463227,
+   -0.164073
+  ],
+  "station": {
+   "name": "Clapham Junction",
+   "kind": "Rail",
+   "walk": 8
+  },
+  "commute": {
+   "lcp": 47,
+   "tritax": 45,
+   "q5": 34,
+   "wentworth": 50
+  },
+  "commute_cycle": {
+   "lcp": 27,
+   "tritax": 34,
+   "q5": 20
+  },
+  "commute_lime": {
+   "lcp": null,
+   "tritax": null,
+   "q5": [
+    28,
+    "Clapham Junction Station",
+    3,
+    "train and bus"
+   ]
+  },
+  "commute_traffic": {
+   "wentworth": 66
+  }
  }
 ]
