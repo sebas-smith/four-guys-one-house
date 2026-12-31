@@ -50511,7 +50511,8 @@
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21040498/1669582260/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/property-photo/5e024d92e/96792258/5e024d92e463a837ee2306beb80beedc.jpeg"
+   "https://media.rightmove.co.uk/property-photo/5e024d92e/96792258/5e024d92e463a837ee2306beb80beedc.jpeg",
+   "https://lid.zoocdn.com/645/430/769a8aedd700a4a2119a4681c1265d0b2ed2ae00.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21040498/1669582260/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -50907,7 +50908,8 @@
   "url": "https://www.onthemarket.com/details/21044326/",
   "links": [
    "https://www.onthemarket.com/details/21044326/",
-   "https://www.rightmove.co.uk/properties/96806538"
+   "https://www.rightmove.co.uk/properties/96806538",
+   "https://www.zoopla.co.uk/to-rent/details/75065616/"
   ],
   "source": "alert",
   "added": "2026-12-28",
@@ -50925,11 +50927,17 @@
     "2026-12-28",
     4500,
     "rightmove"
+   ],
+   [
+    "2026-12-31",
+    4500,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21044326/1669773791/image-0-480x320.jpg",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ec8d5515b/96806538/ec8d5515b1a8760530d309c2852c3995_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/ec8d5515b/96806538/ec8d5515b1a8760530d309c2852c3995_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/81714ede04e02db89de964d9a2dbe71e619019ed.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21044326/1669773791/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -51022,7 +51030,8 @@
   "photos_seen": [
    "https://media.onthemarket.com/properties/21044463/1669777970/image-0-480x320.jpg",
    "https://imagescdn.openrent.co.uk/listings/3151505/o_1kaa78ordpu815qini5s51lla0.JPG",
-   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d5d8c7eaa/96808923/d5d8c7eaab5e3f956040dc83f6a30b44_max_296x197.jpeg"
+   "https://media.rightmove.co.uk/dir/crop/10:9-16:9/property-photo/d5d8c7eaa/96808923/d5d8c7eaab5e3f956040dc83f6a30b44_max_296x197.jpeg",
+   "https://lid.zoocdn.com/645/430/2789db6db6c32a687e391fd780bd0b23ad0e9afd.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21044463/1669777970/image-0-480x320.jpg",
   "furnished": "furnished",
@@ -51165,7 +51174,8 @@
   "url": "https://www.onthemarket.com/details/21048748/",
   "links": [
    "https://www.onthemarket.com/details/21048748/",
-   "https://www.openrent.co.uk/3158103"
+   "https://www.openrent.co.uk/3158103",
+   "https://www.zoopla.co.uk/to-rent/details/75075773/"
   ],
   "source": "alert",
   "added": "2026-12-30",
@@ -51183,11 +51193,17 @@
     "2026-12-30",
     4180,
     "openrent"
+   ],
+   [
+    "2026-12-31",
+    4180,
+    "zoopla"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg",
-   "https://imagescdn.openrent.co.uk/listings/3158103/o_1kb2et04k194l1lgs1ns3pnmosa1.JPG"
+   "https://imagescdn.openrent.co.uk/listings/3158103/o_1kb2et04k194l1lgs1ns3pnmosa1.JPG",
+   "https://lid.zoocdn.com/645/430/46f3fbaa2ba00d0d6084bff79565084e07681ab0.jpg"
   ],
   "photo": "https://media.onthemarket.com/properties/21048748/1670022468/image-0-480x320.jpg",
   "furnished": "furnished",
