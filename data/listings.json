@@ -47115,7 +47115,7 @@
   "id": "onthemarket-20952249",
   "title": "Wimbledon Park Side, Southfields, London, SW19",
   "area": "Southfields",
-  "rent": 3250,
+  "rent": 3000,
   "beds": 4,
   "baths": null,
   "available": "Now",
@@ -47136,7 +47136,8 @@
    "From an email on 2026-12-14: New listings: 17 new properties to rent in Putney",
    "Same house as zoopla-74987663: by its photos; merged (14 Dec).",
    "From an email on 2026-12-14: fourguys, we've found you 2 properties in SW London house v5",
-   "Same house as rightmove-96440739: by its photos; merged (14 Dec)."
+   "Same house as rightmove-96440739: by its photos; merged (14 Dec).",
+   "Price cut on Onthemarket: £3,250 to £3,000 (2027-01-01)."
   ],
   "prices": [
    [
@@ -47158,6 +47159,11 @@
     "2026-12-19",
     3250,
     "kfh"
+   ],
+   [
+    "2027-01-01",
+    3000,
+    "onthemarket"
    ]
   ],
   "photos_seen": [
