@@ -47137,7 +47137,8 @@
    "Same house as zoopla-74987663: by its photos; merged (14 Dec).",
    "From an email on 2026-12-14: fourguys, we've found you 2 properties in SW London house v5",
    "Same house as rightmove-96440739: by its photos; merged (14 Dec).",
-   "Price cut on Onthemarket: £3,250 to £3,000 (2027-01-01)."
+   "Price cut on Onthemarket: £3,250 to £3,000 (2027-01-01).",
+   "Price cut on Rightmove: £3,250 to £3,000 (2027-01-01)."
   ],
   "prices": [
    [
@@ -47164,11 +47165,17 @@
     "2027-01-01",
     3000,
     "onthemarket"
+   ],
+   [
+    "2027-01-01",
+    3000,
+    "rightmove"
    ]
   ],
   "photos_seen": [
    "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg",
-   "https://lid.zoocdn.com/645/430/7039314b39207a90a378e8079aaa359de11a73c2.jpg"
+   "https://lid.zoocdn.com/645/430/7039314b39207a90a378e8079aaa359de11a73c2.jpg",
+   "https://media.rightmove.co.uk/property-photo/4e8b4e789/96440739/4e8b4e789265015deb0b63cc7f6313fe.jpeg"
   ],
   "photo": "https://media.onthemarket.com/properties/20952249/1665511448/image-0-480x320.jpg",
   "furnished": "part",
