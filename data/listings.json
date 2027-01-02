@@ -13601,7 +13601,7 @@
   "down": [
    "https://www.onthemarket.com/details/15581944/"
   ],
-  "sweep_live": "2027-01-01",
+  "sweep_live": "2027-01-02",
   "recheck": "Taken down on OnTheMarket; only the sweep can read Zoopla"
  },
  {
@@ -19515,7 +19515,7 @@
    "https://www.zoopla.co.uk/to-rent/details/74507408/"
   ],
   "furnished": "furnished",
-  "sweep_live": "2027-01-01",
+  "sweep_live": "2027-01-02",
   "not_same": [
    "onthemarket-20793864",
    "onthemarket-20998475",
@@ -22664,7 +22664,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live).",
    "Bathrooms corrected to 2 from the advert (31 Oct)."
@@ -23350,7 +23350,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -23711,7 +23711,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24494,7 +24494,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -24617,7 +24617,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-18",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -29373,7 +29373,7 @@
   ],
   "source": "sweep",
   "added": "2026-10-25",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (unverified)."
   ],
@@ -36526,7 +36526,7 @@
   "source": "sweep",
   "added": "2026-11-06",
   "added_at": "2026-11-06T18:04Z",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -37658,7 +37658,7 @@
    "https://www.rightmove.co.uk/properties/95327973"
   ],
   "furnished": "unfurnished",
-  "sweep_live": "2027-01-01",
+  "sweep_live": "2027-01-02",
   "commute_cycle": {
    "lcp": 39,
    "tritax": 47,
@@ -40482,7 +40482,7 @@
     "zoopla"
    ]
   ],
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "furnished": "part",
   "loc": [
    51.430685,
@@ -41277,7 +41277,7 @@
    "q5": 55,
    "wentworth": 40
   },
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "furnished": "unfurnished",
   "commute_cycle": {
    "lcp": 30,
@@ -42099,7 +42099,7 @@
   "source": "sweep",
   "added": "2026-11-21",
   "added_at": "2026-11-21T18:06Z",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -45036,7 +45036,7 @@
    "wentworth": 43
   },
   "furnished": "furnished",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "commute_cycle": {
    "q5": 40,
    "lcp": 44,
@@ -47022,7 +47022,7 @@
    "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG"
   ],
   "photo": "https://imagescdn.openrent.co.uk/listings/3143186/o_1k9io13gvfnd13fg1ed11t6p1pph5.JPG",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "furnished": "either",
   "loc": [
    51.46858,
@@ -47600,7 +47600,7 @@
   "source": "sweep",
   "added": "2026-12-16",
   "added_at": "2026-12-16T18:14Z",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
@@ -48981,7 +48981,7 @@
   "commute_traffic": {
    "wentworth": 70
   },
-  "checked": "2027-01-01"
+  "checked": "2027-01-02"
  },
  {
   "id": "onthemarket-21023068",
@@ -49796,7 +49796,7 @@
   "source": "sweep",
   "added": "2026-12-24",
   "added_at": "2026-12-24T18:06Z",
-  "checked": "2027-01-01",
+  "checked": "2027-01-02",
   "notes": [
    "Found by ChatGPT sweep (live)."
   ],
